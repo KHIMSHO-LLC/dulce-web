@@ -14,4 +14,9 @@ export const ARTICLE_REDIRECTS: Array<{ source: string; destination: string }> =
   { source: "/compartir-en-familia", destination: "/es/blog/compartir-glucosa-cgm-con-familia" },
   { source: "/family-sharing", destination: "/blog/sharing-cgm-glucose-with-family" },
   { source: "/en/family-sharing", destination: "/blog/sharing-cgm-glucose-with-family" },
+  { source: "/guides/camaps-fx", destination: "/blog/camaps-fx-glucose-in-dulce" },
+  { source: "/es/guides/camaps-fx", destination: "/es/blog/camaps-fx-glucosa-en-dulce" },
+  { source: "/de/guides/camaps-fx", destination: "/de/blog/camaps-fx-glukose-in-dulce" },
+  { source: "/fr/guides/camaps-fx", destination: "/fr/blog/camaps-fx-glycemie-dans-dulce" },
+  { source: "/it/guides/camaps-fx", destination: "/it/blog/camaps-fx-glicemia-in-dulce" },
 ];

@@ -1,0 +1,78 @@
+**The short answer:** CamAPS FX has no sharing feature that other apps can read, so Dulce can't sign in to it directly. There is one route that works today: a **spare Android phone** runs the CamAPS FX follower app, **xDrip+** on that phone reads the number from the follower app's notification and uploads it to a **Nightscout** site, and Dulce signs in to that site. It takes an evening to set up, and it has real limits, which are listed below so you can decide before you start.
+
+<Callout>
+This is an unofficial route. CamAPS FX does not support it, and the steps depend on how the CamAPS FX follower app and xDrip+ behave in their current versions. Dulce only displays the numbers it receives. Keep using CamAPS FX itself for your alerts and for every decision about your treatment.
+</Callout>
+
+[screenshot: the Dulce sensor list with the CamAPS FX entry]
+
+## How it works
+
+CamAPS FX takes over the connection to your sensor. Because of that, the usual cloud services (LibreLinkUp, Dexcom Share) don't receive your readings from it. The follower app, though, shows your current number in a notification on the phone it runs on. xDrip+ can read that notification, and xDrip+ knows how to send readings to a Nightscout site. Dulce already reads Nightscout.
+
+So the numbers travel like this: CamAPS FX on your phone, the CamAPS FX follower app on the spare phone, xDrip+ on that same spare phone, your Nightscout site, and then Dulce.
+
+## Dexcom and Libre 3: the same route
+
+The number Dulce gets comes from CamAPS FX, not from the sensor. So the route is the same whether your sensor is a Dexcom (G6, G7) or a FreeStyle Libre 3. We have not tried every combination ourselves: xDrip+'s companion mode reads whatever number the follower app shows, and we rely on its documentation for that.
+
+## What you need
+
+- A spare Android phone, with a SIM or Wi-Fi at home. It stays on, charged and online.
+- CamAPS FX installed on it, set up as a follower of your account.
+- xDrip+, the free open-source app (install it from its official releases page, not from a random site).
+- A Nightscout site, your own or one you already use, and its API secret.
+- Dulce on the phone where you want to look at your glucose (iPhone or Android).
+
+## Step 1: let the spare phone follow you
+
+Install CamAPS FX on the spare phone and join as a follower of your own account, following CamAPS FX's own instructions for adding a follower (they vary a little by version and country). Then check two things: the follower app shows your current glucose, and notifications from it are allowed, so the number appears in the notification shade.
+
+[screenshot: the follower notification on the spare phone]
+
+## Step 2: let xDrip+ read the number
+
+Install xDrip+ on the same spare phone. In its settings, open the hardware data source and choose the **Companion App** option. xDrip+ will ask for notification access: allow it, otherwise it can't see the number. Two details matter here:
+
+- The unit in xDrip+ (mg/dL or mmol/L) must match the unit shown by CamAPS FX.
+- xDrip+ picks up the latest number only. If the phone was offline, the gap stays a gap.
+
+[screenshot: xDrip+ hardware data source set to Companion App]
+
+## Step 3: send readings to your Nightscout site
+
+In xDrip+, open the cloud upload settings and switch on **Nightscout Sync (REST-API)**. As base URL, enter your site address with the API secret in front, in this form:
+
+`https://YOUR-API-SECRET@yoursite.example.com/api/v1/`
+
+Use the https address of your site, with a slash and `api/v1/` at the end. Treatments don't need to be uploaded: Dulce ignores them.
+
+[screenshot: xDrip+ Nightscout Sync with the base URL field]
+
+## Step 4: check that readings arrive
+
+Open your Nightscout site in a browser on any device. A new point should appear about every five minutes. If nothing shows up, check on the spare phone that CamAPS FX still shows your number, that xDrip+ still has notification access, and that the phone isn't saving battery by putting apps to sleep (give xDrip+ and CamAPS FX permission to run in the background).
+
+[screenshot: the Nightscout site with fresh readings]
+
+## Step 5: sign in to Dulce
+
+In Dulce, open the sensor list and choose **CamAPS FX**. Tap **I have my Nightscout address** to go to the Nightscout sign-in. Enter your **Site address** and an **Access token**. To create a token, open your Nightscout site, go to Admin Tools and add a subject with the "readable" role. If you prefer, switch to **API secret**: Dulce keeps only its SHA-1 fingerprint. A read-only token is the safer choice.
+
+[screenshot: the Dulce Nightscout sign-in]
+
+When it connects, your readings appear on the home screen, and the Lock Screen, widgets and watch work as with any other source. See the <ArticleLink to="lock-screen">Lock Screen guide</ArticleLink> and the <ArticleLink to="family-sharing">family sharing guide</ArticleLink>.
+
+[screenshot: Dulce home with a CamAPS FX reading]
+
+<AppCta title="See your CamAPS FX glucose on your Lock Screen" />
+
+## Good to know
+
+- **A second phone is part of the setup.** If it is switched off, loses its connection or runs out of battery, no new readings reach Dulce.
+- **There is a delay.** A reading reaches Dulce a little after it shows in CamAPS FX, because it passes through the follower app, xDrip+ and Nightscout first.
+- **Notification-based.** If an update of CamAPS FX changes how its notification looks, xDrip+ may stop reading it until xDrip+ catches up.
+- **Unofficial.** CamAPS FX doesn't support this, and nobody at Dulce can fix a problem inside CamAPS FX or xDrip+.
+- **Alarms stay where they are.** Dulce is not a medical device and doesn't replace the alerts of CamAPS FX or your sensor. Treatment decisions are made with the reading in CamAPS FX and your care team.
+
+If your sensor is a Libre 2 or Libre 3 without CamAPS FX, or a Dexcom with its own app, you don't need any of this: see the <PageLink to="/setup">setup guide</PageLink>. For other ways to see readings on an iPhone, read <ArticleLink to="xdrip-iphone">xDrip and Juggluco on iPhone</ArticleLink>.

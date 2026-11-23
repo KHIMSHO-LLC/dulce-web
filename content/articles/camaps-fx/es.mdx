@@ -1,0 +1,78 @@
+**La respuesta corta:** CamAPS FX no tiene ninguna función para compartir que otras apps puedan leer, así que Dulce no puede iniciar sesión directamente en ella. Hay una vía que funciona hoy: un **móvil Android de repuesto** con la app de seguidor de CamAPS FX, **xDrip+** en ese móvil lee el número de la notificación de la app de seguidor y lo sube a un sitio de **Nightscout**, y Dulce inicia sesión en ese sitio. Lleva una tarde configurarlo y tiene límites reales, que te explicamos abajo para que decidas antes de empezar.
+
+<Callout>
+Esta vía no es oficial. CamAPS FX no la admite y los pasos dependen de cómo se comporten la app de seguidor de CamAPS FX y xDrip+ en sus versiones actuales. Dulce solo muestra los números que recibe. Sigue usando la propia CamAPS FX para tus alertas y para cualquier decisión sobre tu tratamiento.
+</Callout>
+
+[screenshot: la lista de sensores de Dulce con la opción CamAPS FX]
+
+## Cómo funciona
+
+CamAPS FX se encarga de la conexión con tu sensor. Por eso, los servicios en la nube habituales (LibreLinkUp, Dexcom Share) no reciben tus lecturas desde ella. En cambio, la app de seguidor muestra tu número actual en una notificación del móvil donde está instalada. xDrip+ puede leer esa notificación y sabe enviar lecturas a un sitio de Nightscout. Dulce ya sabe leer Nightscout.
+
+Así viajan los números: CamAPS FX en tu móvil, la app de seguidor de CamAPS FX en el móvil de repuesto, xDrip+ en ese mismo móvil de repuesto, tu sitio de Nightscout y, por último, Dulce.
+
+## Dexcom y Libre 3: la misma vía
+
+El número que recibe Dulce viene de CamAPS FX, no del sensor. Por eso la vía es la misma tanto si tu sensor es un Dexcom (G6, G7) como un FreeStyle Libre 3. No hemos probado todas las combinaciones nosotros mismos: el modo compañero de xDrip+ lee el número que muestre la app de seguidor, y nos basamos en su documentación para ello.
+
+## Qué necesitas
+
+- Un móvil Android de repuesto, con SIM o con wifi en casa. Tiene que estar siempre encendido, cargado y conectado.
+- CamAPS FX instalada en él, configurada como seguidora de tu cuenta.
+- xDrip+, la app gratuita de código abierto (instálala desde su página oficial de versiones, no desde una web cualquiera).
+- Un sitio de Nightscout, propio o que ya uses, y su API secret.
+- Dulce en el móvil donde quieras ver tu glucosa (iPhone o Android).
+
+## Paso 1: haz que el móvil de repuesto te siga
+
+Instala CamAPS FX en el móvil de repuesto y únete como seguidor de tu propia cuenta, siguiendo las instrucciones de CamAPS FX para añadir un seguidor (varían un poco según la versión y el país). Después comprueba dos cosas: que la app de seguidor muestra tu glucosa actual y que las notificaciones están permitidas, de modo que el número aparezca en el panel de notificaciones.
+
+[screenshot: la notificación de seguidor en el móvil de repuesto]
+
+## Paso 2: haz que xDrip+ lea el número
+
+Instala xDrip+ en el mismo móvil de repuesto. En sus ajustes, abre la fuente de datos de hardware y elige la opción **Companion App**. xDrip+ te pedirá acceso a las notificaciones: permítelo, porque si no, no podrá ver el número. Hay dos detalles importantes:
+
+- La unidad de xDrip+ (mg/dL o mmol/L) tiene que coincidir con la que muestra CamAPS FX.
+- xDrip+ solo recoge el último número. Si el móvil estuvo sin conexión, el hueco se queda como hueco.
+
+[screenshot: la fuente de datos de hardware de xDrip+ configurada en Companion App]
+
+## Paso 3: envía las lecturas a tu sitio de Nightscout
+
+En xDrip+, abre los ajustes de subida a la nube y activa **Nightscout Sync (REST-API)**. Como URL base, escribe la dirección de tu sitio con el API secret delante, con este formato:
+
+`https://YOUR-API-SECRET@yoursite.example.com/api/v1/`
+
+Usa la dirección https de tu sitio, con una barra y `api/v1/` al final. No hace falta subir los tratamientos: Dulce los ignora.
+
+[screenshot: Nightscout Sync de xDrip+ con el campo de la URL base]
+
+## Paso 4: comprueba que llegan las lecturas
+
+Abre tu sitio de Nightscout en el navegador de cualquier dispositivo. Debería aparecer un punto nuevo cada cinco minutos más o menos. Si no aparece nada, comprueba en el móvil de repuesto que CamAPS FX sigue mostrando tu número, que xDrip+ sigue teniendo acceso a las notificaciones y que el móvil no está ahorrando batería poniendo las apps a dormir (dale a xDrip+ y a CamAPS FX permiso para ejecutarse en segundo plano).
+
+[screenshot: el sitio de Nightscout con lecturas recientes]
+
+## Paso 5: inicia sesión en Dulce
+
+En Dulce, abre la lista de sensores y elige **CamAPS FX**. Toca **Tengo mi dirección de Nightscout** para ir al inicio de sesión de Nightscout. Escribe la **dirección del sitio** y un **token de acceso**. Para crear un token, abre tu sitio de Nightscout, ve a Admin Tools y añade un sujeto con el rol "readable". Si lo prefieres, cambia a **API secret**: Dulce solo guarda su huella SHA-1. Un token de solo lectura es la opción más segura.
+
+[screenshot: el inicio de sesión de Nightscout en Dulce]
+
+Cuando se conecte, tus lecturas aparecerán en la pantalla de inicio, y la pantalla de bloqueo, los widgets y el reloj funcionarán igual que con cualquier otra fuente. Mira la <ArticleLink to="lock-screen">guía de la pantalla de bloqueo</ArticleLink> y la <ArticleLink to="family-sharing">guía de compartir con la familia</ArticleLink>.
+
+[screenshot: la pantalla de inicio de Dulce con una lectura de CamAPS FX]
+
+<AppCta title="Mira tu glucosa de CamAPS FX en la pantalla de bloqueo" />
+
+## Conviene saber
+
+- **Un segundo móvil forma parte de la configuración.** Si se apaga, pierde la conexión o se queda sin batería, no llegan lecturas nuevas a Dulce.
+- **Hay un retraso.** Una lectura llega a Dulce un poco después de verse en CamAPS FX, porque antes pasa por la app de seguidor, xDrip+ y Nightscout.
+- **Se basa en notificaciones.** Si una actualización de CamAPS FX cambia el aspecto de su notificación, puede que xDrip+ deje de leerla hasta que se ponga al día.
+- **No es oficial.** CamAPS FX no lo admite y nadie en Dulce puede arreglar un problema dentro de CamAPS FX o de xDrip+.
+- **Las alarmas se quedan donde están.** Dulce no es un producto sanitario y no sustituye las alertas de CamAPS FX ni de tu sensor. Las decisiones de tratamiento se toman con la lectura de CamAPS FX y con tu equipo médico.
+
+Si tu sensor es un Libre 2 o un Libre 3 sin CamAPS FX, o un Dexcom con su propia app, no necesitas nada de esto: mira la <PageLink to="/setup">guía de configuración</PageLink>. Para otras formas de ver tus lecturas en un iPhone, lee <ArticleLink to="xdrip-iphone">xDrip y Juggluco en iPhone</ArticleLink>.
