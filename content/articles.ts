@@ -2179,7 +2179,7 @@ export const ARTICLES: readonly Article[] = [
     category: "guide",
     author: "giorgi",
     datePublished: "2026-11-23",
-    dateModified: "2026-11-28",
+    dateModified: "2026-11-27",
     slug: {
       es: "camaps-fx-glucosa-en-dulce",
       en: "camaps-fx-glucose-in-dulce",
