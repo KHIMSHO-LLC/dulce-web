@@ -1,4 +1,4 @@
-Yes, if your readings reach your own Nightscout site, Dulce can show them on your iPhone Lock Screen, in widgets and on your Apple Watch. You give Dulce the https address of your site and, if the site is not open, a read-only access token. Dulce only reads glucose: it never writes to your site and ignores treatments.
+Yes, if your readings reach your own Nightscout site, Dulce can show them on your iPhone Lock Screen, in widgets and on your Apple Watch. You give Dulce the https address of your site and, if the site is not open, a read-only access token. Dulce only reads from your site and never writes to it. If a loop app uploads boluses and carbs there, Dulce can show those too.
 
 <Callout>
 Dulce is an independent app and is not a medical device. It doesn't replace your sensor's alarms or your uploader's alarms. Keep them on.
@@ -43,6 +43,16 @@ Dulce never writes to your site. The address and token are kept encrypted on you
 - **Family** (Pro): followers see your glucose on their own iPhone. See <ArticleLink to="family-sharing">family sharing</ArticleLink>.
 
 Dulce Pro has a 14-day free trial. Connecting Nightscout and the widgets are free.
+
+## Boluses and carbs from a loop app
+
+If a loop app or a bridge uploads treatments to your Nightscout, Dulce can show them. Loop, Trio, iAPS and AAPS upload boluses and carbs, and tconnectsync uploads them from a Tandem pump. You don't set anything up in Dulce for this: it reads them with the same address and token.
+
+- **Home:** your last bolus, and the active insulin your loop app reports, always with where it comes from and how old it is, for example "from Loop, 3 min ago". After 15 minutes it is marked as an old report, and after an hour it is no longer shown.
+- **Logbook:** your boluses and carbs as read-only entries marked "From Nightscout". You can delete one, but not edit it. If you share your logbook with family, they see these entries like any other.
+- **Not added:** temp basals and automatic boluses (SMB) don't become logbook entries. If you already logged the same dose by hand, or Apple Health has it, Dulce shows it once.
+
+Dulce never calculates active insulin and never adds doses up. It shows only what your loop app reported, and pump data never triggers an alert: alerts still come from your glucose readings alone. For any treatment decision, follow your care team's plan.
 
 ## Limits to know
 

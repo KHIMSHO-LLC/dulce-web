@@ -1,4 +1,4 @@
-Sì, se le tue letture arrivano sul tuo sito Nightscout, Dulce può mostrarle sulla schermata di blocco dell'iPhone, nei widget e su Apple Watch. Dai a Dulce l'indirizzo https del tuo sito e, se il sito non è aperto, un token di accesso di sola lettura. Dulce legge solo la glicemia: non scrive mai sul tuo sito e ignora i trattamenti.
+Sì, se le tue letture arrivano sul tuo sito Nightscout, Dulce può mostrarle sulla schermata di blocco dell'iPhone, nei widget e su Apple Watch. Dai a Dulce l'indirizzo https del tuo sito e, se il sito non è aperto, un token di accesso di sola lettura. Dulce si limita a leggere il tuo sito e non ci scrive mai. Se un'app di loop vi carica boli e carboidrati, Dulce può mostrare anche quelli.
 
 <Callout>
 Dulce è un'app indipendente e non è un dispositivo medico. Non sostituisce gli allarmi del tuo sensore né quelli del tuo uploader. Tienili attivi.
@@ -43,6 +43,16 @@ Dulce non scrive mai sul tuo sito. L'indirizzo e il token sono conservati cifrat
 - **Famiglia** (Pro): i follower vedono la tua glicemia sul loro iPhone. Vedi <ArticleLink to="family-sharing">la condivisione con la famiglia</ArticleLink>.
 
 Dulce Pro ha 14 giorni di prova gratuita. Collegare Nightscout e i widget è gratis.
+
+## Boli e carboidrati da un'app di loop
+
+Se un'app di loop o un bridge carica trattamenti sul tuo Nightscout, Dulce può mostrarli. Loop, Trio, iAPS e AAPS caricano boli e carboidrati, e tconnectsync li carica da un microinfusore Tandem. In Dulce non devi impostare nulla: li legge con lo stesso indirizzo e lo stesso token.
+
+- **Home:** il tuo ultimo bolo e l'insulina attiva riportata dalla tua app di loop, sempre con la fonte e l'età, per esempio «secondo Loop, 3 min fa». Dopo 15 minuti il valore viene segnato come vecchio e dopo un'ora non viene più mostrato.
+- **Diario:** i tuoi boli e carboidrati come voci di sola lettura segnate «Da Nightscout». Puoi eliminarne una, ma non modificarla. Se condividi il diario con la famiglia, vede queste voci come tutte le altre.
+- **Non aggiunti:** basali temporanee e boli automatici (SMB) non diventano voci del diario. Se hai già annotato a mano la stessa dose, o c'è in Apple Health, Dulce la mostra una volta sola.
+
+Dulce non calcola mai l'insulina attiva e non somma le dosi. Mostra solo ciò che ha riportato la tua app di loop, e i dati del microinfusore non attivano mai un avviso: gli avvisi arrivano sempre e solo dalle tue letture di glicemia. Per ogni decisione sulla terapia, segui il piano del tuo team di cura.
 
 ## Limiti da conoscere
 

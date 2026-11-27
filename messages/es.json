@@ -936,7 +936,7 @@
         "via": "La dirección de tu sitio, solo lectura",
         "need": "Una dirección https y un token de acceso si tu sitio no es abierto",
         "cadence": "Tan a menudo como lleguen lecturas a tu sitio",
-        "intro": "Si tus lecturas ya llegan a tu sitio de Nightscout, Dulce puede leerlas desde ahí. Dulce solo lee la glucosa: nunca escribe en tu sitio e ignora los tratamientos.",
+        "intro": "Si tus lecturas ya llegan a tu sitio de Nightscout, Dulce puede leerlas desde ahí. Dulce solo lee de tu sitio y nunca escribe en él. Los bolos y carbohidratos que sube ahí una app de loop aparecen en Inicio y en tu diario.",
         "steps": [
           {
             "title": "Crea un token de solo lectura",

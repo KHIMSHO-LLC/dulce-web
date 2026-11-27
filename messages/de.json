@@ -936,7 +936,7 @@
         "via": "Die Adresse deiner Seite, nur lesend",
         "need": "Eine https-Adresse und ein Zugriffstoken, wenn deine Seite nicht offen ist",
         "cadence": "So oft, wie deine Seite Werte bekommt",
-        "intro": "Wenn deine Werte schon auf deiner eigenen Nightscout-Seite landen, kann Dulce sie von dort lesen. Dulce liest nur Glukose: Es schreibt nie auf deine Seite und ignoriert Behandlungen.",
+        "intro": "Wenn deine Werte schon auf deiner eigenen Nightscout-Seite landen, kann Dulce sie von dort lesen. Dulce liest nur von deiner Seite und schreibt nie darauf. Boli und Kohlenhydrate, die eine Loop-App dorthin hochlädt, erscheinen auf Start und in deinem Logbuch.",
         "steps": [
           {
             "title": "Lese-Token erstellen",
