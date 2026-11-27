@@ -70,11 +70,14 @@ export function PrivacyIt() {
         </li>
         <li>
           <strong>Il tuo diario</strong>: carboidrati, insulina (comprese le dosi lette da una penna
-          da insulina intelligente), attività fisica, glicemie inserite a mano e note. Salvato sul
-          tuo dispositivo. Se usi la cronologia del grafico salvata e condividi il diario con la
-          tua famiglia (attivo per impostazione predefinita, puoi disattivarlo), anche le voci dal
-          giorno in cui hai attivato la condivisione, comprese le note a testo libero, vengono
-          salvate sul relay (vedi 2.6).
+          da insulina intelligente o riportate da un microinfusore), attività fisica, glicemie
+          inserite a mano, peso, farmaci, proteine, grassi e calorie (compresi i valori di una
+          scansione di foto del pasto), etichette e note. Salvato sul tuo dispositivo. Se usi la
+          cronologia del grafico salvata (Dulce Pro), il tuo diario ne fa parte e viene salvato
+          anche sul relay, per intero, comprese le note a testo libero, a meno che tu non
+          disattivi «Salva il mio diario». Se i tuoi follower possono vederlo lo decide
+          separatamente «Condividi il mio diario con la famiglia» (attivo per impostazione
+          predefinita, puoi disattivarlo); vedi 2.6.
         </li>
         <li>
           <strong>I dati di Salute di Apple</strong> (iPhone) o di <strong>Health Connect</strong> (Android), se dai il permesso. Su Android, Dulce legge soltanto. Su iPhone, dalla versione 1.0.7, Dulce può anche salvare le letture del sensore in Salute, al massimo una ogni 5 minuti, se attivi la glicemia in Dulce e lo consenti. Puoi interrompere il salvataggio nelle impostazioni di Dulce o nell’app Salute. Le letture salvate restano in Salute e le altre app a cui lo consenti possono leggerle.
@@ -85,31 +88,36 @@ export function PrivacyIt() {
         </li>
       </ul>
 
-      <h3>2.2.2 Misurazione degli annunci (facoltativa, iOS)</h3>
+      <h3>2.2.2 Misurazione degli annunci (iOS)</h3>
       <p>
-        L&apos;app Dulce può includere l&apos;SDK di Meta (Meta Platforms Ireland Ltd. per gli
-        utenti in Europa) per misurare se gli annunci di Dulce su Facebook e Instagram portano a
-        installazioni e abbonamenti. È <strong>disattivata</strong> finché non rispondi di sì a
-        una domanda nell&apos;app, e puoi disattivarla di nuovo in qualsiasi momento in
-        Impostazioni (riga «Misurazione degli annunci»). Se rispondi di no, a Meta non viene
-        inviato nulla.
+        Per misurare se gli annunci di Dulce portano a installazioni e abbonamenti, l&apos;app
+        iOS usa SKAdNetwork di Apple, il sistema di attribuzione pubblicitaria di Apple che
+        tutela la privacy. L&apos;app aggiorna sul tuo dispositivo solo un valore di conversione
+        approssimativo (installata, prova iniziata, abbonamento mensile, annuale o a vita). Apple
+        invia alla rete pubblicitaria rapporti aggregati e ritardati che non ti identificano.
+        Non vengono usati identificativi pubblicitari né richieste di tracciamento, e non
+        contengono dati sulla glicemia o sulla salute.
       </p>
       <p>
-        Se la consenti, condividiamo il fatto che l&apos;app è stata installata o aperta e che
-        è iniziato un abbonamento o una prova (gli eventi di acquisto li invia il nostro fornitore
-        di pagamenti, RevenueCat), insieme a un identificativo anonimo creato dall&apos;SDK di
-        Meta per questa app e ai dati tecnici inviati con ogni richiesta (indirizzo IP, modello
-        del dispositivo, versione del sistema operativo). Non condividiamo mai letture della
-        glicemia, dati sanitari, dati dell&apos;account del sensore, né il tuo nome o la tua
-        email.
+        Separatamente, Dulce può condividere con Meta (Meta Platforms Ireland Ltd. per gli
+        utenti in Europa) eventi di installazione e di acquisto. È <strong>disattivato</strong>{" "}
+        per impostazione predefinita: parte solo se attivi «Condividi eventi di installazione e
+        acquisto con Meta» in Impostazioni, e puoi disattivarlo di nuovo lì in qualsiasi
+        momento. Finché non lo attivi, l&apos;SDK di Meta non viene avviato e a Meta non viene
+        inviato nulla. Se lo attivi, condividiamo il fatto che l&apos;app è stata installata o
+        aperta e che è iniziato un abbonamento o una prova (gli eventi di acquisto li invia il
+        nostro fornitore di pagamenti, RevenueCat), insieme a un identificativo anonimo creato
+        dall&apos;SDK di Meta per questa app e ai dati tecnici inviati con ogni richiesta
+        (indirizzo IP, modello del dispositivo, versione del sistema operativo). Non
+        condividiamo mai letture della glicemia, dati o eventi sanitari, dati dell&apos;account
+        del sensore, né il tuo nome o la tua email.
       </p>
       <p>
         Dulce non mostra la richiesta di tracciamento di Apple e non raccoglie l&apos;identificativo
-        pubblicitario (IDFA). Non vieni tracciato tra le app e i siti web di altre aziende e la
-        misurazione è aggregata. La base giuridica è il tuo consenso (art. 6, par. 1, lett. a)
-        GDPR), che puoi revocare in qualsiasi momento in Impostazioni.
+        pubblicitario (IDFA). Non vieni tracciato tra le app e i siti web di altre aziende. La
+        base giuridica per la condivisione con Meta è il tuo consenso (art. 6, par. 1, lett. a)
+        GDPR), che puoi revocare in qualsiasi momento disattivando l&apos;interruttore.
       </p>
-
       <h3>2.3 Il relay di Dulce (funzioni in tempo reale)</h3>
       <p>
         Quando il tuo CGM è collegato, l&apos;app registra questa installazione sul nostro relay
@@ -145,6 +153,11 @@ export function PrivacyIt() {
           piattaforma e versione dell&apos;app).
         </li>
         <li>
+          <strong>Foto dei pasti</strong>, solo se usi «Stima i carboidrati da una foto»: il relay le
+          inoltra ad Anthropic per stimare i carboidrati e i valori nutrizionali, senza conservarle, e tiene un conteggio
+          giornaliero delle foto usate (vedi 2.8).
+        </li>
+        <li>
           <strong>Eventi di utilizzo:</strong> eventi relativi a configurazione, connessione, abbonamento, pagina di pagamento e uso delle funzioni, oltre a ogni opzione di feedback che tocchi, associati all&apos;ID casuale dell&apos;installazione per misurare e migliorare il servizio. Non includono letture della glicemia né il testo dei messaggi.
         </li>
         <li>
@@ -175,7 +188,8 @@ export function PrivacyIt() {
         storico precedente non viene condiviso. Se usi la cronologia del grafico salvata (Dulce
         Pro), i tuoi follower possono vedere anche la cronologia salvata del tuo grafico, comprese
         le letture precedenti alla loro accettazione e, finché la condivisione del diario è
-        attiva, il tuo diario condiviso, comprese le note a testo libero; smettono di vederla
+        attiva, il tuo diario condiviso, comprese le note a testo libero (attivando la condivisione
+        vedono il diario salvato degli ultimi 90 giorni); smettono di vederla
         quando li revochi o metti in pausa la condivisione (vedi 2.6).
         I messaggi tra te e i tuoi follower, compreso il testo che scrivi, passano dal relay e dal servizio di notifiche di Apple o Google per raggiungere i loro dispositivi. Il relay non conserva il testo dei messaggi né una cronologia. Puoi revocare l&apos;accesso a un follower in qualsiasi momento
         e disattivare del tutto questi messaggi.
@@ -215,13 +229,27 @@ export function PrivacyIt() {
           la cronologia già presente sul tuo telefono (fino a 90 giorni).
         </li>
         <li>
-          Il tuo diario, se lo condividi con la tua famiglia (attivo per impostazione predefinita
-          finché la cronologia del grafico salvata è attiva; puoi disattivarlo separatamente). Tutto
-          ciò che c&apos;è nel diario viene condiviso: carboidrati, insulina (comprese le dosi lette
-          da una penna da insulina intelligente e le dosi di priming), attività fisica, controlli
-          manuali della glicemia e note a testo libero, ciascuno con orario e quantità. Vengono
-          condivise solo le voci dal giorno in cui attivi la condivisione del diario; quelle
-          precedenti no.
+          Il tuo diario, che fa parte della cronologia del grafico salvata. Ogni voce del diario
+          viene salvata con tutti i suoi campi: carboidrati, insulina (comprese le dosi lette da
+          una penna da insulina intelligente o riportate da un microinfusore, e le dosi di
+          priming), attività fisica, controlli manuali della glicemia, peso, farmaci, proteine,
+          grassi e calorie (compresi i valori di una scansione di foto del pasto), etichette e
+          note a testo libero, ciascuno con orario e quantità. Quando attivi la cronologia del
+          grafico salvata, l&apos;app ti dice che il tuo diario ne fa parte e viene salvato
+          anch&apos;esso. Se hai accettato la cronologia del grafico salvata prima di questa
+          versione, il tuo diario non viene salvato finché non dai il tuo consenso nell&apos;app
+          (un avviso una tantum con «Attiva» o «Non ora»). Puoi cambiarlo in qualsiasi momento con
+          l&apos;interruttore «Salva il mio diario» nelle impostazioni della cronologia del
+          grafico.
+        </li>
+        <li>
+          Il tuo diario per la famiglia: l&apos;interruttore «Condividi il mio diario con la
+          famiglia» (attivo per impostazione predefinita finché la cronologia del grafico salvata è
+          attiva) decide soltanto se i tuoi follower possono vedere il tuo diario. Vedono le voci
+          condivise (carboidrati, insulina, attività fisica, controlli manuali della glicemia e
+          note a testo libero, ciascuno con orario e quantità), mai la copia completa che solo tu
+          puoi leggere. Attivando la condivisione, le persone che ti seguono vedono il diario
+          salvato degli ultimi 90 giorni.
         </li>
         <li>
           Non vengono salvati insieme a essa: l&apos;email del tuo account del sensore, il tuo
@@ -232,7 +260,8 @@ export function PrivacyIt() {
       <p>
         <strong>Perché.</strong> Solo per fornire questa funzione: lo stesso grafico completo per
         te e per i familiari che hai invitato, conservato dopo l&apos;uscita dall&apos;account, la
-        reinstallazione e il cambio di telefono. Non lo usiamo per pubblicità, profilazione o
+        reinstallazione e il cambio di telefono, e il tuo diario torna dopo una reinstallazione o
+        su un nuovo telefono, come le tue letture. Non lo usiamo per pubblicità, profilazione o
         vendita e non lo condividiamo con Meta né con alcun servizio di analisi.
       </p>
       <p>
@@ -242,21 +271,24 @@ export function PrivacyIt() {
         account del sensore, te lo chiede di nuovo. Prima della tua risposta non viene salvato
         nulla e le versioni dell&apos;app che non lo chiedono non salvano nulla. Puoi revocare il
         consenso in qualsiasi momento in Impostazioni: il salvataggio si interrompe e la copia
-        salvata sul relay viene eliminata subito. La revoca non pregiudica la liceità del
-        salvataggio effettuato prima. Dulce Pro non dipende da questo consenso: senza di esso,
-        Dulce Pro funziona senza cronologia salvata.
+        salvata sul relay (letture e diario) viene eliminata subito. La revoca non pregiudica la
+        liceità del salvataggio effettuato prima. Dulce Pro non dipende da questo consenso: senza
+        di esso, Dulce Pro funziona senza cronologia salvata. Il consenso alla cronologia del
+        grafico salvata comprende anche il tuo diario: l&apos;app te lo dice quando la attivi e,
+        se hai accettato prima di questa versione, il tuo diario viene salvato solo dopo che dai
+        il tuo consenso nell&apos;app.
       </p>
       <p>
         <strong>Dove.</strong> Sul relay di Dulce, in un database del nostro fornitore di hosting
         Cloudflare, che lo tratta per nostro conto e può trattare dati nell&apos;UE e in altri Paesi
-        con le proprie garanzie standard (vedi sezione 8). La stessa cronologia resta anche nel
+        con le proprie garanzie standard (vedi sezione 8). La stessa cronologia e lo stesso diario restano anche nel
         database locale dell&apos;app sul tuo telefono.
       </p>
       <p>
         <strong>Per quanto tempo.</strong> Finché il tuo abbonamento Dulce Pro (compresa una prova
-        gratuita) è attivo, conserviamo al massimo circa 1 anno di cronologia; i giorni più vecchi
-        vengono rimossi automaticamente. Se l&apos;abbonamento termina o viene rimborsato, il
-        salvataggio si interrompe e la cronologia salvata (letture e diario condiviso) viene
+        gratuita) è attivo, conserviamo al massimo circa 1 anno di cronologia e diario; i giorni più
+        vecchi vengono rimossi automaticamente. Se l&apos;abbonamento termina o viene rimborsato, il
+        salvataggio si interrompe e la cronologia salvata (letture e diario) viene
         eliminata 90 giorni dopo; se ti abboni di nuovo entro questi 90 giorni, è ancora lì.
       </p>
       <p>
@@ -312,8 +344,10 @@ export function PrivacyIt() {
         loro: vedono la cronologia salvata del tuo grafico (comprese le letture precedenti alla
         loro accettazione) e, finché la condivisione del diario è attiva, il tuo diario condiviso,
         comprese le note a testo libero. Smettono di vederla quando li revochi, quando la
-        condivisione è in pausa o quando elimini la tua cronologia. Disattivando la condivisione
-        del diario si elimina la copia condivisa sul relay; il diario sul tuo telefono resta. Le
+        condivisione è in pausa o quando elimini la tua cronologia. Non vedono mai la copia
+        completa del diario che solo tu puoi leggere. Attivando la condivisione vedono il diario
+        salvato degli ultimi 90 giorni. Il diario sul tuo telefono resta se disattivi la
+        condivisione. Le
         note che condividi possono essere lette dai tuoi follower, quindi non scrivere informazioni
         su altre persone nelle note che condividi. Chi ha effettuato l&apos;accesso allo stesso
         account del sensore sul proprio telefono non riceve la tua cronologia salvata tramite
@@ -340,7 +374,12 @@ export function PrivacyIt() {
       <ul>
         <li>
           Nell&apos;app, disattiva «Salva cronologia del grafico» in Impostazioni e conferma «Smetti
-          ed elimina»: la copia salvata sul relay viene eliminata subito.
+          ed elimina»: la copia salvata sul relay (letture e diario) viene eliminata subito.
+        </li>
+        <li>
+          Nell&apos;app, disattiva «Salva il mio diario» nelle impostazioni della cronologia del
+          grafico: finché la condivisione del diario è disattivata, il diario salvato sul relay
+          viene eliminato. Le tue letture restano salvate.
         </li>
         <li>
           Nell&apos;app, disattiva «Continua a raccogliere se esco o se l&apos;app viene rimossa»:
@@ -348,8 +387,9 @@ export function PrivacyIt() {
           alcuna credenziale del sensore a tale scopo.
         </li>
         <li>
-          Nell&apos;app, disattiva «Condividi il mio diario con la famiglia»: la copia del diario
-          condiviso sul relay viene eliminata.
+          Nell&apos;app, disattiva «Condividi il mio diario con la famiglia»: i tuoi follower non
+          possono più vedere il tuo diario. La copia salvata resta sul relay per te finché «Salva
+          il mio diario» è attivo, e viene eliminata se è disattivato.
         </li>
         <li>Quando esci dall&apos;account, scegli «Interrompi ed elimina» (o «Eliminala»).</li>
         <li>
@@ -398,6 +438,99 @@ export function PrivacyIt() {
         di contatto nella sezione 6.
       </p>
 
+      <h3>2.8 Stima dei carboidrati da una foto (facoltativa)</h3>
+      <p>
+        Quando aggiungi una voce puoi usare «Stima i carboidrati da una foto». Dulce scatta una foto
+        del tuo pasto solo quando scegli di usare questa funzione. Il suo uso è facoltativo e
+        l&apos;app ti chiede il consenso prima di scattare la prima foto. La funzione non è offerta in alcuni Paesi.
+      </p>
+      <ul>
+        <li>
+          <strong>Dove va la foto.</strong> L&apos;app invia la foto, tramite il relay di Dulce, ad
+          Anthropic (Anthropic, PBC, Stati Uniti), un fornitore di servizi di intelligenza
+          artificiale che la tratta per nostro conto per stimare i carboidrati del cibo e, dove l&apos;app li mostra, anche proteine, grassi e calorie.
+        </li>
+        <li>
+          <strong>Cosa viene inviato insieme.</strong> Solo la lingua dell&apos;app, così che i nomi
+          degli alimenti tornino in quella lingua. Nient&apos;altro: né nome, né email, né
+          identificativi del dispositivo, né letture glicemiche o altri dati sanitari. Prima
+          dell&apos;invio, l&apos;app riduce e ricodifica la foto, eliminando così i metadati di
+          posizione e della fotocamera.
+        </li>
+        <li>
+          <strong>Cosa conserva Dulce.</strong> Dulce non conserva la foto né il risultato sui
+          propri server. Il relay conserva solo il conteggio delle foto usate dal tuo dispositivo
+          in quel giorno, per applicare il limite giornaliero; il conteggio viene cancellato dopo
+          due giorni.
+        </li>
+        <li>
+          <strong>Cosa salvi tu.</strong> La stima viene inserita nel campo dei carboidrati e i nomi degli alimenti nella nota della voce; se hai attivato i campi facoltativi di nutrizione, anche i valori di proteine, grassi e calorie vengono inseriti in quei campi. Puoi modificare tutto prima di salvare. Ciò che
+          salvi è una normale voce del diario, trattata come qualsiasi altra voce del diario
+          (sezioni 2.2 e 2.6).
+        </li>
+        <li>
+          <strong>Cosa conserva Anthropic.</strong> Anthropic cancella gli input e gli output della
+          sua API entro 30 giorni. Se i suoi sistemi di sicurezza automatici segnalano una
+          richiesta come possibile violazione della sua politica di utilizzo, può conservare
+          quell&apos;input e quell&apos;output fino a 2 anni e i punteggi di classificazione di
+          sicurezza fino a 7 anni. Anthropic non usa questi dati per addestrare i propri modelli.
+        </li>
+      </ul>
+      <p>
+        Fotografa solo il tuo cibo, non persone né documenti.
+      </p>
+      <p>
+        <strong>Base giuridica:</strong> il tuo consenso (art. 6, par. 1, lett. a) GDPR) e, se una
+        foto può rivelare informazioni sulla tua salute, il tuo consenso esplicito (art. 9, par. 2,
+        lett. a) GDPR), che l&apos;app ti chiede prima di scattare la prima foto. Puoi revocarlo in qualsiasi
+        momento semplicemente smettendo di usare la funzione. Anthropic tratta la foto negli Stati
+        Uniti (sezione 8).
+      </p>
+
+      <h3>2.9 Orologi Garmin (facoltativo)</h3>
+      <p>
+        Se vuoi, puoi collegare un orologio Garmin a Dulce: l&apos;app Dulce per l&apos;orologio, il quadrante o il campo dati dallo store Connect IQ di Garmin. Una volta collegato, l&apos;orologio chiede al nostro relay il tuo ultimo valore di glicemia, l&apos;andamento e la variazione, il grafico recente (fino a 12 ore), il tuo intervallo target e le soglie dei tuoi avvisi, l&apos;unità di misura e, se segui dei familiari, il nome che ogni persona seguita ha impostato, e li mostra sull&apos;orologio.
+      </p>
+      <ul>
+        <li>
+          <strong>Come viaggiano i dati.</strong> La richiesta passa attraverso l&apos;app Garmin Connect sul tuo telefono; è Garmin a trasportarla fino all&apos;orologio. Il modo in cui Garmin tratta i dati nella propria app e nel tuo account Garmin è regolato dall&apos;informativa sulla privacy di Garmin.
+        </li>
+        <li>
+          <strong>Cosa conservano l&apos;orologio e il relay.</strong> L&apos;orologio conserva un token di collegamento casuale, mai il tuo account del sensore né la tua password. Il relay conserva solo un hash di quel token, insieme all&apos;ID casuale dell&apos;installazione del tuo telefono, al tipo di app dell&apos;orologio, all&apos;unità di misura e alla data del collegamento. I codici di collegamento scadono dopo 15 minuti.
+        </li>
+        <li>
+          <strong>Scollegare.</strong> Puoi scollegare un orologio in qualsiasi momento in Dulce › Impostazioni › Orologio Garmin. Anche «Elimina account», o l&apos;accesso con un altro account del sensore, rimuove i collegamenti.
+        </li>
+        <li>
+          <strong>Campo dati: la glicemia nella tua attività.</strong> Se usi il campo dati, la sua impostazione «Salva la glicemia nell&apos;attività» (attiva per impostazione predefinita; puoi disattivarla nelle impostazioni del campo in Garmin Connect) scrive i tuoi valori di glicemia nel file di quell&apos;attività sull&apos;orologio. Garmin poi conserva e sincronizza quel file con il resto dell&apos;attività nel tuo account Garmin, anche verso i servizi che hai collegato a Garmin. Dulce non riceve né controlla quella copia; la elimini o la gestisci tramite Garmin.
+        </li>
+      </ul>
+      <p>
+        <strong>Base giuridica:</strong> il tuo consenso esplicito (art. 9, par. 2, lett. a) GDPR), come per le altre funzioni che mostrano la tua glicemia sui tuoi dispositivi (sezione 4). <strong>Per quanto tempo:</strong> i collegamenti sono conservati finché non scolleghi l&apos;orologio o finché i tuoi dati non vengono eliminati con «Elimina account».
+      </p>
+
+      <h3>2.10 Estensione per Chrome (facoltativa)</h3>
+      <p>
+        Se vuoi, puoi collegare a Dulce l&apos;estensione Dulce per Chrome (funziona anche in Edge e Brave). Una volta collegata, l&apos;estensione chiede al nostro relay, circa una volta al minuto, gli stessi dati che riceve un orologio collegato: il tuo ultimo valore di glicemia, l&apos;andamento e la variazione, il grafico recente (fino a 12 ore), il tuo intervallo target e le soglie dei tuoi avvisi, l&apos;unità di misura e, se segui dei familiari, il nome che ogni persona che segui ha impostato, e li mostra nel tuo browser.
+      </p>
+      <ul>
+        <li>
+          <strong>Come viaggiano i dati.</strong> L&apos;estensione comunica direttamente con il nostro relay tramite una connessione cifrata. Google si limita a distribuire l&apos;estensione tramite il Chrome Web Store; la tua glicemia non passa da Google.
+        </li>
+        <li>
+          <strong>Cosa conservano l&apos;estensione e il relay.</strong> L&apos;estensione conserva un token di collegamento casuale e la sua ultima risposta (per mostrarla offline) nello spazio di archiviazione locale delle estensioni del browser, solo su quel computer; non viene sincronizzato con gli altri tuoi dispositivi e non contiene mai il tuo account del sensore né la tua password. Il relay conserva solo un hash del token, insieme all&apos;ID casuale dell&apos;installazione del tuo telefono, al tipo di collegamento, all&apos;unità di misura e alla data del collegamento. I codici di collegamento scadono dopo 15 minuti.
+        </li>
+        <li>
+          <strong>Chi può vederla.</strong> Chiunque usi quel profilo del browser può vedere la glicemia mostrata dall&apos;estensione.
+        </li>
+        <li>
+          <strong>Scollegare.</strong> Puoi rimuovere un computer in qualsiasi momento in Dulce › Impostazioni › Chrome su un computer; l&apos;estensione si ferma entro un minuto. «Scollega questo computer» nell&apos;estensione, o la rimozione dell&apos;estensione dal browser, cancella i suoi dati salvati su quel computer. Anche «Elimina account», o l&apos;accesso con un altro account del sensore, rimuove i collegamenti.
+        </li>
+      </ul>
+      <p>
+        <strong>Base giuridica:</strong> il tuo consenso esplicito (art. 9, par. 2, lett. a) GDPR), come per le altre funzioni che mostrano la tua glicemia sui tuoi dispositivi (sezione 4). <strong>Per quanto tempo:</strong> i collegamenti sono conservati finché non rimuovi il computer o finché i tuoi dati non vengono eliminati con «Elimina account».
+      </p>
+
       <h2 id="purpose">3. Perché usiamo i tuoi dati</h2>
       <ul>
         <li>Mostrare la glicemia sui tuoi dispositivi e, se lo scegli, su quelli dei tuoi follower.</li>
@@ -405,8 +538,12 @@ export function PrivacyIt() {
         <li>
           Conservare la cronologia del tuo grafico così che tu e i tuoi follower vediate lo stesso
           grafico, anche dopo l&apos;uscita dall&apos;account, la reinstallazione o il cambio di
-          telefono, e condividere il tuo diario con la famiglia che hai invitato (Dulce Pro, con il
+          telefono, conservare il tuo diario e condividerlo con la famiglia che hai invitato (Dulce Pro, con il
           tuo consenso; sezione 2.6).
+        </li>
+        <li>
+          Se lo scegli, stimare i carboidrati di un pasto a partire da una foto che scatti (sezione
+          2.8).
         </li>
         <li>Verificare l&apos;abbonamento e sbloccare le funzioni Pro.</li>
         <li>
@@ -434,7 +571,7 @@ export function PrivacyIt() {
         </li>
         <li>
           <strong>Consenso esplicito</strong> (art. 9, par. 2, lett. a) GDPR) per la cronologia del
-          grafico salvata, per la raccolta mentre sei uscito dall&apos;account o l&apos;app è stata
+          grafico salvata (che comprende il tuo diario), per la raccolta mentre sei uscito dall&apos;account o l&apos;app è stata
           rimossa e per la condivisione del diario: richiesto nell&apos;app, per ogni account del
           sensore, prima che il salvataggio inizi, e revocabile in qualsiasi momento in
           Impostazioni (sezione 2.6).
@@ -449,12 +586,19 @@ export function PrivacyIt() {
         </li>
         <li>
           <strong>Consenso</strong> (art. 6, par. 1, lett. a) GDPR): anche per la misurazione
-          degli annunci facoltativa descritta nella sezione 2.2.2; puoi revocarlo in qualsiasi
+          degli annunci facoltativa descritta nella sezione 2.2.2 (l&apos;interruttore Meta); puoi revocarlo in qualsiasi
           momento in Impostazioni.
         </li>
         <li>
           <strong>Consenso</strong> (art. 6, par. 1, lett. a) GDPR): per l&apos;email di contatto
           facoltativa della sezione 2.7; puoi rimuoverla in qualsiasi momento nell&apos;app.
+        </li>
+        <li>
+          <strong>Consenso</strong> (art. 6, par. 1, lett. a) GDPR) e, se una foto può rivelare
+          informazioni sulla tua salute, <strong>consenso esplicito</strong> (art. 9, par. 2, lett.
+          a) GDPR): per la stima facoltativa dei carboidrati da una foto della sezione 2.8;
+          richiesto nell&apos;app prima di scattare la prima foto, puoi revocarlo in qualsiasi momento
+          smettendo di usare la funzione.
         </li>
         <li>
           <strong>Legittimo interesse</strong> (art. 6, par. 1, lett. f) GDPR): sicurezza di base
@@ -475,7 +619,7 @@ export function PrivacyIt() {
           La tua cronologia glicemica a lungo termine, il diario e i dati di Salute di Apple sono
           trattati e conservati sul tuo dispositivo. Il relay tratta anche le letture recenti,
           come descritto sopra. Se usi Dulce Pro e accetti la cronologia del grafico salvata, la
-          tua cronologia glicemica e il tuo diario, finché lo condividi con la famiglia, sono
+          tua cronologia glicemica e il tuo diario sono
           conservati anche sul relay (sezione 2.6).
         </li>
         <li>
@@ -483,6 +627,11 @@ export function PrivacyIt() {
           funzioni in background e di condivisione che usi. Conserva una breve finestra mobile e,
           solo per gli abbonati a Dulce Pro che lo accettano, la cronologia del grafico salvata
           descritta in 2.6.
+        </li>
+        <li>
+          Se usi la stima dei carboidrati da una foto, la foto del pasto passa dal relay ad
+          Anthropic solo per ottenere la stima, senza le tue letture glicemiche né altri dati
+          sanitari (sezione 2.8).
         </li>
         <li>Sono sempre cifrati durante la trasmissione (TLS).</li>
         <li>
@@ -505,11 +654,11 @@ export function PrivacyIt() {
           1 anno.
         </li>
         <li>
-          <strong>Cronologia del grafico salvata e diario condiviso (Dulce Pro):</strong> finché
+          <strong>Cronologia del grafico salvata e diario (Dulce Pro):</strong> finché
           il tuo abbonamento è attivo, al massimo circa 1 anno, con i giorni più vecchi rimossi
           automaticamente. Eliminati subito quando disattivi il salvataggio, scegli «Interrompi ed
-          elimina» all&apos;uscita dall&apos;account o usi «Elimina account» (il diario condiviso
-          anche quando disattivi la condivisione del diario); eliminati 90 giorni dopo la fine o il
+          elimina» all&apos;uscita dall&apos;account o usi «Elimina account» (il solo diario anche quando
+          disattivi «Salva il mio diario» mentre la condivisione del diario è disattivata); eliminati 90 giorni dopo la fine o il
           rimborso del tuo abbonamento.
         </li>
         <li>
@@ -546,6 +695,18 @@ export function PrivacyIt() {
           account» o ci chiedi di cancellarla (sezione 2.7).
         </li>
         <li>
+          <strong>Stima dei carboidrati da una foto:</strong> Dulce non conserva la foto né il
+          risultato sui propri server; il conteggio giornaliero delle foto viene cancellato dopo
+          due giorni. Anthropic cancella la foto e il risultato entro 30 giorni, salvo nei casi
+          descritti nella sezione 2.8.
+        </li>
+        <li>
+          <strong>Orologi Garmin:</strong> i collegamenti sono conservati finché non scolleghi l&apos;orologio, usi «Elimina account» o accedi con un altro account del sensore (sezione 2.9). I codici di collegamento scadono dopo 15 minuti.
+        </li>
+        <li>
+          <strong>Estensione per Chrome:</strong> i collegamenti sono conservati finché non rimuovi il computer, usi «Elimina account» o accedi con un altro account del sensore (sezione 2.10). I codici di collegamento scadono dopo 15 minuti.
+        </li>
+        <li>
           <strong>Backup:</strong> i dati eliminati dal relay possono restare fino a 30 giorni nei
           backup automatici del database del nostro fornitore di hosting; poi vengono
           sovrascritti. Usiamo questi backup solo per riprenderci da un guasto.
@@ -560,14 +721,20 @@ export function PrivacyIt() {
       <h2 id="recipients">7. Con chi condividiamo i dati</h2>
       <p>
         Usiamo i fornitori elencati sotto. Alcuni trattano dati per nostro conto in base a un
-        contratto; Abbott, Dexcom, Medtronic, Apple e Google forniscono anche servizi propri soggetti alle
+        contratto; Abbott, Dexcom, Medtronic, Garmin, Apple e Google forniscono anche servizi propri soggetti alle
         loro condizioni e informative sulla privacy:
       </p>
       <ul>
         <li>
           <strong>Cloudflare</strong>: ospita il relay di Dulce descritto sopra e conserva la
-          cronologia del grafico salvata e il diario condiviso (sezione 2.6) e l&apos;email di
+          cronologia del grafico salvata e il diario (sezione 2.6) e l&apos;email di
           contatto facoltativa (sezione 2.7), come nostro responsabile del trattamento.
+        </li>
+        <li>
+          <strong>Anthropic (Anthropic, PBC, Stati Uniti)</strong>: fornitore di servizi di
+          intelligenza artificiale che stima i carboidrati in una foto di un pasto quando usi
+          «Stima i carboidrati da una foto» (sezione 2.8), come nostro responsabile del
+          trattamento.
         </li>
         <li>
           <strong>Apple</strong>: notifiche push (APNs), Attività in tempo reale, Salute di Apple
@@ -586,8 +753,11 @@ export function PrivacyIt() {
           pseudonimo).
         </li>
         <li>
-          <strong>Meta (Meta Platforms Ireland Ltd.)</strong>: solo se consenti la misurazione
-          degli annunci nell&apos;app (sezione 2.2.2).
+          <strong>Meta (Meta Platforms Ireland Ltd.)</strong>: solo se attivi la condivisione con
+          Meta nell&apos;app (sezione 2.2.2).
+        </li>
+        <li>
+          <strong>Garmin</strong>: solo se colleghi un orologio Garmin. L&apos;app Garmin Connect sul tuo telefono trasporta i dati che l&apos;orologio richiede, e Garmin conserva nel tuo account Garmin le attività con la glicemia del campo dati (sezione 2.9). Si applica l&apos;informativa sulla privacy di Garmin.
         </li>
         <li>
           <strong>Supabase</strong> (archivio di lista d&apos;attesa e beta): ospitato nell&apos;UE
@@ -618,13 +788,13 @@ export function PrivacyIt() {
       <p>
         Non vendiamo, affittiamo né cediamo mai i tuoi dati a terzi per scopi pubblicitari o
         commerciali. L&apos;unica condivisione legata alla pubblicità è la misurazione degli
-        annunci facoltativa della sezione 2.2.2, che resta disattivata se non la consenti.
+        annunci della sezione 2.2.2 (i valori aggregati di SKAdNetwork di Apple e la condivisione con Meta, che resta disattivata se non la attivi).
       </p>
 
       <h2 id="transfers">8. Trasferimenti internazionali</h2>
       <p>
-        Alcuni fornitori e servizi che usiamo (Cloudflare, RevenueCat, Resend, Vercel, Meta, Apple e
-        Google) possono trattare dati negli Stati Uniti o in altri Paesi. Quando il GDPR richiede
+        Alcuni fornitori e servizi che usiamo (Cloudflare, Anthropic, RevenueCat, Resend, Vercel,
+        Meta, Apple e Google) possono trattare dati negli Stati Uniti o in altri Paesi. Quando il GDPR richiede
         garanzie per un trasferimento, il meccanismo applicabile dipende dal fornitore e dal
         servizio e può includere una decisione di adeguatezza o le clausole contrattuali tipo
         della Commissione europea. Google LLC risulta attivo nel Data Privacy Framework UE-USA,
@@ -633,9 +803,15 @@ export function PrivacyIt() {
         <a href="mailto:hola@dulceglucosa.com">hola@dulceglucosa.com</a>.
       </p>
       <p>
-        La cronologia del grafico salvata e le voci del diario condivise sono conservate in un
+        La cronologia del grafico salvata e le voci del diario sono conservate in un
         database del nostro fornitore di hosting Cloudflare, che può trattare dati nell&apos;UE e
         in altri Paesi con le garanzie descritte sopra.
+      </p>
+      <p>
+        Le foto dei pasti che invii per una stima dei carboidrati (sezione 2.8) sono trattate da
+        Anthropic negli Stati Uniti in base al suo accordo sul trattamento dei dati (Data
+        Processing Addendum), che comprende le clausole contrattuali tipo della Commissione europea
+        e il relativo addendum per il Regno Unito.
       </p>
 
       <h2 id="rights">9. I tuoi diritti</h2>
@@ -650,12 +826,12 @@ export function PrivacyIt() {
       </ul>
       <p>
         Usa <strong>Impostazioni → Elimina account</strong> nell&apos;app per cancellare i dati
-        locali e i record attivi del relay, compresi la cronologia del grafico salvata e il diario
-        condiviso; rimuove anche la chiave della cronologia di Dulce dal tuo Portachiavi iCloud,
+        locali e i record attivi del relay, compresi la cronologia del grafico salvata e il diario;
+        rimuove anche la chiave della cronologia di Dulce dal tuo Portachiavi iCloud,
         quindi Dulce sugli altri tuoi iPhone inizia una nuova cronologia. Puoi anche disattivare
-        la cronologia del grafico salvata in Impostazioni, il che elimina subito la copia salvata,
-        e disattivare separatamente la condivisione del diario, il che elimina la copia del diario
-        condiviso. L&apos;app non ha un pulsante di esportazione della cronologia salvata; scrivici e
+        la cronologia del grafico salvata in Impostazioni, il che elimina subito la copia salvata (letture e diario),
+        e disattivare separatamente «Salva il mio diario», il che elimina il diario salvato
+        finché la condivisione del diario è disattivata. L&apos;app non ha un pulsante di esportazione della cronologia salvata; scrivici e
         ti invieremo una copia in un formato elettronico di uso comune (ad esempio CSV).
         L&apos;indicatore minimo dell&apos;installazione descritto sopra resta finché non ne chiedi
         la cancellazione. Puoi esercitare ciascuno di questi diritti scrivendo a{" "}
@@ -689,7 +865,10 @@ export function PrivacyIt() {
         genitore o tutore a dare o negare il consenso per la cronologia del grafico salvata e per
         la condivisione del diario. Se hai tra 14 e 18 anni, per usare Dulce ti serve il consenso di un
         genitore o tutore legale (Termini d&apos;uso, sezione 4), e questo comprende la cronologia
-        del grafico salvata, la condivisione del diario e l&apos;email di contatto. Se pensi che un minore
+        del grafico salvata, la condivisione del diario e l&apos;email di contatto. La stima dei
+        carboidrati da una foto (sezione 2.8) è disponibile per tutte le persone che possono usare
+        Dulce secondo i Termini d&apos;uso, compresi gli utenti tra 14 e 18 anni su iPhone che hanno
+        questo consenso. Se pensi che un minore
         a tuo carico ci abbia fornito dati senza il tuo consenso, contattaci e li cancelleremo.
       </p>
 

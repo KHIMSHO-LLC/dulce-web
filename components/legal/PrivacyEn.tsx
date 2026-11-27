@@ -68,10 +68,12 @@ export function PrivacyEn() {
         </li>
         <li>
           <strong>Your logbook</strong>: carbohydrates, insulin (including doses read from a smart
-          insulin pen), exercise, manual glucose entries and notes. Stored on your device. If you use
-          saved chart history and share your logbook with your family (on by default, you can switch
-          it off), the entries from the day you switched sharing on, including free-text notes, are
-          also stored on the relay (see 2.6).
+          insulin pen or reported by a pump), exercise, manual glucose entries, weight, medication,
+          protein, fat and calories (including values from a meal photo scan), labels and notes.
+          Stored on your device. If you use saved chart history (Dulce Pro), your logbook is part of
+          it and is also stored on the relay, in full, including free-text notes, unless you switch
+          “Save my logbook” off. Whether your followers can see it is decided separately by “Share
+          my logbook with family” (on by default, you can switch it off); see 2.6.
         </li>
         <li>
           <strong>Apple Health data</strong> (iPhone) or <strong>Health Connect data</strong>{" "}
@@ -106,29 +108,33 @@ export function PrivacyEn() {
         , including the Limited Use requirements.
       </p>
 
-      <h3>2.2.2 Ad measurement (optional, iOS)</h3>
+      <h3>2.2.2 Ad measurement (iOS)</h3>
       <p>
-        The Dulce app can include the Meta SDK (Meta Platforms Ireland Ltd. for users in Europe)
-        to measure whether Dulce&apos;s own ads on Facebook and Instagram lead to installs and
-        subscriptions. It is <strong>off</strong> until you say yes to a question inside the app,
-        and you can switch it off again at any time in Settings (row “Ad measurement”). If you
-        say no, nothing is sent to Meta.
+        To measure whether Dulce&apos;s own ads lead to installs and subscriptions, the iOS app
+        uses Apple&apos;s SKAdNetwork, Apple&apos;s privacy-preserving ad attribution. The app
+        only updates a coarse conversion value on your device (installed, trial started, monthly,
+        yearly or lifetime subscription). Apple sends aggregated, delayed reports to the ad
+        network; they do not identify you. This uses no advertising identifier and no tracking
+        prompt, and it contains no glucose or health data.
       </p>
       <p>
-        If you allow it, we share that the app was installed or opened, and that a subscription
-        or trial was started (purchase events are sent by our payment provider, RevenueCat),
-        together with an anonymous identifier created by the Meta SDK for this app and the
-        technical data sent with any request (IP address, device model, operating system
-        version). We never share glucose readings, any health data, sensor account details, or
-        your name or email address.
+        Separately, Dulce can share install and purchase events with Meta (Meta Platforms
+        Ireland Ltd. for users in Europe). This is <strong>off</strong> by default: it only
+        starts if you turn on “Share install and purchase events with Meta” in Settings, and you
+        can turn it off again there at any time. Until you turn it on, the Meta SDK is not
+        started and nothing is sent to Meta. If you turn it on, we share that the app was
+        installed or opened, and that a subscription or trial was started (purchase events are
+        sent by our payment provider, RevenueCat), together with an anonymous identifier created
+        by the Meta SDK for this app and the technical data sent with any request (IP address,
+        device model, operating system version). We never share glucose readings, any health
+        data or health events, sensor account details, or your name or email address.
       </p>
       <p>
         Dulce does not show Apple&apos;s tracking prompt and does not collect the advertising
-        identifier (IDFA). You are not tracked across other companies&apos; apps and websites,
-        and the measurement is aggregated. The legal basis is your consent (Art. 6(1)(a) GDPR),
-        which you can withdraw at any time in Settings.
+        identifier (IDFA). You are not tracked across other companies&apos; apps and websites.
+        The legal basis for sharing with Meta is your consent (Art. 6(1)(a) GDPR), which you can
+        withdraw at any time by turning the switch off.
       </p>
-
       <h3>2.3 The Dulce relay (real-time features)</h3>
       <p>
         When your CGM is connected, the app registers this installation with our relay so it
@@ -163,6 +169,10 @@ export function PrivacyEn() {
           version).
         </li>
         <li>
+          <strong>Meal photos</strong>, only if you use “Estimate carbs from a photo”: passed on to Anthropic to estimate the carbohydrates and nutrition values, without being stored by the relay, and a daily
+          count of the photos used (see 2.8).
+        </li>
+        <li>
           <strong>Usage events:</strong> setup, connection, subscription, paywall and feature-use events, plus any feedback option you tap, linked to the random installation ID and used to measure and improve the service. They don’t include glucose readings or message text.
         </li>
         <li>
@@ -191,7 +201,8 @@ export function PrivacyEn() {
         device from the moment they accept. Without saved chart history, earlier history is not
         shared. If you use saved chart history (Dulce Pro), your followers can also see your saved
         chart history, including readings from before they accepted, and, while logbook sharing is
-        on, your shared logbook, including free-text notes; they stop seeing it when you revoke them
+        on, your shared logbook, including free-text notes (turning sharing on shows them the saved
+        logbook of the last 90 days); they stop seeing it when you revoke them
         or pause sharing (see 2.6).
         Messages between you and your followers, including text you write, pass through the relay and Apple’s or Google’s push service to reach their devices. The relay doesn’t keep the message text or a message history. You can revoke a follower’s access at any time, and you can turn off
         follower messages entirely.
@@ -230,11 +241,23 @@ export function PrivacyEn() {
           already on your phone (up to 90 days).
         </li>
         <li>
-          Your logbook, if you share it with your family (on by default while saved chart history
-          is on; you can switch it off separately). Everything in the logbook is shared:
-          carbohydrates, insulin (including doses read from a smart insulin pen and priming doses),
-          exercise, manual glucose checks and free-text notes, each with its time and amount. Only
-          entries from the day you switch logbook sharing on are shared; older entries are not.
+          Your logbook, which is part of saved chart history. Every logbook entry is saved with all
+          its fields: carbohydrates, insulin (including doses read from a smart insulin pen or
+          reported by a pump, and priming doses), exercise, manual glucose checks, weight,
+          medication, protein, fat and calories (including values from a meal photo scan), labels
+          and free-text notes, each with its time and amount. When you turn saved chart history on,
+          the app tells you that your logbook is part of it and is saved too. If you accepted saved
+          chart history before this version, your logbook is not saved until you agree in the app
+          (a one-time notice with “Turn on” or “Not now”). You can change this at any time with the
+          “Save my logbook” switch in the chart history settings.
+        </li>
+        <li>
+          Your logbook for your family: the switch “Share my logbook with family” (on by default
+          while saved chart history is on) only decides whether your followers can see your
+          logbook. They see the shared entries (carbohydrates, insulin, exercise, manual glucose
+          checks and free-text notes, each with its time and amount), never the full copy that only
+          you can read. Turning sharing on shows the saved logbook of the last 90 days to the people
+          who follow you.
         </li>
         <li>
           Not saved with it: your sensor account email, your name, the text of messages between you
@@ -243,7 +266,8 @@ export function PrivacyEn() {
       </ul>
       <p>
         <strong>Why.</strong> Only to provide this feature: the same, complete chart for you and the
-        family members you invited, kept across sign-out, reinstall and a new phone. We do not use
+        family members you invited, kept across sign-out, reinstall and a new phone, and your logbook
+        comes back after a reinstall or on a new phone, like your readings. We do not use
         it for advertising, profiling or sale, and we do not share it with Meta or any analytics
         service.
       </p>
@@ -252,21 +276,24 @@ export function PrivacyEn() {
         data is health data. The app asks before saving starts, separately for each sensor account:
         if you sign in with a different sensor account, it asks again. Nothing is saved before you
         answer, and app versions that do not ask save nothing. You can withdraw your consent at any
-        time in Settings: saving stops and the saved copy on the relay is deleted at once.
+        time in Settings: saving stops and the saved copy on the relay (readings and logbook) is
+        deleted at once.
         Withdrawing does not affect the lawfulness of the saving done before. Dulce Pro does not
-        depend on this consent: without it, Dulce Pro works without saved history.
+        depend on this consent: without it, Dulce Pro works without saved history. The consent for
+        saved chart history covers your logbook too: the app tells you so when you turn it on, and
+        if you accepted before this version, your logbook is saved only after you agree in the app.
       </p>
       <p>
         <strong>Where.</strong> On the Dulce relay, in a database of our hosting provider
         Cloudflare, which processes it for us and may process data in the EU and other countries
-        under its standard safeguards (see section 8). The same history also stays in the app’s
-        local database on your phone.
+        under its standard safeguards (see section 8). The same history and logbook also stay in the
+        app’s local database on your phone.
       </p>
       <p>
         <strong>How long.</strong> While your Dulce Pro subscription (including a free trial) is
-        active, we keep at most about 1 year of history; older days are removed automatically. If
-        your subscription ends or is refunded, saving stops and the saved history (readings and
-        shared logbook) is deleted 90 days later; if you subscribe again within those 90 days, it
+        active, we keep at most about 1 year of history and logbook; older days are removed
+        automatically. If your subscription ends or is refunded, saving stops and the saved
+        history (readings and logbook) is deleted 90 days later; if you subscribe again within those 90 days, it
         is still there.
       </p>
       <p>
@@ -318,8 +345,9 @@ export function PrivacyEn() {
         them: they see your saved chart history (including readings from before they accepted)
         and, while logbook sharing is on, your shared logbook including free-text notes. They stop
         seeing it when you revoke them, when sharing is paused, or when you delete your history.
-        Switching logbook sharing off deletes the shared copy on the relay; your logbook on your
-        phone stays. Notes you share can be read by your followers, so do not write information
+        They never see the full logbook copy that only you can read. Turning sharing on shows
+        them the saved logbook of the last 90 days. Your logbook on your phone stays when
+        you switch sharing off. Notes you share can be read by your followers, so do not write information
         about other people in notes you share. Someone signed in to the same sensor account on their
         own phone does not get your saved history through Dulce. The relay processes this data
         automatically to deliver it; we do not look at an individual user’s history or notes, except
@@ -344,7 +372,11 @@ export function PrivacyEn() {
       <ul>
         <li>
           In the app, turn off “Save chart history” in Settings and confirm “Stop and delete”: the
-          saved copy on the relay is deleted at once.
+          saved copy on the relay (readings and logbook) is deleted at once.
+        </li>
+        <li>
+          In the app, turn off “Save my logbook” in the chart history settings: while logbook
+          sharing is off, the saved logbook on the relay is deleted. Your readings stay saved.
         </li>
         <li>
           In the app, turn off “Keep collecting when I’m signed out or the app is removed”: Dulce
@@ -352,8 +384,9 @@ export function PrivacyEn() {
           for it.
         </li>
         <li>
-          In the app, turn off “Share my logbook with family”: the shared logbook copy on the relay
-          is deleted.
+          In the app, turn off “Share my logbook with family”: your followers can no longer see
+          your logbook. The saved copy stays on the relay for you while “Save my logbook” is on,
+          and is deleted if it is off.
         </li>
         <li>When you sign out, choose “Stop and delete” (or “Delete it”).</li>
         <li>Use Settings → Delete account: everything is deleted, as described in section 9.</li>
@@ -398,14 +431,106 @@ export function PrivacyEn() {
         Emails you send us are handled as described for contact messages in section 6.
       </p>
 
+      <h3>2.8 Carb estimate from a photo (optional)</h3>
+      <p>
+        In the add-entry sheet you can use “Estimate carbs from a photo”. Dulce takes a meal photo
+        only when you choose to use it. Using it is optional, and the app asks you before your
+        first photo. The feature is not offered in some countries.
+      </p>
+      <ul>
+        <li>
+          <strong>Where the photo goes.</strong> The app sends the photo through the Dulce relay to
+          Anthropic (Anthropic, PBC, United States), an AI service provider, which processes it on
+          our behalf to estimate the carbohydrates in the food and, where the app shows them, its protein, fat and calories.
+        </li>
+        <li>
+          <strong>What is sent with it.</strong> Only the app&apos;s language, so that food names
+          come back in that language. Nothing else: no name, email, device identifier, glucose
+          readings or other health data. Before sending, the app shrinks and re-encodes the photo,
+          which removes location and camera metadata.
+        </li>
+        <li>
+          <strong>What Dulce keeps.</strong> Dulce does not store the photo or the result on its
+          servers. The relay keeps only a count of how many photos your device has used that day,
+          to apply the daily limit; the count is deleted after two days.
+        </li>
+        <li>
+          <strong>What you save.</strong> The estimate is put into the carbs field and the food names into the entry&apos;s note; if you have turned on the optional nutrition fields, the protein, fat and calorie values go into those fields too. You can change all of it before you save. What you save is
+          a normal logbook entry, handled like any other logbook entry (sections 2.2 and 2.6).
+        </li>
+        <li>
+          <strong>What Anthropic keeps.</strong> Anthropic deletes API inputs and outputs within 30
+          days. If its automated safety systems flag a request as a possible violation of its usage
+          policy, it may keep that input and output for up to 2 years and the safety classification
+          scores for up to 7 years. Anthropic does not use this data to train its models.
+        </li>
+      </ul>
+      <p>
+        Photograph only your food, not people or documents.
+      </p>
+      <p>
+        <strong>Legal basis:</strong> your consent (Art. 6(1)(a) GDPR) and, where a photo could
+        reveal information about your health, your explicit consent (Art. 9(2)(a) GDPR), which the
+        app asks for before your first photo. You can withdraw it at any time by simply no longer
+        using the feature. Anthropic processes the photo in the United States (section 8).
+      </p>
+
+      <h3>2.9 Garmin watches (optional)</h3>
+      <p>
+        If you want, you can link a Garmin watch to Dulce: the Dulce watch app, watch face or data field from Garmin&apos;s Connect IQ store. Once linked, the watch asks our relay for your latest glucose value, trend and change, the recent graph (up to 12 hours), your target range and alert limits, your unit and, if you follow family members, the first name each person you follow has set, and shows them on the watch.
+      </p>
+      <ul>
+        <li>
+          <strong>How it travels.</strong> The request goes through the Garmin Connect app on your phone; Garmin carries it to the watch. How Garmin handles data in its own app and your Garmin account is covered by Garmin&apos;s privacy policy.
+        </li>
+        <li>
+          <strong>What the watch and the relay keep.</strong> The watch holds a random link token, never your sensor account or password. The relay stores only a hash of that token, together with your phone&apos;s random installation ID, the kind of watch app, the unit and the date of linking. Link codes expire after 15 minutes.
+        </li>
+        <li>
+          <strong>Unlinking.</strong> You can unlink a watch at any time in Dulce › Settings › Garmin watch. Delete account, or signing in with a different sensor account, also removes the links.
+        </li>
+        <li>
+          <strong>Data field: glucose in your activity.</strong> If you use the data field, its setting “Save glucose in the activity” (on by default; you can turn it off in the field&apos;s settings in Garmin Connect) writes your glucose values into that activity&apos;s file on the watch. Garmin then stores and syncs that file with the rest of the activity in your Garmin account, including to services you have connected to Garmin. Dulce does not receive or control that copy; you delete or manage it through Garmin.
+        </li>
+      </ul>
+      <p>
+        <strong>Legal basis:</strong> your explicit consent (Art. 9(2)(a) GDPR), as for the other features that show your glucose on your devices (section 4). <strong>How long:</strong> links are kept until you unlink the watch or your data is deleted with Delete account.
+      </p>
+
+      <h3>2.10 Chrome extension (optional)</h3>
+      <p>
+        If you want, you can link the Dulce extension for Chrome (it also works in Edge and Brave) to Dulce. Once linked, the extension asks our relay about once a minute for the same data a linked watch gets: your latest glucose value, trend and change, the recent graph (up to 12 hours), your target range and alert limits, your unit and, if you follow family members, the first name each person you follow has set, and shows them in your browser.
+      </p>
+      <ul>
+        <li>
+          <strong>How it travels.</strong> The extension talks to our relay directly over an encrypted connection. Google only distributes the extension through the Chrome Web Store; your glucose does not pass through Google.
+        </li>
+        <li>
+          <strong>What the extension and the relay store.</strong> The extension stores a random link token and its last answer (to show it while offline) in the browser&apos;s local extension storage on that computer only; it is not synced to your other devices, and it never holds your sensor account or password. The relay stores only a hash of the token, with your phone&apos;s random installation ID, the link type, the unit and the date it was linked. Link codes expire after 15 minutes.
+        </li>
+        <li>
+          <strong>Who can see it.</strong> Anyone who uses that browser profile can see the glucose the extension shows.
+        </li>
+        <li>
+          <strong>Unlinking.</strong> You can remove a computer at any time in Dulce › Settings › Chrome on a computer; the extension stops within a minute. “Unlink this computer” in the extension, or removing the extension from the browser, deletes its stored data on that computer. Delete account, or signing in with a different sensor account, also removes the links.
+        </li>
+      </ul>
+      <p>
+        <strong>Legal basis:</strong> your explicit consent (Art. 9(2)(a) GDPR), as for the other features that show your glucose on your devices (section 4). <strong>How long:</strong> links are kept until you remove the computer or your data is deleted with Delete account.
+      </p>
+
       <h2 id="purpose">3. Why we use your data</h2>
       <ul>
         <li>Show your glucose on your devices and, if you choose, your followers’ devices.</li>
         <li>Deliver the alerts you configure.</li>
         <li>
           Keep your chart history so that you and your followers see the same chart, also after you
-          sign out, reinstall or change phone, and share your logbook with the family you invited
+          sign out, reinstall or change phone, keep your logbook, and share it with the family you invited
           (Dulce Pro, with your consent; section 2.6).
+        </li>
+        <li>
+          If you choose to, estimate the carbohydrates in a meal from a photo you take (section
+          2.8).
         </li>
         <li>Validate your subscription and unlock Pro features.</li>
         <li>
@@ -431,7 +556,7 @@ export function PrivacyEn() {
           you accepted it; section 2.6), by using Delete account, or by writing to us.
         </li>
         <li>
-          <strong>Explicit consent</strong> (Art. 9(2)(a) GDPR) for saved chart history,
+          <strong>Explicit consent</strong> (Art. 9(2)(a) GDPR) for saved chart history (which includes your logbook),
           collecting while you are signed out or the app is removed, and logbook sharing: asked in
           the app, for each sensor account, before saving starts, and withdrawable at any time in
           Settings (section 2.6).
@@ -445,11 +570,17 @@ export function PrivacyEn() {
         </li>
         <li>
           <strong>Consent</strong> (Art. 6(1)(a) GDPR): also for the optional ad measurement
-          described in section 2.2.2; you can withdraw it at any time in Settings.
+          described in section 2.2.2 (the Meta switch); you can withdraw it at any time in Settings.
         </li>
         <li>
           <strong>Consent</strong> (Art. 6(1)(a) GDPR): for the optional contact email in section
           2.7; you can remove it at any time in the app.
+        </li>
+        <li>
+          <strong>Consent</strong> (Art. 6(1)(a) GDPR) and, where a photo could reveal information
+          about your health, <strong>explicit consent</strong> (Art. 9(2)(a) GDPR): for the optional
+          carb estimate from a photo in section 2.8, asked in the app before your first photo; you
+          can withdraw it at any time by no longer using the feature.
         </li>
         <li>
           <strong>Legitimate interest</strong> (Art. 6(1)(f) GDPR): site security and answering
@@ -469,13 +600,18 @@ export function PrivacyEn() {
         <li>
           Your long-term glucose history, logbook and Apple Health or Health Connect data are
           processed and stored on your device. Recent readings are also processed by the relay as described above. If you use Dulce
-          Pro and accept saved chart history, your glucose history, and your logbook while you share
-          it with family, are also stored on the relay (section 2.6).
+          Pro and accept saved chart history, your glucose history and your logbook are also stored on
+          the relay (section 2.6).
         </li>
         <li>
           When your CGM is connected, the relay processes recent readings needed for the
           background and sharing features you use; it keeps a short rolling window and, only for
           Dulce Pro subscribers who accept it, the saved chart history described in 2.6.
+        </li>
+        <li>
+          If you use the carb estimate from a photo, the meal photo goes through the relay to
+          Anthropic only to produce the estimate, without your glucose readings or other health
+          data (section 2.8).
         </li>
         <li>They are always encrypted in transit (TLS).</li>
         <li>
@@ -497,15 +633,27 @@ export function PrivacyEn() {
           ends, at the latest after 1 year.
         </li>
         <li>
-          <strong>Saved chart history and shared logbook (Dulce Pro):</strong> while your
+          <strong>Saved chart history and logbook (Dulce Pro):</strong> while your
           subscription is active, at most about 1 year, older days removed automatically. Deleted
           at once when you turn saving off, choose “Stop and delete” at sign-out or use Delete
-          account (the shared logbook also when you switch logbook sharing off); deleted 90 days
+          account (the logbook alone also when you switch “Save my logbook” off while logbook
+          sharing is off); deleted 90 days
           after your subscription ends or is refunded.
         </li>
         <li>
           <strong>Contact email:</strong> until you remove it in the app, use Delete account or ask
           us to delete it (section 2.7).
+        </li>
+        <li>
+          <strong>Carb estimate from a photo:</strong> Dulce does not store the photo or the result
+          on its servers; the daily photo count is deleted after two days. Anthropic deletes the
+          photo and the result within 30 days, except as described in section 2.8.
+        </li>
+        <li>
+          <strong>Garmin watches:</strong> links are kept until you unlink the watch, use Delete account or sign in with a different sensor account (section 2.9). Link codes expire after 15 minutes.
+        </li>
+        <li>
+          <strong>Chrome extension:</strong> links are kept until you remove the computer, use Delete account or sign in with a different sensor account (section 2.10). Link codes expire after 15 minutes.
         </li>
         <li>
           <strong>Backups:</strong> data deleted from the relay can remain in our hosting
@@ -549,14 +697,19 @@ export function PrivacyEn() {
       <h2 id="recipients">7. Who we share your data with</h2>
       <p>
         We use the service providers listed below. Some process data for us under contract;
-        Abbott, Dexcom, Medtronic, Apple and Google also provide services under their own terms and
+        Abbott, Dexcom, Medtronic, Garmin, Apple and Google also provide services under their own terms and
         privacy policies:
       </p>
       <ul>
         <li>
           <strong>Cloudflare</strong> — hosts the Dulce relay described above and stores the saved
-          chart history and shared logbook (section 2.6) and the optional contact email (section
+          chart history and logbook (section 2.6) and the optional contact email (section
           2.7), as our processor.
+        </li>
+        <li>
+          <strong>Anthropic (Anthropic, PBC, United States)</strong> — AI service provider that
+          estimates the carbohydrates in a meal photo when you use “Estimate carbs from a photo”
+          (section 2.8), as our processor.
         </li>
         <li>
           <strong>Apple</strong> — push notifications (APNs), Live Activities, Apple Health
@@ -578,8 +731,11 @@ export function PrivacyEn() {
           <strong>RevenueCat</strong> — subscription validation (pseudonymous ID only).
         </li>
         <li>
-          <strong>Meta (Meta Platforms Ireland Ltd.)</strong> — only if you allow ad measurement
+          <strong>Meta (Meta Platforms Ireland Ltd.)</strong> — only if you turn on sharing with Meta
           in the app (section 2.2.2).
+        </li>
+        <li>
+          <strong>Garmin</strong> — only if you link a Garmin watch: the Garmin Connect app on your phone carries the data the watch requests, and Garmin stores the activities with glucose from the data field in your Garmin account (section 2.9). Garmin&apos;s privacy policy applies.
         </li>
         <li>
           <strong>Supabase</strong> (waitlist and beta storage) — hosted in the EU (eu-west-3).
@@ -609,13 +765,13 @@ export function PrivacyEn() {
       <p>
         We never sell, rent or hand over your data to third parties for advertising or
         commercial purposes. The only advertising-related sharing is the optional ad
-        measurement in section 2.2.2, which stays off unless you allow it.
+        measurement in section 2.2.2 (Apple&apos;s aggregated SKAdNetwork values, and sharing with Meta, which stays off unless you turn it on).
       </p>
 
       <h2 id="transfers">8. International transfers</h2>
       <p>
-        Some providers and services we use (Cloudflare, RevenueCat, Resend, Vercel, Meta, Apple and
-        Google) may process data in the US or other countries. Where GDPR transfer safeguards
+        Some providers and services we use (Cloudflare, Anthropic, RevenueCat, Resend, Vercel, Meta,
+        Apple and Google) may process data in the US or other countries. Where GDPR transfer safeguards
         are required, the applicable mechanism depends on the provider and service and may
         include an adequacy decision or the European Commission’s Standard Contractual Clauses
         (SCCs). Google LLC is listed as active under the EU-US Data Privacy Framework, within
@@ -624,9 +780,14 @@ export function PrivacyEn() {
         <a href="mailto:hola@dulceglucosa.com">hola@dulceglucosa.com</a>.
       </p>
       <p>
-        Saved chart history and shared logbook entries are stored in a database of our hosting
+        Saved chart history and logbook entries are stored in a database of our hosting
         provider Cloudflare, which may process data in the EU and other countries under the
         safeguards described above.
+      </p>
+      <p>
+        Meal photos you send for a carb estimate (section 2.8) are processed by Anthropic in the
+        United States under its Data Processing Addendum, which includes the European
+        Commission’s Standard Contractual Clauses and the UK addendum to them.
       </p>
 
       <h2 id="rights">9. Your rights</h2>
@@ -641,11 +802,11 @@ export function PrivacyEn() {
       </ul>
       <p>
           Use <strong>Settings → Delete account</strong> in the app to delete local app data and
-          active relay records, including your saved chart history and shared logbook; it also
+          active relay records, including your saved chart history and logbook; it also
           removes Dulce’s history key from your iCloud Keychain, so Dulce on your other iPhones
           starts a fresh history. You can also turn off saved chart history in Settings, which
-          deletes the saved copy at once, and switch off logbook sharing separately, which deletes
-          the shared logbook copy. The app has no export button for saved history; write to us
+          deletes the saved copy (readings and logbook) at once, and switch off “Save my logbook”
+          separately, which deletes the saved logbook while logbook sharing is off. The app has no export button for saved history; write to us
           and we will send you a copy in a common electronic format (for example CSV). The
           minimal installation marker described above remains until you request its erasure.
           You can exercise any of these rights by writing to{" "}
@@ -677,7 +838,9 @@ export function PrivacyEn() {
         or guardian gives or refuses the consent for saved chart history and logbook sharing. If
         you are between 14 and 18, you need a parent&apos;s or legal guardian&apos;s consent to use
         Dulce (Terms of Use, section 4), and this includes saved chart history, logbook sharing
-        and the contact email. If you believe a
+        and the contact email. The carb estimate from a photo (section 2.8) is available to
+        everyone who may use Dulce under the Terms of Use, including users between 14 and 18 on
+        iPhone who have that consent. If you believe a
         minor in your care has provided us with data without your consent, contact us and we
         will delete it.
       </p>

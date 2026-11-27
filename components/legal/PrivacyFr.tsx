@@ -72,11 +72,14 @@ export function PrivacyFr() {
         </li>
         <li>
           <strong>Ton journal</strong> : glucides, insuline (y compris les doses lues depuis un
-          stylo à insuline connecté), exercice, glycémies saisies à la main et notes. Stocké sur
-          ton appareil. Si tu utilises l&apos;historique de courbe enregistré et que tu partages
-          ton journal avec ta famille (activé par défaut, tu peux le désactiver), les entrées à
-          partir du jour où tu as activé le partage, y compris les notes en texte libre, sont aussi
-          stockées sur le relais (voir 2.6).
+          stylo à insuline connecté ou transmises par une pompe), exercice, glycémies saisies à la
+          main, poids, médicaments, protéines, lipides et calories (y compris les valeurs issues
+          d&apos;une photo de repas), étiquettes et notes. Stocké sur ton appareil. Si tu utilises
+          l&apos;historique de courbe enregistré (Dulce Pro), ton journal en fait partie et est
+          aussi stocké sur le relais, en entier, y compris les notes en texte libre, sauf si tu
+          désactives « Enregistrer mon journal ». Le fait que tes abonnés puissent le voir se
+          décide séparément avec « Partager mon journal avec ma famille » (activé par défaut, tu
+          peux le désactiver) ; voir 2.6.
         </li>
         <li>
           <strong>Les données d&apos;Apple Santé</strong> (iPhone) ou de <strong>Health Connect</strong> (Android), si tu donnes
@@ -88,32 +91,38 @@ export function PrivacyFr() {
         </li>
       </ul>
 
-      <h3>2.2.2 Mesure publicitaire (facultative, iOS)</h3>
+      <h3>2.2.2 Mesure publicitaire (iOS)</h3>
       <p>
-        L&apos;app Dulce peut inclure le SDK Meta (Meta Platforms Ireland Ltd. pour les
-        utilisateurs en Europe) afin de mesurer si les publicités de Dulce sur Facebook et
-        Instagram mènent à des installations et à des abonnements. Elle est
-        <strong>désactivée</strong> tant que tu ne réponds pas oui à une question dans l&apos;app,
-        et tu peux la désactiver à tout moment dans Réglages (ligne « Mesure publicitaire »). Si
-        tu réponds non, rien n&apos;est envoyé à Meta.
+        Pour mesurer si les publicités de Dulce mènent à des installations et à des abonnements,
+        l&apos;app iOS utilise SKAdNetwork d&apos;Apple, son système d&apos;attribution
+        publicitaire respectueux de la vie privée. L&apos;app met seulement à jour sur ton
+        appareil une valeur de conversion approximative (installée, essai démarré, abonnement
+        mensuel, annuel ou à vie). Apple envoie au réseau publicitaire des rapports agrégés et
+        différés qui ne t&apos;identifient pas. Aucun identifiant publicitaire ni demande de
+        suivi n&apos;est utilisé, et ils ne contiennent aucune donnée de glycémie ou de santé.
       </p>
       <p>
-        Si tu l&apos;autorises, nous partageons le fait que l&apos;app a été installée ou ouverte
-        et qu&apos;un abonnement ou un essai a démarré (les événements d&apos;achat sont envoyés
-        par notre prestataire de paiement, RevenueCat), ainsi qu&apos;un identifiant anonyme créé
-        par le SDK Meta pour cette app et les données techniques envoyées avec toute requête
-        (adresse IP, modèle d&apos;appareil, version du système). Nous ne partageons jamais de
-        mesures de glycémie, de données de santé, de données du compte du capteur, ni ton nom ou
+        Séparément, Dulce peut partager avec Meta (Meta Platforms Ireland Ltd. pour les
+        utilisateurs en Europe) des événements d&apos;installation et d&apos;achat. C&apos;est
+        <strong>désactivé</strong> par défaut : cela ne démarre que si tu actives « Partager les
+        événements d&apos;installation et d&apos;achat avec Meta » dans Réglages, et tu peux le
+        désactiver à tout moment au même endroit. Tant que tu ne l&apos;actives pas, le SDK Meta
+        n&apos;est pas démarré et rien n&apos;est envoyé à Meta. Si tu l&apos;actives, nous
+        partageons le fait que l&apos;app a été installée ou ouverte et qu&apos;un abonnement ou
+        un essai a démarré (les événements d&apos;achat sont envoyés par notre prestataire de
+        paiement, RevenueCat), ainsi qu&apos;un identifiant anonyme créé par le SDK Meta pour
+        cette app et les données techniques envoyées avec toute requête (adresse IP, modèle
+        d&apos;appareil, version du système). Nous ne partageons jamais de mesures de glycémie,
+        de données ou d&apos;événements de santé, de données du compte du capteur, ni ton nom ou
         ton e-mail.
       </p>
       <p>
         Dulce n&apos;affiche pas la demande de suivi d&apos;Apple et ne collecte pas
         l&apos;identifiant publicitaire (IDFA). Tu n&apos;es pas suivi sur les apps et sites
-        d&apos;autres entreprises, et la mesure est agrégée. La base juridique est ton
-        consentement (art. 6, par. 1, point a) du RGPD), que tu peux retirer à tout moment dans
-        Réglages.
+        d&apos;autres entreprises. La base juridique du partage avec Meta est ton consentement
+        (art. 6, par. 1, point a) du RGPD), que tu peux retirer à tout moment en désactivant
+        l&apos;interrupteur.
       </p>
-
       <h3>2.3 Le relais Dulce (fonctions en temps réel)</h3>
       <p>
         Quand ton CGM est connecté, l&apos;app enregistre cette installation auprès de notre
@@ -148,6 +157,10 @@ export function PrivacyFr() {
           horaire, plateforme et version de l&apos;app).
         </li>
         <li>
+          <strong>Les photos de repas</strong>, uniquement si tu utilises « Estimer les glucides à
+          partir d&apos;une photo » : le relais les transmet à Anthropic pour estimer les glucides et les valeurs nutritionnelles, sans les conserver, et tient un décompte quotidien des photos utilisées (voir 2.8).
+        </li>
+        <li>
           <strong>Événements d&apos;usage :</strong> événements liés à la configuration, à la connexion, à l&apos;abonnement, à la page de paiement et à l&apos;utilisation des fonctions, ainsi que toute option de retour que tu touches, associés à l&apos;identifiant aléatoire d&apos;installation pour mesurer et améliorer le service. Ils ne contiennent ni mesures de glycémie ni texte de message.
         </li>
         <li>
@@ -179,7 +192,8 @@ export function PrivacyFr() {
         l&apos;historique antérieur n&apos;est pas partagé. Si tu utilises l&apos;historique de
         courbe enregistré (Dulce Pro), tes abonnés peuvent aussi voir l&apos;historique enregistré
         de ta courbe, y compris les mesures d&apos;avant leur acceptation, et, tant que le partage
-        du journal est activé, ton journal partagé, y compris les notes en texte libre ; ils
+        du journal est activé, ton journal partagé, y compris les notes en texte libre (activer le
+        partage leur montre le journal enregistré des 90 derniers jours) ; ils
         cessent de le voir quand tu retires leur accès ou que tu mets le partage en pause (voir
         2.6). Les messages entre toi et tes abonnés, y compris le texte que tu écris, passent par le relais et par le service de notification d&apos;Apple ou de Google pour atteindre leurs appareils. Le relais ne conserve ni le texte des messages ni d&apos;historique. Tu peux
         retirer l&apos;accès d&apos;un abonné à tout moment et désactiver complètement ces messages.
@@ -222,13 +236,27 @@ export function PrivacyFr() {
           jours).
         </li>
         <li>
-          Ton journal, si tu le partages avec ta famille (activé par défaut tant que
-          l&apos;historique de courbe enregistré est activé ; tu peux le désactiver séparément).
-          Tout le journal est partagé : glucides, insuline (y compris les doses lues depuis un
-          stylo à insuline connecté et les doses d&apos;amorçage), exercice, glycémies saisies à
-          la main et notes en texte libre, chacun avec son heure et sa quantité. Seules les
-          entrées à partir du jour où tu actives le partage du journal sont partagées ; les plus
-          anciennes ne le sont pas.
+          Ton journal, qui fait partie de l&apos;historique de courbe enregistré. Chaque entrée
+          du journal est enregistrée avec tous ses champs : glucides, insuline (y compris les
+          doses lues depuis un stylo à insuline connecté ou transmises par une pompe, et les doses
+          d&apos;amorçage), exercice, glycémies saisies à la main, poids, médicaments, protéines,
+          lipides et calories (y compris les valeurs issues d&apos;une photo de repas), étiquettes
+          et notes en texte libre, chacun avec son heure et sa quantité. Quand tu actives
+          l&apos;historique de courbe enregistré, l&apos;app t&apos;indique que ton journal en fait
+          partie et est enregistré aussi. Si tu as accepté l&apos;historique de courbe enregistré
+          avant cette version, ton journal n&apos;est pas enregistré tant que tu ne l&apos;as pas
+          accepté dans l&apos;app (un avis unique avec « Activer » ou « Pas maintenant »). Tu peux
+          le modifier à tout moment avec l&apos;interrupteur « Enregistrer mon journal » dans les
+          réglages de l&apos;historique de courbe.
+        </li>
+        <li>
+          Ton journal pour ta famille : l&apos;interrupteur « Partager mon journal avec ma
+          famille » (activé par défaut tant que l&apos;historique de courbe enregistré est activé)
+          décide seulement si tes abonnés peuvent voir ton journal. Ils voient les entrées
+          partagées (glucides, insuline, exercice, glycémies saisies à la main et notes en texte
+          libre, chacun avec son heure et sa quantité), jamais la copie complète que toi seul peux
+          lire. Activer le partage montre le journal enregistré des 90 derniers jours aux
+          personnes qui te suivent.
         </li>
         <li>
           Non enregistrés avec cela : l&apos;e-mail de ton compte capteur, ton nom, le texte des
@@ -239,7 +267,8 @@ export function PrivacyFr() {
       <p>
         <strong>Pourquoi.</strong> Uniquement pour fournir cette fonction : la même courbe,
         complète, pour toi et les membres de ta famille que tu as invités, conservée après une
-        déconnexion, une réinstallation et un changement de téléphone. Nous ne l&apos;utilisons pas
+        déconnexion, une réinstallation et un changement de téléphone, et ton journal revient
+        après une réinstallation ou sur un nouveau téléphone, comme tes mesures. Nous ne l&apos;utilisons pas
         pour la publicité, le profilage ou la vente, et nous ne la partageons ni avec Meta ni avec
         aucun service de statistiques.
       </p>
@@ -250,23 +279,26 @@ export function PrivacyFr() {
         connectes avec un autre compte capteur, elle te le demande à nouveau. Rien n&apos;est
         enregistré avant ta réponse, et les versions de l&apos;app qui ne posent pas la question
         n&apos;enregistrent rien. Tu peux retirer ton consentement à tout moment dans les
-        Réglages : l&apos;enregistrement s&apos;arrête et la copie enregistrée sur le relais est
-        supprimée immédiatement. Le retrait n&apos;affecte pas la licéité de l&apos;enregistrement
+        Réglages : l&apos;enregistrement s&apos;arrête et la copie enregistrée sur le relais (mesures et
+        journal) est supprimée immédiatement. Le retrait n&apos;affecte pas la licéité de l&apos;enregistrement
         effectué avant. Dulce Pro ne dépend pas de ce consentement : sans lui, Dulce Pro
-        fonctionne sans historique enregistré.
+        fonctionne sans historique enregistré. Le consentement à l&apos;historique de courbe
+        enregistré couvre aussi ton journal : l&apos;app te l&apos;indique quand tu l&apos;actives,
+        et si tu as accepté avant cette version, ton journal n&apos;est enregistré qu&apos;après
+        ton accord dans l&apos;app.
       </p>
       <p>
         <strong>Où.</strong> Sur le relais Dulce, dans une base de données de notre hébergeur
         Cloudflare, qui la traite pour notre compte et peut traiter des données dans l&apos;UE et
-        dans d&apos;autres pays avec ses garanties standard (voir section 8). Le même historique
-        reste aussi dans la base de données locale de l&apos;app sur ton téléphone.
+        dans d&apos;autres pays avec ses garanties standard (voir section 8). Le même historique et le même journal
+        restent aussi dans la base de données locale de l&apos;app sur ton téléphone.
       </p>
       <p>
         <strong>Combien de temps.</strong> Tant que ton abonnement Dulce Pro (y compris un essai
-        gratuit) est actif, nous conservons au maximum environ 1 an d&apos;historique ; les jours
+        gratuit) est actif, nous conservons au maximum environ 1 an d&apos;historique et de journal ; les jours
         plus anciens sont supprimés automatiquement. Si ton abonnement prend fin ou est remboursé,
-        l&apos;enregistrement s&apos;arrête et l&apos;historique enregistré (mesures et journal
-        partagé) est supprimé 90 jours plus tard ; si tu te réabonnes pendant ces 90 jours, il est
+        l&apos;enregistrement s&apos;arrête et l&apos;historique enregistré (mesures et journal)
+        est supprimé 90 jours plus tard ; si tu te réabonnes pendant ces 90 jours, il est
         toujours là.
       </p>
       <p>
@@ -325,8 +357,9 @@ export function PrivacyFr() {
         mesures d&apos;avant leur acceptation) et, tant que le partage du journal est activé, ton
         journal partagé, notes en texte libre comprises. Ils cessent de le voir quand tu retires
         leur accès, quand le partage est mis en pause ou quand tu supprimes ton historique.
-        Désactiver le partage du journal supprime la copie partagée sur le relais ; ton journal sur
-        ton téléphone reste. Les notes que tu partages peuvent être lues par tes abonnés : n&apos;y
+        Ils ne voient jamais la copie complète du journal que toi seul peux lire. Activer le
+        partage leur montre le journal enregistré des 90 derniers jours. Ton journal sur ton
+        téléphone reste quand tu désactives le partage. Les notes que tu partages peuvent être lues par tes abonnés : n&apos;y
         écris donc aucune information sur d&apos;autres personnes. Une personne connectée au même
         compte capteur sur son propre téléphone ne reçoit pas ton historique enregistré via Dulce.
         Le relais traite ces données automatiquement pour les transmettre ; nous ne consultons ni
@@ -354,8 +387,13 @@ export function PrivacyFr() {
       <ul>
         <li>
           Dans l&apos;app, désactive « Enregistrer l&apos;historique » dans les Réglages et
-          confirme « Arrêter et supprimer » : la copie enregistrée sur le relais est supprimée
-          immédiatement.
+          confirme « Arrêter et supprimer » : la copie enregistrée sur le relais (mesures et journal)
+          est supprimée immédiatement.
+        </li>
+        <li>
+          Dans l&apos;app, désactive « Enregistrer mon journal » dans les réglages de
+          l&apos;historique de courbe : tant que le partage du journal est désactivé, le journal
+          enregistré sur le relais est supprimé. Tes mesures restent enregistrées.
         </li>
         <li>
           Dans l&apos;app, désactive « Continuer la collecte si je suis déconnecté ou si l&apos;app
@@ -363,8 +401,9 @@ export function PrivacyFr() {
           l&apos;app, et ne conserve aucun identifiant de capteur pour cela.
         </li>
         <li>
-          Dans l&apos;app, désactive « Partager mon journal avec ma famille » : la copie du journal
-          partagé sur le relais est supprimée.
+          Dans l&apos;app, désactive « Partager mon journal avec ma famille » : tes abonnés ne peuvent
+          plus voir ton journal. La copie enregistrée reste sur le relais pour toi tant que
+          « Enregistrer mon journal » est activé, et elle est supprimée s&apos;il est désactivé.
         </li>
         <li>Quand tu te déconnectes, choisis « Arrêter et supprimer » (ou « Le supprimer »).</li>
         <li>
@@ -415,15 +454,113 @@ export function PrivacyFr() {
         tu nous envoies sont traités comme les messages de contact décrits à la section 6.
       </p>
 
+      <h3>2.8 Estimation des glucides à partir d&apos;une photo (facultative)</h3>
+      <p>
+        Quand tu ajoutes une entrée, tu peux utiliser « Estimer les glucides à partir d&apos;une
+        photo ». Dulce ne prend une photo de ton repas que si tu choisis d&apos;utiliser cette
+        fonction. Son utilisation est facultative, et l&apos;app te demande ton accord avant la
+        première photo. La fonction n&apos;est pas proposée dans certains pays.
+      </p>
+      <ul>
+        <li>
+          <strong>Où va la photo.</strong> L&apos;app envoie la photo, via le relais Dulce, à
+          Anthropic (Anthropic, PBC, États-Unis), un fournisseur de services d&apos;intelligence
+          artificielle qui la traite pour notre compte afin d&apos;estimer les glucides du repas et, lorsque l&apos;app les affiche, ses protéines, ses lipides et ses calories.
+        </li>
+        <li>
+          <strong>Ce qui est envoyé avec elle.</strong> Uniquement la langue de l&apos;app, pour que
+          les noms des aliments soient renvoyés dans cette langue. Rien d&apos;autre : ni nom, ni
+          e-mail, ni identifiant d&apos;appareil, ni mesures de glycémie, ni autres données de santé.
+          Avant l&apos;envoi, l&apos;app réduit la photo et la réencode, ce qui supprime les
+          métadonnées de localisation et d&apos;appareil photo.
+        </li>
+        <li>
+          <strong>Ce que Dulce conserve.</strong> Dulce ne conserve ni la photo ni le résultat sur
+          ses serveurs. Le relais conserve uniquement le nombre de photos utilisées par ton appareil
+          dans la journée, pour appliquer la limite quotidienne ; ce décompte est supprimé au bout
+          de deux jours.
+        </li>
+        <li>
+          <strong>Ce que tu enregistres.</strong> L&apos;estimation est placée dans le champ des glucides et les noms des aliments dans la note de l&apos;entrée ; si tu as activé les champs de nutrition facultatifs, les valeurs de protéines, de lipides et de calories y sont placées aussi. Tu peux tout modifier avant d&apos;enregistrer. Ce que tu enregistres est une entrée normale du journal, traitée comme toute
+          autre entrée du journal (sections 2.2 et 2.6).
+        </li>
+        <li>
+          <strong>Ce qu&apos;Anthropic conserve.</strong> Anthropic supprime les entrées et sorties
+          de son API dans un délai de 30 jours. Si ses systèmes de sécurité automatisés signalent
+          une requête comme une violation possible de sa politique d&apos;utilisation, il peut
+          conserver cette entrée et cette sortie jusqu&apos;à 2 ans, et les scores de classification
+          de sécurité jusqu&apos;à 7 ans. Anthropic n&apos;utilise pas ces données pour entraîner ses
+          modèles.
+        </li>
+      </ul>
+      <p>
+        Ne photographie que ton repas, pas des personnes ni des documents.
+      </p>
+      <p>
+        <strong>Base juridique :</strong> ton consentement (art. 6, par. 1, point a) du RGPD) et,
+        lorsqu&apos;une photo pourrait révéler des informations sur ta santé, ton consentement
+        explicite (art. 9, par. 2, point a) du RGPD), que l&apos;app te demande avant la première
+        photo. Tu peux le retirer à tout moment en cessant simplement d&apos;utiliser la fonction.
+        Anthropic traite la photo aux États-Unis (section 8).
+      </p>
+
+      <h3>2.9 Montres Garmin (facultatif)</h3>
+      <p>
+        Si tu le souhaites, tu peux associer une montre Garmin à Dulce : l&apos;app Dulce pour montre, le cadran ou le champ de données de la boutique Connect IQ de Garmin. Une fois associée, la montre demande à notre relais ta dernière valeur de glycémie, la tendance et la variation, la courbe récente (jusqu&apos;à 12 heures), ta plage cible et tes seuils d&apos;alerte, l&apos;unité et, si tu suis des membres de ta famille, le prénom que chaque personne suivie a indiqué, et les affiche sur la montre.
+      </p>
+      <ul>
+        <li>
+          <strong>Par où passent les données.</strong> La requête passe par l&apos;app Garmin Connect de ton téléphone ; Garmin la transporte jusqu&apos;à la montre. La façon dont Garmin traite les données dans sa propre app et dans ton compte Garmin relève de la politique de confidentialité de Garmin.
+        </li>
+        <li>
+          <strong>Ce que gardent la montre et le relais.</strong> La montre garde un jeton d&apos;association aléatoire, jamais ton compte capteur ni ton mot de passe. Le relais ne garde qu&apos;un hachage de ce jeton, avec l&apos;identifiant d&apos;installation aléatoire de ton téléphone, le type d&apos;app de montre, l&apos;unité et la date d&apos;association. Les codes d&apos;association expirent au bout de 15 minutes.
+        </li>
+        <li>
+          <strong>Dissocier.</strong> Tu peux dissocier une montre à tout moment dans Dulce › Réglages › Montre Garmin. « Supprimer le compte », ou te connecter avec un autre compte capteur, supprime aussi les associations.
+        </li>
+        <li>
+          <strong>Champ de données : la glycémie dans ton activité.</strong> Si tu utilises le champ de données, son réglage « Enregistrer la glycémie dans l&apos;activité » (activé par défaut ; tu peux le désactiver dans les réglages du champ dans Garmin Connect) écrit tes valeurs de glycémie dans le fichier de cette activité sur la montre. Garmin enregistre et synchronise ensuite ce fichier avec le reste de l&apos;activité dans ton compte Garmin, y compris vers les services que tu as connectés à Garmin. Dulce ne reçoit pas cette copie et ne la contrôle pas ; tu la supprimes ou la gères via Garmin.
+        </li>
+      </ul>
+      <p>
+        <strong>Base juridique :</strong> ton consentement explicite (art. 9, par. 2, point a) du RGPD), comme pour les autres fonctions qui affichent ta glycémie sur tes appareils (section 4). <strong>Durée :</strong> les associations sont conservées jusqu&apos;à ce que tu dissocies la montre ou que tes données soient supprimées avec « Supprimer le compte ».
+      </p>
+
+      <h3>2.10 Extension pour Chrome (facultatif)</h3>
+      <p>
+        Si tu le souhaites, tu peux associer l&apos;extension Dulce pour Chrome (elle fonctionne aussi dans Edge et Brave) à Dulce. Une fois associée, l&apos;extension demande à notre relais, environ une fois par minute, les mêmes données qu&apos;une montre associée : ta dernière valeur de glycémie, la tendance et la variation, la courbe récente (jusqu&apos;à 12 heures), ta plage cible et tes seuils d&apos;alerte, l&apos;unité et, si tu suis des membres de ta famille, le prénom que chaque personne suivie a indiqué, et les affiche dans ton navigateur.
+      </p>
+      <ul>
+        <li>
+          <strong>Par où passent les données.</strong> L&apos;extension communique directement avec notre relais par une connexion chiffrée. Google ne fait que distribuer l&apos;extension via le Chrome Web Store ; ta glycémie ne passe pas par Google.
+        </li>
+        <li>
+          <strong>Ce que gardent l&apos;extension et le relais.</strong> L&apos;extension garde un jeton d&apos;association aléatoire et sa dernière réponse (pour l&apos;afficher hors ligne) dans le stockage local des extensions du navigateur, uniquement sur cet ordinateur ; il n&apos;est pas synchronisé avec tes autres appareils et ne contient jamais ton compte capteur ni ton mot de passe. Le relais ne garde qu&apos;un hachage du jeton, avec l&apos;identifiant d&apos;installation aléatoire de ton téléphone, le type d&apos;association, l&apos;unité et la date d&apos;association. Les codes d&apos;association expirent après 15 minutes.
+        </li>
+        <li>
+          <strong>Qui peut la voir.</strong> Toute personne qui utilise ce profil de navigateur peut voir la glycémie affichée par l&apos;extension.
+        </li>
+        <li>
+          <strong>Dissocier.</strong> Tu peux retirer un ordinateur à tout moment dans Dulce › Réglages › Chrome sur un ordinateur ; l&apos;extension s&apos;arrête en moins d&apos;une minute. « Dissocier cet ordinateur » dans l&apos;extension, ou retirer l&apos;extension du navigateur, efface ses données enregistrées sur cet ordinateur. « Supprimer le compte », ou te connecter avec un autre compte capteur, supprime aussi les associations.
+        </li>
+      </ul>
+      <p>
+        <strong>Base juridique :</strong> ton consentement explicite (art. 9, par. 2, point a) du RGPD), comme pour les autres fonctions qui affichent ta glycémie sur tes appareils (section 4). <strong>Durée :</strong> les associations sont conservées jusqu&apos;à ce que tu retires l&apos;ordinateur ou que tes données soient supprimées avec « Supprimer le compte ».
+      </p>
+
       <h2 id="purpose">3. Pourquoi nous utilisons tes données</h2>
       <ul>
         <li>Afficher ta glycémie sur tes appareils et, si tu le choisis, sur ceux de tes abonnés.</li>
         <li>Envoyer les alertes que tu configures.</li>
         <li>
           Conserver l&apos;historique de ta courbe pour que toi et tes abonnés voyiez la même
-          courbe, même après une déconnexion, une réinstallation ou un changement de téléphone, et
-          partager ton journal avec la famille que tu as invitée (Dulce Pro, avec ton
+          courbe, même après une déconnexion, une réinstallation ou un changement de téléphone,
+          conserver ton journal et le partager avec la famille que tu as invitée (Dulce Pro, avec ton
           consentement ; section 2.6).
+        </li>
+        <li>
+          Si tu le choisis, estimer les glucides d&apos;un repas à partir d&apos;une photo que tu
+          prends (section 2.8).
         </li>
         <li>Valider ton abonnement et débloquer les fonctions Pro.</li>
         <li>
@@ -452,7 +589,7 @@ export function PrivacyFr() {
         </li>
         <li>
           <strong>Consentement explicite</strong> (art. 9, par. 2, point a) du RGPD) pour
-          l&apos;historique de courbe enregistré, la collecte pendant que tu es déconnecté ou que
+          l&apos;historique de courbe enregistré (qui inclut ton journal), la collecte pendant que tu es déconnecté ou que
           l&apos;app est supprimée, et le partage du journal : demandé dans l&apos;app, pour chaque
           compte capteur, avant que l&apos;enregistrement commence, et révocable à tout moment dans
           les Réglages (section 2.6).
@@ -467,12 +604,19 @@ export function PrivacyFr() {
         </li>
         <li>
           <strong>Consentement</strong> (art. 6, par. 1, point a) du RGPD) : aussi pour la mesure
-          publicitaire facultative décrite à la section 2.2.2 ; tu peux le retirer à tout moment
+          publicitaire facultative décrite à la section 2.2.2 (l&apos;interrupteur Meta) ; tu peux le retirer à tout moment
           dans Réglages.
         </li>
         <li>
           <strong>Consentement</strong> (art. 6, par. 1, point a) du RGPD) : pour l&apos;e-mail de
           contact facultatif de la section 2.7 ; tu peux le retirer à tout moment dans l&apos;app.
+        </li>
+        <li>
+          <strong>Consentement</strong> (art. 6, par. 1, point a) du RGPD) et, lorsqu&apos;une photo
+          pourrait révéler des informations sur ta santé, <strong>consentement explicite</strong>{" "}
+          (art. 9, par. 2, point a) du RGPD) : pour l&apos;estimation facultative des glucides à
+          partir d&apos;une photo de la section 2.8 ; demandé dans l&apos;app avant la première photo,
+          tu peux le retirer à tout moment en cessant d&apos;utiliser la fonction.
         </li>
         <li>
           <strong>Intérêt légitime</strong> (art. 6, par. 1, point f) du RGPD) : sécurité de base
@@ -494,14 +638,18 @@ export function PrivacyFr() {
           Ton historique de glycémie à long terme, ton journal et tes données Apple Santé sont
           traités et stockés sur ton appareil. Le relais traite aussi les mesures récentes comme
           décrit plus haut. Si tu utilises Dulce Pro et que tu acceptes l&apos;historique de
-          courbe enregistré, ton historique de glycémie, et ton journal tant que tu le partages
-          avec ta famille, sont aussi stockés sur le relais (section 2.6).
+          courbe enregistré, ton historique de glycémie et ton journal sont aussi stockés sur le relais (section 2.6).
         </li>
         <li>
           Quand ton CGM est connecté, le relais traite les mesures récentes nécessaires aux
           fonctions en arrière-plan et de partage que tu utilises. Il conserve une courte
           fenêtre glissante et, uniquement pour les abonnés Dulce Pro qui l&apos;acceptent,
           l&apos;historique de courbe enregistré décrit en 2.6.
+        </li>
+        <li>
+          Si tu utilises l&apos;estimation des glucides à partir d&apos;une photo, la photo du repas
+          passe par le relais jusqu&apos;à Anthropic uniquement pour obtenir l&apos;estimation, sans
+          tes mesures de glycémie ni d&apos;autres données de santé (section 2.8).
         </li>
         <li>Elles sont toujours chiffrées pendant le transfert (TLS).</li>
         <li>
@@ -525,11 +673,12 @@ export function PrivacyFr() {
           plus tard après 1 an.
         </li>
         <li>
-          <strong>Historique de courbe enregistré et journal partagé (Dulce Pro) :</strong> tant
+          <strong>Historique de courbe enregistré et journal (Dulce Pro) :</strong> tant
           que ton abonnement est actif, au maximum environ 1 an, les jours plus anciens étant
           supprimés automatiquement. Supprimés immédiatement quand tu désactives l&apos;enregistrement,
           que tu choisis « Arrêter et supprimer » à la déconnexion ou que tu utilises « Supprimer le
-          compte » (le journal partagé aussi quand tu désactives son partage) ; supprimés 90 jours
+          compte » (le journal seul aussi quand tu désactives « Enregistrer mon journal » alors que le
+          partage du journal est désactivé) ; supprimés 90 jours
           après la fin ou le remboursement de ton abonnement.
         </li>
         <li>
@@ -567,6 +716,18 @@ export function PrivacyFr() {
           (section 2.7).
         </li>
         <li>
+          <strong>Estimation des glucides à partir d&apos;une photo :</strong> Dulce ne conserve ni
+          la photo ni le résultat sur ses serveurs ; le décompte quotidien des photos est supprimé
+          au bout de deux jours. Anthropic supprime la photo et le résultat dans un délai de 30
+          jours, sauf dans les cas décrits à la section 2.8.
+        </li>
+        <li>
+          <strong>Montres Garmin :</strong> les associations sont conservées jusqu&apos;à ce que tu dissocies la montre, que tu utilises « Supprimer le compte » ou que tu te connectes avec un autre compte capteur (section 2.9). Les codes d&apos;association expirent au bout de 15 minutes.
+        </li>
+        <li>
+          <strong>Extension pour Chrome :</strong> les associations sont conservées jusqu&apos;à ce que tu retires l&apos;ordinateur, utilises « Supprimer le compte » ou te connectes avec un autre compte capteur (section 2.10). Les codes d&apos;association expirent après 15 minutes.
+        </li>
+        <li>
           <strong>Sauvegardes :</strong> les données supprimées du relais peuvent rester jusqu&apos;à
           30 jours dans les sauvegardes automatiques de la base de données de notre hébergeur,
           puis sont écrasées. Nous n&apos;utilisons ces sauvegardes que pour nous remettre
@@ -582,14 +743,20 @@ export function PrivacyFr() {
       <h2 id="recipients">7. Avec qui nous partageons tes données</h2>
       <p>
         Nous utilisons les prestataires ci-dessous. Certains traitent des données pour notre
-        compte en vertu d&apos;un contrat ; Abbott, Dexcom, Medtronic, Apple et Google fournissent aussi leurs
+        compte en vertu d&apos;un contrat ; Abbott, Dexcom, Medtronic, Garmin, Apple et Google fournissent aussi leurs
         propres services selon leurs conditions et politiques de confidentialité :
       </p>
       <ul>
         <li>
           <strong>Cloudflare</strong> : héberge le relais Dulce décrit plus haut et stocke
-          l&apos;historique de courbe enregistré et le journal partagé (section 2.6) ainsi que
+          l&apos;historique de courbe enregistré et le journal (section 2.6) ainsi que
           l&apos;e-mail de contact facultatif (section 2.7), en tant que notre sous-traitant.
+        </li>
+        <li>
+          <strong>Anthropic (Anthropic, PBC, États-Unis)</strong> : fournisseur de services
+          d&apos;intelligence artificielle qui estime les glucides d&apos;une photo de repas quand tu
+          utilises « Estimer les glucides à partir d&apos;une photo » (section 2.8), en tant que
+          notre sous-traitant.
         </li>
         <li>
           <strong>Apple</strong> : notifications (APNs), Activités en direct, Apple Santé (sur
@@ -608,8 +775,11 @@ export function PrivacyFr() {
           uniquement).
         </li>
         <li>
-          <strong>Meta (Meta Platforms Ireland Ltd.)</strong> : uniquement si tu autorises la
-          mesure publicitaire dans l&apos;app (section 2.2.2).
+          <strong>Meta (Meta Platforms Ireland Ltd.)</strong> : uniquement si tu actives le partage avec
+          Meta dans l&apos;app (section 2.2.2).
+        </li>
+        <li>
+          <strong>Garmin</strong> : uniquement si tu associes une montre Garmin. L&apos;app Garmin Connect de ton téléphone transporte les données que demande la montre, et Garmin enregistre dans ton compte Garmin les activités contenant la glycémie du champ de données (section 2.9). La politique de confidentialité de Garmin s&apos;applique.
         </li>
         <li>
           <strong>Supabase</strong> (stockage de la liste d&apos;attente et de la bêta) : hébergé
@@ -640,13 +810,13 @@ export function PrivacyFr() {
       <p>
         Nous ne vendons, ne louons et ne cédons jamais tes données à des tiers à des fins
         publicitaires ou commerciales. Le seul partage lié à la publicité est la mesure
-        publicitaire facultative de la section 2.2.2, qui reste désactivée sauf si tu l&apos;autorises.
+        publicitaire de la section 2.2.2 (les valeurs agrégées de SKAdNetwork d&apos;Apple et le partage avec Meta, qui reste désactivé sauf si tu l&apos;actives).
       </p>
 
       <h2 id="transfers">8. Transferts internationaux</h2>
       <p>
-        Certains fournisseurs et services que nous utilisons (Cloudflare, RevenueCat, Resend,
-        Vercel, Meta, Apple et Google) peuvent traiter des données aux États-Unis ou dans d&apos;autres
+        Certains fournisseurs et services que nous utilisons (Cloudflare, Anthropic, RevenueCat,
+        Resend, Vercel, Meta, Apple et Google) peuvent traiter des données aux États-Unis ou dans d&apos;autres
         pays. Lorsque le RGPD exige des garanties de transfert, le mécanisme applicable dépend du
         fournisseur et du service ; il peut s&apos;agir d&apos;une décision d&apos;adéquation ou des
         clauses contractuelles types de la Commission européenne. Google LLC figure comme actif
@@ -655,9 +825,15 @@ export function PrivacyFr() {
         <a href="mailto:hola@dulceglucosa.com">hola@dulceglucosa.com</a>.
       </p>
       <p>
-        L&apos;historique de courbe enregistré et les entrées du journal partagé sont stockés dans
+        L&apos;historique de courbe enregistré et les entrées du journal sont stockés dans
         une base de données de notre hébergeur Cloudflare, qui peut traiter des données dans
         l&apos;UE et dans d&apos;autres pays avec les garanties décrites plus haut.
+      </p>
+      <p>
+        Les photos de repas que tu envoies pour une estimation des glucides (section 2.8) sont
+        traitées par Anthropic aux États-Unis en vertu de son avenant relatif au traitement des
+        données (Data Processing Addendum), qui comprend les clauses contractuelles types de la
+        Commission européenne et leur addendum pour le Royaume-Uni.
       </p>
 
       <h2 id="rights">9. Tes droits</h2>
@@ -673,11 +849,12 @@ export function PrivacyFr() {
       <p>
         Utilise <strong>Réglages → Supprimer le compte</strong> dans l&apos;app pour effacer les
         données locales et les données actives du relais, y compris ton historique de courbe
-        enregistré et ton journal partagé ; cela retire aussi la clé d&apos;historique de Dulce de
+        enregistré et ton journal ; cela retire aussi la clé d&apos;historique de Dulce de
         ton trousseau iCloud : Dulce sur tes autres iPhone repart alors d&apos;un nouvel
         historique. Tu peux aussi désactiver l&apos;historique de courbe enregistré dans les
-        Réglages, ce qui supprime immédiatement la copie enregistrée, et désactiver séparément le
-        partage du journal, ce qui supprime la copie du journal partagé. L&apos;app n&apos;a pas
+        Réglages, ce qui supprime immédiatement la copie enregistrée (mesures et journal), et
+        désactiver séparément « Enregistrer mon journal », ce qui supprime le journal enregistré
+        tant que le partage du journal est désactivé. L&apos;app n&apos;a pas
         de bouton d&apos;export de l&apos;historique enregistré ; écris-nous et nous t&apos;enverrons
         une copie dans un format électronique courant (par exemple CSV). Le marqueur minimal
         d&apos;installation décrit plus haut reste jusqu&apos;à ce que tu demandes son effacement.
@@ -713,7 +890,10 @@ export function PrivacyFr() {
         consentement à l&apos;historique de courbe enregistré et au partage du journal. Si tu as entre
         14 et 18 ans, tu as besoin du consentement de tes parents ou de ton représentant légal pour
         utiliser Dulce (conditions d&apos;utilisation, section 4), ce qui inclut l&apos;historique de
-        courbe enregistré, le partage du journal et l&apos;e-mail de contact. Si tu penses qu&apos;un mineur dont tu as la charge nous a fourni des
+        courbe enregistré, le partage du journal et l&apos;e-mail de contact. L&apos;estimation des
+        glucides à partir d&apos;une photo (section 2.8) est accessible à toutes les personnes
+        autorisées à utiliser Dulce selon les conditions d&apos;utilisation, y compris aux
+        utilisateurs de 14 à 18 ans sur iPhone qui disposent de ce consentement. Si tu penses qu&apos;un mineur dont tu as la charge nous a fourni des
         données sans ton accord, contacte-nous et nous les supprimerons.
       </p>
 

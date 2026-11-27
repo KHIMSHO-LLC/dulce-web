@@ -474,7 +474,7 @@ export const TOOLS: readonly Tool[] = [
     path: "/tools/glucose-converter",
     name: "glucose-converter",
     dateModified: "2026-10-30",
-    guides: ["blood-sugar-levels", "alerts", "night-lows", "child-glucose", "family-sharing", "dexcom", "dexcom-follow-alternative", "glucose-apps-compared", "xdrip-iphone", "camaps-fx", "diabetes-at-school", "older-adults-cgm", "pet-glucose"],
+    guides: ["blood-sugar-levels", "alerts", "night-lows", "child-glucose", "family-sharing", "dexcom", "medtronic-carelink", "nightscout", "dexcom-follow-alternative", "glucose-apps-compared", "xdrip-iphone", "camaps-fx", "diabetes-at-school", "older-adults-cgm", "pet-glucose"],
   },
   {
     path: "/tools/a1c-calculator",
@@ -486,13 +486,13 @@ export const TOOLS: readonly Tool[] = [
     path: "/tools/sensor-end-date",
     name: "sensor-end-date",
     dateModified: "2026-10-23",
-    guides: ["librelinkup-not-working", "libre-signal-loss", "apple-watch", "apple-watch-glucose", "lock-screen", "widgets", "diabetes-at-work", "carplay"],
+    guides: ["librelinkup-not-working", "libre-signal-loss", "apple-watch", "apple-watch-glucose", "lock-screen", "widgets", "diabetes-at-work", "carplay", "garmin-watch", "garmin-watch-face"],
   },
   {
     path: "/tools/time-in-range-calculator",
     name: "time-in-range-calculator",
     dateModified: "2026-11-07",
-    guides: ["time-in-range", "trends", "blood-sugar-levels", "hba1c", "night-lows", "type-2-cgm", "newly-diagnosed"],
+    guides: ["time-in-range", "trends", "blood-sugar-levels", "hba1c", "night-lows", "type-2-cgm", "newly-diagnosed", "garmin-workouts"],
   },
   {
     path: "/tools/gmi-calculator",

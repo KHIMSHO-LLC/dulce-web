@@ -1,5 +1,30 @@
 import type { AppLocale } from "@/i18n/routing";
 import type { LegalDoc } from "@/lib/legalVersions";
+import { PrivacyDe20261126 } from "./PrivacyDe20261126";
+import { PrivacyEn20261126 } from "./PrivacyEn20261126";
+import { PrivacyEs20261126 } from "./PrivacyEs20261126";
+import { PrivacyFr20261126 } from "./PrivacyFr20261126";
+import { PrivacyIt20261126 } from "./PrivacyIt20261126";
+import { PrivacyDe20261125 } from "./PrivacyDe20261125";
+import { PrivacyEn20261125 } from "./PrivacyEn20261125";
+import { PrivacyEs20261125 } from "./PrivacyEs20261125";
+import { PrivacyFr20261125 } from "./PrivacyFr20261125";
+import { PrivacyIt20261125 } from "./PrivacyIt20261125";
+import { PrivacyDe20261124 } from "./PrivacyDe20261124";
+import { PrivacyEn20261124 } from "./PrivacyEn20261124";
+import { PrivacyEs20261124 } from "./PrivacyEs20261124";
+import { PrivacyFr20261124 } from "./PrivacyFr20261124";
+import { PrivacyIt20261124 } from "./PrivacyIt20261124";
+import { PrivacyDe20261116 } from "./PrivacyDe20261116";
+import { PrivacyEn20261116 } from "./PrivacyEn20261116";
+import { PrivacyEs20261116 } from "./PrivacyEs20261116";
+import { PrivacyFr20261116 } from "./PrivacyFr20261116";
+import { PrivacyIt20261116 } from "./PrivacyIt20261116";
+import { TermsDe20261116 } from "./TermsDe20261116";
+import { TermsEn20261116 } from "./TermsEn20261116";
+import { TermsEs20261116 } from "./TermsEs20261116";
+import { TermsFr20261116 } from "./TermsFr20261116";
+import { TermsIt20261116 } from "./TermsIt20261116";
 import { PrivacyDe20261110 } from "./PrivacyDe20261110";
 import { PrivacyEn20261110 } from "./PrivacyEn20261110";
 import { PrivacyEs20261110 } from "./PrivacyEs20261110";
@@ -21,6 +46,34 @@ type ByLocale = Partial<Record<AppLocale, Doc>> & { en: Doc };
 
 export const ARCHIVED: Record<LegalDoc, Record<string, ByLocale>> = {
   privacy: {
+    "2026-11-26": {
+      es: PrivacyEs20261126,
+      en: PrivacyEn20261126,
+      de: PrivacyDe20261126,
+      fr: PrivacyFr20261126,
+      it: PrivacyIt20261126,
+    },
+    "2026-11-25": {
+      es: PrivacyEs20261125,
+      en: PrivacyEn20261125,
+      de: PrivacyDe20261125,
+      fr: PrivacyFr20261125,
+      it: PrivacyIt20261125,
+    },
+    "2026-11-24": {
+      es: PrivacyEs20261124,
+      en: PrivacyEn20261124,
+      de: PrivacyDe20261124,
+      fr: PrivacyFr20261124,
+      it: PrivacyIt20261124,
+    },
+    "2026-11-16": {
+      es: PrivacyEs20261116,
+      en: PrivacyEn20261116,
+      de: PrivacyDe20261116,
+      fr: PrivacyFr20261116,
+      it: PrivacyIt20261116,
+    },
     "2026-11-10": {
       es: PrivacyEs20261110,
       en: PrivacyEn20261110,
@@ -30,6 +83,13 @@ export const ARCHIVED: Record<LegalDoc, Record<string, ByLocale>> = {
     },
   },
   terms: {
+    "2026-11-16": {
+      es: TermsEs20261116,
+      en: TermsEn20261116,
+      de: TermsDe20261116,
+      fr: TermsFr20261116,
+      it: TermsIt20261116,
+    },
     "2026-11-05": {
       es: TermsEs20261105,
       en: TermsEn20261105,

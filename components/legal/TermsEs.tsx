@@ -43,13 +43,17 @@ export function TermsEs() {
         </li>
         <li>Recibir alertas de glucosa configurables.</li>
         <li>Llevar un diario manual de comida, insulina, glucosa y notas.</li>
+        <li>
+          Estimar los carbohidratos de una comida a partir de una foto que haces, para que los
+          revises, los corrijas si hace falta y los guardes en tu diario (ver sección 3).
+        </li>
         <li>Mostrar tendencias y estadísticas basadas en tus propios datos.</li>
         <li>
           Compartir tu glucosa en tiempo real con los seguidores que invites (seguimiento
           familiar).
         </li>
         <li>
-          Guardar tu historial de glucosa y compartir tu diario con los seguidores que invites,
+          Guardar tu historial de glucosa y tu diario, y compartir tu diario con los seguidores que invites,
           para que tu gráfica y la suya sean la misma (Dulce Pro, con tu consentimiento; ver
           sección 8.1).
         </li>
@@ -57,6 +61,10 @@ export function TermsEs() {
       <p>
         Algunas funciones requieren una suscripción <strong>Dulce Pro</strong> (ver sección
         8).
+      </p>
+      <p>
+        “Estimar carbohidratos con una foto” tiene un límite diario de fotos que depende de tu
+        plan, y puede no estar disponible en algunos países o en algunos momentos.
       </p>
 
       <h2 id="medical">3. Aviso médico</h2>
@@ -85,9 +93,16 @@ export function TermsEs() {
         que las lecturas se han detenido no significa que tu sensor o su conexión funcionen.
       </p>
       <p>
-        El historial guardado de la gráfica, el diario compartido, las estadísticas y las
+        El historial guardado de la gráfica, el diario guardado y compartido, las estadísticas y las
         gráficas de Dulce no son un historial médico. No los uses, ni ninguna otra parte de
         Dulce, para tomar decisiones de tratamiento.
+      </p>
+      <p>
+        Las cifras de carbohidratos de “Estimar carbohidratos con una foto” y, donde se muestran, las de proteínas, grasas y calorías las genera un modelo
+        de inteligencia artificial. Son estimaciones y pueden ser erróneas: revísalas antes de
+        guardarlas o de basarte en ellas. Son información sobre la comida de la foto, que tú
+        guardas como una entrada de tu propio diario. Dulce no da consejos de alimentación, de
+        dosificación ni de tratamiento, y no calcula dosis de insulina.
       </p>
 
       <h2 id="eligibility">4. Requisitos</h2>
@@ -121,7 +136,7 @@ export function TermsEs() {
         seguidores no deben usar Dulce como sistema de monitorización de emergencias: la
         entrega de lecturas y alertas a seguidores está sujeta a las mismas limitaciones de
         la sección 3. El historial guardado de la gráfica puede tener huecos, y los seguidores
-        pueden ver menos que tú. Si compartes tu diario, tus seguidores ven todo lo que contiene,
+        pueden ver menos que tú. Si compartes tu diario, tus seguidores ven las entradas compartidas,
         incluidas tus notas de texto libre; no escribas información sobre otras personas en las
         notas que compartas.
       </p>
@@ -197,10 +212,10 @@ export function TermsEs() {
         rechaza el inicio de sesión o sigue fallando, o ha pasado 1 año.
       </p>
       <p>
-        Si compartes tu diario, tus seguidores ven todo lo que contiene, incluidas las notas de
+        Si compartes tu diario, tus seguidores ven las entradas compartidas, incluidas las notas de
         texto libre. Eres responsable de lo que escribes en las notas que compartes, incluida la
         información sobre otras personas. Puedes desactivar el uso compartido en cualquier
-        momento, lo que borra la copia compartida.
+        momento, y entonces dejan de poder verlo.
       </p>
       <p>
         Podemos cambiar, limitar o suspender esta función, por ejemplo para proteger el Servicio,
@@ -231,7 +246,9 @@ export function TermsEs() {
         funcionar: los servicios de los fabricantes de sensores LibreLinkUp (Abbott), Dexcom
         Share y Medtronic CareLink, y los sitios de Nightscout gestionados por ti o por quien tú
         elijas; Apple (incluidos Apple Salud, notificaciones y pagos); Google (notificaciones y
-        pagos en Android); Cloudflare, que aloja nuestro relay; y RevenueCat para la validación
+        pagos en Android); Cloudflare, que aloja nuestro relay; Anthropic, que
+        estima los carbohidratos de las fotos de comidas cuando usas esa función; y RevenueCat
+        para la validación
         de suscripciones. El uso de esos servicios se rige por sus propios términos y políticas.
         No somos responsables de su disponibilidad, exactitud o cambios.
       </p>
@@ -278,8 +295,8 @@ export function TermsEs() {
         permitida por la legislación aplicable, no garantizamos que el Servicio ni ninguna de
         sus partes (incluidas las lecturas, alertas, alertas repetidas, el aviso de que no llegan
         lecturas, Live Activities, widgets, actualizaciones
-        del reloj, historial guardado de la gráfica, seguimiento familiar y uso compartido del
-        diario) sea ininterrumpido, puntual, completo, esté libre de errores o sea 100 % seguro,
+        del reloj, historial guardado de la gráfica, seguimiento familiar, uso compartido del
+        diario y estimaciones de carbohidratos con fotos) sea ininterrumpido, puntual, completo, esté libre de errores o sea 100 % seguro,
         que no se pierdan datos, ni que cumpla expectativas concretas. Esto es especialmente
         relevante para los datos de servicios de CGM de terceros: cualquier retraso, error o
         ausencia de datos del proveedor original puede reflejarse en Dulce. Esto no afecta a

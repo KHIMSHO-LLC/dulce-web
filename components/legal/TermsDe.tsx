@@ -45,20 +45,29 @@ export function TermsDe() {
         </li>
         <li>Einstellbare Glukosewarnungen zu erhalten.</li>
         <li>Ein manuelles Logbuch für Essen, Insulin, Glukose und Notizen zu führen.</li>
+        <li>
+          Die Kohlenhydrate einer Mahlzeit anhand eines Fotos zu schätzen, das du aufnimmst, damit
+          du den Wert prüfst, bei Bedarf änderst und in deinem Logbuch speicherst (siehe
+          Abschnitt 3).
+        </li>
         <li>Trends und Statistiken auf Basis deiner eigenen Daten anzuzeigen.</li>
         <li>
           Deine Glukose in Echtzeit mit Followern zu teilen, die du einlädst (Folgen durch die
           Familie).
         </li>
         <li>
-          Deinen Glukoseverlauf zu speichern und dein Logbuch mit den Followern zu teilen, die du
-          einlädst, damit du und sie dieselbe Kurve sehen (Dulce Pro, mit deiner Einwilligung;
+          Deinen Glukoseverlauf und dein Logbuch zu speichern und dein Logbuch mit den Followern zu
+          teilen, die du einlädst, damit du und sie dieselbe Kurve sehen (Dulce Pro, mit deiner Einwilligung;
           siehe Abschnitt 8.1).
         </li>
       </ul>
       <p>
         Einige Funktionen setzen ein <strong>Dulce Pro</strong> Abonnement voraus (siehe
         Abschnitt 8).
+      </p>
+      <p>
+        Für „Kohlenhydrate per Foto schätzen“ gilt ein tägliches Fotolimit, das von deinem Tarif
+        abhängt. Die Funktion kann in einigen Ländern oder zeitweise nicht verfügbar sein.
       </p>
 
       <h2 id="medical">3. Medizinischer Hinweis</h2>
@@ -89,8 +98,15 @@ export function TermsDe() {
         Sensor oder seine Verbindung funktioniert.
       </p>
       <p>
-        Der gespeicherte Kurvenverlauf, das geteilte Logbuch, Statistiken und Diagramme in Dulce
+        Der gespeicherte Kurvenverlauf, das gespeicherte und geteilte Logbuch, Statistiken und Diagramme in Dulce
         sind keine Krankenakte. Nutze sie und alles andere in Dulce nicht, um Behandlungsentscheidungen zu treffen.
+      </p>
+      <p>
+        Die Kohlenhydratwerte aus „Kohlenhydrate per Foto schätzen“ sowie, wo sie angezeigt werden, die Werte für Eiweiß, Fett und Kalorien werden von einem KI-Modell
+        erzeugt. Sie sind Schätzungen und können falsch sein: Prüfe sie, bevor du sie speicherst
+        oder dich auf sie verlässt. Sie sind Informationen über das Essen auf dem Foto, die du als
+        deinen eigenen Logbucheintrag speicherst. Dulce gibt keine Ernährungs-, Dosierungs- oder
+        Behandlungsempfehlungen und berechnet keine Insulindosen.
       </p>
 
       <h2 id="eligibility">4. Voraussetzungen</h2>
@@ -125,7 +141,7 @@ export function TermsDe() {
         Zustellung von Werten und Warnungen an Follower unterliegt denselben Grenzen wie in
         Abschnitt 3 beschrieben. Der gespeicherte Kurvenverlauf kann Lücken haben, und Follower
         sehen möglicherweise weniger als du. Wenn du dein Logbuch teilst, sehen deine Follower
-        alles darin, auch deine Freitext-Notizen; schreib keine Angaben über andere Personen in
+        die geteilten Einträge, auch deine Freitext-Notizen; schreib keine Angaben über andere Personen in
         Notizen, die du teilst.
       </p>
 
@@ -199,10 +215,10 @@ export function TermsDe() {
         Anmeldung verweigert oder immer wieder fehlschlägt oder 1 Jahr vergangen ist.
       </p>
       <p>
-        Wenn du dein Logbuch teilst, sehen deine Follower alles darin, auch Freitext-Notizen. Du
+        Wenn du dein Logbuch teilst, sehen deine Follower die geteilten Einträge, auch Freitext-Notizen. Du
         bist für das verantwortlich, was du in Notizen schreibst, die du teilst, auch für Angaben
-        über andere Personen. Du kannst das Teilen jederzeit ausschalten, wodurch die geteilte
-        Kopie gelöscht wird.
+        über andere Personen. Du kannst das Teilen jederzeit ausschalten, dann können sie es
+        nicht mehr sehen.
       </p>
       <p>
         Wir können diese Funktion ändern, einschränken oder einstellen, zum Beispiel um den Dienst
@@ -233,7 +249,9 @@ export function TermsDe() {
         sind: den Diensten der Sensorhersteller LibreLinkUp (Abbott), Dexcom Share und Medtronic
         CareLink sowie Nightscout-Websites, die du oder jemand, den du wählst, betreibt; Apple
         (einschließlich Apple Health, Mitteilungen und Zahlungen); Google (Mitteilungen und
-        Zahlungen unter Android); Cloudflare, das unser Relay hostet; und RevenueCat zur Prüfung
+        Zahlungen unter Android); Cloudflare, das unser Relay hostet; Anthropic, das die
+        Kohlenhydrate in Fotos von Mahlzeiten schätzt, wenn du diese Funktion nutzt; und
+        RevenueCat zur Prüfung
         von Abonnements. Für die Nutzung dieser Dienste gelten ihre eigenen Bedingungen und
         Richtlinien. Für ihre Verfügbarkeit, Richtigkeit oder Änderungen sind wir nicht
         verantwortlich.
@@ -281,7 +299,8 @@ export function TermsDe() {
         Recht zulässig, garantieren wir nicht, dass der Dienst oder ein Teil davon (einschließlich
         Werte, Warnungen, wiederholte Warnungen, die Warnung bei ausbleibenden Werten,
         Live-Aktivitäten, Widgets, Updates auf der Uhr, gespeicherter
-        Kurvenverlauf, Folgen durch die Familie und Teilen des Logbuchs) ununterbrochen,
+        Kurvenverlauf, Folgen durch die Familie, Teilen des Logbuchs und
+        Kohlenhydrat-Schätzungen per Foto) ununterbrochen,
         rechtzeitig, vollständig, fehlerfrei oder zu 100 % sicher ist, dass keine Daten verloren
         gehen oder dass er bestimmte Erwartungen erfüllt. Das gilt besonders für Daten von
         CGM-Diensten Dritter: Jede Verzögerung, jeder Fehler oder fehlende Daten beim

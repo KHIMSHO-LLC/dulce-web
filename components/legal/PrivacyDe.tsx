@@ -71,11 +71,14 @@ Missbrauch.
         </li>
         <li>
           <strong>Dein Logbuch</strong>: Kohlenhydrate, Insulin (auch von einem smarten
-          Insulinpen ausgelesene Dosen), Bewegung, manuelle Glukoseeinträge und Notizen. Auf deinem
-          Gerät gespeichert. Wenn du den gespeicherten Kurvenverlauf nutzt und dein Logbuch mit
-          deiner Familie teilst (standardmäßig an, du kannst es ausschalten), werden die Einträge ab
-          dem Tag, an dem du das Teilen eingeschaltet hast, einschließlich Freitext-Notizen, auch
-          auf dem Relay gespeichert (siehe 2.6).
+          Insulinpen ausgelesene oder von einer Pumpe gemeldete Dosen), Bewegung, manuelle
+          Glukoseeinträge, Gewicht, Medikamente, Eiweiß, Fett und Kalorien (auch Werte aus einem
+          Mahlzeitenfoto-Scan), Labels und Notizen. Auf deinem Gerät gespeichert. Wenn du den
+          gespeicherten Kurvenverlauf nutzt (Dulce Pro), ist dein Logbuch ein Teil davon und wird
+          ebenfalls vollständig auf dem Relay gespeichert, einschließlich Freitext-Notizen, es sei
+          denn, du schaltest „Mein Logbuch speichern“ aus. Ob deine Follower es sehen können,
+          entscheidet separat „Mein Logbuch mit der Familie teilen“ (standardmäßig an, du kannst es
+          ausschalten); siehe 2.6.
         </li>
         <li>
           <strong>Daten aus Apple Health</strong> (iPhone) oder <strong>Health Connect</strong> (Android), wenn du die Berechtigung erteilst. Auf Android liest Dulce nur. Auf dem iPhone kann Dulce ab Version 1.0.7 außerdem deine Sensorwerte in Apple Health speichern, höchstens einen alle 5 Minuten, wenn du Glukose in Dulce aktivierst und es erlaubst. Du kannst das in den Einstellungen von Dulce oder in der Health-App beenden. Dort gespeicherte Werte bleiben in Apple Health, und andere Apps, denen du es erlaubst, können sie lesen.
@@ -86,29 +89,36 @@ Missbrauch.
         </li>
       </ul>
 
-      <h3>2.2.2 Werbemessung (optional, iOS)</h3>
+      <h3>2.2.2 Werbemessung (iOS)</h3>
       <p>
-        Die Dulce-App kann das Meta-SDK enthalten (Meta Platforms Ireland Ltd. für Nutzer in
-        Europa), um zu messen, ob Dulces eigene Anzeigen auf Facebook und Instagram zu
-        Installationen und Abonnements führen. Sie ist <strong>aus</strong>, bis du in der App
-        eine Frage mit Ja beantwortest, und du kannst sie jederzeit in den Einstellungen wieder
-        ausschalten (Zeile „Werbemessung“). Wenn du Nein sagst, wird nichts an Meta gesendet.
+        Um zu messen, ob Dulces eigene Anzeigen zu Installationen und Abonnements führen, nutzt
+        die iOS-App Apples SKAdNetwork, Apples datenschutzfreundliche Werbezuordnung. Die App
+        aktualisiert auf deinem Gerät nur einen groben Conversion-Wert (installiert, Testphase
+        gestartet, Monats-, Jahres- oder Lifetime-Abonnement). Apple sendet dem Werbenetzwerk
+        aggregierte, verzögerte Berichte, die dich nicht identifizieren. Dabei werden weder eine
+        Werbe-ID noch eine Tracking-Abfrage verwendet, und sie enthalten keine Glukose- oder
+        Gesundheitsdaten.
       </p>
       <p>
-        Wenn du zustimmst, teilen wir mit, dass die App installiert oder geöffnet wurde und dass
+        Davon getrennt kann Dulce Installations- und Kaufereignisse mit Meta teilen (Meta
+        Platforms Ireland Ltd. für Nutzer in Europa). Das ist standardmäßig <strong>aus</strong>:
+        Es beginnt nur, wenn du in den Einstellungen „Installations- und Kaufereignisse mit Meta
+        teilen“ einschaltest, und du kannst es dort jederzeit wieder ausschalten. Solange du es
+        nicht einschaltest, wird das Meta-SDK nicht gestartet und nichts an Meta gesendet. Wenn du
+        es einschaltest, teilen wir mit, dass die App installiert oder geöffnet wurde und dass
         ein Abonnement oder eine Testphase gestartet wurde (Kaufereignisse sendet unser
         Zahlungsdienstleister RevenueCat), zusammen mit einer anonymen Kennung, die das Meta-SDK
         für diese App erzeugt, und den technischen Daten, die mit jeder Anfrage gesendet werden
         (IP-Adresse, Gerätemodell, Betriebssystemversion). Wir teilen nie Glukosewerte,
-        Gesundheitsdaten, Zugangsdaten deines Sensorkontos, deinen Namen oder deine E-Mail-Adresse.
+        Gesundheitsdaten oder Gesundheitsereignisse, Zugangsdaten deines Sensorkontos, deinen
+        Namen oder deine E-Mail-Adresse.
       </p>
       <p>
         Dulce zeigt Apples Tracking-Abfrage nicht an und erhebt die Werbe-ID (IDFA) nicht. Du
-        wirst nicht über Apps und Websites anderer Unternehmen hinweg verfolgt, und die Messung
-        erfolgt aggregiert. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO),
-        die du jederzeit in den Einstellungen widerrufen kannst.
+        wirst nicht über Apps und Websites anderer Unternehmen hinweg verfolgt. Rechtsgrundlage
+        für die Weitergabe an Meta ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die du
+        jederzeit widerrufen kannst, indem du den Schalter ausschaltest.
       </p>
-
       <h3>2.3 Das Dulce-Relay (Echtzeitfunktionen)</h3>
       <p>
         Wenn dein CGM verbunden ist, registriert die App diese Installation bei unserem Relay,
@@ -144,6 +154,11 @@ Missbrauch.
           App-Version).
         </li>
         <li>
+          <strong>Fotos von Mahlzeiten</strong>, nur wenn du „Kohlenhydrate per Foto schätzen“
+          nutzt: Das Relay leitet sie zur Schätzung der Kohlenhydrate und der Nährwerte an Anthropic weiter, ohne sie
+          zu speichern, und zählt die pro Tag genutzten Fotos (siehe 2.8).
+        </li>
+        <li>
           <strong>Nutzungsereignisse:</strong> Ereignisse zu Einrichtung, Verbindung, Abonnement, Bezahlseite und Funktionsnutzung sowie jede Feedback-Option, die du antippst. Sie sind mit der zufälligen Installations-ID verknüpft und dienen dazu, den Dienst zu messen und zu verbessern. Sie enthalten keine Glukosewerte und keinen Nachrichtentext.
         </li>
         <li>
@@ -174,7 +189,8 @@ Missbrauch.
         frühere Verläufe nicht geteilt. Wenn du den gespeicherten Kurvenverlauf nutzt (Dulce Pro),
         können deine Follower auch deinen gespeicherten Kurvenverlauf sehen, einschließlich
         Werten aus der Zeit vor der Annahme, und, solange das Teilen des Logbuchs an ist, dein
-        geteiltes Logbuch, einschließlich Freitext-Notizen; sie sehen ihn nicht mehr, sobald du
+        geteiltes Logbuch, einschließlich Freitext-Notizen (wenn du das Teilen einschaltest, sehen
+        sie das gespeicherte Logbuch der letzten 90 Tage); sie sehen ihn nicht mehr, sobald du
         ihnen den Zugang entziehst oder das Teilen pausierst (siehe 2.6). Nachrichten zwischen dir und deinen Followern, auch selbst geschriebener Text, laufen über das Relay und den Push-Dienst von Apple oder Google, um ihre Geräte zu erreichen. Das Relay speichert weder den Nachrichtentext noch einen Nachrichtenverlauf. Du kannst einem Follower den Zugang jederzeit
         entziehen und Follower-Nachrichten ganz ausschalten.
       </p>
@@ -214,12 +230,26 @@ Missbrauch.
           Verlauf, der bereits auf deinem Telefon ist (bis zu 90 Tage).
         </li>
         <li>
-          Dein Logbuch, wenn du es mit deiner Familie teilst (standardmäßig an, solange der
-          gespeicherte Kurvenverlauf an ist; du kannst es separat ausschalten). Alles im Logbuch
-          wird geteilt: Kohlenhydrate, Insulin (auch von einem smarten Insulinpen ausgelesene Dosen
-          und Vorab-Dosen zum Entlüften), Bewegung, manuelle Glukosemessungen und Freitext-Notizen,
-          jeweils mit Zeitpunkt und Menge. Geteilt werden nur Einträge ab dem Tag, an dem du das
-          Teilen des Logbuchs einschaltest; ältere Einträge nicht.
+          Dein Logbuch, das Teil des gespeicherten Kurvenverlaufs ist. Jeder Logbucheintrag wird
+          mit allen seinen Feldern gespeichert: Kohlenhydrate, Insulin (auch von einem smarten
+          Insulinpen ausgelesene oder von einer Pumpe gemeldete Dosen und Vorab-Dosen zum
+          Entlüften), Bewegung, manuelle Glukosemessungen, Gewicht, Medikamente, Eiweiß, Fett und
+          Kalorien (auch Werte aus einem Mahlzeitenfoto-Scan), Labels und Freitext-Notizen,
+          jeweils mit Zeitpunkt und Menge. Wenn du den gespeicherten Kurvenverlauf einschaltest,
+          sagt dir die App, dass dein Logbuch ein Teil davon ist und ebenfalls gespeichert wird.
+          Wenn du den gespeicherten Kurvenverlauf vor dieser Version akzeptiert hast, wird dein
+          Logbuch erst gespeichert, wenn du in der App zustimmst (ein einmaliger Hinweis mit
+          „Einschalten“ oder „Nicht jetzt“). Du kannst das jederzeit mit dem Schalter „Mein
+          Logbuch speichern“ in den Einstellungen für den Kurvenverlauf ändern.
+        </li>
+        <li>
+          Dein Logbuch für deine Familie: Der Schalter „Mein Logbuch mit der Familie teilen“
+          (standardmäßig an, solange der gespeicherte Kurvenverlauf an ist) entscheidet nur, ob
+          deine Follower dein Logbuch sehen können. Sie sehen die geteilten Einträge
+          (Kohlenhydrate, Insulin, Bewegung, manuelle Glukosemessungen und Freitext-Notizen,
+          jeweils mit Zeitpunkt und Menge), nie die vollständige Kopie, die nur du lesen kannst.
+          Wenn du das Teilen einschaltest, sehen die Personen, die dir folgen, das gespeicherte
+          Logbuch der letzten 90 Tage.
         </li>
         <li>
           Nicht mitgespeichert werden: die E-Mail-Adresse deines Sensorkontos, dein Name, der Text
@@ -230,7 +260,8 @@ Missbrauch.
       <p>
         <strong>Wozu.</strong> Nur um diese Funktion bereitzustellen: dieselbe, vollständige Kurve
         für dich und die Familienmitglieder, die du eingeladen hast, erhalten über Abmelden,
-        Neuinstallation und ein neues Telefon hinweg. Wir verwenden sie nicht für Werbung,
+        Neuinstallation und ein neues Telefon hinweg, und dein Logbuch ist nach einer
+        Neuinstallation oder auf einem neuen Telefon wieder da, wie deine Werte. Wir verwenden sie nicht für Werbung,
         Profiling oder Verkauf und geben sie weder an Meta noch an einen Analysedienst weiter.
       </p>
       <p>
@@ -240,21 +271,24 @@ Missbrauch.
         anmeldest, fragt sie erneut. Vor deiner Antwort wird nichts gespeichert, und App-Versionen,
         die nicht fragen, speichern nichts. Du kannst deine Einwilligung jederzeit in den
         Einstellungen widerrufen: Das Speichern endet, und die gespeicherte Kopie auf dem Relay
-        wird sofort gelöscht. Der Widerruf berührt nicht die Rechtmäßigkeit des bis dahin
+        (Werte und Logbuch) wird sofort gelöscht. Der Widerruf berührt nicht die Rechtmäßigkeit des bis dahin
         erfolgten Speicherns. Dulce Pro hängt nicht von dieser Einwilligung ab: Ohne sie
-        funktioniert Dulce Pro ohne gespeicherten Verlauf.
+        funktioniert Dulce Pro ohne gespeicherten Verlauf. Die Einwilligung in den gespeicherten
+        Kurvenverlauf umfasst auch dein Logbuch: Die App sagt es dir, wenn du ihn einschaltest,
+        und wenn du vor dieser Version akzeptiert hast, wird dein Logbuch erst gespeichert, wenn
+        du in der App zustimmst.
       </p>
       <p>
         <strong>Wo.</strong> Auf dem Dulce-Relay, in einer Datenbank unseres Hosting-Anbieters
         Cloudflare, der sie für uns verarbeitet und Daten in der EU und in anderen Ländern unter
-        seinen Standardgarantien verarbeiten kann (siehe Abschnitt 8). Derselbe Verlauf bleibt
+        seinen Standardgarantien verarbeiten kann (siehe Abschnitt 8). Derselbe Verlauf und dein Logbuch bleiben
         außerdem in der lokalen Datenbank der App auf deinem Telefon.
       </p>
       <p>
         <strong>Wie lange.</strong> Solange dein Dulce-Pro-Abonnement (einschließlich eines
-        Gratis-Tests) aktiv ist, bewahren wir höchstens etwa 1 Jahr Verlauf auf; ältere Tage
+        Gratis-Tests) aktiv ist, bewahren wir höchstens etwa 1 Jahr Verlauf und Logbuch auf; ältere Tage
         werden automatisch entfernt. Wenn dein Abonnement endet oder erstattet wird, endet das
-        Speichern, und der gespeicherte Verlauf (Werte und geteiltes Logbuch) wird 90 Tage später
+        Speichern, und der gespeicherte Verlauf (Werte und Logbuch) wird 90 Tage später
         gelöscht; wenn du innerhalb dieser 90 Tage erneut abonnierst, ist er noch da.
       </p>
       <p>
@@ -311,9 +345,10 @@ Missbrauch.
         du mit ihnen teilst: Sie sehen deinen gespeicherten Kurvenverlauf (auch Werte aus der Zeit
         vor der Annahme) und, solange das Teilen des Logbuchs an ist, dein geteiltes Logbuch
         einschließlich Freitext-Notizen. Sie sehen ihn nicht mehr, wenn du ihnen den Zugang
-        entziehst, das Teilen pausiert wird oder du deinen Verlauf löschst. Wenn du das Teilen des
-        Logbuchs ausschaltest, wird die geteilte Kopie auf dem Relay gelöscht; dein Logbuch auf
-        deinem Telefon bleibt. Notizen, die du teilst, können deine Follower lesen; schreib
+        entziehst, das Teilen pausiert wird oder du deinen Verlauf löschst. Die vollständige
+        Kopie des Logbuchs, die nur du lesen kannst, sehen sie nie. Wenn du das Teilen
+        einschaltest, sehen sie das gespeicherte Logbuch der letzten 90 Tage. Dein Logbuch auf
+        deinem Telefon bleibt, wenn du das Teilen ausschaltest. Notizen, die du teilst, können deine Follower lesen; schreib
         deshalb keine Angaben über andere Personen in Notizen, die du teilst. Wer auf dem eigenen
         Telefon mit demselben Sensorkonto angemeldet ist, erhält deinen gespeicherten Verlauf nicht
         über Dulce. Das Relay verarbeitet diese Daten automatisch, um sie zuzustellen; wir sehen
@@ -341,7 +376,13 @@ Missbrauch.
       <ul>
         <li>
           Schalte in der App in den Einstellungen „Kurvenverlauf speichern“ aus und bestätige
-          „Beenden und löschen“: Die gespeicherte Kopie auf dem Relay wird sofort gelöscht.
+          „Beenden und löschen“: Die gespeicherte Kopie auf dem Relay (Werte und Logbuch) wird sofort
+          gelöscht.
+        </li>
+        <li>
+          Schalte in der App in den Einstellungen für den Kurvenverlauf „Mein Logbuch speichern“
+          aus: Solange das Teilen des Logbuchs aus ist, wird das gespeicherte Logbuch auf dem Relay
+          gelöscht. Deine Werte bleiben gespeichert.
         </li>
         <li>
           Schalte in der App „Weiter sammeln, wenn ich abgemeldet bin oder die App entfernt ist“
@@ -349,8 +390,9 @@ Missbrauch.
           keine Sensor-Zugangskennung.
         </li>
         <li>
-          Schalte in der App „Mein Logbuch mit der Familie teilen“ aus: Die geteilte Kopie des
-          Logbuchs auf dem Relay wird gelöscht.
+          Schalte in der App „Mein Logbuch mit der Familie teilen“ aus: Deine Follower können dein
+          Logbuch nicht mehr sehen. Die gespeicherte Kopie bleibt für dich auf dem Relay, solange
+          „Mein Logbuch speichern“ an ist, und wird gelöscht, wenn es aus ist.
         </li>
         <li>Wähle beim Abmelden „Beenden und löschen“ (oder „Löschen“).</li>
         <li>
@@ -400,15 +442,111 @@ Missbrauch.
         die Kontaktanfragen in Abschnitt 6.
       </p>
 
+      <h3>2.8 Kohlenhydrat-Schätzung per Foto (optional)</h3>
+      <p>
+        Beim Hinzufügen eines Eintrags kannst du „Kohlenhydrate per Foto schätzen“ nutzen. Dulce
+        nimmt ein Foto deiner Mahlzeit nur auf, wenn du diese Funktion nutzen möchtest. Die Nutzung
+        ist freiwillig, und die App fragt dich vor dem ersten Foto. In einigen Ländern wird die
+        Funktion nicht angeboten.
+      </p>
+      <ul>
+        <li>
+          <strong>Wohin das Foto geht.</strong> Die App sendet das Foto über das Dulce-Relay an
+          Anthropic (Anthropic, PBC, USA), einen Anbieter von KI-Diensten, der es in unserem Auftrag
+          verarbeitet, um die Kohlenhydrate im Essen und, soweit die App sie anzeigt, auch Eiweiß, Fett und Kalorien zu schätzen.
+        </li>
+        <li>
+          <strong>Was mitgesendet wird.</strong> Nur die Sprache der App, damit die Namen der
+          Lebensmittel in dieser Sprache zurückkommen. Sonst nichts: kein Name, keine E-Mail-Adresse,
+          keine Gerätekennung, keine Glukosewerte und keine anderen Gesundheitsdaten. Vor dem
+          Senden verkleinert die App das Foto und codiert es neu; dabei werden Standort- und
+          Kamera-Metadaten entfernt.
+        </li>
+        <li>
+          <strong>Was Dulce speichert.</strong> Dulce speichert weder das Foto noch das Ergebnis
+          auf seinen Servern. Das Relay speichert nur, wie viele Fotos dein Gerät an diesem Tag
+          genutzt hat, um das Tageslimit anzuwenden; dieser Zähler wird nach zwei Tagen gelöscht.
+        </li>
+        <li>
+          <strong>Was du speicherst.</strong> Die Schätzung wird in das Kohlenhydratfeld und die Namen der Lebensmittel in die Notiz des Eintrags eingetragen; wenn du die optionalen Nährwertfelder aktiviert hast, kommen auch die Werte für Eiweiß, Fett und Kalorien in diese Felder. Du kannst alles ändern, bevor du speicherst. Was du speicherst, ist ein normaler Logbucheintrag und wird wie jeder andere
+          Logbucheintrag behandelt (Abschnitte 2.2 und 2.6).
+        </li>
+        <li>
+          <strong>Was Anthropic speichert.</strong> Anthropic löscht Eingaben und Ausgaben seiner
+          API innerhalb von 30 Tagen. Wenn seine automatischen Sicherheitssysteme eine Anfrage als
+          möglichen Verstoß gegen seine Nutzungsrichtlinie markieren, kann es diese Eingabe und
+          Ausgabe bis zu 2 Jahre und die Bewertungen der Sicherheitsklassifizierung bis zu 7 Jahre
+          aufbewahren. Anthropic verwendet diese Daten nicht zum Training seiner Modelle.
+        </li>
+      </ul>
+      <p>
+        Fotografiere nur dein Essen, keine Personen und keine Dokumente.
+      </p>
+      <p>
+        <strong>Rechtsgrundlage:</strong> deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) und,
+        soweit ein Foto Rückschlüsse auf deine Gesundheit zulassen kann, deine ausdrückliche
+        Einwilligung (Art. 9 Abs. 2 lit. a DSGVO), um die dich die App vor dem ersten Foto bittet.
+        Du kannst sie jederzeit widerrufen, indem du die Funktion einfach nicht mehr nutzt.
+        Anthropic verarbeitet das Foto in den USA (Abschnitt 8).
+      </p>
+
+      <h3>2.9 Garmin-Uhren (optional)</h3>
+      <p>
+        Wenn du möchtest, kannst du eine Garmin-Uhr mit Dulce verbinden: die Dulce-Uhr-App, das Zifferblatt oder das Datenfeld aus Garmins Connect IQ Store. Nach dem Verbinden fragt die Uhr bei unserem Relay deinen aktuellen Glukosewert, den Trend und die Veränderung, die Kurve der letzten Stunden (bis zu 12 Stunden), deinen Zielbereich und deine Alarmgrenzen, die Einheit und, wenn du Familienmitgliedern folgst, den Vornamen ab, den jede Person, der du folgst, eingetragen hat, und zeigt sie auf der Uhr an.
+      </p>
+      <ul>
+        <li>
+          <strong>Wie die Daten übertragen werden.</strong> Die Anfrage läuft über die Garmin Connect App auf deinem Telefon; Garmin überträgt sie zur Uhr. Wie Garmin Daten in seiner eigenen App und in deinem Garmin-Konto behandelt, regelt Garmins Datenschutzerklärung.
+        </li>
+        <li>
+          <strong>Was Uhr und Relay speichern.</strong> Die Uhr speichert ein zufälliges Verbindungs-Token, nie dein Sensorkonto oder dein Passwort. Das Relay speichert nur einen Hash dieses Tokens, zusammen mit der zufälligen Installations-ID deines Telefons, der Art der Uhr-App, der Einheit und dem Datum der Verbindung. Verbindungscodes laufen nach 15 Minuten ab.
+        </li>
+        <li>
+          <strong>Trennen.</strong> Du kannst eine Uhr jederzeit unter Dulce › Einstellungen › Garmin-Uhr trennen. Auch „Konto löschen“ oder die Anmeldung mit einem anderen Sensorkonto entfernt die Verbindungen.
+        </li>
+        <li>
+          <strong>Datenfeld: Glukose in deiner Aktivität.</strong> Wenn du das Datenfeld nutzt, schreibt seine Einstellung „Glukose in der Aktivität speichern“ (standardmäßig an; du kannst sie in den Einstellungen des Datenfelds in Garmin Connect ausschalten) deine Glukosewerte in die Datei dieser Aktivität auf der Uhr. Garmin speichert und synchronisiert diese Datei dann mit dem Rest der Aktivität in deinem Garmin-Konto, auch zu Diensten, die du mit Garmin verbunden hast. Dulce erhält diese Kopie nicht und hat keinen Einfluss darauf; du löschst oder verwaltest sie über Garmin.
+        </li>
+      </ul>
+      <p>
+        <strong>Rechtsgrundlage:</strong> deine ausdrückliche Einwilligung (Art. 9 Abs. 2 lit. a DSGVO), wie bei den anderen Funktionen, die deinen Glukosewert auf deinen Geräten anzeigen (Abschnitt 4). <strong>Wie lange:</strong> Die Verbindungen bleiben gespeichert, bis du die Uhr trennst oder deine Daten mit „Konto löschen“ gelöscht werden.
+      </p>
+
+      <h3>2.10 Chrome-Erweiterung (optional)</h3>
+      <p>
+        Wenn du möchtest, kannst du die Dulce-Erweiterung für Chrome (sie funktioniert auch in Edge und Brave) mit Dulce verbinden. Nach dem Verbinden fragt die Erweiterung etwa einmal pro Minute bei unserem Relay dieselben Daten ab, die eine verbundene Uhr bekommt: deinen aktuellen Glukosewert, den Trend und die Veränderung, die Kurve der letzten Stunden (bis zu 12 Stunden), deinen Zielbereich und deine Alarmgrenzen, die Einheit und, wenn du Familienmitgliedern folgst, den Vornamen, den jede Person, der du folgst, eingetragen hat, und zeigt sie in deinem Browser an.
+      </p>
+      <ul>
+        <li>
+          <strong>Wie die Daten übertragen werden.</strong> Die Erweiterung spricht über eine verschlüsselte Verbindung direkt mit unserem Relay. Google verteilt die Erweiterung nur über den Chrome Web Store; dein Glukosewert läuft nicht über Google.
+        </li>
+        <li>
+          <strong>Was Erweiterung und Relay speichern.</strong> Die Erweiterung speichert ein zufälliges Verbindungs-Token und ihre letzte Antwort (um sie offline anzuzeigen) im lokalen Erweiterungsspeicher des Browsers, nur auf diesem Computer; er wird nicht mit deinen anderen Geräten synchronisiert und enthält nie dein Sensorkonto oder dein Passwort. Das Relay speichert nur einen Hash des Tokens, zusammen mit der zufälligen Installations-ID deines Telefons, der Art der Verbindung, der Einheit und dem Datum der Verbindung. Verbindungscodes laufen nach 15 Minuten ab.
+        </li>
+        <li>
+          <strong>Wer es sehen kann.</strong> Jeder, der dieses Browserprofil nutzt, kann den Glukosewert sehen, den die Erweiterung anzeigt.
+        </li>
+        <li>
+          <strong>Trennen.</strong> Du kannst einen Computer jederzeit unter Dulce › Einstellungen › Chrome auf einem Computer entfernen; die Erweiterung hört innerhalb einer Minute auf. „Verknüpfung dieses Computers lösen“ in der Erweiterung oder das Entfernen der Erweiterung aus dem Browser löscht ihre gespeicherten Daten auf diesem Computer. Auch „Konto löschen“ oder die Anmeldung mit einem anderen Sensorkonto entfernt die Verbindungen.
+        </li>
+      </ul>
+      <p>
+        <strong>Rechtsgrundlage:</strong> deine ausdrückliche Einwilligung (Art. 9 Abs. 2 lit. a DSGVO), wie bei den anderen Funktionen, die deinen Glukosewert auf deinen Geräten anzeigen (Abschnitt 4). <strong>Wie lange:</strong> Die Verbindungen bleiben gespeichert, bis du den Computer entfernst oder deine Daten mit „Konto löschen“ gelöscht werden.
+      </p>
+
       <h2 id="purpose">3. Wofür wir deine Daten verwenden</h2>
       <ul>
         <li>Deine Glukose auf deinen Geräten und, wenn du willst, auf denen deiner Follower anzeigen.</li>
         <li>Die Warnungen zustellen, die du einrichtest.</li>
         <li>
           Deinen Kurvenverlauf aufbewahren, damit du und deine Follower dieselbe Kurve sehen, auch
-          nach dem Abmelden, einer Neuinstallation oder einem Telefonwechsel, und dein Logbuch mit
+          nach dem Abmelden, einer Neuinstallation oder einem Telefonwechsel, dein Logbuch behalten und es mit
           der Familie teilen, die du eingeladen hast (Dulce Pro, mit deiner Einwilligung;
           Abschnitt 2.6).
+        </li>
+        <li>
+          Wenn du es möchtest, die Kohlenhydrate einer Mahlzeit anhand eines Fotos schätzen, das du
+          aufnimmst (Abschnitt 2.8).
         </li>
         <li>Dein Abonnement prüfen und Pro-Funktionen freischalten.</li>
         <li>
@@ -437,7 +575,7 @@ Missbrauch.
         </li>
         <li>
           <strong>Ausdrückliche Einwilligung</strong> (Art. 9 Abs. 2 lit. a DSGVO) für den
-          gespeicherten Kurvenverlauf, das Sammeln, während du abgemeldet bist oder die App
+          gespeicherten Kurvenverlauf (der dein Logbuch einschließt), das Sammeln, während du abgemeldet bist oder die App
           entfernt ist, und das Teilen des Logbuchs: in der App für jedes Sensorkonto erfragt,
           bevor das Speichern beginnt, und jederzeit in den Einstellungen widerrufbar
           (Abschnitt 2.6).
@@ -452,12 +590,19 @@ Missbrauch.
         </li>
         <li>
           <strong>Einwilligung</strong> (Art. 6 Abs. 1 lit. a DSGVO): auch für die optionale
-          Werbemessung nach Abschnitt 2.2.2; du kannst sie jederzeit in den Einstellungen
+          Werbemessung nach Abschnitt 2.2.2 (der Meta-Schalter); du kannst sie jederzeit in den Einstellungen
           widerrufen.
         </li>
         <li>
           <strong>Einwilligung</strong> (Art. 6 Abs. 1 lit. a DSGVO): für die optionale
           Kontakt-E-Mail nach Abschnitt 2.7; du kannst sie jederzeit in der App entfernen.
+        </li>
+        <li>
+          <strong>Einwilligung</strong> (Art. 6 Abs. 1 lit. a DSGVO) und, soweit ein Foto
+          Rückschlüsse auf deine Gesundheit zulassen kann, <strong>ausdrückliche
+          Einwilligung</strong> (Art. 9 Abs. 2 lit. a DSGVO): für die optionale
+          Kohlenhydrat-Schätzung per Foto nach Abschnitt 2.8; in der App vor dem ersten Foto
+          erfragt und jederzeit widerrufbar, indem du die Funktion nicht mehr nutzt.
         </li>
         <li>
           <strong>Berechtigtes Interesse</strong> (Art. 6 Abs. 1 lit. f DSGVO): grundlegende
@@ -479,14 +624,19 @@ Missbrauch.
           Dein langfristiger Glukoseverlauf, dein Logbuch und deine Apple-Health-Daten werden auf
           deinem Gerät verarbeitet und gespeichert. Aktuelle Werte verarbeitet außerdem das oben
           beschriebene Relay. Wenn du Dulce Pro nutzt und den gespeicherten Kurvenverlauf
-          akzeptierst, werden dein Glukoseverlauf und, solange du es mit deiner Familie teilst,
-          dein Logbuch ebenfalls auf dem Relay gespeichert (Abschnitt 2.6).
+          akzeptierst, werden dein Glukoseverlauf und dein Logbuch ebenfalls auf dem Relay
+          gespeichert (Abschnitt 2.6).
         </li>
         <li>
           Wenn dein CGM verbunden ist, verarbeitet das Relay aktuelle Werte, die für die
           genutzten Hintergrund- und Freigabefunktionen nötig sind. Es speichert ein kurzes,
           laufend überschriebenes Zeitfenster und, nur für Dulce-Pro-Abonnenten, die es
           akzeptieren, den in 2.6 beschriebenen gespeicherten Kurvenverlauf.
+        </li>
+        <li>
+          Wenn du die Kohlenhydrat-Schätzung per Foto nutzt, geht das Foto der Mahlzeit über das
+          Relay an Anthropic, nur um die Schätzung zu erstellen, ohne deine Glukosewerte oder
+          andere Gesundheitsdaten (Abschnitt 2.8).
         </li>
         <li>Bei der Übertragung sind sie immer verschlüsselt (TLS).</li>
         <li>
@@ -509,11 +659,11 @@ Missbrauch.
           aufbewahrt und gelöscht, wenn das Sammeln endet, spätestens nach 1 Jahr.
         </li>
         <li>
-          <strong>Gespeicherter Kurvenverlauf und geteiltes Logbuch (Dulce Pro):</strong> solange
+          <strong>Gespeicherter Kurvenverlauf und Logbuch (Dulce Pro):</strong> solange
           dein Abonnement aktiv ist, höchstens etwa 1 Jahr, ältere Tage werden automatisch
           entfernt. Sofort gelöscht, wenn du das Speichern ausschaltest, beim Abmelden „Beenden
-          und löschen“ wählst oder „Konto löschen“ nutzt (das geteilte Logbuch auch, wenn du das
-          Teilen des Logbuchs ausschaltest); 90 Tage nach Ende oder Erstattung deines Abonnements
+          und löschen“ wählst oder „Konto löschen“ nutzt (das Logbuch allein auch, wenn du „Mein
+          Logbuch speichern“ ausschaltest, während das Teilen des Logbuchs aus ist); 90 Tage nach Ende oder Erstattung deines Abonnements
           gelöscht.
         </li>
         <li>
@@ -550,6 +700,18 @@ Missbrauch.
           oder uns um Löschung bittest (Abschnitt 2.7).
         </li>
         <li>
+          <strong>Kohlenhydrat-Schätzung per Foto:</strong> Dulce speichert weder das Foto noch
+          das Ergebnis auf seinen Servern; der tägliche Fotozähler wird nach zwei Tagen gelöscht.
+          Anthropic löscht das Foto und das Ergebnis innerhalb von 30 Tagen, außer in den in
+          Abschnitt 2.8 beschriebenen Fällen.
+        </li>
+        <li>
+          <strong>Garmin-Uhren:</strong> Die Verbindungen bleiben gespeichert, bis du die Uhr trennst, „Konto löschen“ nutzt oder dich mit einem anderen Sensorkonto anmeldest (Abschnitt 2.9). Verbindungscodes laufen nach 15 Minuten ab.
+        </li>
+        <li>
+          <strong>Chrome-Erweiterung:</strong> Die Verbindungen bleiben gespeichert, bis du den Computer entfernst, „Konto löschen“ nutzt oder dich mit einem anderen Sensorkonto anmeldest (Abschnitt 2.10). Verbindungscodes laufen nach 15 Minuten ab.
+        </li>
+        <li>
           <strong>Backups:</strong> Vom Relay gelöschte Daten können bis zu 30 Tage in den
           automatischen Datenbank-Backups unseres Hosting-Anbieters bleiben und werden danach
           überschrieben. Wir nutzen diese Backups nur, um uns von einer Störung zu erholen.
@@ -564,14 +726,19 @@ Missbrauch.
       <h2 id="recipients">7. An wen wir deine Daten weitergeben</h2>
       <p>
         Wir nutzen die folgenden Dienstleister. Einige verarbeiten Daten für uns im Auftrag;
-        Abbott, Dexcom, Medtronic, Apple und Google erbringen außerdem eigene Dienste nach ihren eigenen
+        Abbott, Dexcom, Medtronic, Garmin, Apple und Google erbringen außerdem eigene Dienste nach ihren eigenen
         Bedingungen und Datenschutzhinweisen:
       </p>
       <ul>
         <li>
           <strong>Cloudflare</strong>: hostet das oben beschriebene Dulce-Relay und speichert als
-          unser Auftragsverarbeiter den gespeicherten Kurvenverlauf und das geteilte Logbuch
+          unser Auftragsverarbeiter den gespeicherten Kurvenverlauf und das Logbuch
           (Abschnitt 2.6) sowie die optionale Kontakt-E-Mail (Abschnitt 2.7).
+        </li>
+        <li>
+          <strong>Anthropic (Anthropic, PBC, USA)</strong>: Anbieter von KI-Diensten, der als unser
+          Auftragsverarbeiter die Kohlenhydrate in einem Foto einer Mahlzeit schätzt, wenn du
+          „Kohlenhydrate per Foto schätzen“ nutzt (Abschnitt 2.8).
         </li>
         <li>
           <strong>Apple</strong>: Push-Mitteilungen (APNs), Live-Aktivitäten, Apple Health (auf
@@ -589,8 +756,11 @@ Missbrauch.
           <strong>RevenueCat</strong>: Prüfung von Abonnements (nur pseudonyme Kennung).
         </li>
         <li>
-          <strong>Meta (Meta Platforms Ireland Ltd.)</strong>: nur wenn du die Werbemessung in
-          der App erlaubst (Abschnitt 2.2.2).
+          <strong>Meta (Meta Platforms Ireland Ltd.)</strong>: nur wenn du das Teilen mit Meta in
+          der App einschaltest (Abschnitt 2.2.2).
+        </li>
+        <li>
+          <strong>Garmin</strong>: nur wenn du eine Garmin-Uhr verbindest. Die Garmin Connect App auf deinem Telefon überträgt die Daten, die die Uhr abfragt, und Garmin speichert die Aktivitäten mit Glukosewerten aus dem Datenfeld in deinem Garmin-Konto (Abschnitt 2.9). Es gilt Garmins Datenschutzerklärung.
         </li>
         <li>
           <strong>Supabase</strong> (Speicher für Warteliste und Beta): gehostet in der EU
@@ -621,13 +791,13 @@ Missbrauch.
       <p>
         Wir verkaufen, vermieten oder überlassen deine Daten nie Dritten für Werbe- oder
         kommerzielle Zwecke. Die einzige werbebezogene Weitergabe ist die optionale
-        Werbemessung nach Abschnitt 2.2.2, die ausgeschaltet bleibt, solange du sie nicht erlaubst.
+        Werbemessung nach Abschnitt 2.2.2 (Apples aggregierte SKAdNetwork-Werte und das Teilen mit Meta, das ausgeschaltet bleibt, solange du es nicht einschaltest).
       </p>
 
       <h2 id="transfers">8. Internationale Übermittlungen</h2>
       <p>
-        Einige von uns genutzte Anbieter und Dienste (Cloudflare, RevenueCat, Resend, Vercel, Meta,
-        Apple und Google) können Daten in den USA oder anderen Ländern verarbeiten. Wenn die
+        Einige von uns genutzte Anbieter und Dienste (Cloudflare, Anthropic, RevenueCat, Resend,
+        Vercel, Meta, Apple und Google) können Daten in den USA oder anderen Ländern verarbeiten. Wenn die
         DSGVO Schutzmaßnahmen für eine Übermittlung verlangt, hängt der geltende Mechanismus
         vom Anbieter und Dienst ab und kann einen Angemessenheitsbeschluss oder die
         Standardvertragsklauseln der Europäischen Kommission umfassen. Google LLC ist im
@@ -636,9 +806,15 @@ Missbrauch.
         <a href="mailto:hola@dulceglucosa.com">hola@dulceglucosa.com</a> anfordern.
       </p>
       <p>
-        Gespeicherter Kurvenverlauf und Einträge des geteilten Logbuchs werden in einer Datenbank
+        Gespeicherter Kurvenverlauf und Logbucheinträge werden in einer Datenbank
         unseres Hosting-Anbieters Cloudflare gespeichert, der Daten in der EU und in anderen
         Ländern unter den oben beschriebenen Garantien verarbeiten kann.
+      </p>
+      <p>
+        Fotos von Mahlzeiten, die du für eine Kohlenhydrat-Schätzung sendest (Abschnitt 2.8),
+        verarbeitet Anthropic in den USA auf Grundlage seines Data Processing Addendum
+        (Auftragsverarbeitungsvereinbarung), das die Standardvertragsklauseln der Europäischen
+        Kommission und den britischen Zusatz dazu (UK Addendum) enthält.
       </p>
 
       <h2 id="rights">9. Deine Rechte</h2>
@@ -654,11 +830,12 @@ Missbrauch.
       <p>
         Unter <strong>Einstellungen → Konto löschen</strong> kannst du lokale App-Daten und
         aktive Relay-Datensätze löschen, einschließlich deines gespeicherten Kurvenverlaufs und
-        des geteilten Logbuchs; außerdem entfernt es Dulces Verlaufsschlüssel aus deinem
+        des Logbuchs; außerdem entfernt es Dulces Verlaufsschlüssel aus deinem
         iCloud-Schlüsselbund, sodass Dulce auf deinen anderen iPhones einen neuen Verlauf
         beginnt. Du kannst den gespeicherten Kurvenverlauf auch in den Einstellungen ausschalten,
-        wodurch die gespeicherte Kopie sofort gelöscht wird, und das Teilen des Logbuchs separat
-        ausschalten, wodurch die geteilte Kopie des Logbuchs gelöscht wird. Die App hat keine
+        wodurch die gespeicherte Kopie (Werte und Logbuch) sofort gelöscht wird, und „Mein Logbuch
+        speichern“ separat ausschalten, wodurch das gespeicherte Logbuch gelöscht wird, solange
+        das Teilen des Logbuchs aus ist. Die App hat keine
         Export-Schaltfläche für den gespeicherten Verlauf; schreib uns, dann senden wir dir eine
         Kopie in einem gängigen elektronischen Format (zum Beispiel CSV). Der oben beschriebene
         minimale Installationsmarker bleibt bestehen, bis du seine Löschung beantragst. Du kannst
@@ -694,7 +871,9 @@ Missbrauch.
         zwischen 14 und 18 bist, brauchst du für die Nutzung von Dulce die Einwilligung deiner
         Eltern oder deines gesetzlichen Vertreters (Nutzungsbedingungen, Abschnitt 4); das
         schließt den gespeicherten Kurvenverlauf, das Teilen des Logbuchs und die Kontakt-E-Mail
-        ein. Wenn du glaubst, dass ein Kind in deiner Obhut uns ohne deine Einwilligung Daten gegeben
+        ein. Die Kohlenhydrat-Schätzung per Foto (Abschnitt 2.8) steht allen offen, die Dulce nach
+        den Nutzungsbedingungen nutzen dürfen, auch Nutzern zwischen 14 und 18 auf dem iPhone,
+        die diese Einwilligung haben. Wenn du glaubst, dass ein Kind in deiner Obhut uns ohne deine Einwilligung Daten gegeben
         hat, melde dich bei uns und wir löschen sie.
       </p>
 
