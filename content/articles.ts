@@ -2201,10 +2201,10 @@ export const ARTICLES: readonly Article[] = [
     },
     description: {
       es: "CamAPS FX no comparte tu glucosa con Dulce directamente. En Android, xDrip+ y Nightscout la llevan a Dulce; en iPhone no hay vía en directo. Qué se sabe y qué no.",
-      en: "CamAPS FX doesn't share your glucose with Dulce directly. On Android, xDrip+ and Nightscout carry it to Dulce; on iPhone there is no live route. What we know and what we don't.",
-      de: "CamAPS FX gibt deine Glukose nicht direkt an Dulce weiter. Auf Android bringen xDrip+ und Nightscout sie zu Dulce; auf dem iPhone gibt es keinen Live-Weg. Was wir wissen und was nicht.",
-      fr: "CamAPS FX ne partage pas ta glycémie directement avec Dulce. Sur Android, xDrip+ et Nightscout l'amènent dans Dulce ; sur iPhone, aucune voie en direct. Ce que nous savons et ce que nous ignorons.",
-      it: "CamAPS FX non condivide la tua glicemia direttamente con Dulce. Su Android, xDrip+ e Nightscout la portano in Dulce; su iPhone non c'è una strada in diretta. Cosa sappiamo e cosa no.",
+      en: "CamAPS FX doesn't share your glucose with Dulce directly. On Android, xDrip+ and Nightscout carry it to Dulce; on iPhone there is no live route.",
+      de: "CamAPS FX gibt deine Glukose nicht direkt an Dulce weiter. Auf Android bringen xDrip+ und Nightscout sie zu Dulce; auf dem iPhone gibt es keinen Live-Weg.",
+      fr: "CamAPS FX ne partage pas ta glycémie directement avec Dulce. Sur Android, xDrip+ et Nightscout l'amènent dans Dulce ; sur iPhone, pas de voie en direct.",
+      it: "CamAPS FX non condivide la tua glicemia direttamente con Dulce. Su Android, xDrip+ e Nightscout la portano in Dulce; su iPhone non c'è una via in diretta.",
     },
     summary: {
       es: "Dulce no puede leer CamAPS FX directamente. En Android hay una vía que funciona hoy: un lector de notificaciones (xDrip+ en modo Companion, GlucoDataHandler o Strimma) sube las lecturas a un sitio de Nightscout, y Dulce lee ese sitio. En iPhone no hay vía en directo, y Libre 3 por LibreLinkUp no funciona. Es una vía no oficial: las lecturas llegan con algo de retraso y las alarmas siguen siendo las de CamAPS FX.",
