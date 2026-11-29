@@ -1,0 +1,69 @@
+Si tu passes la journée devant un écran, attraper ton téléphone chaque fois que tu veux voir ta glycémie devient vite pénible. Beaucoup cherchent « Dexcom Follow sur PC », « LibreLinkUp sur ordinateur » ou « Dexcom sur Mac », et il n'existe rien de tel : Abbott et Dexcom font des apps pour téléphone et montre, et leurs sites servent aux rapports. Ce guide t'explique ce que montre chaque option et comment afficher ton chiffre en direct dans le navigateur de ton ordinateur avec Dulce.
+
+## La réponse courte
+
+Il n'existe pas d'app officielle LibreLinkUp ou Dexcom Follow pour Windows ou Mac. Pour voir ta mesure actuelle sur un ordinateur, tu peux :
+
+- **Ajouter l'extension Dulce** à Chrome, Edge ou Brave. Elle affiche ta glycémie dans la barre d'outils du navigateur et se met à jour toutes les minutes. Tu l'associes avec un code donné par Dulce sur ton iPhone, sans taper le mot de passe de ton capteur sur l'ordinateur.
+- **Ouvrir ton site Nightscout** dans n'importe quel navigateur, si tu as déjà Nightscout.
+- **Utiliser LibreView ou Dexcom Clarity** pour revoir les jours passés. Ce sont deux sites de rapports, pas un chiffre en direct à l'écran.
+
+## Ce que font les sites officiels
+
+**LibreView** (libreview.com) est le site d'Abbott pour les données FreeStyle Libre. Il est pensé pour des rapports que tu peux consulter seul ou partager avec ton centre : tendances glycémiques, temps dans la cible et journaux quotidiens. Notre <ArticleLink to="libreview">guide LibreView</ArticleLink> explique comment s'y connecter et la différence avec LibreLinkUp.
+
+**Dexcom Clarity** fait la même chose pour Dexcom : rapports et tendances des jours passés, sur le web ou dans l'app Clarity.
+
+Les deux sont utiles pour regarder en arrière. Aucun n'est fait pour rester à l'écran et afficher la mesure que tu as en ce moment.
+
+## Dulce pour Chrome : ta glycémie dans la barre d'outils
+
+L'extension Dulce fonctionne dans **Chrome, Edge et Brave**, sur Mac comme sur PC Windows. Une fois associée :
+
+- **Le chiffre s'affiche sur l'icône Dulce** dans la barre d'outils, avec la couleur de sa zone : rouge sous 70 mg/dL, vert de 70 à 180 et orange au-dessus de 180. Il passe au gris quand la mesure est ancienne, pour que tu ne confondes jamais une vieille valeur avec une mesure actuelle.
+- **Un clic en montre plus** : la flèche de tendance, la variation depuis la mesure précédente, l'ancienneté de la mesure et un graphique des 3, 6 ou 12 dernières heures avec ta zone cible.
+- **La famille aussi** : si tu suis quelqu'un dans Dulce, tu peux choisir de qui l'extension affiche la glycémie.
+
+<Figure src="/guides/chrome/popup-reading.webp" alt="L'extension Dulce ouverte dans Chrome : 118 mg/dL, en légère hausse, avec un graphique sur 12 heures" caption="La fenêtre de l'extension avec une mesure et un graphique sur 12 heures (données d'exemple)." />
+
+## Comment la configurer
+
+<Steps>
+<Step title="Ajoute Dulce à Chrome">
+Installe l'extension depuis le Chrome Web Store (le lien est sur la <PageLink to="/chrome">page Dulce pour Chrome</PageLink>). Edge et Brave installent aussi les extensions Chrome. Clique sur l'icône Dulce : elle affiche un **code de 6 caractères** et un **code QR**.
+</Step>
+<Step title="Ouvre Dulce sur ton iPhone">
+Va dans **Réglages › Chrome sur un ordinateur**. Scanne le code QR avec l'appareil photo ou saisis le code.
+</Step>
+<Step title="Confirme">
+Touche **Associer l'ordinateur**. Ton chiffre apparaît dans la barre d'outils en moins d'une minute, puis se met à jour toutes les minutes.
+</Step>
+</Steps>
+
+Il n'y a ni compte Dulce ni mot de passe LibreLinkUp ou Dexcom sur l'ordinateur. L'extension ne garde qu'un jeton d'association aléatoire et la dernière mesure, dans ce navigateur.
+
+<AppCta title="Installe Dulce sur ton iPhone" />
+
+## Ce qu'il te faut
+
+- **Dulce sur ton iPhone**, connecté à ton capteur via LibreLinkUp, Dexcom Share, Medtronic CareLink ou Nightscout. Les mesures qui ne viennent que d'Apple Santé n'arrivent pas sur l'ordinateur. La <PageLink to="/sensors">page des capteurs</PageLink> détaille les étapes.
+- **Dulce Pro**, avec 14 jours d'essai gratuit, ou suivre quelqu'un qui a Dulce Pro. Voir <PageLink to="/pro">ce que comprend Dulce Pro</PageLink>.
+- **Chrome, Edge ou Brave** sur ton ordinateur.
+
+## Bon à savoir
+
+- **Elle affiche, elle n'alerte pas.** Un navigateur peut se mettre en veille ou se fermer, donc les alertes restent sur ton téléphone. Garde-les activées dans l'app Dulce et garde aussi les alarmes de ton capteur.
+- **Toute personne qui utilise ce profil de navigateur peut voir ta glycémie.** Sur un ordinateur partagé ou professionnel, utilise ton propre profil.
+- **Tu peux associer jusqu'à 5 montres et ordinateurs au total** : un portable du bureau, l'ordinateur de la maison et une montre Garmin peuvent donc tous afficher le même chiffre.
+- **Pour dissocier**, retire l'ordinateur dans Dulce, sous **Réglages › Chrome sur un ordinateur**, même s'il est éteint, ou clique sur **Dissocier cet ordinateur** dans l'extension. Ça s'arrête en moins d'une minute.
+- **La fraîcheur du chiffre dépend de ton capteur.** Le FreeStyle Libre via LibreLinkUp donne environ une mesure par minute. Dexcom Share et CareLink se mettent à jour environ toutes les 5 minutes.
+
+## Les autres solutions qu'on essaie
+
+Certains font tourner l'app Android LibreLinkUp sur un ordinateur avec un émulateur Android. Ce n'est pas officiel, c'est lourd pour l'ordinateur et ça doit rester ouvert. D'autres posent un téléphone sur un support à côté de l'écran, ce qui marche très bien si un appareil de plus ne te dérange pas. Si tu as déjà Nightscout, sa page web est une bonne vue en direct dans n'importe quel navigateur.
+
+Si tu portes aussi une montre, la même mesure peut s'afficher à ton poignet : voir <ArticleLink to="garmin-watch">la glycémie sur une montre Garmin</ArticleLink> et <ArticleLink to="apple-watch">la glycémie sur une Apple Watch</ArticleLink>.
+
+<Callout type="warning">
+Dulce affiche les mesures que ton capteur a déjà faites. Ce n'est pas un dispositif médical et il ne remplace ni l'app ni les alarmes de ton capteur. Avant d'agir sur un chiffre, vérifie-le avec ton capteur et suis le plan convenu avec ton équipe soignante.
+</Callout>
