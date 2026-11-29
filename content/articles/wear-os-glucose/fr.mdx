@@ -1,0 +1,73 @@
+« Est-ce que je peux voir mon Libre 3 sur ma Galaxy Watch ? » C'est l'une des questions qui reviennent le plus chez les personnes qui ont un FreeStyle Libre et un téléphone Android. L'app montre Libre d'Abbott ne fonctionne pour l'instant qu'avec l'Apple Watch : sur Wear OS, les réponses habituelles sont donc des bricolages qui combinent plusieurs apps. Dulce a sa propre app Wear OS : ta glycémie dans une app, une tuile et une complication de cadran, tenues à jour par Dulce sur ton téléphone. Ce guide t'explique quelles montres sont compatibles, comment tout configurer et à quoi t'attendre.
+
+## La réponse courte
+
+- **FreeStyle Libre 2, 3 et 3 Plus** : l'app montre Libre d'Abbott ne prend en charge que l'Apple Watch pour l'instant, pas les montres Android. Avec Dulce, tes mesures Libre de LibreLinkUp s'affichent sur une Galaxy Watch, une Pixel Watch ou une autre montre Wear OS.
+- **Dexcom** : l'app Android de Dexcom prend en charge les montres Wear OS (vérifie ton modèle sur la page de compatibilité de Dexcom). Dulce est une autre option, utile si tu suis quelqu'un via Dexcom Share ou si tu veux la même app pour le Libre et le Dexcom dans la famille.
+- **Medtronic CareLink et Nightscout** : Dulce lit les deux et les affiche de la même façon sur la montre.
+
+## Quelles montres sont compatibles
+
+L'app montre de Dulce fonctionne sur **Wear OS 3 ou plus récent**. Ça comprend :
+
+- **La Samsung Galaxy Watch 4 et toutes les Galaxy Watch plus récentes** (y compris les modèles Classic et Ultra).
+- **La Google Pixel Watch**, tous modèles.
+- D'autres montres sous Wear OS 3 ou plus récent, comme les modèles récents de TicWatch et de OnePlus.
+
+Elle ne fonctionne pas sur les anciennes montres Samsung sous Tizen (Galaxy Watch 3, Galaxy Watch Active 2 et plus anciennes), ni sur les montres qui ont leur propre système et pas Wear OS.
+
+Ta montre doit être jumelée à un **téléphone Android**. Les montres Wear OS ne se jumellent pas avec un iPhone ; sur iPhone, vois <ArticleLink to="apple-watch">la glycémie sur l'Apple Watch</ArticleLink> ou <ArticleLink to="garmin-watch">sur une montre Garmin</ArticleLink>.
+
+## Ce qui s'affiche sur la montre
+
+<Figure src="/guides/wear-os/app-glance.webp" alt="Dulce sur une montre Wear OS : glycémie 4,6 mmol/L en baisse lente, à l'instant, avec un graphique sur 3 heures" caption="L'app montre Dulce avec un graphique sur 3 heures (émulateur Wear OS, données d'exemple)." width={454} height={454} narrow />
+
+- **App montre** : ton chiffre de la couleur de sa zone, la flèche de tendance, l'ancienneté de la mesure et un graphique des 3, 12 ou 24 dernières heures.
+- **Tuile** : fais glisser depuis le cadran pour voir ta glycémie sans ouvrir l'app.
+- **Complication** : sur les cadrans qui acceptent les complications d'autres apps, ton chiffre prend place dans un emplacement du cadran.
+- **Sur le cadran** : tant que la mesure est récente, Dulce apparaît comme une activité en cours et, sur les cadrans qui le permettent, avec le chiffre. Quand la mesure devient ancienne, elle disparaît au lieu de faire passer une vieille valeur pour une valeur actuelle.
+
+## Comment le configurer
+
+<Steps>
+<Step title="Connecte Dulce sur ton téléphone">
+Installe Dulce depuis Google Play sur ton téléphone Android et connecte ton capteur via LibreLinkUp, Dexcom Share, Medtronic CareLink ou Nightscout. La <PageLink to="/sensors">page des capteurs</PageLink> détaille les étapes.
+</Step>
+<Step title="Installe Dulce sur la montre">
+Ouvre le Play Store sur la montre et installe Dulce, ou installe-le sur la montre depuis la page de Dulce dans le Play Store de ton téléphone. Tu n'as rien à saisir pour te connecter sur la montre.
+</Step>
+<Step title="Active la montre dans Dulce">
+Sur ton téléphone, ouvre Dulce et va dans **Réglages › Écran verrouillé et montre**, puis active **Montre Wear OS**.
+</Step>
+<Step title="Ajoute la tuile ou la complication">
+Ajoute la tuile Dulce depuis la liste des tuiles de la montre, ou appuie longuement sur le cadran, touche **Personnaliser** et choisis Dulce pour un emplacement de complication.
+</Step>
+</Steps>
+
+<AppCta title="Télécharge Dulce" />
+
+## Ce qu'il te faut
+
+- **Dulce Pro**, avec 14 jours d'essai gratuit. L'app Wear OS fait partie de Dulce Pro. Voir <PageLink to="/pro">ce que comprend Dulce Pro</PageLink>.
+- **Une montre Wear OS 3 ou plus récent** jumelée à ton téléphone Android.
+- **Ton capteur connecté dans Dulce** via LibreLinkUp, Dexcom Share, CareLink ou Nightscout.
+
+## À quel point le chiffre est récent
+
+La montre reçoit chaque nouvelle mesure de Dulce sur ton téléphone. Le FreeStyle Libre via LibreLinkUp donne environ une mesure par minute ; Dexcom Share et CareLink, environ toutes les 5 minutes. L'app indique toujours l'ancienneté de la mesure, et le graphique signale les trous au lieu de tracer une ligne là où il manque des données.
+
+Si la montre affiche un vieux chiffre, vérifie qu'elle est bien connectée à ton téléphone et que Dulce a une mesure récente sur le téléphone.
+
+## Alertes
+
+Les alertes de glycémie basse et haute de Dulce sont des notifications sur ton téléphone, aux seuils que tu as choisis. Si ta montre affiche les notifications de ton téléphone, elles arrivent aussi à ton poignet. Garde les alarmes de l'app de ton capteur activées : Dulce ne les remplace pas.
+
+## Questions fréquentes sur le Libre et la Galaxy Watch
+
+**Le Libre 3 se connecte-t-il directement à la montre ?** Non. Le capteur communique avec l'app Libre de ton téléphone, qui partage les mesures avec LibreLinkUp. Dulce les lit là-bas et les envoie à la montre.
+
+**Ai-je besoin de LibreLinkUp ?** Oui, pour le Libre. Tu invites un compte LibreLinkUp depuis ton app Libre (ça peut être ton propre second compte), et Dulce se connecte avec ce compte. Notre <ArticleLink to="librelinkup-not-working">guide de dépannage LibreLinkUp</ArticleLink> couvre les problèmes de configuration les plus courants.
+
+<Callout type="warning">
+Dulce affiche des mesures que ton capteur a déjà faites. Ce n'est pas un dispositif médical et il ne remplace ni l'app ni les alarmes de ton capteur. Avant d'agir sur un chiffre, vérifie-le avec ton capteur et suis le plan convenu avec ton équipe soignante.
+</Callout>

@@ -21,7 +21,8 @@ if (ids.size !== ARTICLES.length) errors.push("duplicate article ids");
 const inbound = new Map<string, number>([...ids].map((id) => [id, 0]));
 
 // Phrases that would describe features the released app doesn't have. (Nightscout is released since 1.0.6.)
-const UNRELEASED = [/android app/i];
+// Android is released on Google Play (2026-11): no unreleased integrations to block right now.
+const UNRELEASED: RegExp[] = [];
 
 for (const locale of LOCALES) {
   const slugs = new Set<string>();
