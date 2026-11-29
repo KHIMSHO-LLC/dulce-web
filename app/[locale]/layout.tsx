@@ -43,6 +43,7 @@ async function clientMessages() {
     help: { nav: all.help.nav },
     sensors: { nav: all.sensors.nav },
     garmin: { nav: all.garmin.nav },
+    affiliates: { nav: all.affiliates.nav },
     supportMail: all.supportMail,
   };
 }

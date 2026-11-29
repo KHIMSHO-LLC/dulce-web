@@ -28,6 +28,7 @@ export async function SiteFooter() {
   const helpT = await getTranslations("help");
   const sensorsT = await getTranslations("sensors");
   const garminT = await getTranslations("garmin");
+  const affiliatesT = await getTranslations("affiliates");
   const year = new Date().getFullYear();
   const home = (id: string) => homeSection(locale as AppLocale, id);
 
@@ -131,6 +132,9 @@ export async function SiteFooter() {
             </Link>
             <Link href="/pro" className={linkClass}>
               {pro("nav")}
+            </Link>
+            <Link href="/affiliates" className={linkClass}>
+              {affiliatesT("nav")}
             </Link>
             <a href={supportMailto(mail)} className={linkClass}>
               {CONTACT_EMAIL}

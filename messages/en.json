@@ -1270,5 +1270,101 @@
       "subtitle": "Dulce is free on the App Store. Chrome on a computer is part of Dulce Pro, with a 14-day free trial."
     },
     "disclaimer": "Chrome and Chrome Web Store are trademarks of Google LLC. Microsoft Edge is a trademark of Microsoft Corporation. Brave is a trademark of Brave Software, Inc. Dulce is independent and not affiliated with or endorsed by them. Dulce is not a medical device and does not replace your sensor's alarms. Screenshots show sample data."
+  },
+  "affiliates": {
+    "nav": "Partner program",
+    "title": "Dulce partner program: share Dulce and earn",
+    "description": "We are building a partner and referral program for Dulce. Creators, community admins, bloggers and people who use Dulce can get their own link and earn when others subscribe. Write to us to join early.",
+    "kicker": "Partner program · In the works",
+    "headline": "Share Dulce. Earn with us.",
+    "lead": "We are building a partner program: your own link or code, a welcome offer for the people you bring, and a share of what they pay for Dulce Pro. It is not open to everyone yet. If you would like to take part, write to us and we will get back to you.",
+    "ctaEmail": "Write to us",
+    "ctaHow": "How it will work",
+    "status": "Not open yet. Details may still change.",
+    "whoTitle": "Who it is for",
+    "whoLead": "You don't need to be famous. If people already ask you which app you use, that is enough.",
+    "who": [
+      {
+        "title": "People who use Dulce",
+        "body": "You like the app and friends or other parents ask about it. Share your link instead of explaining it each time."
+      },
+      {
+        "title": "Creators",
+        "body": "You talk about life with diabetes on TikTok, Instagram, YouTube or Facebook."
+      },
+      {
+        "title": "Groups and communities",
+        "body": "You run a group, a forum or a local association for people with diabetes and their families."
+      },
+      {
+        "title": "Websites and blogs",
+        "body": "You write guides, reviews or newsletters about CGM sensors and diabetes tech."
+      }
+    ],
+    "howTitle": "How it will work",
+    "howLead": "This is the plan we are building. We will confirm the exact terms with you before you start.",
+    "steps": [
+      {
+        "title": "You get your own link and code",
+        "body": "A personal code, and a link that opens Dulce in the App Store. You can share them anywhere."
+      },
+      {
+        "title": "Your people get a welcome offer",
+        "body": "They enter your code in the app (Settings › Redeem a code) or tap your link, and see an offer made for them."
+      },
+      {
+        "title": "You earn a share",
+        "body": "When someone you brought subscribes to Dulce Pro, you get a share of what they pay. You can see your people and earnings on your own private page."
+      }
+    ],
+    "writeTitle": "What to write in your email",
+    "writeLead": "A few lines are enough. It helps us reply faster:",
+    "write": [
+      "Who you are and how you know Dulce",
+      "Where you would share it (links to your profile, group or site)",
+      "Roughly how many people you reach",
+      "Your country and language"
+    ],
+    "rulesTitle": "Fair sharing",
+    "rules": [
+      "Say clearly that it is your partner link.",
+      "No medical promises: Dulce shows your glucose, it does not treat anything.",
+      "No spam: don't post your link where the group rules don't allow it."
+    ],
+    "faqTitle": "Questions",
+    "faq": [
+      {
+        "q": "Is the program open now?",
+        "a": "Not for everyone yet. We are setting it up and talking to the first partners. Write to us and we will tell you what we can offer you now and when the program opens."
+      },
+      {
+        "q": "Does it cost anything?",
+        "a": "No. Joining is free and you never pay anything."
+      },
+      {
+        "q": "Do I need a big audience?",
+        "a": "No. A small group or a few friends who trust you is a good start."
+      },
+      {
+        "q": "How much will I earn?",
+        "a": "A share of what the people you bring pay for Dulce Pro. The exact share and how long it lasts depend on the partner and are agreed with you before you start."
+      },
+      {
+        "q": "How will I be paid?",
+        "a": "We agree the payout method with you before you start."
+      },
+      {
+        "q": "Do I need to use Dulce myself?",
+        "a": "It helps, because you can show it honestly, but it is not required."
+      }
+    ],
+    "cta": {
+      "title": "Interested?",
+      "subtitle": "Write to us. We read every email and reply ourselves."
+    },
+    "mail": {
+      "subject": "Dulce partner program",
+      "body": "Hi Dulce team,\n\nI'd like to join the partner program.\n\nWho I am:\nWhere I would share Dulce (links):\nAbout how many people I reach:\nCountry and language:\n"
+    }
   }
 }
