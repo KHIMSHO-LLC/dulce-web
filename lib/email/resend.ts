@@ -82,15 +82,58 @@ export async function sendWaitlistConfirmation(
   }
 
   try {
-    await client.emails.send({
+    const { error } = await client.emails.send({
       from: env.resend.from(),
       to: email,
       subject: subjects[locale],
       text: bodies[locale](email),
     });
+    if (error) {
+      console.error("[resend] waitlist confirmation refused:", error.name);
+      return { sent: false, reason: "send-failed" };
+    }
     return { sent: true };
   } catch (error) {
-    console.error("[resend] failed to send waitlist confirmation:", error);
+    console.error(
+      "[resend] failed to send waitlist confirmation:",
+      error instanceof Error ? error.name : "unknown error",
+    );
+    return { sent: false, reason: "send-failed" };
+  }
+}
+
+/** The team's copy of a sign-up: the Android list lives in this mailbox. */
+const WAITLIST_INBOX = "hola@dulceglucosa.com";
+
+export async function sendWaitlistSignupToTeam(
+  email: string,
+  siteLocale: string,
+  source: string | null,
+): Promise<{ sent: boolean; reason?: string }> {
+  const client = resendClient();
+  if (!client) {
+    return { sent: false, reason: "resend-not-configured" };
+  }
+
+  try {
+    // Resend reports most failures in `error` instead of throwing.
+    const { error } = await client.emails.send({
+      from: env.resend.from(),
+      to: WAITLIST_INBOX,
+      replyTo: email,
+      subject: `[Android list] ${email}`,
+      text: `New sign-up for the Dulce for Android list.\n\nEmail: ${email}\nLanguage: ${siteLocale}\nPlace on the site: ${source ?? "unknown"}\nTime: ${new Date().toISOString()}\n\nThey ticked the box to be emailed when the Android version launches.\nSearch this mailbox for "[Android list]" to find everyone.`,
+    });
+    if (error) {
+      console.error("[resend] waitlist sign-up to team refused:", error.name);
+      return { sent: false, reason: "send-failed" };
+    }
+    return { sent: true };
+  } catch (error) {
+    console.error(
+      "[resend] failed to send waitlist sign-up to team:",
+      error instanceof Error ? error.name : "unknown error",
+    );
     return { sent: false, reason: "send-failed" };
   }
 }

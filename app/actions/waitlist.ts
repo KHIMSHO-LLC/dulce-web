@@ -2,7 +2,8 @@
 
 import { z } from "zod";
 import { supabaseAdmin } from "@/lib/supabase/server";
-import { sendWaitlistConfirmation } from "@/lib/email/resend";
+import { sendWaitlistConfirmation, sendWaitlistSignupToTeam } from "@/lib/email/resend";
+import { env } from "@/lib/env";
 import { checkRateLimit } from "@/lib/utils/ratelimit";
 import { hashIp } from "@/lib/utils/hash";
 import { getRequestIp } from "@/lib/utils/getRequestIp";
@@ -49,37 +50,52 @@ export async function joinWaitlist(
     return { status: "error", code: "rate-limit" };
   }
 
-  try {
-    const supabase = supabaseAdmin();
-    // The table's locale check only allows es/en until migration 0002 is
-    // applied; store those there and keep the visitor's real language in
-    // `source` (e.g. "android:de") so the launch email can use it.
-    const { locale } = parsed.data;
-    const dbLocale = locale === "es" ? "es" : "en";
-    const source = parsed.data.source ?? null;
-    const { error } = await supabase.from("waitlist").insert({
-      email: parsed.data.email.toLowerCase(),
-      locale: dbLocale,
-      source: locale === dbLocale ? source : `${source ?? "web"}:${locale}`,
-      ip_hash,
-    });
+  const email = parsed.data.email.toLowerCase();
+  const { locale } = parsed.data;
+  const source = parsed.data.source ?? null;
 
-    if (error) {
-      if (error.code === "23505") {
-        return { status: "error", code: "already-joined" };
+  // Supabase is optional: production has no Supabase project (it was never
+  // connected, so every sign-up failed until 2026-11-29). Each sign-up is
+  // emailed to hola@dulceglucosa.com; when Supabase is configured the row is
+  // also stored there, which adds the "already on the list" check.
+  let stored = false;
+  if (env.supabase.configured()) {
+    try {
+      const supabase = supabaseAdmin();
+      // The table's locale check only allows es/en until migration 0002 is
+      // applied; store those there and keep the visitor's real language in
+      // `source` (e.g. "android:de") so the launch email can use it.
+      const dbLocale = locale === "es" ? "es" : "en";
+      const { error } = await supabase.from("waitlist").insert({
+        email,
+        locale: dbLocale,
+        source: locale === dbLocale ? source : `${source ?? "web"}:${locale}`,
+        ip_hash,
+      });
+
+      if (error) {
+        if (error.code === "23505") {
+          return { status: "error", code: "already-joined" };
+        }
+        console.error("[waitlist] supabase insert failed:", error.code || "unknown database error");
+      } else {
+        stored = true;
       }
-      console.error("[waitlist] supabase insert failed:", error.code || "unknown database error");
-      return { status: "error", code: "generic" };
+    } catch (error) {
+      console.error(
+        "[waitlist] unexpected:",
+        error instanceof Error ? error.name : "unknown error",
+      );
     }
-  } catch (error) {
-    console.error(
-      "[waitlist] unexpected:",
-      error instanceof Error ? error.name : "unknown error",
-    );
+  }
+
+  const forwarded = await sendWaitlistSignupToTeam(email, locale, source);
+  if (!forwarded.sent && !stored) {
+    // Saved nowhere: tell the visitor instead of showing a false success.
     return { status: "error", code: "generic" };
   }
 
-  await sendWaitlistConfirmation(parsed.data.email, parsed.data.locale);
+  await sendWaitlistConfirmation(email, locale);
 
   return { status: "success" };
 }

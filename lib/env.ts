@@ -18,6 +18,8 @@ export const env = {
   supabase: {
     url: () => required("SUPABASE_URL"),
     serviceRoleKey: () => required("SUPABASE_SERVICE_ROLE_KEY"),
+    configured: () =>
+      Boolean(optional("SUPABASE_URL") && optional("SUPABASE_SERVICE_ROLE_KEY")),
   },
   resend: {
     apiKey: () => optional("RESEND_API_KEY"),
