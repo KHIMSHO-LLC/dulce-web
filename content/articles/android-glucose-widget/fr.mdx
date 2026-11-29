@@ -1,0 +1,82 @@
+Avec un FreeStyle Libre ou un Dexcom et un téléphone Android, la question est souvent la même : comment voir ma glycémie sans ouvrir une app ? Sur Android, trois endroits s'y prêtent bien : un widget sur l'écran d'accueil, une notification sur l'écran verrouillé et, sur les téléphones récents, une petite puce à côté de l'heure. Dulce fait les trois avec tes mesures Libre, Dexcom, Medtronic ou Nightscout. Ce guide t'explique comment configurer chacun et ce qui est gratuit.
+
+## La réponse courte
+
+- **Widget d'écran d'accueil** : ajoute le widget **Glycémie** ou **Graphique de glycémie** de Dulce. Les widgets sont gratuits.
+- **Écran verrouillé** : active la **notification en direct** de Dulce. Elle garde ton chiffre, la flèche de tendance et la dernière mise à jour sur l'écran verrouillé et dans le volet des notifications. Elle fait partie de Dulce Pro.
+- **À côté de l'heure** : sur les téléphones Android 16 compatibles, la **puce dans la barre d'état** affiche ton chiffre dans la barre d'état, sur tous les écrans. Elle fait partie de la notification en direct.
+
+Tout ça fonctionne avec les FreeStyle Libre 2, 3 et 3 Plus via LibreLinkUp, les Dexcom G6, G7 et ONE+ via Dexcom Share, Medtronic CareLink et Nightscout.
+
+## Les widgets de l'écran d'accueil
+
+Dulce a deux widgets :
+
+- **Glycémie** : ta dernière valeur de la couleur de sa zone, avec la flèche de tendance et le temps écoulé depuis la mesure. En 2×2 par défaut ; étire-le en 4×2 pour la mise en page moyenne.
+- **Graphique de glycémie** : les 12 dernières heures en courbe sur ta plage cible, avec la mesure actuelle en dessous. En 4×2 par défaut.
+
+Les deux ont un bouton d'actualisation. Quand une mesure devient ancienne, le widget le signale par un avertissement au lieu de faire passer une vieille valeur pour une valeur actuelle.
+
+<Steps>
+<Step title="Ouvre les réglages de Dulce">
+Dans Dulce, va dans **Réglages › Écran verrouillé et montre**.
+</Step>
+<Step title="Ajoute le widget">
+Touche **Ajouter le widget à l'écran d'accueil** ou **Ajouter le widget graphique**, puis confirme. Il apparaît sur ton écran d'accueil.
+</Step>
+</Steps>
+
+Tu peux aussi appuyer longuement sur un espace vide de ton écran d'accueil, toucher **Widgets** et chercher Dulce.
+
+**Comment les widgets restent à jour :** avec la notification en direct activée, ils se mettent à jour en arrière-plan à chaque nouvelle mesure. Sans elle, ils se mettent à jour quand Dulce est ouverte ou quand tu touches le bouton d'actualisation du widget.
+
+## Ta glycémie sur l'écran verrouillé
+
+<Figure src="/guides/android/lock-screen-notification.webp" alt="Un écran verrouillé Android avec la notification en direct de Dulce : 8,8 mmol/L, flèche stable, dernière mise à jour 7:20 PM" caption="La notification en direct sur l'écran verrouillé (émulateur, données d'exemple)." width={1080} height={2424} />
+
+La **notification en direct** est une notification discrète et permanente qui affiche ta dernière mesure, sa flèche et l'heure de la dernière mise à jour. Elle reste sur l'écran verrouillé et en haut du volet des notifications, et se met à jour à chaque nouvelle mesure, même quand Dulce est fermée.
+
+Pour l'activer : **Réglages › Écran verrouillé et montre › Notification en direct**. Tu peux choisir son apparence dans les réglages de design de la notification.
+
+Si tu ne la vois pas sur l'écran verrouillé, Android l'a peut-être réduite. Dulce te prévient quand ça arrive, et **Paramètres de notification**, sur le même écran, t'emmène aux options système pour la rétablir.
+
+## La puce dans la barre d'état
+
+<Figure src="/guides/android/status-bar-chip.webp" alt="Un écran d'accueil Android avec la puce de Dulce dans la barre d'état, à côté de l'heure : un smiley, 8,8 et une flèche stable" caption="La puce dans la barre d'état, à côté de l'heure (émulateur, données d'exemple)." width={1080} height={2424} />
+
+Sur les téléphones sous **Android 16** qui prennent en charge les Live Updates, Dulce peut aussi afficher une **puce dans la barre d'état** : ton chiffre et ta flèche à côté de l'heure, sur tous les écrans. Active-la ou désactive-la avec **Puce dans la barre d'état** dans **Réglages › Écran verrouillé et montre**.
+
+Elle n'est pas disponible sur les téléphones Samsung. One UI n'affiche les Live Updates que des apps autorisées par Samsung : sur un Galaxy, Dulce utilise donc uniquement la notification en direct.
+
+## La tuile des Réglages rapides
+
+Dulce a aussi une **tuile des Réglages rapides** gratuite : fais glisser vers le bas depuis le haut de l'écran pour voir ta glycémie parmi tes raccourcis. Ajoute-la avec **Ajouter aux Réglages rapides** dans le même écran de réglages.
+
+<AppCta title="Télécharge Dulce" />
+
+## Ce qui est gratuit et ce qui est Pro
+
+| Fonction | Gratuit | Dulce Pro |
+| --- | --- | --- |
+| Widgets de l'écran d'accueil | Oui | Oui |
+| Tuile des Réglages rapides | Oui | Oui |
+| Notification en direct sur l'écran verrouillé | | Oui |
+| Puce dans la barre d'état (Android 16) | | Oui |
+| Widgets mis à jour en arrière-plan | | Oui |
+| App montre Wear OS | | Oui |
+
+Dulce Pro a 14 jours d'essai gratuit. Voir <PageLink to="/pro">ce que comprend Dulce Pro</PageLink>.
+
+## À quel point le chiffre est récent
+
+Le FreeStyle Libre via LibreLinkUp donne environ une mesure par minute ; Dexcom Share et CareLink, environ toutes les 5 minutes. Chaque endroit indique l'ancienneté de la mesure.
+
+## Sur ta montre aussi
+
+La même mesure peut arriver à ton poignet : vois <ArticleLink to="wear-os-glucose">la glycémie sur une Galaxy Watch ou une Pixel Watch</ArticleLink>. Les alertes de glycémie basse et haute, à tes propres seuils, viennent de l'app Dulce sous forme de notifications, indépendamment du widget ; notre <ArticleLink to="alerts">guide des alertes</ArticleLink> les explique.
+
+Si Dulce n'arrive pas à se connecter à LibreLinkUp, vois <ArticleLink to="librelinkup-not-working">LibreLinkUp ne fonctionne pas</ArticleLink>.
+
+<Callout type="warning">
+Dulce affiche des mesures que ton capteur a déjà faites. Ce n'est pas un dispositif médical et il ne remplace ni l'app ni les alarmes de ton capteur. Avant d'agir sur un chiffre, vérifie-le avec ton capteur et suis le plan convenu avec ton équipe soignante.
+</Callout>
