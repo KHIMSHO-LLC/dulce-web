@@ -309,7 +309,8 @@
       "generic": "Etwas ist schiefgelaufen. Bitte versuch es noch einmal.",
       "rateLimit": "Zu viele Versuche. Bitte warte einen Moment.",
       "alreadyJoined": "Diese E-Mail steht schon auf der Liste. Danke!",
-      "invalidEmail": "Diese E-Mail-Adresse scheint nicht gültig zu sein."
+      "invalidEmail": "Diese E-Mail-Adresse scheint nicht gültig zu sein.",
+      "consentRequired": "Bitte setz das Häkchen, um der E-Mail zuzustimmen."
     }
   },
   "languageSwitcher": {

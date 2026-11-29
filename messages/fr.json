@@ -309,7 +309,8 @@
       "generic": "Une erreur s'est produite. Réessaie.",
       "rateLimit": "Trop de tentatives. Patiente un instant.",
       "alreadyJoined": "Cet e-mail est déjà sur la liste. Merci !",
-      "invalidEmail": "Cet e-mail ne semble pas valide."
+      "invalidEmail": "Cet e-mail ne semble pas valide.",
+      "consentRequired": "Coche la case pour accepter l'e-mail."
     }
   },
   "languageSwitcher": {

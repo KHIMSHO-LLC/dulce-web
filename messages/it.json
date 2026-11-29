@@ -309,7 +309,8 @@
       "generic": "Qualcosa è andato storto. Riprova.",
       "rateLimit": "Troppi tentativi. Aspetta un momento.",
       "alreadyJoined": "Questa email è già nella lista. Grazie!",
-      "invalidEmail": "Questa email non sembra valida."
+      "invalidEmail": "Questa email non sembra valida.",
+      "consentRequired": "Spunta la casella per accettare l'email."
     }
   },
   "languageSwitcher": {

@@ -309,7 +309,8 @@
       "generic": "Er ging iets mis. Probeer het opnieuw.",
       "rateLimit": "Te veel pogingen. Wacht even.",
       "alreadyJoined": "Dit e-mailadres staat al op de lijst. Bedankt!",
-      "invalidEmail": "Dit e-mailadres lijkt niet geldig."
+      "invalidEmail": "Dit e-mailadres lijkt niet geldig.",
+      "consentRequired": "Vink het vakje aan om akkoord te gaan met de e-mail."
     }
   },
   "languageSwitcher": {

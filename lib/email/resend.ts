@@ -72,8 +72,10 @@ hola@dulceglucosa.com`,
 
 export async function sendWaitlistConfirmation(
   email: string,
-  locale: WaitlistLocale,
+  siteLocale: string,
 ): Promise<{ sent: boolean; reason?: string }> {
+  // The confirmation is written in the five core languages; the others get English.
+  const locale: WaitlistLocale = siteLocale in subjects ? (siteLocale as WaitlistLocale) : "en";
   const client = resendClient();
   if (!client) {
     return { sent: false, reason: "resend-not-configured" };
