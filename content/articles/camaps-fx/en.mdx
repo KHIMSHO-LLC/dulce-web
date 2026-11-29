@@ -1,4 +1,4 @@
-**The short answer:** CamAPS FX does not share your glucose in a way Dulce can read directly. On **Android** there is a route that works today: a notification reader on the phone that runs CamAPS FX (**xDrip+** in Companion mode, **GlucoDataHandler** or **Strimma**) uploads your readings to a **Nightscout** site, and Dulce reads that site. On **iPhone** there is no live route today. A Libre 3 through LibreLinkUp does not work, and a Dexcom G7 through Dexcom Share is not confirmed. The sections below say what we know and what we don't.
+**The short answer:** CamAPS FX does not share your glucose in a way Dulce can read directly. On **Android** there is a route that works today: a notification reader on the phone that runs CamAPS FX (**xDrip+** in Companion mode, **GlucoDataHandler** or **Strimma**) uploads your readings to a **Nightscout** site, and Dulce reads that site. On **iPhone** it takes a spare Android phone at home that runs the CamAPS FX companion app, with the same reader and Nightscout site. A Libre 3 through LibreLinkUp does not work, and a Dexcom G7 through Dexcom Share is not confirmed. The sections below say what we know and what we don't.
 
 <Callout>
 This is an unofficial route. CamAPS FX does not support it, and the steps depend on how CamAPS FX and the reader app behave in their current versions. Dulce only displays the numbers it receives. Keep using CamAPS FX itself for its alarms and for every decision about your treatment.
@@ -9,7 +9,7 @@ This is an unofficial route. CamAPS FX does not support it, and the steps depend
 ## What works today
 
 - **Android:** CamAPS FX plus a notification reader (xDrip+ in Companion mode, GlucoDataHandler or Strimma) that uploads to Nightscout. Dulce then reads your Nightscout site. The reader takes the number from the CamAPS FX notification, so the route is the same with a Dexcom or a Libre 3. We have not tested every combination: we rely on the readers' own documentation for that.
-- **iPhone:** no live route. CamAPS FX can send data to Glooko, and Glooko can feed Nightscout, but the readings arrive hours late. That can fill a chart, but it is not suited to alerts, and it is experimental.
+- **iPhone:** only through a spare Android phone that runs the CamAPS FX companion app (see below). CamAPS FX can also send data to Glooko, and Glooko can feed Nightscout, but those readings arrive hours late: that can fill a chart, but it is not suited to alerts.
 
 ## What does not work
 
@@ -53,6 +53,16 @@ In Dulce, open the sensor list and choose **CamAPS FX**, then tap **I have my Ni
 [screenshot: the Dulce Nightscout sign-in]
 
 When it connects, your readings appear on the home screen, and the Lock Screen, widgets and watch work as with any other source. See the <ArticleLink to="lock-screen">Lock Screen guide</ArticleLink> and the <ArticleLink to="family-sharing">family sharing guide</ArticleLink>.
+
+## On iPhone: a spare Android phone
+
+CamAPS FX on iPhone does not share your readings with other apps, but its companion app can follow you from another phone. If you have a spare Android phone, it can act as a small bridge at home:
+
+1. **Install the CamAPS FX companion app** on the spare Android phone and link it to your own CamAPS FX, as you would for a family member.
+2. **Set up xDrip+ and Nightscout on that phone,** as in steps 2 and 3: xDrip+ reads the number from the companion app's notification and uploads it to your Nightscout site.
+3. **Connect Nightscout in Dulce on your iPhone,** as in step 4.
+
+Leave the spare phone at home, charged, online and with battery saving off for xDrip+ and the companion app. The readings take one more hop than on Android, so expect a little more delay. We have not tested this route ourselves yet: if it works for you, or doesn't, please tell us.
 
 <AppCta title="See your CamAPS FX glucose on your Lock Screen" />
 

@@ -1,4 +1,4 @@
-**Die kurze Antwort:** CamAPS FX gibt deine Glukose nicht so frei, dass Dulce sie direkt auslesen kann. Auf **Android** gibt es einen Weg, der heute funktioniert: Ein Benachrichtigungs-Leser auf dem Handy, auf dem CamAPS FX läuft (**xDrip+** im Companion-Modus, **GlucoDataHandler** oder **Strimma**), lädt deine Werte auf eine **Nightscout**-Seite hoch, und Dulce liest diese Seite. Auf dem **iPhone** gibt es heute keinen Live-Weg. Ein Libre 3 über LibreLinkUp funktioniert nicht, und ein Dexcom G7 über Dexcom Share ist nicht bestätigt. Die Abschnitte unten sagen, was wir wissen und was nicht.
+**Die kurze Antwort:** CamAPS FX gibt deine Glukose nicht so frei, dass Dulce sie direkt auslesen kann. Auf **Android** gibt es einen Weg, der heute funktioniert: Ein Benachrichtigungs-Leser auf dem Handy, auf dem CamAPS FX läuft (**xDrip+** im Companion-Modus, **GlucoDataHandler** oder **Strimma**), lädt deine Werte auf eine **Nightscout**-Seite hoch, und Dulce liest diese Seite. Auf dem **iPhone** braucht es ein zusätzliches Android-Handy zu Hause, auf dem die CamAPS-FX-Begleiter-App läuft, mit demselben Leser und derselben Nightscout-Seite. Ein Libre 3 über LibreLinkUp funktioniert nicht, und ein Dexcom G7 über Dexcom Share ist nicht bestätigt. Die Abschnitte unten sagen, was wir wissen und was nicht.
 
 <Callout>
 Das ist ein inoffizieller Weg. CamAPS FX unterstützt ihn nicht, und die Schritte hängen davon ab, wie sich CamAPS FX und die Leser-App in ihren aktuellen Versionen verhalten. Dulce zeigt nur die Werte an, die es erhält. Nutze für die Alarme und für jede Entscheidung zu deiner Behandlung weiterhin CamAPS FX selbst.
@@ -9,7 +9,7 @@ Das ist ein inoffizieller Weg. CamAPS FX unterstützt ihn nicht, und die Schritt
 ## Was heute funktioniert
 
 - **Android:** CamAPS FX plus ein Benachrichtigungs-Leser (xDrip+ im Companion-Modus, GlucoDataHandler oder Strimma), der die Werte auf Nightscout hochlädt. Dulce liest dann deine Nightscout-Seite. Der Leser nimmt die Zahl aus der Benachrichtigung von CamAPS FX, der Weg ist also mit einem Dexcom und mit einem Libre 3 derselbe. Wir haben nicht jede Kombination getestet: Wir verlassen uns dafür auf die Dokumentation der Leser selbst.
-- **iPhone:** kein Live-Weg. CamAPS FX kann Daten an Glooko senden, und Glooko kann Nightscout füttern, aber die Werte kommen Stunden zu spät an. Damit lässt sich ein Diagramm füllen, für Alarme ist das aber nicht geeignet, und es ist experimentell.
+- **iPhone:** nur über ein zusätzliches Android-Handy, auf dem die CamAPS-FX-Begleiter-App läuft (siehe unten). CamAPS FX kann außerdem Daten an Glooko senden, und Glooko kann Nightscout füttern, aber diese Werte kommen Stunden zu spät an: Damit lässt sich ein Diagramm füllen, für Alarme ist das aber nicht geeignet.
 
 ## Was nicht funktioniert
 
@@ -53,6 +53,16 @@ Nimm die https-Adresse deiner Seite, mit einem Schrägstrich und `api/v1/` am En
 [screenshot: die Nightscout-Anmeldung in Dulce]
 
 Sobald die Verbindung steht, erscheinen deine Werte auf dem Startbildschirm, und Sperrbildschirm, Widgets und Uhr funktionieren wie bei jeder anderen Quelle. Siehe die <ArticleLink to="lock-screen">Sperrbildschirm-Anleitung</ArticleLink> und die <ArticleLink to="family-sharing">Anleitung zum Teilen mit der Familie</ArticleLink>.
+
+## Auf dem iPhone: ein zusätzliches Android-Handy
+
+CamAPS FX auf dem iPhone gibt deine Werte nicht an andere Apps weiter, aber die Begleiter-App kann dir von einem anderen Handy aus folgen. Wenn du ein Android-Handy übrig hast, kann es zu Hause als kleine Brücke dienen:
+
+1. **Installiere die CamAPS-FX-Begleiter-App** auf dem zusätzlichen Android-Handy und verknüpfe sie mit deinem eigenen CamAPS FX, so wie du es für ein Familienmitglied tun würdest.
+2. **Richte xDrip+ und Nightscout auf diesem Handy ein,** wie in Schritt 2 und 3: xDrip+ liest die Zahl aus der Benachrichtigung der Begleiter-App und lädt sie auf deine Nightscout-Seite hoch.
+3. **Verbinde Nightscout in Dulce auf deinem iPhone,** wie in Schritt 4.
+
+Lass das zusätzliche Handy zu Hause, geladen, online und mit ausgeschaltetem Akkusparen für xDrip+ und die Begleiter-App. Die Werte machen einen Zwischenschritt mehr als auf Android, rechne also mit etwas mehr Verzögerung. Wir haben diesen Weg selbst noch nicht getestet: Wenn er bei dir funktioniert oder nicht, sag uns bitte Bescheid.
 
 <AppCta title="Sieh deine CamAPS-FX-Glukose auf dem Sperrbildschirm" />
 

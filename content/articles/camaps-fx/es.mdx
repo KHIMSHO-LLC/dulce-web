@@ -1,4 +1,4 @@
-**La respuesta corta:** CamAPS FX no comparte tu glucosa de una forma que Dulce pueda leer directamente. En **Android** hay una vía que funciona hoy: un lector de notificaciones en el móvil que ejecuta CamAPS FX (**xDrip+** en modo Companion, **GlucoDataHandler** o **Strimma**) sube tus lecturas a un sitio de **Nightscout**, y Dulce lee ese sitio. En **iPhone** hoy no hay ninguna vía en directo. Un Libre 3 a través de LibreLinkUp no funciona, y un Dexcom G7 a través de Dexcom Share no está confirmado. Las secciones siguientes explican lo que sabemos y lo que no.
+**La respuesta corta:** CamAPS FX no comparte tu glucosa de una forma que Dulce pueda leer directamente. En **Android** hay una vía que funciona hoy: un lector de notificaciones en el móvil que ejecuta CamAPS FX (**xDrip+** en modo Companion, **GlucoDataHandler** o **Strimma**) sube tus lecturas a un sitio de **Nightscout**, y Dulce lee ese sitio. En **iPhone** hace falta un móvil Android extra en casa que ejecute la app de seguimiento de CamAPS FX, con el mismo lector y el mismo sitio de Nightscout. Un Libre 3 a través de LibreLinkUp no funciona, y un Dexcom G7 a través de Dexcom Share no está confirmado. Las secciones siguientes explican lo que sabemos y lo que no.
 
 <Callout>
 Esta vía no es oficial. CamAPS FX no la admite, y los pasos dependen de cómo se comporten CamAPS FX y la app lectora en sus versiones actuales. Dulce solo muestra los números que recibe. Sigue usando la propia CamAPS FX para sus alarmas y para cualquier decisión sobre tu tratamiento.
@@ -9,7 +9,7 @@ Esta vía no es oficial. CamAPS FX no la admite, y los pasos dependen de cómo s
 ## Qué funciona hoy
 
 - **Android:** CamAPS FX más un lector de notificaciones (xDrip+ en modo Companion, GlucoDataHandler o Strimma) que sube las lecturas a Nightscout. Dulce lee después tu sitio de Nightscout. El lector toma el número de la notificación de CamAPS FX, así que la vía es la misma con un Dexcom o con un Libre 3. No hemos probado todas las combinaciones: nos basamos en la documentación de los propios lectores.
-- **iPhone:** ninguna vía en directo. CamAPS FX puede enviar datos a Glooko y Glooko puede alimentar Nightscout, pero las lecturas llegan con horas de retraso. Eso sirve para rellenar una gráfica, pero no para alertas, y es experimental.
+- **iPhone:** solo a través de un móvil Android extra que ejecute la app de seguimiento de CamAPS FX (mira más abajo). CamAPS FX también puede enviar datos a Glooko, y Glooko puede alimentar Nightscout, pero esas lecturas llegan con horas de retraso: sirve para rellenar una gráfica, pero no para alertas.
 
 ## Qué no funciona
 
@@ -53,6 +53,16 @@ En Dulce, abre la lista de sensores y elige **CamAPS FX**. Toca **Tengo mi direc
 [screenshot: el inicio de sesión de Nightscout en Dulce]
 
 Cuando se conecte, tus lecturas aparecerán en la pantalla de inicio, y la pantalla de bloqueo, los widgets y el reloj funcionarán igual que con cualquier otra fuente. Mira la <ArticleLink to="lock-screen">guía de la pantalla de bloqueo</ArticleLink> y la <ArticleLink to="family-sharing">guía de compartir con la familia</ArticleLink>.
+
+## En iPhone: un móvil Android extra
+
+CamAPS FX en iPhone no comparte tus lecturas con otras apps, pero su app de seguimiento puede seguirte desde otro móvil. Si tienes un móvil Android que no usas, puede hacer de pequeño puente en casa:
+
+1. **Instala la app de seguimiento de CamAPS FX** en el móvil Android extra y vincúlala a tu propio CamAPS FX, como harías con un familiar.
+2. **Configura xDrip+ y Nightscout en ese móvil,** como en los pasos 2 y 3: xDrip+ lee el número de la notificación de la app de seguimiento y lo sube a tu sitio de Nightscout.
+3. **Conecta Nightscout en Dulce, en tu iPhone,** como en el paso 4.
+
+Deja el móvil extra en casa, cargado, con conexión y con el ahorro de batería desactivado para xDrip+ y la app de seguimiento. Las lecturas dan un salto más que en Android, así que espera algo más de retraso. Todavía no hemos probado esta vía nosotros: si te funciona, o no, cuéntanoslo.
 
 <AppCta title="Mira tu glucosa de CamAPS FX en la pantalla de bloqueo" />
 
