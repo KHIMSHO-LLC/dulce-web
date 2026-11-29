@@ -741,6 +741,69 @@ export async function fetchRcChart(
   return request(adminKey, `/ref/admin/rc/chart?${q.toString()}`);
 }
 
+export type SourcesDays = 7 | 30 | 90;
+
+/** The App Store / RevenueCat proxies answer 200 with ok true/false. */
+export type SourcesResult<T> =
+  | { ok: true; data: T; fetchedAt: number | string }
+  | { ok: false; status?: number; error: string };
+
+export interface SourcesData {
+  from: string;
+  to: string;
+  total: number;
+  types: { type: string; count: number }[];
+  countries: { cc: string; count: number; byType: Record<string, number> }[];
+}
+
+export interface CampaignsData {
+  from: string;
+  to: string;
+  namedTotal: number;
+  apps: { source: string | null; count: number }[];
+  campaigns: {
+    type: string;
+    source: string | null;
+    campaign: string | null;
+    count: number;
+    countries: Record<string, number>;
+  }[];
+}
+
+export interface CountryRow {
+  cc: string;
+  downloads: number;
+  redownloads: number;
+  trials: number;
+  paying: number;
+  revenueUsd: number;
+}
+
+export interface CountriesData {
+  from: string;
+  to: string;
+  salesFrom: string;
+  salesTo: string;
+  total: Omit<CountryRow, "cc">;
+  rows: CountryRow[];
+}
+
+function appstorePath(kind: string, days: SourcesDays, fresh?: boolean): string {
+  return `/ref/admin/appstore/${kind}?days=${days}${fresh ? "&fresh=1" : ""}`;
+}
+
+export function fetchAppStoreSources(adminKey: string, days: SourcesDays, fresh?: boolean) {
+  return request<SourcesResult<SourcesData>>(adminKey, appstorePath("sources", days, fresh));
+}
+
+export function fetchAppStoreCampaigns(adminKey: string, days: SourcesDays, fresh?: boolean) {
+  return request<SourcesResult<CampaignsData>>(adminKey, appstorePath("campaigns", days, fresh));
+}
+
+export function fetchAppStoreCountries(adminKey: string, days: SourcesDays, fresh?: boolean) {
+  return request<SourcesResult<CountriesData>>(adminKey, appstorePath("countries", days, fresh));
+}
+
 export async function createCode(adminKey: string, input: NewCodeInput): Promise<RefCode> {
   return request<RefCode>(adminKey, "/ref/admin/codes", {
     method: "POST",

@@ -38,6 +38,7 @@ const TABS = [
   { href: "/partners", label: "Overview" },
   { href: "/partners/referrals", label: "Partners" },
   { href: "/partners/usage", label: "Usage" },
+  { href: "/partners/sources", label: "Sources" },
   { href: "/partners/cancellations", label: "Cancellations" },
   { href: "/partners/users", label: "Users" },
   { href: "/partners/banners", label: "Banners" },
@@ -48,9 +49,10 @@ function Nav({ onLogout }: { onLogout: () => void }) {
   return (
     <div className="border-b border-border-subtle bg-card/70 backdrop-blur">
       <div className="container-page flex flex-wrap items-center justify-between gap-4 py-4">
-        <div className="flex items-center gap-6">
-          <span className="text-label font-bold text-foreground">Dulce admin</span>
-          <nav className="flex items-center gap-1">
+        <div className="flex min-w-0 max-w-full items-center gap-6">
+          <span className="shrink-0 text-label font-bold text-foreground">Dulce admin</span>
+          {/* Scrolls sideways on a phone instead of widening the page. */}
+          <nav className="flex min-w-0 items-center gap-1 overflow-x-auto">
             {TABS.map((tab) => {
               const active = pathname === tab.href;
               return (
@@ -58,7 +60,7 @@ function Nav({ onLogout }: { onLogout: () => void }) {
                   key={tab.href}
                   href={tab.href}
                   aria-current={active ? "page" : undefined}
-                  className={`h-9 px-3 inline-flex items-center rounded-[var(--radius-button-sm)] text-label font-semibold transition-colors ${
+                  className={`h-9 shrink-0 whitespace-nowrap px-3 inline-flex items-center rounded-[var(--radius-button-sm)] text-label font-semibold transition-colors ${
                     active
                       ? "bg-accent-soft text-accent"
                       : "text-muted hover:text-foreground hover:bg-accent-soft/60"
