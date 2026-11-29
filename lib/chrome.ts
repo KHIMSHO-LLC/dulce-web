@@ -5,9 +5,9 @@
  */
 
 /** Chrome Web Store listing. Fill in the listing URL when it is published. */
-export const CHROME_STORE_URL = "";
+export const CHROME_STORE_URL = "https://chromewebstore.google.com/detail/ekopdamggidekogjdlpoiklhhldddfaf";
 /** Set to true when the listing is live; until then the page shows "coming soon" and no link. */
-export const CHROME_STORE_LIVE = false;
+export const CHROME_STORE_LIVE = true;
 
 export type ChromeShot = { src: string; width: number; height: number };
 
