@@ -21,8 +21,9 @@ export function PrivacyEn() {
       <h3>2.1 Website</h3>
       <ul>
         <li>
-          <strong>Android waitlist:</strong> your email, selected language, the page or placement
-          where you signed up, and a pseudonymous IP hash used for abuse prevention.
+          <strong>Android waitlist:</strong> your email, selected language and the page or
+          placement where you signed up. Resend delivers your sign-up by email to our support
+          inbox and sends a confirmation to you.
         </li>
         <li>
           <strong>Beta interest form, if you submitted one:</strong> name, email, CGM device,
@@ -34,8 +35,8 @@ export function PrivacyEn() {
         </li>
         <li>
           <strong>Minimal technical data:</strong> a pseudonymous hash (SHA-256) of your IP
-          combined with a daily-rotating salt, used to throttle form abuse. The waitlist and
-          beta records include this hash until the associated record is deleted. Rate-limit
+          combined with a daily-rotating salt, used to throttle form abuse. Beta records
+          include this hash until the associated record is deleted. Rate-limit
           counters are temporary. We do not store the raw IP directly.
         </li>
         <li>
@@ -665,9 +666,8 @@ export function PrivacyEn() {
         </li>
         <li>
           <strong>Android waitlist:</strong> until 6 months after Android launch, or until you
-          ask to be removed. The current signup store does not automatically expire these rows;
-          deletion requires a manual cleanup or your request. The associated IP hash is kept
-          with the row for the same period.
+          ask to be removed. Sign-ups are kept as emails in our support inbox and are deleted
+          manually; copies may remain in Resend&apos;s systems under its retention settings.
         </li>
         <li>
           <strong>Beta interest form:</strong> for the beta period plus 12 months. These records
@@ -738,10 +738,10 @@ export function PrivacyEn() {
           <strong>Garmin</strong> — only if you link a Garmin watch: the Garmin Connect app on your phone carries the data the watch requests, and Garmin stores the activities with glucose from the data field in your Garmin account (section 2.9). Garmin&apos;s privacy policy applies.
         </li>
         <li>
-          <strong>Supabase</strong> (waitlist and beta storage) — hosted in the EU (eu-west-3).
+          <strong>Supabase</strong> (beta storage) — hosted in the EU (eu-west-3).
         </li>
         <li>
-          <strong>Resend</strong> (contact form delivery and waitlist confirmation email) and{" "}
+          <strong>Resend</strong> (delivery of contact form messages and Android waitlist sign-ups, and their confirmation emails) and{" "}
           <strong>Vercel</strong>{" "}
           (website hosting and aggregated web analytics).
         </li>

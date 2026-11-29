@@ -20,7 +20,7 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Previous version (valid until ${until})`,
     items: {
       privacy: [
-        "Chrome extension (optional): if you link the Dulce extension for Chrome, Edge or Brave, it shows your glucose in that browser; anyone using that browser profile can see it, and you can remove the computer at any time (section 2.10).",
+        "Android waitlist: sign-ups are now delivered by email (Resend) to our support inbox instead of being stored in a database, and no IP hash is kept with them (sections 2.1, 6 and 7).",
       ],
       terms: [
         "Saved chart history now includes your logbook, and sharing shows followers only the shared entries (sections 2 and 8.1).",
@@ -32,7 +32,7 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Versión anterior (vigente hasta el ${until})`,
     items: {
       privacy: [
-        "Extensión para Chrome (opcional): si vinculas la extensión de Dulce para Chrome, Edge o Brave, muestra tu glucosa en ese navegador; cualquiera que use ese perfil del navegador puede verla, y puedes quitar el ordenador cuando quieras (apartado 2.10).",
+        "Lista de espera para Android: las altas llegan ahora por correo (Resend) a nuestro buzón de soporte en lugar de guardarse en una base de datos, y ya no se guarda con ellas ningún hash de IP (apartados 2.1, 6 y 7).",
       ],
       terms: [
         "El historial guardado incluye ahora tu diario, y al compartir los seguidores solo ven las entradas compartidas (apartados 2 y 8.1).",
@@ -44,7 +44,7 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Vorherige Fassung (gültig bis ${until})`,
     items: {
       privacy: [
-        "Chrome-Erweiterung (optional): Wenn du die Dulce-Erweiterung für Chrome, Edge oder Brave verbindest, zeigt sie deinen Glukosewert in diesem Browser; jeder, der dieses Browserprofil nutzt, kann ihn sehen, und du kannst den Computer jederzeit entfernen (Abschnitt 2.10).",
+        "Android-Warteliste: Anmeldungen kommen jetzt per E-Mail (Resend) in unser Support-Postfach, statt in einer Datenbank gespeichert zu werden, und es wird kein IP-Hash mehr mit ihnen gespeichert (Abschnitte 2.1, 6 und 7).",
       ],
       terms: [
         "Der gespeicherte Kurvenverlauf umfasst jetzt dein Logbuch; beim Teilen sehen Follower nur die geteilten Einträge (Abschnitte 2 und 8.1).",
@@ -56,7 +56,7 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Version précédente (en vigueur jusqu'au ${until})`,
     items: {
       privacy: [
-        "Extension pour Chrome (facultatif) : si tu associes l’extension Dulce pour Chrome, Edge ou Brave, elle affiche ta glycémie dans ce navigateur ; toute personne qui utilise ce profil de navigateur peut la voir, et tu peux retirer l’ordinateur à tout moment (section 2.10).",
+        "Liste d’attente Android : les inscriptions arrivent désormais par e-mail (Resend) dans notre boîte de support au lieu d’être stockées dans une base de données, et aucun hachage IP n’est plus conservé avec elles (sections 2.1, 6 et 7).",
       ],
       terms: [
         "L’historique enregistré inclut maintenant ton journal ; en partageant, tes abonnés ne voient que les entrées partagées (sections 2 et 8.1).",
@@ -68,7 +68,7 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Versione precedente (valida fino al ${until})`,
     items: {
       privacy: [
-        "Estensione per Chrome (facoltativa): se colleghi l’estensione Dulce per Chrome, Edge o Brave, mostra la tua glicemia in quel browser; chiunque usi quel profilo del browser può vederla, e puoi rimuovere il computer in qualsiasi momento (sezione 2.10).",
+        "Lista d’attesa Android: le iscrizioni arrivano ora via email (Resend) nella nostra casella di supporto invece di essere salvate in un database, e non viene più conservato alcun hash IP con esse (sezioni 2.1, 6 e 7).",
       ],
       terms: [
         "La cronologia salvata include ora il tuo diario; condividendo, i follower vedono solo le voci condivise (sezioni 2 e 8.1).",

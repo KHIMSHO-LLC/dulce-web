@@ -21,8 +21,9 @@ export function PrivacyFr() {
       <h3>2.1 Site web</h3>
       <ul>
         <li>
-          <strong>Liste d&apos;attente Android :</strong> ton e-mail, la langue choisie, la page ou
-          l&apos;emplacement où tu t&apos;es inscrit et un hachage pseudonyme de ton IP pour prévenir les abus.
+          <strong>Liste d&apos;attente Android :</strong> ton e-mail, la langue choisie et la page ou
+          l&apos;emplacement où tu t&apos;es inscrit. Resend nous transmet ton inscription par e-mail
+          dans notre boîte de support et t&apos;envoie une confirmation.
         </li>
         <li>
           <strong>Formulaire d&apos;intérêt pour la bêta, si tu en as envoyé un :</strong> nom,
@@ -35,7 +36,7 @@ export function PrivacyFr() {
         <li>
           <strong>Données techniques minimales :</strong> un hachage pseudonymisé (SHA-256) de ton
           adresse IP combiné à un sel renouvelé chaque jour, utilisé pour limiter les abus des
-          formulaires. Les lignes de liste d&apos;attente et de bêta contiennent ce hachage jusqu&apos;à
+          formulaires. Les lignes de bêta contiennent ce hachage jusqu&apos;à
           la suppression de la ligne. Les compteurs de limitation sont temporaires. Nous ne
           stockons pas directement l&apos;IP brute.
         </li>
@@ -687,9 +688,9 @@ export function PrivacyFr() {
         </li>
         <li>
           <strong>Liste d&apos;attente Android :</strong> jusqu&apos;à six mois après le lancement
-          d&apos;Android ou jusqu&apos;à ta demande de suppression. Le stockage actuel ne supprime pas
-          automatiquement les lignes ; une suppression manuelle ou ta demande est nécessaire.
-          Le hachage IP associé est conservé avec la ligne pendant la même durée.
+          d&apos;Android ou jusqu&apos;à ta demande de suppression. Les inscriptions sont conservées
+          sous forme d&apos;e-mails dans notre boîte de support et supprimées manuellement ; des copies
+          peuvent rester dans les systèmes de Resend selon ses paramètres de conservation.
         </li>
         <li>
           <strong>Formulaire d&apos;intérêt pour la bêta :</strong> pendant la bêta et les 12 mois
@@ -782,12 +783,12 @@ export function PrivacyFr() {
           <strong>Garmin</strong> : uniquement si tu associes une montre Garmin. L&apos;app Garmin Connect de ton téléphone transporte les données que demande la montre, et Garmin enregistre dans ton compte Garmin les activités contenant la glycémie du champ de données (section 2.9). La politique de confidentialité de Garmin s&apos;applique.
         </li>
         <li>
-          <strong>Supabase</strong> (stockage de la liste d&apos;attente et de la bêta) : hébergé
+          <strong>Supabase</strong> (stockage de la bêta) : hébergé
           dans l&apos;UE (eu-west-3).
         </li>
         <li>
-          <strong>Resend</strong> (envoi des formulaires de contact et e-mail de confirmation de
-          la liste d&apos;attente) et{" "}
+          <strong>Resend</strong> (envoi des messages du formulaire de contact et des inscriptions
+          à la liste d&apos;attente Android, ainsi que de leurs e-mails de confirmation) et{" "}
           <strong>Vercel</strong> (hébergement du site et statistiques web agrégées).
         </li>
         <li>

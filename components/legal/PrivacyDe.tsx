@@ -21,9 +21,9 @@ export function PrivacyDe() {
       <h3>2.1 Website</h3>
       <ul>
         <li>
-          <strong>Android-Warteliste:</strong> deine E-Mail-Adresse, die ausgewählte Sprache,
-          die Seite oder Platzierung deiner Anmeldung und ein pseudonymer IP-Hash zum Schutz vor
-Missbrauch.
+          <strong>Android-Warteliste:</strong> deine E-Mail-Adresse, die ausgewählte Sprache und
+          die Seite oder Platzierung deiner Anmeldung. Resend stellt deine Anmeldung per E-Mail
+          an unser Support-Postfach zu und sendet dir eine Bestätigung.
         </li>
         <li>
           <strong>Beta-Interessenformular, falls du eines gesendet hast:</strong> Name, E-Mail,
@@ -36,7 +36,7 @@ Missbrauch.
         <li>
           <strong>Minimale technische Daten:</strong> ein pseudonymer Hash (SHA-256) deiner
           IP-Adresse, kombiniert mit einem täglich wechselnden Salt, um Missbrauch der Formulare
-          zu begrenzen. Wartelisten- und Beta-Datensätze enthalten diesen Hash, bis der jeweilige
+          zu begrenzen. Beta-Datensätze enthalten diesen Hash, bis der jeweilige
           Datensatz gelöscht wird. Rate-Limit-Zähler sind temporär. Die rohe IP-Adresse speichern
           wir nicht direkt.
         </li>
@@ -672,9 +672,9 @@ Missbrauch.
         </li>
         <li>
           <strong>Android-Warteliste:</strong> bis sechs Monate nach dem Android-Start oder bis
-          du die Löschung beantragst. Im aktuellen Speicher laufen diese Datensätze nicht
-          automatisch ab; sie werden manuell oder auf Anfrage gelöscht. Der zugehörige IP-Hash
-          bleibt ebenso lange im Datensatz.
+          du die Löschung beantragst. Anmeldungen werden als E-Mails in unserem Support-Postfach
+          aufbewahrt und manuell gelöscht; Kopien können nach dessen Aufbewahrungseinstellungen
+          in den Systemen von Resend verbleiben.
         </li>
         <li>
           <strong>Beta-Interessenformular:</strong> für die Dauer der Beta plus 12 Monate. Auch
@@ -763,12 +763,12 @@ Missbrauch.
           <strong>Garmin</strong>: nur wenn du eine Garmin-Uhr verbindest. Die Garmin Connect App auf deinem Telefon überträgt die Daten, die die Uhr abfragt, und Garmin speichert die Aktivitäten mit Glukosewerten aus dem Datenfeld in deinem Garmin-Konto (Abschnitt 2.9). Es gilt Garmins Datenschutzerklärung.
         </li>
         <li>
-          <strong>Supabase</strong> (Speicher für Warteliste und Beta): gehostet in der EU
+          <strong>Supabase</strong> (Speicher für die Beta): gehostet in der EU
           (eu-west-3).
         </li>
         <li>
-          <strong>Resend</strong> (Zustellung des Kontaktformulars und Bestätigungs-E-Mail der
-          Warteliste) sowie{" "}
+          <strong>Resend</strong> (Zustellung der Nachrichten aus dem Kontaktformular und der
+          Anmeldungen zur Android-Warteliste sowie der Bestätigungs-E-Mails) sowie{" "}
           <strong>Vercel</strong> (Hosting der Website und zusammengefasste Web-Statistik).
         </li>
         <li>

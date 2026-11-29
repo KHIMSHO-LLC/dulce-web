@@ -21,8 +21,9 @@ export function PrivacyIt() {
       <h3>2.1 Sito web</h3>
       <ul>
         <li>
-          <strong>Lista d&apos;attesa Android:</strong> la tua email, la lingua scelta, la pagina o
-          posizione in cui ti sei iscritto e un hash pseudonimo del tuo IP per prevenire abusi.
+          <strong>Lista d&apos;attesa Android:</strong> la tua email, la lingua scelta e la pagina o
+          posizione in cui ti sei iscritto. Resend ci consegna la tua iscrizione via email nella
+          nostra casella di supporto e ti invia una conferma.
         </li>
         <li>
           <strong>Modulo di interesse per la beta, se ne hai inviato uno:</strong> nome, email,
@@ -35,7 +36,7 @@ export function PrivacyIt() {
         <li>
           <strong>Dati tecnici minimi:</strong> un hash pseudonimizzato (SHA-256) del tuo indirizzo IP
           combinato con un salt che cambia ogni giorno, usato per limitare gli abusi dei moduli.
-          I record della lista d&apos;attesa e della beta includono questo hash fino alla loro
+          I record della beta includono questo hash fino alla loro
           cancellazione. I contatori di limitazione sono temporanei. Non conserviamo direttamente
           l&apos;IP in chiaro.
         </li>
@@ -667,9 +668,9 @@ export function PrivacyIt() {
         </li>
         <li>
           <strong>Lista d&apos;attesa Android:</strong> fino a sei mesi dopo il lancio di Android o
-          finché chiedi la cancellazione. L&apos;archivio attuale non elimina automaticamente i
-          record; serve una cancellazione manuale o la tua richiesta. L&apos;hash IP associato resta
-          nel record per lo stesso periodo.
+          finché chiedi la cancellazione. Le iscrizioni sono conservate come email nella nostra
+          casella di supporto e cancellate manualmente; possono restare copie nei sistemi di Resend
+          secondo le sue impostazioni di conservazione.
         </li>
         <li>
           <strong>Modulo di interesse per la beta:</strong> per la durata della beta più 12 mesi.
@@ -760,12 +761,12 @@ export function PrivacyIt() {
           <strong>Garmin</strong>: solo se colleghi un orologio Garmin. L&apos;app Garmin Connect sul tuo telefono trasporta i dati che l&apos;orologio richiede, e Garmin conserva nel tuo account Garmin le attività con la glicemia del campo dati (sezione 2.9). Si applica l&apos;informativa sulla privacy di Garmin.
         </li>
         <li>
-          <strong>Supabase</strong> (archivio di lista d&apos;attesa e beta): ospitato nell&apos;UE
+          <strong>Supabase</strong> (archivio della beta): ospitato nell&apos;UE
           (eu-west-3).
         </li>
         <li>
-          <strong>Resend</strong> (invio dei moduli di contatto ed email di conferma della lista
-          d&apos;attesa) e{" "}
+          <strong>Resend</strong> (invio dei messaggi del modulo di contatto e delle iscrizioni alla
+          lista d&apos;attesa Android, e delle relative email di conferma) e{" "}
           <strong>Vercel</strong> (hosting del sito e analisi web aggregate).
         </li>
         <li>
