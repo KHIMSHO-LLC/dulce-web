@@ -1270,5 +1270,101 @@
       "subtitle": "Dulce er gratis i App Store. Chrome på en datamaskin er en del av Dulce Pro, med 14 dagers gratis prøveperiode."
     },
     "disclaimer": "Chrome og Chrome Nettmarked er varemerker for Google LLC. Microsoft Edge er et varemerke for Microsoft Corporation. Brave er et varemerke for Brave Software, Inc. Dulce er uavhengig og ikke tilknyttet eller godkjent av dem. Dulce er ikke medisinsk utstyr og erstatter ikke sensorens alarmer. Bildene viser eksempeldata."
+  },
+  "affiliates": {
+    "nav": "Partnerprogram",
+    "title": "Dulce-partnerprogram: del Dulce og tjen penger",
+    "description": "Vi bygger et partner- og anbefalingsprogram for Dulce. Innholdsskapere, administratorer av fellesskap, bloggere og folk som bruker Dulce kan få sin egen lenke og tjene når andre abonnerer. Skriv til oss hvis du vil være med tidlig.",
+    "kicker": "Partnerprogram · Under arbeid",
+    "headline": "Del Dulce. Tjen sammen med oss.",
+    "lead": "Vi bygger et partnerprogram: din egen lenke eller kode, et velkomsttilbud til menneskene du tar med og en andel av det de betaler for Dulce Pro. Det er ikke åpent for alle ennå. Vil du være med, skriv til oss, så tar vi kontakt.",
+    "ctaEmail": "Skriv til oss",
+    "ctaHow": "Slik skal det fungere",
+    "status": "Ikke åpent ennå. Detaljer kan fortsatt endre seg.",
+    "whoTitle": "Hvem det er for",
+    "whoLead": "Du trenger ikke være kjent. Hvis folk allerede spør deg hvilken app du bruker, er det nok.",
+    "who": [
+      {
+        "title": "Folk som bruker Dulce",
+        "body": "Du liker appen, og venner eller andre foreldre spør om den. Del lenken din i stedet for å forklare hver gang."
+      },
+      {
+        "title": "Innholdsskapere",
+        "body": "Du snakker om livet med diabetes på TikTok, Instagram, YouTube eller Facebook."
+      },
+      {
+        "title": "Grupper og fellesskap",
+        "body": "Du driver en gruppe, et forum eller en lokal forening for mennesker med diabetes og familiene deres."
+      },
+      {
+        "title": "Nettsteder og blogger",
+        "body": "Du skriver guider, anmeldelser eller nyhetsbrev om CGM-sensorer og diabetesteknologi."
+      }
+    ],
+    "howTitle": "Slik skal det fungere",
+    "howLead": "Dette er planen vi bygger på. Vi bekrefter de nøyaktige vilkårene med deg før du starter.",
+    "steps": [
+      {
+        "title": "Du får din egen lenke og kode",
+        "body": "En personlig kode og en lenke som åpner Dulce i App Store. Du kan dele dem hvor som helst."
+      },
+      {
+        "title": "Menneskene dine får et velkomsttilbud",
+        "body": "De skriver inn koden din i appen (Innstillinger › Løs inn en kode) eller trykker på lenken din, og ser et tilbud laget for dem."
+      },
+      {
+        "title": "Du tjener en andel",
+        "body": "Når noen du har tatt med abonnerer på Dulce Pro, får du en andel av det de betaler. Du ser menneskene dine og inntjeningen din på din egen private side."
+      }
+    ],
+    "writeTitle": "Hva du kan skrive i e-posten",
+    "writeLead": "Noen få linjer er nok. Det hjelper oss å svare raskere:",
+    "write": [
+      "Hvem du er og hvordan du kjenner Dulce",
+      "Hvor du vil dele det (lenker til profilen, gruppen eller nettstedet ditt)",
+      "Omtrent hvor mange du når",
+      "Landet og språket ditt"
+    ],
+    "rulesTitle": "Ærlig deling",
+    "rules": [
+      "Si tydelig at det er din partnerlenke.",
+      "Ingen medisinske løfter: Dulce viser glukosen din, det behandler ingenting.",
+      "Ingen spam: ikke legg ut lenken din der gruppereglene ikke tillater det."
+    ],
+    "faqTitle": "Spørsmål",
+    "faq": [
+      {
+        "q": "Er programmet åpent nå?",
+        "a": "Ikke for alle ennå. Vi setter det opp og snakker med de første partnerne. Skriv til oss, så forteller vi hva vi kan tilby deg nå og når programmet åpner."
+      },
+      {
+        "q": "Koster det noe?",
+        "a": "Nei. Det er gratis å være med, og du betaler aldri noe."
+      },
+      {
+        "q": "Trenger jeg et stort publikum?",
+        "a": "Nei. En liten gruppe eller noen få venner som stoler på deg er en god start."
+      },
+      {
+        "q": "Hvor mye tjener jeg?",
+        "a": "En andel av det menneskene du tar med betaler for Dulce Pro. Hvor stor andelen er og hvor lenge den varer, avhenger av partneren og avtales med deg før du starter."
+      },
+      {
+        "q": "Hvordan blir jeg betalt?",
+        "a": "Vi avtaler utbetalingsmåten med deg før du starter."
+      },
+      {
+        "q": "Må jeg bruke Dulce selv?",
+        "a": "Det hjelper, siden du kan vise det ærlig, men det er ikke et krav."
+      }
+    ],
+    "cta": {
+      "title": "Interessert?",
+      "subtitle": "Skriv til oss. Vi leser hver e-post og svarer selv."
+    },
+    "mail": {
+      "subject": "Dulce-partnerprogram",
+      "body": "Hei Dulce-teamet,\n\njeg vil gjerne være med i partnerprogrammet.\n\nHvem jeg er:\nHvor jeg ville delt Dulce (lenker):\nOmtrent hvor mange jeg når:\nLand og språk:\n"
+    }
   }
 }

@@ -81,6 +81,7 @@ Dulce never asks what type of diabetes someone has: it shows what a supported se
 - [Set up LibreLinkUp](${url("en", "/setup")}): LibreLink vs LibreLinkUp and the 4 steps to connect Dulce (Spanish: ${url("es", "/setup")})
 - [LibreLinkUp status](${url("en", "/librelinkup-status")}): whether LibreLinkUp is working right now, measured by Dulce's server (Spanish: ${url("es", "/librelinkup-status")})
 - [Free vs Pro](${url("en", "/pro")}): what each plan includes and how the trial works
+- [Partner program](${url("en", "/affiliates")}): the partner and referral program Dulce is building (personal link or code, a share of Pro payments); not open to everyone yet, write to hola@dulceglucosa.com to take part
 - [Home page and FAQ](${url("en", "/")}): what Dulce does, with answers to common questions (Spanish: ${absoluteUrl("/")})
 
 ## Free tools

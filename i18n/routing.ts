@@ -84,6 +84,8 @@ export const routing = defineRouting({
     "/garmin": "/garmin",
     // Dulce for Chrome: the browser extension (extension/). Same path in every language.
     "/chrome": "/chrome",
+    // Partner / referral program (announced, sign-up by email). Same path in every language; not /partners (admin).
+    "/affiliates": "/affiliates",
     // Help centre: short how-to pages, opened from the app too (dulce-app `constants/links.ts`
     // builds `/<locale>/help/<id>`), so the slugs are fixed, not localized (content/help.ts).
     "/help": "/help",

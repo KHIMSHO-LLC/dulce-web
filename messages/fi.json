@@ -1270,5 +1270,101 @@
       "subtitle": "Dulce on ilmainen App Storessa. Chrome tietokoneella kuuluu Dulce Prohon, ja sitä voi kokeilla ilmaiseksi 14 päivää."
     },
     "disclaimer": "Chrome ja Chrome Web Store ovat Google LLC:n tavaramerkkejä. Microsoft Edge on Microsoft Corporationin tavaramerkki. Brave on Brave Software, Inc:n tavaramerkki. Dulce on itsenäinen eikä ole niihin sidoksissa tai niiden hyväksymä. Dulce ei ole lääkinnällinen laite eikä korvaa sensorisi hälytyksiä. Kuvissa on esimerkkitietoja."
+  },
+  "affiliates": {
+    "nav": "Kumppanuusohjelma",
+    "title": "Dulce-kumppanuusohjelma: jaa Dulce ja ansaitse",
+    "description": "Rakennamme Dulcelle kumppanuus- ja suosittelo-ohjelmaa. Sisällöntuottajat, yhteisöjen ylläpitäjät, bloggaajat ja Dulcea käyttävät ihmiset voivat saada oman linkin ja ansaita, kun muut tilaavat. Kirjoita meille, jos haluat mukaan alusta asti.",
+    "kicker": "Kumppanuusohjelma · Työn alla",
+    "headline": "Jaa Dulce. Ansaitse kanssamme.",
+    "lead": "Rakennamme kumppanuusohjelmaa: oma linkkisi tai koodisi, tervetuliaistarjous tuomillesi ihmisille ja osuus siitä, mitä he maksavat Dulce Prosta. Ohjelma ei ole vielä kaikille avoin. Jos haluat mukaan, kirjoita meille, niin vastaamme sinulle.",
+    "ctaEmail": "Kirjoita meille",
+    "ctaHow": "Näin se toimii",
+    "status": "Ei vielä avoinna. Tiedot voivat vielä muuttua.",
+    "whoTitle": "Kenelle se on",
+    "whoLead": "Sinun ei tarvitse olla tunnettu. Jos ihmiset jo kysyvät, mitä sovellusta käytät, se riittää.",
+    "who": [
+      {
+        "title": "Dulcen käyttäjät",
+        "body": "Pidät sovelluksesta, ja ystävät tai muut vanhemmat kysyvät siitä. Jaa linkkisi sen sijaan, että selität joka kerta."
+      },
+      {
+        "title": "Sisällöntuottajat",
+        "body": "Puhut diabeteksen kanssa elämisestä TikTokissa, Instagramissa, YouTubessa tai Facebookissa."
+      },
+      {
+        "title": "Ryhmät ja yhteisöt",
+        "body": "Ylläpidät ryhmää, keskustelupalstaa tai paikallista yhdistystä diabetesta sairastaville ja heidän perheilleen."
+      },
+      {
+        "title": "Verkkosivut ja blogit",
+        "body": "Kirjoitat oppaita, arvosteluja tai uutiskirjeitä CGM-sensoreista ja diabetesteknologiasta."
+      }
+    ],
+    "howTitle": "Näin se toimii",
+    "howLead": "Tämä on suunnitelma, jota rakennamme. Vahvistamme tarkat ehdot kanssasi ennen kuin aloitat.",
+    "steps": [
+      {
+        "title": "Saat oman linkin ja koodin",
+        "body": "Henkilökohtaisen koodin ja linkin, joka avaa Dulcen App Storessa. Voit jakaa ne missä haluat."
+      },
+      {
+        "title": "Tuomasi ihmiset saavat tervetuliaistarjouksen",
+        "body": "He syöttävät koodisi sovelluksessa (Asetukset › Lunasta koodi) tai napauttavat linkkiäsi ja näkevät heille tehdyn tarjouksen."
+      },
+      {
+        "title": "Ansaitset osuuden",
+        "body": "Kun tuomasi henkilö tilaa Dulce Pron, saat osuuden siitä, mitä hän maksaa. Näet omat ihmisesi ja ansiosi omalta yksityiseltä sivultasi."
+      }
+    ],
+    "writeTitle": "Mitä sähköpostiin kannattaa kirjoittaa",
+    "writeLead": "Muutama rivi riittää. Se auttaa meitä vastaamaan nopeammin:",
+    "write": [
+      "Kuka olet ja mistä tunnet Dulcen",
+      "Missä jakaisit sitä (linkit profiiliisi, ryhmääsi tai sivustollesi)",
+      "Suunnilleen kuinka monta ihmistä tavoitat",
+      "Maasi ja kielesi"
+    ],
+    "rulesTitle": "Reilu jakaminen",
+    "rules": [
+      "Kerro selvästi, että kyseessä on kumppanilinkkisi.",
+      "Ei lääketieteellisiä lupauksia: Dulce näyttää glukoosisi, se ei hoida mitään.",
+      "Ei roskapostia: älä julkaise linkkiäsi paikassa, jossa ryhmän säännöt eivät salli sitä."
+    ],
+    "faqTitle": "Kysymyksiä",
+    "faq": [
+      {
+        "q": "Onko ohjelma nyt avoinna?",
+        "a": "Ei vielä kaikille. Rakennamme sitä ja keskustelemme ensimmäisten kumppaneiden kanssa. Kirjoita meille, niin kerromme, mitä voimme tarjota sinulle nyt ja milloin ohjelma aukeaa."
+      },
+      {
+        "q": "Maksaako se jotain?",
+        "a": "Ei. Mukaan pääsee ilmaiseksi, etkä maksa koskaan mitään."
+      },
+      {
+        "q": "Tarvitsenko suuren yleisön?",
+        "a": "Et. Pieni ryhmä tai muutama sinuun luottava ystävä on hyvä alku."
+      },
+      {
+        "q": "Paljonko ansaitsen?",
+        "a": "Osuuden siitä, mitä tuomasi ihmiset maksavat Dulce Prosta. Osuuden tarkka suuruus ja kesto riippuvat kumppanista, ja ne sovitaan kanssasi ennen aloitusta."
+      },
+      {
+        "q": "Miten minulle maksetaan?",
+        "a": "Sovimme maksutavasta kanssasi ennen aloitusta."
+      },
+      {
+        "q": "Pitääkö minun käyttää Dulcea itse?",
+        "a": "Se auttaa, koska voit esitellä sitä rehellisesti, mutta se ei ole pakollista."
+      }
+    ],
+    "cta": {
+      "title": "Kiinnostaako?",
+      "subtitle": "Kirjoita meille. Luemme jokaisen sähköpostin ja vastaamme itse."
+    },
+    "mail": {
+      "subject": "Dulce-kumppanuusohjelma",
+      "body": "Hei Dulce-tiimi,\n\nhaluaisin mukaan kumppanuusohjelmaan.\n\nKuka olen:\nMissä jakaisin Dulcea (linkit):\nSuunnilleen kuinka monta ihmistä tavoitan:\nMaa ja kieli:\n"
+    }
   }
 }
