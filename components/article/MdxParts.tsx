@@ -162,6 +162,7 @@ export function PageLink({
     | "/tools/cgm-glossary"
     | "/sensors"
     | "/garmin"
+    | "/chrome"
     | "/pro";
   children: ReactNode;
 }) {

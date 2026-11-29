@@ -9,6 +9,7 @@ Many docs here sit outside `docs/` on purpose: scripts, agents and code comments
 | Doc | What it is |
 | --- | --- |
 | [partners-guide.md](partners-guide.md) | How to use the admin dashboard at `/partners`: partners, codes, payouts, devices. |
+| [growth-pages-2026-11-29.md](growth-pages-2026-11-29.md) | New search pages for Android, Wear OS and computer (keyword research, status, how to get them indexed). |
 | [privacy-and-seo-followups.md](privacy-and-seo-followups.md) | Questions for privacy counsel, the retention cron's status, and the Search Console / GA4 exports needed for SEO analysis (2026-10-29). |
 
 ## Elsewhere in the repo
