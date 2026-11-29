@@ -309,7 +309,8 @@
       "generic": "Jokin meni pieleen. Yritä uudelleen.",
       "rateLimit": "Liian monta yritystä. Odota hetki.",
       "alreadyJoined": "Tämä sähköposti on jo listalla. Kiitos!",
-      "invalidEmail": "Sähköpostiosoite ei näytä kelvolliselta."
+      "invalidEmail": "Sähköpostiosoite ei näytä kelvolliselta.",
+      "consentRequired": "Rastita ruutu hyväksyäksesi sähköpostin."
     }
   },
   "languageSwitcher": {

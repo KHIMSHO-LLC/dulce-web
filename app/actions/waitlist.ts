@@ -6,10 +6,13 @@ import { sendWaitlistConfirmation } from "@/lib/email/resend";
 import { checkRateLimit } from "@/lib/utils/ratelimit";
 import { hashIp } from "@/lib/utils/hash";
 import { getRequestIp } from "@/lib/utils/getRequestIp";
+import { locales } from "@/i18n/routing";
 
 const schema = z.object({
   email: z.string().email(),
-  locale: z.enum(["es", "en", "de", "fr", "it"]),
+  // Every site language: a locale missing here made the form refuse every
+  // email from that language (fi, nl, nb, sv, ru until 2026-11-29).
+  locale: z.enum(locales),
   source: z.string().max(40).optional(),
   consent: z.literal("on"),
 });
@@ -17,7 +20,7 @@ const schema = z.object({
 export type WaitlistState =
   | { status: "idle" }
   | { status: "success" }
-  | { status: "error"; code: "validation" | "rate-limit" | "already-joined" | "generic" };
+  | { status: "error"; code: "validation" | "consent" | "rate-limit" | "already-joined" | "generic" };
 
 const ONE_DAY = 24 * 60 * 60 * 1000;
 
@@ -33,7 +36,9 @@ export async function joinWaitlist(
   });
 
   if (!parsed.success) {
-    return { status: "error", code: "validation" };
+    const consentMissing = parsed.error.issues.some((i) => i.path[0] === "consent");
+    const emailBad = parsed.error.issues.some((i) => i.path[0] === "email");
+    return { status: "error", code: consentMissing && !emailBad ? "consent" : "validation" };
   }
 
   const ip = await getRequestIp();

@@ -309,7 +309,8 @@
       "generic": "Something went wrong. Please try again.",
       "rateLimit": "Too many attempts. Please wait a moment.",
       "alreadyJoined": "This email is already on the list. Thank you!",
-      "invalidEmail": "That email doesn't look valid."
+      "invalidEmail": "That email doesn't look valid.",
+      "consentRequired": "Please tick the box to agree to the email."
     }
   },
   "languageSwitcher": {

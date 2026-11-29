@@ -309,7 +309,8 @@
       "generic": "Något gick fel. Försök igen.",
       "rateLimit": "För många försök. Vänta en stund.",
       "alreadyJoined": "Den här e-postadressen finns redan på listan. Tack!",
-      "invalidEmail": "Den e-postadressen ser inte giltig ut."
+      "invalidEmail": "Den e-postadressen ser inte giltig ut.",
+      "consentRequired": "Kryssa i rutan för att godkänna mejlet."
     }
   },
   "languageSwitcher": {

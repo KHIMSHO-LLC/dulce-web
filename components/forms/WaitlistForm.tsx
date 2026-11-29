@@ -1,6 +1,6 @@
 "use client";
 
-import { useActionState, useEffect, useId, useRef } from "react";
+import { startTransition, useActionState, useEffect, useId, useRef } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { CheckCircle2, Loader2 } from "lucide-react";
 import { joinWaitlist, type WaitlistState } from "@/app/actions/waitlist";
@@ -53,6 +53,7 @@ export function WaitlistForm({
     state.status === "error"
       ? {
           "validation": t("errors.invalidEmail"),
+          "consent": t("errors.consentRequired"),
           "rate-limit": t("errors.rateLimit"),
           "already-joined": t("errors.alreadyJoined"),
           "generic": t("errors.generic"),
@@ -60,7 +61,19 @@ export function WaitlistForm({
       : null;
 
   return (
-    <form action={formAction} className="space-y-3" noValidate>
+    <form
+      action={formAction}
+      // Submitting through onSubmit keeps what the visitor typed when the server
+      // answers with an error; a bare form action resets the fields after every
+      // submit, so the email and the tick vanished next to the error message.
+      onSubmit={(e) => {
+        e.preventDefault();
+        const data = new FormData(e.currentTarget);
+        startTransition(() => formAction(data));
+      }}
+      className="space-y-3"
+      noValidate
+    >
       <input type="hidden" name="locale" value={locale} />
       <input type="hidden" name="source" value={source} />
 

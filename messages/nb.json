@@ -309,7 +309,8 @@
       "generic": "Noe gikk galt. Prøv igjen.",
       "rateLimit": "For mange forsøk. Vent litt.",
       "alreadyJoined": "Denne e-postadressen står allerede på listen. Takk!",
-      "invalidEmail": "Den e-postadressen ser ikke gyldig ut."
+      "invalidEmail": "Den e-postadressen ser ikke gyldig ut.",
+      "consentRequired": "Kryss av i boksen for å godta e-posten."
     }
   },
   "languageSwitcher": {
