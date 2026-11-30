@@ -2,10 +2,11 @@
  * The relay's link routes, the same ones the Garmin watch uses
  * (dulce-relay `src/routes/garmin.ts`):
  *
- *   POST /garmin/pair/start { kind }                 → { code, token, qr, ... }
- *   POST /garmin/latest     { token, code?, pid?, hours? } → status + reading
+ *   POST /garmin/pair/start  { kind }                 → { code, token, qr, ... }
+ *   POST /garmin/latest      { token, code?, pid?, hours? } → status + reading
+ *   POST /garmin/unlink-self { token }                → { ok } (removes this link)
  *
- * The phone claims the code (signed, Pro only) and removes links; the
+ * The phone claims the code (signed, Pro only) and can remove links; the
  * extension never signs anything. The token is the only secret, and it lives
  * in chrome.storage.local on this computer.
  */
@@ -18,7 +19,8 @@ export interface PairStart {
   code: string;
   token: string;
   expiresInSec: number;
-  /** dulce://g/<code>: the phone camera opens Dulce on it. */
+  /** dulce://b/<code> (kind 'browser'): the phone camera opens Dulce's
+   *  computer screen on it. */
   url: string;
   /** QR modules as rows of "1" (dark) / "0" (light), no quiet zone. */
   qr: string[];
@@ -58,14 +60,16 @@ export type LatestResult =
 export type PairResult = { kind: 'ok'; body: PairStart } | { kind: 'error'; reason: 'network' | 'rate_limited' | 'server' };
 
 const TIMEOUT_MS = 15_000;
+/** Unlink is best effort: the user waits for it, so a short wait. */
+const UNLINK_TIMEOUT_MS = 8_000;
 
-async function post(base: string, path: string, body: unknown): Promise<Response> {
+async function post(base: string, path: string, body: unknown, timeoutMs = TIMEOUT_MS): Promise<Response> {
   return fetch(`${base}${path}`, {
     method: 'POST',
     headers: { 'content-type': 'application/json' },
     body: JSON.stringify(body),
     cache: 'no-store',
-    signal: AbortSignal.timeout(TIMEOUT_MS),
+    signal: AbortSignal.timeout(timeoutMs),
   });
 }
 
@@ -103,4 +107,20 @@ export async function fetchLatest(
   const j = (await res.json().catch(() => null)) as (Latest & { ok?: boolean }) | null;
   if (!j?.ok || typeof j.status !== 'string') return { kind: 'error', reason: 'server' };
   return { kind: 'ok', body: j };
+}
+
+export type UnlinkResult = 'ok' | 'unlinked' | 'error';
+
+/** "Unlink this computer": ask the relay to drop this link, so the phone's
+ *  list (and its limit of 5 links) has no dead entry left. Never throws:
+ *  'unlinked' = the relay didn't know the token (already removed), 'error' =
+ *  network, rate limit, server, or an older relay without the route (404). */
+export async function unlinkSelf(base: string, token: string): Promise<UnlinkResult> {
+  try {
+    const res = await post(base, '/garmin/unlink-self', { token }, UNLINK_TIMEOUT_MS);
+    if (res.status === 401) return 'unlinked';
+    return res.ok ? 'ok' : 'error';
+  } catch {
+    return 'error';
+  }
 }

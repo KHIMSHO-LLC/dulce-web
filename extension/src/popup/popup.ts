@@ -219,12 +219,19 @@ chrome.storage.onChanged.addListener(async (_changes, area) => {
   if (area !== 'local') return;
   stored = await load();
   render();
+  // The background dropped the link while the popup is open (removed on the
+  // phone, or the shown code ran out): get a fresh code at once, never sit
+  // on "loading".
+  await pairIfNeeded();
 });
 
 // Ages and the code countdown tick every few seconds; while a code is shown,
 // ask often so the value appears right after the phone links; otherwise once
 // a minute while the popup stays open.
-setInterval(render, 5_000);
+setInterval(() => {
+  render();
+  void pairIfNeeded(); // safety net for the onChanged path above
+}, 5_000);
 setInterval(() => {
   const v = viewOf(stored, Date.now());
   if (v.kind === 'pending' && !v.expired) void refresh();

@@ -8,7 +8,10 @@
 // Starts Chrome with a throwaway profile and the extension loaded, opens the
 // popup, waits for the code, the phone's claim and the value, checks the
 // badge, removes the link "on the phone" and checks the badge clears within
-// a minute, then that the popup shows a new code. Screenshots go to outDir.
+// a minute, then that the popup shows a new code; with the popup left open,
+// that a dropped link brings a new code without reopening; and that "Unlink
+// this computer" removes the link from the phone's list. Screenshots go to
+// outDir.
 import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
@@ -95,8 +98,48 @@ try {
     const c = document.getElementById('code')?.textContent ?? '';
     return /^[A-Z0-9]{3} [A-Z0-9]{3}$/.test(c) && c !== old;
   }, { timeout: 15_000 }, code);
-  log('new code', await page.$eval('#code', (e) => e.textContent));
+  const code2 = await page.$eval('#code', (e) => e.textContent);
+  log('new code', code2);
   await page.screenshot({ path: join(out, '4-new-code.png'), fullPage: true });
+
+  const isCode = (old) => {
+    const c = document.getElementById('code')?.textContent ?? '';
+    return /^[A-Z0-9]{3} [A-Z0-9]{3}$/.test(c) && c !== old && !document.getElementById('link')?.hidden;
+  };
+  const readingShown = () => (document.getElementById('value')?.textContent ?? '') !== '' && !document.getElementById('reading')?.hidden;
+  const links = () => fetch(`${RELAY}/__links`).then((x) => x.json());
+
+  // 5. Popup left open while the background drops the link (removed on the
+  //    phone, then the minute alarm's 401 → clearLink): the popup must get a
+  //    new code by itself, not sit on "loading". The alarm's clear is done
+  //    here at once (same keys as store.ts clearLink) so the check doesn't
+  //    race the popup's own minute refresh.
+  await page.waitForFunction(readingShown, { timeout: 60_000 });
+  log('linked again, reading shown; removing on the phone with the popup open');
+  await fetch(`${RELAY}/__unlink`, { method: 'POST' });
+  const t1 = Date.now();
+  await sw.evaluate(() => chrome.storage.local.remove(['token', 'pending', 'last', 'graph', 'lastError', 'pid', 'nextAt']));
+  await page.waitForFunction(isCode, { timeout: 15_000 }, code2).catch(async (e) => {
+    await page.screenshot({ path: join(out, '5-stuck.png'), fullPage: true });
+    const shown = await page.evaluate(() => [...document.querySelectorAll('main > section, body > section, [id]')].filter((x) => !x.hidden && ['loading', 'link', 'error', 'reading', 'message'].includes(x.id)).map((x) => x.id));
+    fail(`popup did not show a new code after the link was dropped (showing ${shown.join(',')}): ${e.message}`);
+  });
+  const code3 = await page.$eval('#code', (e) => e.textContent);
+  log(`popup open: new code ${code3} after ${Math.round((Date.now() - t1) / 1000)} s without reopening`);
+  await page.screenshot({ path: join(out, '5-new-code-open-popup.png'), fullPage: true });
+
+  // 6. "Unlink this computer": the link goes from the phone's list too.
+  await page.waitForFunction(readingShown, { timeout: 60_000 });
+  const before = await links();
+  if (before.watches?.length !== 1) fail(`phone should list 1 link before unlink, got ${JSON.stringify(before)}`);
+  await page.click('#unlink');
+  await page.click('#unlink');
+  await page.waitForFunction(isCode, { timeout: 15_000 }, code3);
+  const after = await links();
+  log('unlink in the popup: phone links before', before.watches.length, 'after', after.watches?.length, '| new code', await page.$eval('#code', (e) => e.textContent));
+  if (after.watches?.length !== 0) fail(`phone still lists ${after.watches?.length} link(s) after Unlink`);
+  if ((await badge()) !== '') fail('badge still set after Unlink');
+  await page.screenshot({ path: join(out, '6-after-unlink.png'), fullPage: true });
   log('PASS');
 } finally {
   await browser.close();

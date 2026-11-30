@@ -75,8 +75,9 @@ The fake sensor's values climb and drop as a saw-tooth; that's the fake, not a b
 ## 8. Try the rest
 
 - **Remove on the phone:** tap the computer in the list, then **Remove**. The badge clears within a minute and the popup shows a new code.
-- **Unlink in Chrome:** the popup's "Unlink this computer" (click twice).
-- **Old reading:** stop the relay (Ctrl+C in terminal 1). The badge turns grey after about 6 minutes, and the popup says it can't reach Dulce.
+- **Unlink in Chrome:** the popup's "Unlink this computer" (click twice). The popup shows a new code, and the computer is gone from "Linked computers" on the phone (leave the screen and come back to refresh the list).
+- **Remove with the popup open:** keep the popup open on the reading and Remove the computer on the phone. Within a minute the popup shows a new code by itself.
+- **Old reading:** stop the relay (Ctrl+C in terminal 1). The badge turns grey after about 6 minutes (2 × the 1-minute Libre interval + 4 min; a 5-minute source such as Dexcom would take 14), and the popup says it can't reach Dulce.
 - **mmol/L:** in Dulce, Settings › Targets & units. Chrome follows once the app next syncs with the relay (I didn't time this one).
 
 ## 9. Clean up

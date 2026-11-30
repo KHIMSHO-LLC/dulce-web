@@ -77,11 +77,18 @@ export type View =
       offline: boolean;
     };
 
+/** The relay sends `intervalSec` only for sources slower than a minute
+ *  (dulce-relay `intervalSecFor`): none = a 1-minute source (LibreLinkUp,
+ *  1-minute Nightscout), as everywhere else in Dulce. */
+export const DEFAULT_INTERVAL_SEC = 60;
+
 /** Grey after 2 × the sensor's interval + 4 min, like the app's Home card and
- *  widgets (CgmCadence); 15 min when the relay doesn't say the interval. */
+ *  widgets (CgmCadence): 6 min for a 1-minute source (Libre, the default when
+ *  the relay sends no interval), 14 min for a 5-minute one (Dexcom, CareLink,
+ *  5-minute Nightscout). */
 export function oldAfterMs(intervalSec: number | undefined): number {
-  if (!intervalSec || intervalSec <= 0) return 15 * 60_000;
-  return 2 * intervalSec * 1000 + 4 * 60_000;
+  const sec = intervalSec && intervalSec > 0 ? intervalSec : DEFAULT_INTERVAL_SEC;
+  return 2 * sec * 1000 + 4 * 60_000;
 }
 
 export function zoneOf(mgdl: number, low = ZONE_LOW, high = ZONE_HIGH): Zone {

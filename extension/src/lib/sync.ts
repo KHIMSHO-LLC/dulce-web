@@ -4,7 +4,7 @@
  */
 
 import type { Stored } from './display';
-import type { LatestResult, PairResult } from './relay';
+import type { LatestResult, PairResult, UnlinkResult } from './relay';
 
 /** Longest wait between asks while signed out / without Pro (relay says 30 min). */
 const MAX_IDLE_WAIT_MS = 5 * 60_000;
@@ -70,4 +70,25 @@ export function applyPair(r: PairResult, now: number): Change | null {
       nextAt: undefined,
     },
   };
+}
+
+/** "Unlink this computer": tell the relay first (so the phone keeps no dead
+ *  entry), then forget the link here whatever the relay said. Best effort:
+ *  a network error, a non-2xx or an older relay without the route (404)
+ *  still forgets the token, so the user is never stuck. */
+export async function forgetLink(
+  token: string | undefined,
+  unlink: (token: string) => Promise<UnlinkResult>,
+  clear: () => Promise<void>,
+): Promise<UnlinkResult | null> {
+  let result: UnlinkResult | null = null;
+  if (token) {
+    try {
+      result = await unlink(token);
+    } catch {
+      result = 'error';
+    }
+  }
+  await clear();
+  return result;
 }

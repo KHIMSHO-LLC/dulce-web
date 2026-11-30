@@ -6,7 +6,10 @@
 //     The relay of a dulce-relay checkout on 127.0.0.1:8799 with one fake Pro
 //     phone on a fake Libre sensor. The fake phone claims every link code
 //     (after CLAIM_DELAY_MS, default 8 s, so the code screen can be seen).
-//     POST /__unlink removes every link (= "Remove" on the phone).
+//     POST /__unlink removes every link (= "Remove" on the phone); GET
+//     /__links = the phone's list of links. Every other path goes to the
+//     relay checkout's real routes (so /garmin/unlink-self needs a relay
+//     checkout that has it).
 //     Used by scripts/e2e.mjs.
 //
 //   DULCE_RELAY=../../dulce-relay node scripts/sim-relay.mjs --app
@@ -36,6 +39,12 @@ function forward(port, target, tag) {
     if (!appMode && req.url === '/__unlink') {
       const r = await W.client.post('/garmin/unlink', { all: true }, { deviceId: 'ext-sim-phone' });
       console.log(`[phone] unlink all → ${JSON.stringify(r.json)}`);
+      res.end(JSON.stringify(r.json));
+      return;
+    }
+    if (!appMode && req.url === '/__links') {
+      // The phone's list (Settings › Chrome on a computer): what Unlink must empty.
+      const r = await W.client.post('/garmin/list', {}, { deviceId: 'ext-sim-phone' });
       res.end(JSON.stringify(r.json));
       return;
     }

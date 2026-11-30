@@ -18,7 +18,8 @@ export async function save(patch: Partial<Stored>): Promise<void> {
   if (Object.keys(set).length) await chrome.storage.local.set(set);
 }
 
-/** Forget the link on this computer (the phone keeps it until removed there). */
+/** Forget the link on this computer. "Unlink this computer" asks the relay to
+ *  drop it first (background `forget`); a 401 from the relay ends up here too. */
 export async function clearLink(): Promise<void> {
   await chrome.storage.local.remove(['token', 'pending', 'last', 'graph', 'lastError', 'pid', 'nextAt']);
 }

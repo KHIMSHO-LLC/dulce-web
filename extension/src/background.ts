@@ -6,10 +6,10 @@
 
 import { RELAY_URL } from './config';
 import { badgeOf, viewOf } from './lib/display';
-import { fetchLatest, pairStart } from './lib/relay';
+import { fetchLatest, pairStart, unlinkSelf } from './lib/relay';
 import { clearLink, load, save } from './lib/store';
 import type { Message } from './lib/store';
-import { applyLatest, applyPair, latestRequest, shouldAsk } from './lib/sync';
+import { applyLatest, applyPair, forgetLink, latestRequest, shouldAsk } from './lib/sync';
 import type { Change } from './lib/sync';
 import { titleOf, uiLocale } from './lib/text';
 
@@ -39,6 +39,13 @@ async function refresh(withGraph: boolean, force: boolean): Promise<void> {
   if (req && (force || shouldAsk(s, now))) {
     await apply(applyLatest(s, await fetchLatest(RELAY_URL, req), Date.now()));
   }
+  await paint();
+}
+
+/** Unlink this computer: removed on the relay (best effort), then here. */
+async function forget(): Promise<void> {
+  const s = await load();
+  await forgetLink(s.token, (t) => unlinkSelf(RELAY_URL, t), clearLink);
   await paint();
 }
 
@@ -82,7 +89,7 @@ chrome.runtime.onMessage.addListener((msg: Message, _sender, reply) => {
       ? () => pair()
       : msg.type === 'refresh'
         ? () => refresh(msg.withGraph, true).then(() => true)
-        : () => clearLink().then(paint).then(() => true);
+        : () => forget().then(() => true);
   serial(job).then(
     (ok) => reply({ ok }),
     () => reply({ ok: false }),

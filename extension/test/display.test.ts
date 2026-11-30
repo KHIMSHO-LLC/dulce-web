@@ -46,10 +46,25 @@ describe('zones', () => {
 });
 
 describe('old readings', () => {
-  it('2 × interval + 4 min, like the app; 15 min without an interval', () => {
+  it('2 × interval + 4 min, like the app; no interval = a 1-minute source', () => {
     expect(oldAfterMs(60)).toBe(6 * MIN);
     expect(oldAfterMs(300)).toBe(14 * MIN);
-    expect(oldAfterMs(undefined)).toBe(15 * MIN);
+    expect(oldAfterMs(undefined)).toBe(6 * MIN);
+    expect(oldAfterMs(0)).toBe(6 * MIN);
+  });
+
+  // What the relay sends per source (dulce-relay intervalSecFor: only > 60 s).
+  it.each([
+    ['LibreLinkUp (1 min, no intervalSec)', undefined, 6],
+    ['Nightscout 1 min (no intervalSec)', undefined, 6],
+    ['Dexcom Share (5 min)', 300, 14],
+    ['CareLink (5 min)', 300, 14],
+    ['Nightscout 5 min', 300, 14],
+  ] as const)('%s: fresh just before %i min, old just after', (_name, intervalSec, minutes) => {
+    // A reading 0 s old when fetched; looked at `minutes` later (± 1 s).
+    const s: Stored = { token: 't', last: { fetchedAt: NOW, body: active({ ageSec: 0, intervalSec }) } };
+    expect(viewOf(s, NOW + minutes * MIN - 1000)).toMatchObject({ kind: 'reading', old: false });
+    expect(viewOf(s, NOW + minutes * MIN + 1000)).toMatchObject({ kind: 'reading', old: true });
   });
 });
 
