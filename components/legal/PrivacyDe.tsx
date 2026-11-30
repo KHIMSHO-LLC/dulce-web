@@ -499,7 +499,7 @@ export function PrivacyDe() {
           <strong>Wie die Daten übertragen werden.</strong> Die Anfrage läuft über die Garmin Connect App auf deinem Telefon; Garmin überträgt sie zur Uhr. Wie Garmin Daten in seiner eigenen App und in deinem Garmin-Konto behandelt, regelt Garmins Datenschutzerklärung.
         </li>
         <li>
-          <strong>Was Uhr und Relay speichern.</strong> Die Uhr speichert ein zufälliges Verbindungs-Token, nie dein Sensorkonto oder dein Passwort. Das Relay speichert nur einen Hash dieses Tokens, zusammen mit der zufälligen Installations-ID deines Telefons, der Art der Uhr-App, der Einheit und dem Datum der Verbindung. Verbindungscodes laufen nach 15 Minuten ab.
+          <strong>Was Uhr und Relay speichern.</strong> Die Uhr speichert ein zufälliges Verbindungs-Token, nie dein Sensorkonto oder dein Passwort. Das Relay speichert nur einen Hash dieses Tokens, zusammen mit der zufälligen Installations-ID deines Telefons, der Art der Uhr-App, der Einheit, dem Datum der Verbindung und der Kennung deines CGM-Kontos (nur, um die Verbindungen zu entfernen, wenn sich auf diesem Telefon ein anderes Sensorkonto anmeldet). Verbindungscodes laufen nach 15 Minuten ab.
         </li>
         <li>
           <strong>Trennen.</strong> Du kannst eine Uhr jederzeit unter Dulce › Einstellungen › Garmin-Uhr trennen. Auch „Konto löschen“ oder die Anmeldung mit einem anderen Sensorkonto entfernt die Verbindungen.
@@ -521,13 +521,13 @@ export function PrivacyDe() {
           <strong>Wie die Daten übertragen werden.</strong> Die Erweiterung spricht über eine verschlüsselte Verbindung direkt mit unserem Relay. Google verteilt die Erweiterung nur über den Chrome Web Store; dein Glukosewert läuft nicht über Google.
         </li>
         <li>
-          <strong>Was Erweiterung und Relay speichern.</strong> Die Erweiterung speichert ein zufälliges Verbindungs-Token und ihre letzte Antwort (um sie offline anzuzeigen) im lokalen Erweiterungsspeicher des Browsers, nur auf diesem Computer; er wird nicht mit deinen anderen Geräten synchronisiert und enthält nie dein Sensorkonto oder dein Passwort. Das Relay speichert nur einen Hash des Tokens, zusammen mit der zufälligen Installations-ID deines Telefons, der Art der Verbindung, der Einheit und dem Datum der Verbindung. Verbindungscodes laufen nach 15 Minuten ab.
+          <strong>Was Erweiterung und Relay speichern.</strong> Die Erweiterung speichert ein zufälliges Verbindungs-Token und ihre letzte Antwort (um sie offline anzuzeigen) im lokalen Erweiterungsspeicher des Browsers, nur auf diesem Computer; er wird nicht mit deinen anderen Geräten synchronisiert und enthält nie dein Sensorkonto oder dein Passwort. Das Relay speichert nur einen Hash des Tokens, zusammen mit der zufälligen Installations-ID deines Telefons, der Art der Verbindung, der Einheit, dem Datum der Verbindung und der Kennung deines CGM-Kontos (nur, um die Verbindungen zu entfernen, wenn sich auf diesem Telefon ein anderes Sensorkonto anmeldet). Verbindungscodes laufen nach 15 Minuten ab.
         </li>
         <li>
           <strong>Wer es sehen kann.</strong> Jeder, der dieses Browserprofil nutzt, kann den Glukosewert sehen, den die Erweiterung anzeigt.
         </li>
         <li>
-          <strong>Trennen.</strong> Du kannst einen Computer jederzeit unter Dulce › Einstellungen › Chrome auf einem Computer entfernen; die Erweiterung hört innerhalb einer Minute auf. „Verknüpfung dieses Computers lösen“ in der Erweiterung oder das Entfernen der Erweiterung aus dem Browser löscht ihre gespeicherten Daten auf diesem Computer. Auch „Konto löschen“ oder die Anmeldung mit einem anderen Sensorkonto entfernt die Verbindungen.
+          <strong>Trennen.</strong> Du kannst einen Computer jederzeit unter Dulce › Einstellungen › Chrome auf einem Computer entfernen; die Erweiterung hört innerhalb einer Minute auf. „Verknüpfung dieses Computers lösen“ in der Erweiterung entfernt auch die Verbindung auf unserem Relay und löscht die gespeicherten Daten der Erweiterung auf diesem Computer; das Entfernen der Erweiterung aus dem Browser löscht diese Daten ebenfalls (die Verbindung bleibt dann in Dulce aufgeführt, bis du sie dort entfernst). Auch „Konto löschen“ oder die Anmeldung mit einem anderen Sensorkonto entfernt die Verbindungen.
         </li>
       </ul>
       <p>

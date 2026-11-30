@@ -497,7 +497,7 @@ export function PrivacyIt() {
           <strong>Come viaggiano i dati.</strong> La richiesta passa attraverso l&apos;app Garmin Connect sul tuo telefono; è Garmin a trasportarla fino all&apos;orologio. Il modo in cui Garmin tratta i dati nella propria app e nel tuo account Garmin è regolato dall&apos;informativa sulla privacy di Garmin.
         </li>
         <li>
-          <strong>Cosa conservano l&apos;orologio e il relay.</strong> L&apos;orologio conserva un token di collegamento casuale, mai il tuo account del sensore né la tua password. Il relay conserva solo un hash di quel token, insieme all&apos;ID casuale dell&apos;installazione del tuo telefono, al tipo di app dell&apos;orologio, all&apos;unità di misura e alla data del collegamento. I codici di collegamento scadono dopo 15 minuti.
+          <strong>Cosa conservano l&apos;orologio e il relay.</strong> L&apos;orologio conserva un token di collegamento casuale, mai il tuo account del sensore né la tua password. Il relay conserva solo un hash di quel token, insieme all&apos;ID casuale dell&apos;installazione del tuo telefono, al tipo di app dell&apos;orologio, all&apos;unità di misura, alla data del collegamento e all&apos;identificativo del tuo account CGM (solo per rimuovere i collegamenti se su quel telefono si accede con un altro account del sensore). I codici di collegamento scadono dopo 15 minuti.
         </li>
         <li>
           <strong>Scollegare.</strong> Puoi scollegare un orologio in qualsiasi momento in Dulce › Impostazioni › Orologio Garmin. Anche «Elimina account», o l&apos;accesso con un altro account del sensore, rimuove i collegamenti.
@@ -519,13 +519,13 @@ export function PrivacyIt() {
           <strong>Come viaggiano i dati.</strong> L&apos;estensione comunica direttamente con il nostro relay tramite una connessione cifrata. Google si limita a distribuire l&apos;estensione tramite il Chrome Web Store; la tua glicemia non passa da Google.
         </li>
         <li>
-          <strong>Cosa conservano l&apos;estensione e il relay.</strong> L&apos;estensione conserva un token di collegamento casuale e la sua ultima risposta (per mostrarla offline) nello spazio di archiviazione locale delle estensioni del browser, solo su quel computer; non viene sincronizzato con gli altri tuoi dispositivi e non contiene mai il tuo account del sensore né la tua password. Il relay conserva solo un hash del token, insieme all&apos;ID casuale dell&apos;installazione del tuo telefono, al tipo di collegamento, all&apos;unità di misura e alla data del collegamento. I codici di collegamento scadono dopo 15 minuti.
+          <strong>Cosa conservano l&apos;estensione e il relay.</strong> L&apos;estensione conserva un token di collegamento casuale e la sua ultima risposta (per mostrarla offline) nello spazio di archiviazione locale delle estensioni del browser, solo su quel computer; non viene sincronizzato con gli altri tuoi dispositivi e non contiene mai il tuo account del sensore né la tua password. Il relay conserva solo un hash del token, insieme all&apos;ID casuale dell&apos;installazione del tuo telefono, al tipo di collegamento, all&apos;unità di misura, alla data del collegamento e all&apos;identificativo del tuo account CGM (solo per rimuovere i collegamenti se su quel telefono si accede con un altro account del sensore). I codici di collegamento scadono dopo 15 minuti.
         </li>
         <li>
           <strong>Chi può vederla.</strong> Chiunque usi quel profilo del browser può vedere la glicemia mostrata dall&apos;estensione.
         </li>
         <li>
-          <strong>Scollegare.</strong> Puoi rimuovere un computer in qualsiasi momento in Dulce › Impostazioni › Chrome su un computer; l&apos;estensione si ferma entro un minuto. «Scollega questo computer» nell&apos;estensione, o la rimozione dell&apos;estensione dal browser, cancella i suoi dati salvati su quel computer. Anche «Elimina account», o l&apos;accesso con un altro account del sensore, rimuove i collegamenti.
+          <strong>Scollegare.</strong> Puoi rimuovere un computer in qualsiasi momento in Dulce › Impostazioni › Chrome su un computer; l&apos;estensione si ferma entro un minuto. «Scollega questo computer» nell&apos;estensione rimuove anche il collegamento dal nostro relay e cancella i dati salvati dell&apos;estensione su quel computer; anche la rimozione dell&apos;estensione dal browser cancella questi dati (il collegamento resta allora elencato in Dulce finché non lo rimuovi lì). Anche «Elimina account», o l&apos;accesso con un altro account del sensore, rimuove i collegamenti.
         </li>
       </ul>
       <p>

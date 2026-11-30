@@ -20,7 +20,7 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Previous version (valid until ${until})`,
     items: {
       privacy: [
-        "Android waitlist: sign-ups are now delivered by email (Resend) to our support inbox instead of being stored in a database, and no IP hash is kept with them (sections 2.1, 6 and 7).",
+        "Garmin watches and Chrome extension: the relay also keeps your provider account identifier with each link, only to remove the links if a different sensor account signs in on the phone; “Unlink this computer” in the extension now also removes the link from our relay (sections 2.9 and 2.10).",
       ],
       terms: [
         "Saved chart history now includes your logbook, and sharing shows followers only the shared entries (sections 2 and 8.1).",
@@ -32,7 +32,7 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Versión anterior (vigente hasta el ${until})`,
     items: {
       privacy: [
-        "Lista de espera para Android: las altas llegan ahora por correo (Resend) a nuestro buzón de soporte en lugar de guardarse en una base de datos, y ya no se guarda con ellas ningún hash de IP (apartados 2.1, 6 y 7).",
+        "Relojes Garmin y extensión para Chrome: el relay guarda también el identificador de tu cuenta CGM con cada vinculación, solo para eliminar las vinculaciones si en el móvil se inicia sesión con otra cuenta del sensor; «Desvincular este ordenador» en la extensión ahora también elimina la vinculación de nuestro relay (apartados 2.9 y 2.10).",
       ],
       terms: [
         "El historial guardado incluye ahora tu diario, y al compartir los seguidores solo ven las entradas compartidas (apartados 2 y 8.1).",
@@ -44,7 +44,7 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Vorherige Fassung (gültig bis ${until})`,
     items: {
       privacy: [
-        "Android-Warteliste: Anmeldungen kommen jetzt per E-Mail (Resend) in unser Support-Postfach, statt in einer Datenbank gespeichert zu werden, und es wird kein IP-Hash mehr mit ihnen gespeichert (Abschnitte 2.1, 6 und 7).",
+        "Garmin-Uhren und Chrome-Erweiterung: Das Relay speichert zu jeder Verbindung auch die Kennung deines CGM-Kontos, nur um die Verbindungen zu entfernen, wenn sich auf dem Telefon ein anderes Sensorkonto anmeldet; „Verknüpfung dieses Computers lösen“ in der Erweiterung entfernt die Verbindung jetzt auch auf unserem Relay (Abschnitte 2.9 und 2.10).",
       ],
       terms: [
         "Der gespeicherte Kurvenverlauf umfasst jetzt dein Logbuch; beim Teilen sehen Follower nur die geteilten Einträge (Abschnitte 2 und 8.1).",
@@ -56,7 +56,7 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Version précédente (en vigueur jusqu'au ${until})`,
     items: {
       privacy: [
-        "Liste d’attente Android : les inscriptions arrivent désormais par e-mail (Resend) dans notre boîte de support au lieu d’être stockées dans une base de données, et aucun hachage IP n’est plus conservé avec elles (sections 2.1, 6 et 7).",
+        "Montres Garmin et extension pour Chrome : le relais garde aussi l’identifiant de ton compte CGM avec chaque association, uniquement pour supprimer les associations si un autre compte capteur se connecte sur le téléphone ; « Dissocier cet ordinateur » dans l’extension supprime désormais aussi l’association sur notre relais (sections 2.9 et 2.10).",
       ],
       terms: [
         "L’historique enregistré inclut maintenant ton journal ; en partageant, tes abonnés ne voient que les entrées partagées (sections 2 et 8.1).",
@@ -68,7 +68,7 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Versione precedente (valida fino al ${until})`,
     items: {
       privacy: [
-        "Lista d’attesa Android: le iscrizioni arrivano ora via email (Resend) nella nostra casella di supporto invece di essere salvate in un database, e non viene più conservato alcun hash IP con esse (sezioni 2.1, 6 e 7).",
+        "Orologi Garmin ed estensione per Chrome: il relay conserva anche l’identificativo del tuo account CGM con ogni collegamento, solo per rimuovere i collegamenti se sul telefono si accede con un altro account del sensore; «Scollega questo computer» nell’estensione ora rimuove il collegamento anche dal nostro relay (sezioni 2.9 e 2.10).",
       ],
       terms: [
         "La cronologia salvata include ora il tuo diario; condividendo, i follower vedono solo le voci condivise (sezioni 2 e 8.1).",

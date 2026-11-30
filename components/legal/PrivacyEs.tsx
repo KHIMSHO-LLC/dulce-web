@@ -512,7 +512,7 @@ export function PrivacyEs() {
           <strong>Por dónde pasa.</strong> La petición pasa por la app Garmin Connect de tu móvil; Garmin la transporta hasta el reloj. Cómo trata Garmin los datos de su propia app y de tu cuenta de Garmin se rige por la política de privacidad de Garmin.
         </li>
         <li>
-          <strong>Qué guardan el reloj y el relay.</strong> El reloj guarda un token de vinculación aleatorio, nunca tu cuenta del sensor ni tu contraseña. El relay guarda solo un hash de ese token, junto con el ID aleatorio de instalación de tu móvil, el tipo de app del reloj, la unidad y la fecha de vinculación. Los códigos de vinculación caducan a los 15 minutos.
+          <strong>Qué guardan el reloj y el relay.</strong> El reloj guarda un token de vinculación aleatorio, nunca tu cuenta del sensor ni tu contraseña. El relay guarda solo un hash de ese token, junto con el ID aleatorio de instalación de tu móvil, el tipo de app del reloj, la unidad, la fecha de vinculación y el identificador de tu cuenta CGM (solo para eliminar las vinculaciones si en ese móvil se inicia sesión con otra cuenta del sensor). Los códigos de vinculación caducan a los 15 minutos.
         </li>
         <li>
           <strong>Desvincular.</strong> Puedes desvincular un reloj cuando quieras en Dulce › Ajustes › Reloj Garmin. «Eliminar cuenta», o iniciar sesión con otra cuenta del sensor, también elimina las vinculaciones.
@@ -534,13 +534,13 @@ export function PrivacyEs() {
           <strong>Por dónde pasa.</strong> La extensión se comunica directamente con nuestro relay mediante una conexión cifrada. Google solo distribuye la extensión a través de Chrome Web Store; tu glucosa no pasa por Google.
         </li>
         <li>
-          <strong>Qué guardan la extensión y el relay.</strong> La extensión guarda un token de vinculación aleatorio y su última respuesta (para mostrarla sin conexión) en el almacenamiento local de extensiones del navegador, solo en ese ordenador; no se sincroniza con tus otros dispositivos y nunca contiene tu cuenta del sensor ni tu contraseña. El relay guarda solo un hash del token, junto con el ID aleatorio de instalación de tu móvil, el tipo de vinculación, la unidad y la fecha de vinculación. Los códigos de vinculación caducan a los 15 minutos.
+          <strong>Qué guardan la extensión y el relay.</strong> La extensión guarda un token de vinculación aleatorio y su última respuesta (para mostrarla sin conexión) en el almacenamiento local de extensiones del navegador, solo en ese ordenador; no se sincroniza con tus otros dispositivos y nunca contiene tu cuenta del sensor ni tu contraseña. El relay guarda solo un hash del token, junto con el ID aleatorio de instalación de tu móvil, el tipo de vinculación, la unidad, la fecha de vinculación y el identificador de tu cuenta CGM (solo para eliminar las vinculaciones si en ese móvil se inicia sesión con otra cuenta del sensor). Los códigos de vinculación caducan a los 15 minutos.
         </li>
         <li>
           <strong>Quién puede verlo.</strong> Cualquier persona que use ese perfil del navegador puede ver la glucosa que muestra la extensión.
         </li>
         <li>
-          <strong>Desvincular.</strong> Puedes quitar un ordenador cuando quieras en Dulce › Ajustes › Chrome en un ordenador; la extensión deja de mostrar datos en menos de un minuto. «Desvincular este ordenador» en la extensión, o quitar la extensión del navegador, borra sus datos guardados en ese ordenador. «Eliminar cuenta», o iniciar sesión con otra cuenta del sensor, también elimina las vinculaciones.
+          <strong>Desvincular.</strong> Puedes quitar un ordenador cuando quieras en Dulce › Ajustes › Chrome en un ordenador; la extensión deja de mostrar datos en menos de un minuto. «Desvincular este ordenador» en la extensión también elimina la vinculación de nuestro relay y borra los datos guardados de la extensión en ese ordenador; quitar la extensión del navegador también borra esos datos (la vinculación sigue apareciendo en Dulce hasta que la quites allí). «Eliminar cuenta», o iniciar sesión con otra cuenta del sensor, también elimina las vinculaciones.
         </li>
       </ul>
       <p>

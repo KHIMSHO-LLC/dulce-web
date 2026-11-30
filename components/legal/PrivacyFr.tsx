@@ -514,7 +514,7 @@ export function PrivacyFr() {
           <strong>Par où passent les données.</strong> La requête passe par l&apos;app Garmin Connect de ton téléphone ; Garmin la transporte jusqu&apos;à la montre. La façon dont Garmin traite les données dans sa propre app et dans ton compte Garmin relève de la politique de confidentialité de Garmin.
         </li>
         <li>
-          <strong>Ce que gardent la montre et le relais.</strong> La montre garde un jeton d&apos;association aléatoire, jamais ton compte capteur ni ton mot de passe. Le relais ne garde qu&apos;un hachage de ce jeton, avec l&apos;identifiant d&apos;installation aléatoire de ton téléphone, le type d&apos;app de montre, l&apos;unité et la date d&apos;association. Les codes d&apos;association expirent au bout de 15 minutes.
+          <strong>Ce que gardent la montre et le relais.</strong> La montre garde un jeton d&apos;association aléatoire, jamais ton compte capteur ni ton mot de passe. Le relais ne garde qu&apos;un hachage de ce jeton, avec l&apos;identifiant d&apos;installation aléatoire de ton téléphone, le type d&apos;app de montre, l&apos;unité, la date d&apos;association et l&apos;identifiant de ton compte CGM (uniquement pour supprimer les associations si un autre compte capteur se connecte sur ce téléphone). Les codes d&apos;association expirent au bout de 15 minutes.
         </li>
         <li>
           <strong>Dissocier.</strong> Tu peux dissocier une montre à tout moment dans Dulce › Réglages › Montre Garmin. « Supprimer le compte », ou te connecter avec un autre compte capteur, supprime aussi les associations.
@@ -536,13 +536,13 @@ export function PrivacyFr() {
           <strong>Par où passent les données.</strong> L&apos;extension communique directement avec notre relais par une connexion chiffrée. Google ne fait que distribuer l&apos;extension via le Chrome Web Store ; ta glycémie ne passe pas par Google.
         </li>
         <li>
-          <strong>Ce que gardent l&apos;extension et le relais.</strong> L&apos;extension garde un jeton d&apos;association aléatoire et sa dernière réponse (pour l&apos;afficher hors ligne) dans le stockage local des extensions du navigateur, uniquement sur cet ordinateur ; il n&apos;est pas synchronisé avec tes autres appareils et ne contient jamais ton compte capteur ni ton mot de passe. Le relais ne garde qu&apos;un hachage du jeton, avec l&apos;identifiant d&apos;installation aléatoire de ton téléphone, le type d&apos;association, l&apos;unité et la date d&apos;association. Les codes d&apos;association expirent après 15 minutes.
+          <strong>Ce que gardent l&apos;extension et le relais.</strong> L&apos;extension garde un jeton d&apos;association aléatoire et sa dernière réponse (pour l&apos;afficher hors ligne) dans le stockage local des extensions du navigateur, uniquement sur cet ordinateur ; il n&apos;est pas synchronisé avec tes autres appareils et ne contient jamais ton compte capteur ni ton mot de passe. Le relais ne garde qu&apos;un hachage du jeton, avec l&apos;identifiant d&apos;installation aléatoire de ton téléphone, le type d&apos;association, l&apos;unité, la date d&apos;association et l&apos;identifiant de ton compte CGM (uniquement pour supprimer les associations si un autre compte capteur se connecte sur ce téléphone). Les codes d&apos;association expirent après 15 minutes.
         </li>
         <li>
           <strong>Qui peut la voir.</strong> Toute personne qui utilise ce profil de navigateur peut voir la glycémie affichée par l&apos;extension.
         </li>
         <li>
-          <strong>Dissocier.</strong> Tu peux retirer un ordinateur à tout moment dans Dulce › Réglages › Chrome sur un ordinateur ; l&apos;extension s&apos;arrête en moins d&apos;une minute. « Dissocier cet ordinateur » dans l&apos;extension, ou retirer l&apos;extension du navigateur, efface ses données enregistrées sur cet ordinateur. « Supprimer le compte », ou te connecter avec un autre compte capteur, supprime aussi les associations.
+          <strong>Dissocier.</strong> Tu peux retirer un ordinateur à tout moment dans Dulce › Réglages › Chrome sur un ordinateur ; l&apos;extension s&apos;arrête en moins d&apos;une minute. « Dissocier cet ordinateur » dans l&apos;extension supprime aussi l&apos;association sur notre relais et efface les données enregistrées de l&apos;extension sur cet ordinateur ; retirer l&apos;extension du navigateur efface aussi ces données (l&apos;association reste alors listée dans Dulce jusqu&apos;à ce que tu la retires là). « Supprimer le compte », ou te connecter avec un autre compte capteur, supprime aussi les associations.
         </li>
       </ul>
       <p>

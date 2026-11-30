@@ -485,7 +485,7 @@ export function PrivacyEn() {
           <strong>How it travels.</strong> The request goes through the Garmin Connect app on your phone; Garmin carries it to the watch. How Garmin handles data in its own app and your Garmin account is covered by Garmin&apos;s privacy policy.
         </li>
         <li>
-          <strong>What the watch and the relay keep.</strong> The watch holds a random link token, never your sensor account or password. The relay stores only a hash of that token, together with your phone&apos;s random installation ID, the kind of watch app, the unit and the date of linking. Link codes expire after 15 minutes.
+          <strong>What the watch and the relay keep.</strong> The watch holds a random link token, never your sensor account or password. The relay stores only a hash of that token, together with your phone&apos;s random installation ID, the kind of watch app, the unit, the date of linking and your provider account identifier (used only to remove the links if a different sensor account signs in on that phone). Link codes expire after 15 minutes.
         </li>
         <li>
           <strong>Unlinking.</strong> You can unlink a watch at any time in Dulce › Settings › Garmin watch. Delete account, or signing in with a different sensor account, also removes the links.
@@ -507,13 +507,13 @@ export function PrivacyEn() {
           <strong>How it travels.</strong> The extension talks to our relay directly over an encrypted connection. Google only distributes the extension through the Chrome Web Store; your glucose does not pass through Google.
         </li>
         <li>
-          <strong>What the extension and the relay store.</strong> The extension stores a random link token and its last answer (to show it while offline) in the browser&apos;s local extension storage on that computer only; it is not synced to your other devices, and it never holds your sensor account or password. The relay stores only a hash of the token, with your phone&apos;s random installation ID, the link type, the unit and the date it was linked. Link codes expire after 15 minutes.
+          <strong>What the extension and the relay store.</strong> The extension stores a random link token and its last answer (to show it while offline) in the browser&apos;s local extension storage on that computer only; it is not synced to your other devices, and it never holds your sensor account or password. The relay stores only a hash of the token, with your phone&apos;s random installation ID, the link type, the unit, the date it was linked and your provider account identifier (used only to remove the links if a different sensor account signs in on that phone). Link codes expire after 15 minutes.
         </li>
         <li>
           <strong>Who can see it.</strong> Anyone who uses that browser profile can see the glucose the extension shows.
         </li>
         <li>
-          <strong>Unlinking.</strong> You can remove a computer at any time in Dulce › Settings › Chrome on a computer; the extension stops within a minute. “Unlink this computer” in the extension, or removing the extension from the browser, deletes its stored data on that computer. Delete account, or signing in with a different sensor account, also removes the links.
+          <strong>Unlinking.</strong> You can remove a computer at any time in Dulce › Settings › Chrome on a computer; the extension stops within a minute. “Unlink this computer” in the extension also removes the link from our relay and deletes the extension&apos;s stored data on that computer; removing the extension from the browser deletes that data too (the link then stays listed in Dulce until you remove it there). Delete account, or signing in with a different sensor account, also removes the links.
         </li>
       </ul>
       <p>
