@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { COLORS, badgeOf, formatDelta, formatValue, oldAfterMs, viewOf, zoneOf } from '../src/lib/display';
+import { COLORS, badgeOf, formatDelta, formatValue, freshnessOf, oldAfterMs, viewOf, zoneOf } from '../src/lib/display';
 import type { Stored } from '../src/lib/display';
 import type { Latest } from '../src/lib/relay';
 
@@ -65,6 +65,33 @@ describe('old readings', () => {
     const s: Stored = { token: 't', last: { fetchedAt: NOW, body: active({ ageSec: 0, intervalSec }) } };
     expect(viewOf(s, NOW + minutes * MIN - 1000)).toMatchObject({ kind: 'reading', old: false });
     expect(viewOf(s, NOW + minutes * MIN + 1000)).toMatchObject({ kind: 'reading', old: true });
+  });
+});
+
+describe('freshness (app Home card: aging, stale, then the 15 min gap)', () => {
+  const at = (min: number, sec: number | undefined) => freshnessOf(min * MIN, sec);
+  it('1-minute source: aging 3, stale 6, no data after 15 min', () => {
+    expect([at(2.9, undefined), at(3, undefined), at(5.9, undefined), at(6, undefined), at(15, undefined), at(15.1, undefined)]).toEqual([
+      'fresh', 'aging', 'aging', 'stale', 'stale', 'none',
+    ]);
+  });
+  it('5-minute source: aging 7, stale 14, no data after 15 min (a 10 min old Dexcom reading is only aging)', () => {
+    expect([at(6.9, 300), at(7, 300), at(10, 300), at(13.9, 300), at(14, 300), at(15, 300), at(15.1, 300)]).toEqual([
+      'fresh', 'aging', 'aging', 'aging', 'stale', 'stale', 'none',
+    ]);
+  });
+  it('a 10-minute source: aging from 12 min, stale only from 24 min, which is already past the gap rule', () => {
+    expect([at(11.9, 600), at(12, 600), at(14, 600), at(24, 600)]).toEqual(['fresh', 'aging', 'aging', 'none']);
+  });
+  it('the owner case: Libre, reading 10 min old = stale (grey, no arrow), badge grey', () => {
+    const s: Stored = { token: 't', last: { fetchedAt: NOW - 10 * MIN, body: active({ ageSec: 0, valueMgdl: 112, deltaMgdl: 2 }) } };
+    const v = viewOf(s, NOW);
+    expect(v).toMatchObject({ kind: 'reading', freshness: 'stale', old: true });
+    expect(badgeOf(v, 'en')).toMatchObject({ text: '112', color: COLORS.old });
+  });
+  it('no data: badge shows dashes', () => {
+    const s: Stored = { token: 't', last: { fetchedAt: NOW - 20 * MIN, body: active({ ageSec: 0 }) } };
+    expect(badgeOf(viewOf(s, NOW), 'en')).toMatchObject({ text: '--', color: COLORS.old });
   });
 });
 

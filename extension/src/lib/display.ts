@@ -4,6 +4,7 @@
  * unit-tested (test/display.test.ts).
  */
 
+import { CHART_GAP_MS } from './chartGaps';
 import type { Latest, Trend, Unit } from './relay';
 
 /** Fixed zones, like the phone, Apple Watch, Wear OS and Garmin. The relay
@@ -72,7 +73,12 @@ export type View =
       /** Local time of the reading (fetch time − age, so the computer's clock doesn't matter). */
       readingAt: number;
       ageMs: number;
+      /** Stale or no data: grey, no trend arrow or change ("No new data"). */
       old: boolean;
+      /** fresh; aging = overdue, shown with its age in amber; stale = grey, "No
+       *  new data"; none = older than the app's one gap rule (15 min) and
+       *  stale: no number at all, only the last value in the text. */
+      freshness: Freshness;
       zone: Zone;
       offline: boolean;
     };
@@ -89,6 +95,25 @@ export const DEFAULT_INTERVAL_SEC = 60;
 export function oldAfterMs(intervalSec: number | undefined): number {
   const sec = intervalSec && intervalSec > 0 ? intervalSec : DEFAULT_INTERVAL_SEC;
   return 2 * sec * 1000 + 4 * 60_000;
+}
+
+export type Freshness = 'fresh' | 'aging' | 'stale' | 'none';
+
+/** Aging after interval + 2 min (the age takes the place of "now" in amber). */
+export function agingAfterMs(intervalSec: number | undefined): number {
+  const sec = intervalSec && intervalSec > 0 ? intervalSec : DEFAULT_INTERVAL_SEC;
+  return sec * 1000 + 2 * 60_000;
+}
+
+/** Same rules as the app's Home card (periodSec in `(tabs)/index.tsx`):
+ *  aging at period + 120 s, stale at 2 × period + 240 s. Beyond that, older
+ *  than the app's one chart gap rule (> 15 min, chartGaps.ts) = no data. The
+ *  period is the relay's `intervalSec` (absent = 1 minute); the graph can't
+ *  tell (it is always 5-minute slots). 1-minute source: 3 / 6 / 15 min;
+ *  5-minute source: 7 / 14 / 15 min. */
+export function freshnessOf(ageMs: number, intervalSec: number | undefined): Freshness {
+  if (ageMs < oldAfterMs(intervalSec)) return ageMs >= agingAfterMs(intervalSec) ? 'aging' : 'fresh';
+  return ageMs > CHART_GAP_MS ? 'none' : 'stale';
 }
 
 export function zoneOf(mgdl: number, low = ZONE_LOW, high = ZONE_HIGH): Zone {
@@ -141,6 +166,7 @@ export function viewOf(s: Stored, now: number): View {
   if (body.status !== 'active' || !l) return { kind: 'waiting', offline };
   const readingAt = s.last.fetchedAt - l.ageSec * 1000;
   const ageMs = Math.max(0, now - readingAt);
+  const freshness = freshnessOf(ageMs, l.intervalSec);
   return {
     kind: 'reading',
     valueMgdl: l.valueMgdl,
@@ -149,7 +175,8 @@ export function viewOf(s: Stored, now: number): View {
     deltaMgdl: typeof l.deltaMgdl === 'number' ? l.deltaMgdl : null,
     readingAt,
     ageMs,
-    old: ageMs > oldAfterMs(l.intervalSec),
+    old: freshness === 'stale' || freshness === 'none',
+    freshness,
     zone: zoneOf(l.valueMgdl, body.zoneLow, body.zoneHigh),
     offline,
   };
@@ -164,6 +191,7 @@ export interface Badge {
 /** Toolbar badge: the value only (the badge fits about 4 characters). */
 export function badgeOf(v: View, locale: string): Badge {
   if (v.kind !== 'reading') return { text: '', color: COLORS.old, textColor: BADGE_TEXT.old };
+  if (v.freshness === 'none') return { text: '--', color: COLORS.old, textColor: BADGE_TEXT.old };
   const key = v.old ? 'old' : v.zone;
   return { text: formatValue(v.valueMgdl, v.unit, locale), color: COLORS[key], textColor: BADGE_TEXT[key] };
 }

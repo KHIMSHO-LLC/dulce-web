@@ -20,8 +20,10 @@ export function titleOf(v: View, name: string | null | undefined): string {
   switch (v.kind) {
     case 'reading': {
       const who = name ? `${name} · ` : '';
-      const value = `${formatValue(v.valueMgdl, v.unit, uiLocale())} ${unitLabel(v.unit)} ${TREND_ARROWS[v.trend]}`;
-      return `Dulce · ${who}${value} · ${ageText(v.ageMs)}${v.old ? ` · ${t('oldReading')}` : ''}`;
+      const last = `${formatValue(v.valueMgdl, v.unit, uiLocale())} ${unitLabel(v.unit)}`;
+      if (v.freshness === 'none') return `Dulce · ${who}${t('noNewData')} · ${t('lastReading', last)} · ${ageText(v.ageMs)}`;
+      if (v.old) return `Dulce · ${who}${last} · ${ageText(v.ageMs)} · ${t('noNewData')}`;
+      return `Dulce · ${who}${last} ${TREND_ARROWS[v.trend]} · ${ageText(v.ageMs)}`;
     }
     case 'unlinked':
     case 'pending':

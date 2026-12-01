@@ -74,15 +74,22 @@ function renderLink(v: Extract<View, { kind: 'pending' }>): void {
 function renderReading(v: Extract<View, { kind: 'reading' }>): void {
   show('reading');
   const color = COLORS[v.zone];
+  const none = v.freshness === 'none';
+  const lastValue = `${formatValue(v.valueMgdl, v.unit, locale)} ${unitLabel(v.unit)}`;
   $('reading').classList.toggle('old', v.old);
-  $('value').textContent = formatValue(v.valueMgdl, v.unit, locale);
+  // Stale: grey number, no trend arrow or change (like the app's Home card);
+  // no data at all: dashes, the last value only in the text.
+  $('value').textContent = none ? '--' : formatValue(v.valueMgdl, v.unit, locale);
   $('value').style.color = color;
-  $('arrow').textContent = TREND_ARROWS[v.trend];
+  $('arrow').textContent = v.old ? '' : TREND_ARROWS[v.trend];
   $('arrow').style.color = color;
   $('unit').textContent = unitLabel(v.unit);
-  $('delta').textContent = v.deltaMgdl != null ? formatDelta(v.deltaMgdl, v.unit, locale) : '';
+  $('delta').textContent = v.old || v.deltaMgdl == null ? '' : formatDelta(v.deltaMgdl, v.unit, locale);
+  $('nodata').hidden = !v.old;
+  $('nodata').textContent = none ? `${t('noNewData')} · ${t('lastReading', lastValue)}` : t('noNewData');
   const name = stored.last?.body.name;
-  $('age').textContent = [name, ageText(v.ageMs), v.old ? t('oldReading') : null].filter(Boolean).join(' · ');
+  $('age').textContent = [name, ageText(v.ageMs)].filter(Boolean).join(' · ');
+  $('age').classList.toggle('amber', v.freshness !== 'fresh');
   $('offline').hidden = !v.offline;
 
   const hours = stored.hours ?? 3;
