@@ -38,7 +38,7 @@ type Faq = { q: string; a: string };
 type Step = { title: string; body: string };
 
 // Last change to the `garmin` copy in any language. Bump with the copy.
-const DATE_MODIFIED = "2026-11-26";
+const DATE_MODIFIED = "2026-12-01";
 
 const STORE_KEYS: GarminStoreKey[] = ["app", "face", "field"];
 
@@ -171,18 +171,18 @@ export default async function GarminPage({ params }: PageProps<"/[locale]/garmin
           <p data-fade className="mt-4 max-w-[60ch] text-body leading-relaxed text-soft">
             {t("storeNote")}
           </p>
-          {!GARMIN_STORE_LIVE && (
-            <p data-fade className="mt-2 max-w-[60ch] text-body leading-relaxed text-ember">
-              {t("storeSoon")}
-            </p>
-          )}
           <ul className="mt-8 grid gap-4 md:grid-cols-3">
             {STORE_KEYS.map((k) => (
               <li key={k} data-fade className={card}>
                 <h3 className="text-[1.25rem] font-medium text-ink">{t(`store.${k}`)}</h3>
                 <p className="mt-2 text-body leading-relaxed text-soft">{t(`store.${k}Body`)}</p>
                 {GARMIN_STORE_LIVE ? (
-                  <a href={GARMIN_STORE[k]} target="_blank" rel="noopener noreferrer" className={`mt-5 ${textLink}`}>
+                  <a
+                    href={GARMIN_STORE[k]}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-5 inline-flex items-center gap-1.5 rounded-full bg-ember px-5 py-2.5 text-label font-semibold text-black transition-opacity hover:opacity-90"
+                  >
                     {t("store.open")}
                     <ArrowUpRight className="h-4 w-4 text-ember" aria-hidden />
                   </a>

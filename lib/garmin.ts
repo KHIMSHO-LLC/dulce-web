@@ -9,8 +9,8 @@ export const GARMIN_STORE = {
   face: "https://apps.garmin.com/apps/89b13fc5-984a-4e45-96be-e69235e368ad",
   field: "https://apps.garmin.com/apps/e3a486f6-6ea5-4709-9921-b96682edab10",
 } as const;
-/** Set to true when the three listings are approved (they are in Garmin's review since 2026-11-26); until then the page shows no links. */
-export const GARMIN_STORE_LIVE = false;
+/** The three listings are public (2026-12-01). Set to false to hide the links again. */
+export const GARMIN_STORE_LIVE = true;
 export type GarminStoreKey = keyof typeof GARMIN_STORE;
 
 export type GarminShot = { src: string; width: number; height: number };
