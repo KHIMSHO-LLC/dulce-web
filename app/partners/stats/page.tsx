@@ -36,12 +36,21 @@ const TEXT = {
     paying: "Se han suscrito (primer pago)",
     retained: "Siguen el segundo mes",
     cancelled: "Han cancelado la renovación",
+    renewals: "Renovaciones pagadas",
+    refunds: "Reembolsos",
+    revenueTitle: "Ingresos",
+    gross: "Han pagado (con impuestos)",
+    netTotal: "Dulce recibe (sin comisión de la tienda ni impuestos)",
+    storesTitle: "iPhone y Android",
+    store: { ios: "iPhone", android: "Android", other: "Otros" },
+    subscribers: "Suscritos",
+    trialsShort: "Pruebas",
     rule: "Tu acuerdo",
     perPaying: (a: string) => `${a} por cada persona que se suscribe`,
     perRetained: (a: string) => `${a} por cada persona que sigue suscrita el segundo mes`,
     percent: (p: number) => `${p} % de los ingresos`,
     revshare: (p: number, m: number, y: number) =>
-      `${p} % de lo que Dulce recibe de cada persona (tras la comisión de Apple y los impuestos): sus primeros ${m} pagos mensuales${y ? ` y ${y === 1 ? "su primer pago anual" : `sus primeros ${y} pagos anuales`}` : ""}`,
+      `${p} % de lo que Dulce recibe de cada persona (tras la comisión de App Store o Google Play y los impuestos): sus primeros ${m} pagos mensuales${y ? ` y ${y === 1 ? "su primer pago anual" : `sus primeros ${y} pagos anuales`}` : ""}`,
     hello: (n: string) => `Hola, ${n}`,
     monthsTitle: "Por mes",
     month: "Mes",
@@ -50,7 +59,7 @@ const TEXT = {
     share: "Tu parte",
     since: (d: string) => `Código activo desde el ${d}.`,
     howItWorks:
-      "Las cifras se actualizan cuando Apple confirma un cambio en la suscripción. Si alguien empieza con la prueba gratis de 14 días, aparece como suscrito unas dos semanas después. Los reembolsos de Apple se descuentan.",
+      "Las cifras se actualizan cuando App Store o Google Play confirman un cambio en la suscripción. Si alguien empieza con la prueba gratis de 14 días, aparece como suscrito unas dos semanas después. Los reembolsos se descuentan. Las descargas no se cuentan: una persona cuenta desde que introduce tu código, y no cuenta quien ya pagaba Dulce antes de introducirlo.",
   },
   en: {
     title: "Your Dulce code",
@@ -72,12 +81,21 @@ const TEXT = {
     paying: "Subscribed (first payment)",
     retained: "Stayed for a second month",
     cancelled: "Turned off renewal",
+    renewals: "Renewals paid",
+    refunds: "Refunds",
+    revenueTitle: "Revenue",
+    gross: "Paid by your people (incl. tax)",
+    netTotal: "Dulce receives (after store fee and tax)",
+    storesTitle: "iPhone and Android",
+    store: { ios: "iPhone", android: "Android", other: "Other" },
+    subscribers: "Subscribed",
+    trialsShort: "Trials",
     rule: "Your deal",
     perPaying: (a: string) => `${a} for every person who subscribes`,
     perRetained: (a: string) => `${a} for every person still subscribed in their second month`,
     percent: (p: number) => `${p}% of revenue`,
     revshare: (p: number, m: number, y: number) =>
-      `${p}% of what Dulce receives from each person (after Apple's fee and taxes): their first ${m} monthly payments${y ? ` and ${y === 1 ? "their first yearly payment" : `their first ${y} yearly payments`}` : ""}`,
+      `${p}% of what Dulce receives from each person (after the App Store or Google Play fee and taxes): their first ${m} monthly payments${y ? ` and ${y === 1 ? "their first yearly payment" : `their first ${y} yearly payments`}` : ""}`,
     hello: (n: string) => `Hi ${n}`,
     monthsTitle: "By month",
     month: "Month",
@@ -86,7 +104,7 @@ const TEXT = {
     share: "Your share",
     since: (d: string) => `Code active since ${d}.`,
     howItWorks:
-      "Numbers update when Apple confirms a subscription change. If someone starts with the 14-day free trial, they show as subscribed about two weeks later. Apple refunds are taken off.",
+      "Numbers update when the App Store or Google Play confirms a subscription change. If someone starts with the 14-day free trial, they show as subscribed about two weeks later. Refunds are taken off. Downloads aren't counted: a person counts from the moment they enter your code, and someone who was already paying for Dulce before entering it doesn't count.",
   },
 } as const;
 
@@ -226,8 +244,41 @@ export default function PartnerStatsPage() {
                 <Stat label={t.paying} value={String(data.stats.paying)} strong />
                 <Stat label={t.retained} value={String(data.stats.retained)} />
                 <Stat label={t.cancelled} value={String(data.stats.cancelled)} />
+                {data.stats.renewals !== undefined ? (
+                  <Stat label={t.renewals} value={String(data.stats.renewals)} />
+                ) : null}
+                {data.stats.refunds !== undefined ? <Stat label={t.refunds} value={String(data.stats.refunds)} /> : null}
               </div>
             </section>
+
+            {data.revenue ? (
+              <section className="mt-4 bg-card rounded-[var(--radius-card-lg)] border border-border-subtle p-6">
+                <h2 className="text-label font-bold uppercase tracking-wider text-muted">{t.revenueTitle}</h2>
+                <div className="mt-2">
+                  <Stat label={t.gross} value={eur(data.revenue.grossEur)} />
+                  <Stat label={t.netTotal} value={eur(data.revenue.netEur)} />
+                  <Stat label={t.payments} value={String(data.revenue.payments)} />
+                </div>
+              </section>
+            ) : null}
+
+            {data.byStore && data.byStore.length ? (
+              <section className="mt-4 bg-card rounded-[var(--radius-card-lg)] border border-border-subtle p-6">
+                <h2 className="text-label font-bold uppercase tracking-wider text-muted">{t.storesTitle}</h2>
+                <div className="mt-2 grid gap-4 sm:grid-cols-2">
+                  {data.byStore.map((s) => (
+                    <div key={s.store}>
+                      <p className="pt-2 text-body font-bold text-foreground">{t.store[s.store]}</p>
+                      <Stat label={t.trialsShort} value={String(s.trials)} />
+                      <Stat label={t.subscribers} value={String(s.paying)} />
+                      <Stat label={t.payments} value={String(s.payments)} />
+                      {data.payout.type === "revshare" ? <Stat label={t.net} value={eur(s.netEur ?? 0)} /> : null}
+                      <Stat label={t.share} value={eur(s.share)} strong />
+                    </div>
+                  ))}
+                </div>
+              </section>
+            ) : null}
 
             {data.months && data.months.length ? (
               <section className="mt-4 bg-card rounded-[var(--radius-card-lg)] border border-border-subtle p-6">

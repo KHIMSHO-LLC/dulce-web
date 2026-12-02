@@ -55,6 +55,9 @@ export interface CodeStats {
   paying: number;
   retained: number;
   cancelled: number;
+  /** Paid payments after each person's first one (newer relays). */
+  renewals?: number;
+  refunds?: number;
 }
 
 export interface Owed {
@@ -93,6 +96,21 @@ export interface PartnerStats {
   owed: Owed;
   earned: Owed;
   paidThrough: number | null;
+  /** Revenue share only: everything this code's people paid (gross) and what Dulce kept. */
+  revenue?: { grossEur: number; netEur: number; payments: number; refunds: number } | null;
+  /** Per store; money fields only for revenue share. Absent from older relays. */
+  byStore?: PartnerStoreStats[];
+}
+
+export interface PartnerStoreStats {
+  store: "ios" | "android" | "other";
+  trials: number;
+  paying: number;
+  payments: number;
+  refunds: number;
+  grossEur?: number;
+  netEur?: number;
+  share: number;
 }
 
 /** The partner's stats page; the code and token ride in the URL fragment so
