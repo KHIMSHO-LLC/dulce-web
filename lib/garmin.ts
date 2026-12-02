@@ -25,7 +25,7 @@ export const GARMIN_SHOTS = {
   hero: shot("app-now-venu3", 560, 791),
   graph: shot("app-graph-vivoactive5", 518, 819),
   tir: shot("app-tir-vivoactive5", 518, 819),
-  glance: shot("glance-vivoactive5", 518, 819),
+  glance: shot("glance-venu3", 560, 777),
   faceA: shot("face-A-vivoactive5", 518, 819),
   faceB: shot("face-B-vivoactive5", 518, 819),
   aod: shot("face-alwayson-vivoactive5", 518, 819),

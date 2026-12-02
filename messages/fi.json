@@ -1041,7 +1041,7 @@
     "gallery": {
       "graph": "Käyrä-sivu Garmin vívoactive 5:ssä: viimeisten tuntien glukoosi, tavoitealue vihreänä kaistaleena",
       "tir": "Tavoitealueella-sivu Garmin vívoactive 5:ssä: rengas, jossa matalan, tavoitealueella olevan ja korkean ajan osuus 12 tunnin ajalta",
-      "glance": "Dulce-pikanäkymä Garmin vívoactive 5:ssä: glukoosi, nuoli, muutos ja pieni käyrä",
+      "glance": "Dulce-pikanäkymä Garmin Venu 3:ssa: glukoosi, nuoli, muutos ja pieni käyrä",
       "faceA": "Dulce-kellotaulu, aikatyyli, Garmin vívoactive 5:ssä: aika, glukoosi nuolella, mittari, käyrä, akku ja syke",
       "faceB": "Dulce-kellotaulu, glukoosityyli, Garmin vívoactive 5:ssä: glukoosiarvo isona keskellä",
       "aod": "Dulce-kellotaulu aina päällä -tilassa Garmin vívoactive 5:ssä: aika ja glukoosi tummalla näytöllä",
