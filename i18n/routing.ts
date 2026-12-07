@@ -24,9 +24,9 @@ export const routing = defineRouting({
   locales,
   defaultLocale,
   localePrefix: "as-needed",
-  // Language detection is done by proxy.ts (NEXT_LOCALE cookie, then the
-  // browser's languages) and only on pages that have no per-language slug, so
-  // an article a search engine sent someone to is never swapped for another one.
+  // Language redirects are done by proxy.ts, only from the visitor's own switcher
+  // choice (NEXT_LOCALE cookie), never from the browser's languages on an indexed
+  // page: the English URLs are the x-default and must not redirect.
   localeDetection: false,
   pathnames: {
     "/": "/",

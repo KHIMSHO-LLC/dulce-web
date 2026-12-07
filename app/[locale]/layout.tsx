@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { ConsentBanner } from "@/components/analytics/ConsentBanner";
+import { LanguageHint } from "@/components/site/LanguageHint";
 import { GoogleAnalytics } from "@/components/analytics/GoogleAnalytics";
 import { Atmosphere } from "@/components/site/Atmosphere";
 import { PillNav } from "@/components/site/PillNav";
@@ -136,6 +137,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
           <SiteFooter />
           <PillNav />
           <ConsentBanner />
+          <LanguageHint />
         </NextIntlClientProvider>
         <GoogleAnalytics />
         <Analytics />

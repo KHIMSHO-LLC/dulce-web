@@ -22,8 +22,8 @@ function slugPath(internal: keyof typeof routing.pathnames, locale: AppLocale): 
 /**
  * Spanish was at the root until 2026-11-03. Its URLs that don't also exist in
  * English (Spanish slugs) move permanently to /es. Shared ones (`/`, `/blog`,
- * `/setup`, `/blog/libreview`, ...) are English now; language detection below
- * still sends Spanish browsers to the Spanish page where that's safe.
+ * `/setup`, `/blog/libreview`, ...) are English now; only a language the visitor
+ * picked in the switcher redirects them (see preferredLocale).
  */
 const SPANISH_ONLY = new Set<string>();
 for (const internal of Object.keys(routing.pathnames) as (keyof typeof routing.pathnames)[]) {
@@ -59,10 +59,14 @@ function translatedPath(path: string, locale: AppLocale): string | null {
   return target === "/" ? `/${locale}` : `/${locale}${target}`;
 }
 
-/** The visitor's language: their own choice (switcher cookie), else the browser's languages in order. */
-function preferredLocale(request: NextRequest): AppLocale | null {
+/** The language the visitor picked in the switcher (cookie), if any. */
+function chosenLocale(request: NextRequest): AppLocale | null {
   const chosen = request.cookies.get(LOCALE_COOKIE)?.value;
-  if (chosen && (locales as readonly string[]).includes(chosen)) return chosen as AppLocale;
+  return chosen && (locales as readonly string[]).includes(chosen) ? (chosen as AppLocale) : null;
+}
+
+/** The browser's first language the site has. Used only for invite links (noindex), never for indexed pages. */
+function browserLocale(request: NextRequest): AppLocale | null {
   const header = request.headers.get("accept-language");
   if (!header) return null;
   const ranked = header
@@ -81,6 +85,20 @@ function preferredLocale(request: NextRequest): AppLocale | null {
     if ((locales as readonly string[]).includes(lang)) return lang as AppLocale;
   }
   return null;
+}
+
+/**
+ * Which language to send an unprefixed (English, x-default) URL to. The English pages
+ * are the x-default of every hreflang set, and Google asks not to redirect those by the
+ * browser's language: only the visitor's own earlier choice in the language switcher
+ * moves them (Googlebot never has that cookie). English pages show a small "view in
+ * your language" hint instead (components/site/LanguageHint.tsx). Invite links
+ * (/f/<code>, noindex) still follow the browser's language.
+ */
+function preferredLocale(request: NextRequest, path: string): AppLocale | null {
+  const chosen = chosenLocale(request);
+  if (chosen) return chosen;
+  return path.startsWith("/f/") ? browserLocale(request) : null;
 }
 
 /**
@@ -145,7 +163,7 @@ export default function proxy(request: NextRequest) {
     if (isOldSpanish(path)) return redirect(request, `/es${path}`, 308);
     // Only page loads: prefetches and RSC requests come from a page already in a language.
     const isDocument = request.headers.get("sec-fetch-dest") !== "empty" && !request.headers.has("rsc");
-    const preferred = isDocument ? preferredLocale(request) : null;
+    const preferred = isDocument ? preferredLocale(request, path) : null;
     if (preferred && preferred !== defaultLocale) {
       const target = translatedPath(path, preferred);
       if (target) return redirect(request, target, 307);
