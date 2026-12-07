@@ -1,8 +1,10 @@
 import { getTranslations } from "next-intl/server";
 import { ArrowUpRight } from "lucide-react";
 import type { AppLocale } from "@/i18n/routing";
+import NextLink from "next/link";
 import { Link } from "@/i18n/navigation";
 import { getArticle, isTranslated, pick } from "@/content/articles";
+import { articlePath } from "@/lib/articles";
 
 /** The main pages and guides every help page links to (in the visitor's language where translated). */
 const PAGES = ["/sensors", "/setup", "/garmin", "/chrome", "/who-is-dulce-for", "/pro"] as const;
@@ -44,15 +46,11 @@ export async function HelpGuides({ locale, className }: { locale: AppLocale; cla
           const lang = isTranslated(a, locale) ? locale : "en";
           return (
             <li key={a.id}>
-              <Link
-                href={{ pathname: "/blog/[slug]", params: { slug: pick(a.slug, lang) } }}
-                locale={lang}
-                hrefLang={lang}
-                className="flex items-center gap-2 text-soft hover:text-ink"
-              >
+              {/* Plain path: next-intl's Link with locale="en" would add an /en prefix that 308s. */}
+              <NextLink href={articlePath(a, lang)} hrefLang={lang} className="flex items-center gap-2 text-soft hover:text-ink">
                 <ArrowUpRight className="h-4 w-4 shrink-0 text-ember" aria-hidden />
                 {pick(a.title, lang)}
-              </Link>
+              </NextLink>
             </li>
           );
         })}
