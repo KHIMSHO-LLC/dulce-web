@@ -96,12 +96,9 @@ export async function generateMetadata({ params }: LayoutProps<"/[locale]">): Pr
       alternateLocale: routing.locales.filter((l) => l !== safeLocale).map((l) => OG_LOCALE[l]),
       images: [ogImage(safeLocale)],
     },
-    twitter: {
-      card: "summary_large_image",
-      title: t("defaultTitle"),
-      description: t("defaultDescription"),
-      images: [ogImage(safeLocale).url],
-    },
+    // Only the card type: Next fills the Twitter title, description and image from
+    // each page's own OpenGraph (or title/description), so pages don't all show the home's.
+    twitter: { card: "summary_large_image" },
   };
 }
 
