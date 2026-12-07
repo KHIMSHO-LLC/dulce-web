@@ -222,7 +222,7 @@ export const ARTICLES: readonly Article[] = [
     title: {
       es: "Tiempo en rango vs. HbA1c: qué mide cada uno y cuál mirar",
       en: "Time in range vs. A1C: what each measures and which to watch",
-      de: "Zeit im Zielbereich vs. HbA1c: Was beides misst und worauf du achtest",
+      de: "Zeit im Zielbereich vs. HbA1c: Was beides misst",
       fr: "Temps dans la cible ou HbA1c : ce que mesure chacun",
       it: "Tempo nel range o HbA1c: cosa misura ciascuno",
     },
@@ -385,9 +385,9 @@ export const ARTICLES: readonly Article[] = [
       fi: "libre-glukoosi-iphonen-lukitusnaytolla",
     },
     title: {
-      es: "Tu glucosa del Libre en la pantalla de bloqueo y la Dynamic Island",
+      es: "Glucosa del Libre en la pantalla de bloqueo y Dynamic Island",
       en: "Your Libre glucose on the iPhone Lock Screen and Dynamic Island",
-      de: "Dein Libre Blutzucker auf dem Sperrbildschirm und in der Dynamic Island",
+      de: "Libre-Blutzucker auf dem Sperrbildschirm und Dynamic Island",
       fr: "Ta glycémie Libre sur l'écran verrouillé de l'iPhone",
       it: "La glicemia del Libre sulla schermata di blocco dell'iPhone",
       nl: "Libre-glucose op je iPhone-toegangsscherm en Dynamic Island",
@@ -528,7 +528,7 @@ export const ARTICLES: readonly Article[] = [
       es: "Widget del FreeStyle Libre para iPhone: inicio, bloqueo y StandBy",
       en: "FreeStyle Libre iPhone Widget: Home, Lock Screen, StandBy",
       de: "FreeStyle Libre iPhone-Widget: Home, Sperrbildschirm, StandBy",
-      fr: "Widget FreeStyle Libre pour iPhone : accueil, verrouillage, StandBy",
+      fr: "Widget FreeStyle Libre sur iPhone : accueil et verrouillage",
       it: "Widget FreeStyle Libre per iPhone: Home, blocco e StandBy",
       nl: "Libre widget iPhone: beginscherm, toegangsscherm en StandBy",
       sv: "Libre widget för iPhone: hemskärm, låsskärm och StandBy",
@@ -657,10 +657,10 @@ export const ARTICLES: readonly Article[] = [
       it: "avvisi-glicemia-iphone",
     },
     title: {
-      es: "Alarmas de glucosa en el iPhone: bajas, altas y cómo oírlas de noche",
-      en: "Glucose alerts on iPhone: lows, highs and how to hear them at night",
+      es: "Alarmas de glucosa en el iPhone: bajas, altas y de noche",
+      en: "Glucose alerts on iPhone: lows, highs and night alarms",
       de: "Blutzucker-Alarme am iPhone: tief, hoch und nachts sicher hören",
-      fr: "Alertes de glycémie sur iPhone : hypos, hypers et les entendre la nuit",
+      fr: "Alertes de glycémie sur iPhone : hypos, hypers et nuit",
       it: "Avvisi di glicemia su iPhone: ipo, iper e come sentirli di notte",
     },
     description: {
@@ -745,15 +745,15 @@ export const ARTICLES: readonly Article[] = [
       ru: "librelinkup-ne-rabotaet",
     },
     title: {
-      es: "LibreLinkUp no funciona: sin datos recientes, no se actualiza o no entra",
+      es: "LibreLinkUp no funciona: sin datos recientes o no se actualiza",
       en: "LibreLinkUp not working: no recent data, not updating, login",
       de: "LibreLinkUp funktioniert nicht: keine aktuellen Daten, kein Login",
-      fr: "LibreLinkUp ne fonctionne pas : pas de données ou connexion impossible",
+      fr: "LibreLinkUp ne fonctionne pas : données absentes ou connexion",
       it: "LibreLinkUp non funziona: niente dati o accesso impossibile",
       fi: "LibreLinkUp ei toimi: ei uusia tietoja, ei päivity, kirjautuminen",
       nl: "LibreLinkUp werkt niet: geen recente gegevens, inloggen",
-      nb: "LibreLinkUp fungerer ikke: ingen nye data, oppdateres ikke, pålogging",
-      sv: "LibreLinkUp fungerar inte: inga nya data, uppdateras inte, inloggning",
+      nb: "LibreLinkUp fungerer ikke: ingen nye data eller pålogging",
+      sv: "LibreLinkUp fungerar inte: inga nya data eller inloggning",
       ru: "LibreLinkUp не работает: нет новых данных, не обновляется, вход",
     },
     description: {
@@ -885,7 +885,7 @@ export const ARTICLES: readonly Article[] = [
     title: {
       es: "Tendencias en Dulce: tiempo en rango, media y GMI de tu Libre",
       en: "Trends in Dulce: time in range, average and GMI from your Libre",
-      de: "Trends in Dulce: Zeit im Zielbereich, Mittelwert und GMI deines Libre",
+      de: "Trends in Dulce: Zeit im Zielbereich, Mittelwert und GMI",
       fr: "Tendances dans Dulce : temps dans la cible, moyenne et GMI",
       it: "Andamento in Dulce: tempo nel range, media e GMI",
     },
@@ -1215,7 +1215,7 @@ export const ARTICLES: readonly Article[] = [
       fi: "Yöllinen hypoglykemia: miten ehkäistä ja huomata yön matalat",
     },
     description: {
-      es: "Cómo evitar la hipoglucemia nocturna, por qué cuesta notarla, cómo distinguir un falso bajo por compresión y cómo preparar el iPhone para que un aviso te despierte.",
+      es: "Cómo evitar la hipoglucemia nocturna, por qué cuesta notarla, cómo distinguir un falso bajo por compresión y preparar el iPhone para que un aviso te despierte.",
       en: "How to prevent night lows, why they're easy to sleep through, how to spot a compression low, and how to set up your iPhone so an alert can actually wake you.",
       de: "Wie du nächtliche Unterzuckerungen vermeidest, warum man sie verschläft, wie du ein Kompressionstief erkennst und wie dich eine Warnung auf dem iPhone weckt.",
       fr: "Comment éviter l'hypo nocturne, pourquoi on dort pendant, comment repérer une hypo de compression et régler ton iPhone pour qu'une alerte te réveille.",
@@ -1509,11 +1509,11 @@ export const ARTICLES: readonly Article[] = [
     title: {
       es: "Alternativas a Sweet Dreams y LibreLinkUp: apps Libre para iPhone",
       en: "Sweet Dreams and LibreLinkUp alternatives: Libre apps compared",
-      de: "Alternative zu Sweet Dreams und LibreLinkUp: Libre-Apps im Vergleich",
+      de: "Alternativen zu Sweet Dreams und LibreLinkUp im Vergleich",
       fr: "Alternatives à Sweet Dreams et LibreLinkUp : apps Libre comparées",
       it: "Alternative a Sweet Dreams e LibreLinkUp: app Libre a confronto",
       nl: "Sweet Dreams en LibreLinkUp alternatief: Libre-apps vergeleken",
-      sv: "Alternativ till Sweet Dreams och LibreLinkUp: Libre-appar jämförda",
+      sv: "Alternativ till Sweet Dreams och LibreLinkUp: Libre-appar",
       nb: "Alternativ til Sweet Dreams og LibreLinkUp: Libre-apper",
       fi: "Sweet Dreams- ja LibreLinkUp-vaihtoehdot: Libre-sovellukset",
     },
@@ -1648,10 +1648,10 @@ export const ARTICLES: readonly Article[] = [
       ru: "dexcom-na-apple-watch-i-ekrane-blokirovki",
     },
     title: {
-      es: "Dexcom en el Apple Watch, la pantalla de bloqueo y CarPlay con Dulce",
+      es: "Dexcom en Apple Watch, pantalla de bloqueo y CarPlay con Dulce",
       en: "Dexcom widget, Apple Watch and CarPlay on iPhone with Dulce",
       de: "Dexcom auf Apple Watch, Sperrbildschirm und CarPlay mit Dulce",
-      fr: "Dexcom sur l'Apple Watch, l'écran verrouillé et CarPlay avec Dulce",
+      fr: "Dexcom sur Apple Watch, écran verrouillé et CarPlay avec Dulce",
       it: "Dexcom su Apple Watch, schermata di blocco e CarPlay con Dulce",
       fi: "Dexcom Apple Watchissa, lukitusnäytöllä ja CarPlayssa",
       nl: "Dexcom op Apple Watch, toegangsscherm en CarPlay met Dulce",
@@ -1981,7 +1981,7 @@ export const ARTICLES: readonly Article[] = [
       nl: "Kan een Apple Watch bloedsuiker meten? Stand van zaken 2026",
       nb: "Kan Apple Watch måle blodsukker? Hvor Apple står i 2026",
       sv: "Kan Apple Watch mäta blodsocker? Var Apple står 2026",
-      ru: "Могут ли Apple Watch измерять сахар в крови? Что известно в 2026 году",
+      ru: "Измеряют ли Apple Watch сахар в крови? Что известно в 2026",
     },
     description: {
       es: "Ningún Apple Watch mide la glucosa, tampoco el Series 12. Qué prepara Apple, por qué es tan difícil, los relojes «de glucosa» a evitar y cómo verla hoy.",
@@ -1990,10 +1990,10 @@ export const ARTICLES: readonly Article[] = [
       fr: "Aucune Apple Watch ne mesure la glycémie, Series 12 comprise. Ce qu'Apple prépare, pourquoi c'est dur, les montres à éviter et comment la voir aujourd'hui.",
       it: "Nessun Apple Watch misura la glicemia, nemmeno il Series 12. Cosa prepara Apple, perché è difficile, gli orologi da evitare e come vederla già oggi.",
       fi: "Mikään Apple Watch ei mittaa verensokeria, ei Series 12:kaan. Mitä Apple rakentaa, miksi se on vaikeaa, mitä kelloja välttää ja miten näet glukoosisi jo nyt.",
-      nl: "Geen Apple Watch meet bloedsuiker, ook de Series 12 niet. Wat Apple bouwt, waarom het zo moeilijk is, welke glucosehorloges je vermijdt en hoe je je waarde nu al ziet.",
-      nb: "Ingen Apple Watch måler blodsukker, heller ikke Series 12. Hva Apple bygger, hvorfor det er vanskelig, hvilke glukoseklokker du bør unngå og hvordan du ser ditt i dag.",
+      nl: "Geen Apple Watch meet bloedsuiker, ook de Series 12 niet. Wat Apple bouwt, waarom het moeilijk is, welke glucosehorloges je mijdt en hoe je je waarde nu ziet.",
+      nb: "Ingen Apple Watch måler blodsukker, heller ikke Series 12. Hva Apple bygger, hvorfor det er vanskelig, hvilke glukoseklokker du unngår og hvordan du ser tallet.",
       sv: "Ingen Apple Watch mäter blodsocker, inte heller Series 12. Vad Apple bygger, varför det är svårt, vilka glukosklockor du ska undvika och hur du ser ditt i dag.",
-      ru: "Ни одни Apple Watch не измеряют сахар, включая Series 12. Что разрабатывает Apple, почему это сложно, каких «часов с глюкозой» избегать и как видеть сахар уже сегодня.",
+      ru: "Ни одни Apple Watch не измеряют сахар, включая Series 12. Что разрабатывает Apple, почему это сложно, каких часов с глюкозой избегать и как видеть сахар.",
     },
     summary: {
       es: "No: ningún Apple Watch puede medir la glucosa, tampoco el Series 12 de septiembre de 2026. Según Bloomberg, Apple trabaja desde hace más de 15 años en un sensor óptico sin agujas, pero aún faltarían años y Apple no ha anunciado nada. Hoy, para ver tu glucosa en la muñeca necesitas un sensor como FreeStyle Libre o Dexcom y una app como Dulce que la lleve al reloj.",
@@ -2110,7 +2110,7 @@ export const ARTICLES: readonly Article[] = [
       it: "emoglobina-glicata-hba1c",
     },
     title: {
-      es: "Hemoglobina glicosilada (HbA1c): valores y por qué difiere del GMI",
+      es: "Hemoglobina glicosilada (HbA1c): valores y diferencia con GMI",
       en: "HbA1c (A1C): normal levels, targets and why GMI differs",
       de: "HbA1c-Wert: Normalwerte, Zielwert und warum der GMI abweicht",
       fr: "Hémoglobine glyquée (HbA1c) : valeurs, objectif et GMI",
@@ -2289,10 +2289,10 @@ export const ARTICLES: readonly Article[] = [
     },
     description: {
       es: "xDrip+ y Juggluco son de Android. Qué hay en iPhone: xDrip4iOS (TestFlight o compilarla), Zukka en el App Store, o leer LibreLinkUp y Dexcom Share con Dulce.",
-      en: "xDrip+ and Juggluco are Android apps. What exists on iPhone: xDrip4iOS (TestFlight or self-build), Zukka in the App Store, or LibreLinkUp and Dexcom Share with Dulce.",
+      en: "xDrip+ and Juggluco are Android apps. On iPhone you have xDrip4iOS (TestFlight or self-build), Zukka on the App Store, or LibreLinkUp and Dexcom Share in Dulce.",
       de: "xDrip+ und Juggluco gibt es nur für Android. Was es fürs iPhone gibt: xDrip4iOS (TestFlight oder selbst bauen), Zukka im App Store oder LibreLinkUp mit Dulce.",
       fr: "xDrip+ et Juggluco sont des apps Android. Ce qui existe sur iPhone : xDrip4iOS (TestFlight ou compilation), Zukka sur l'App Store, ou LibreLinkUp avec Dulce.",
-      it: "xDrip+ e Juggluco sono app Android. Cosa c'è su iPhone: xDrip4iOS (TestFlight o da compilare), Zukka nell'App Store, oppure LibreLinkUp e Dexcom Share con Dulce.",
+      it: "xDrip+ e Juggluco sono app Android. Su iPhone c'è xDrip4iOS (TestFlight o da compilare), Zukka nell'App Store, o LibreLinkUp e Dexcom Share con Dulce.",
     },
     summary: {
       es: "xDrip+ y Juggluco son apps de Android y no están en el App Store. En iPhone puedes instalar xDrip4iOS con una invitación de TestFlight o compilándola tú, usar Zukka (del App Store, basada en el código de xDrip4iOS) o usar una app como Dulce, que lee LibreLinkUp o Dexcom Share mientras la app de Abbott o Dexcom sigue a cargo del sensor y de sus alarmas.",
@@ -2447,17 +2447,17 @@ export const ARTICLES: readonly Article[] = [
       it: "novopen-6-app-iphone-penna-insulina",
     },
     title: {
-      es: "NovoPen 6 y Echo Plus en el iPhone: importa tus dosis de insulina solas",
-      en: "NovoPen 6 and Echo Plus on iPhone: import your insulin doses automatically",
-      de: "NovoPen 6 und Echo Plus am iPhone: Insulindosen automatisch übernehmen",
+      es: "NovoPen 6 y Echo Plus en iPhone: importa tus dosis de insulina",
+      en: "NovoPen 6 and Echo Plus on iPhone: import insulin doses",
+      de: "NovoPen 6 und Echo Plus am iPhone: Insulindosen übernehmen",
       fr: "NovoPen 6 et Echo Plus sur iPhone : importer tes doses d'insuline",
-      it: "NovoPen 6 ed Echo Plus su iPhone: importa le dosi di insulina da sole",
+      it: "NovoPen 6 ed Echo Plus su iPhone: importa le dosi di insulina",
     },
     description: {
       es: "Cómo leer la memoria de tu NovoPen 6 o NovoPen Echo Plus con el NFC del iPhone y tener cada dosis en el Diario de Dulce junto a tu glucosa. Gratis.",
       en: "How to read your NovoPen 6 or NovoPen Echo Plus memory with your iPhone's NFC and get every dose in the Dulce Logbook next to your glucose. Free.",
-      de: "So liest du den Speicher deines NovoPen 6 oder NovoPen Echo Plus per NFC mit dem iPhone aus und hast jede Dosis im Dulce-Logbuch neben deiner Glukose. Kostenlos.",
-      fr: "Comment lire la mémoire de ton NovoPen 6 ou NovoPen Echo Plus avec le NFC de l'iPhone et retrouver chaque dose dans le Journal de Dulce à côté de ta glycémie. Gratuit.",
+      de: "So liest du den Speicher deines NovoPen 6 oder Echo Plus per NFC mit dem iPhone aus und hast jede Dosis im Dulce-Logbuch neben deiner Glukose. Kostenlos.",
+      fr: "Comment lire la mémoire de ton NovoPen 6 ou Echo Plus avec le NFC de l'iPhone et retrouver chaque dose dans le Journal de Dulce à côté de ta glycémie. Gratuit.",
       it: "Come leggere la memoria della tua NovoPen 6 o NovoPen Echo Plus con l'NFC dell'iPhone e avere ogni dose nel Diario di Dulce accanto alla glicemia. Gratis.",
     },
     summary: {
@@ -2535,14 +2535,14 @@ export const ARTICLES: readonly Article[] = [
       "ru": "lada-diabet"
     },
     "title": {
-      "es": "Diabetes LADA: qué es, síntomas, diagnóstico y diferencias con MODY",
+      "es": "Diabetes LADA: qué es, síntomas, diagnóstico y MODY",
       "en": "LADA diabetes: symptoms, diagnosis, treatment and LADA vs MODY",
-      "de": "LADA Diabetes: Symptome, Diagnostik, Therapie und Unterschied zu MODY",
+      "de": "LADA Diabetes: Symptome, Diagnose, Therapie und MODY",
       "fr": "Diabète LADA : symptômes, diagnostic, traitement, LADA ou MODY",
-      "it": "Diabete LADA: cos'è, sintomi, diagnosi, terapia e differenze con MODY",
+      "it": "Diabete LADA: cos'è, sintomi, diagnosi e differenze con MODY",
       "fi": "LADA-diabetes: oireet, diagnoosi, hoito ja ero MODYyn",
-      "nl": "LADA-diabetes: symptomen, diagnose, behandeling en verschil met MODY",
-      "nb": "LADA-diabetes: symptomer, diagnose, behandling og forskjell fra MODY",
+      "nl": "LADA-diabetes: symptomen, diagnose, behandeling en MODY",
+      "nb": "LADA-diabetes: symptomer, diagnose, behandling og MODY",
       "sv": "LADA-diabetes: symtom, diagnos, behandling och skillnad mot MODY",
       "ru": "Диабет LADA: симптомы, диагностика, лечение и отличие от MODY"
     },
@@ -3051,9 +3051,9 @@ export const ARTICLES: readonly Article[] = [
     "title": {
       "es": "Sensor de glucosa para personas mayores: cómo elegir y seguirlo",
       "en": "Best CGM for elderly people: how to choose and follow from afar",
-      "de": "Glukosesensor für Senioren: Auswahl und Mitverfolgen durch die Familie",
+      "de": "Glukosesensor für Senioren: Auswahl und Mitverfolgen",
       "fr": "Capteur de glycémie pour personne âgée : choisir et suivre",
-      "it": "Sensore glicemia per anziani: come scegliere e seguirlo in famiglia"
+      "it": "Sensore glicemia per anziani: come scegliere e seguirlo"
     },
     "description": {
       "es": "Qué mirar en un sensor para personas mayores, por qué conviene tocar menos la pantalla y cómo un hijo puede seguir la glucosa desde otra casa.",
@@ -3413,11 +3413,11 @@ export const ARTICLES: readonly Article[] = [
       "it": "diabete-bambini-scuola"
     },
     "title": {
-      "es": "Niños con diabetes tipo 1 en el colegio: plan, móvil y seguimiento",
+      "es": "Diabetes tipo 1 en el colegio: plan, móvil y seguimiento",
       "en": "Type 1 diabetes at school: a parent's guide to plans and phones",
       "de": "Diabetes Typ 1 in der Schule: Plan, Handy und Sensor für Eltern",
       "fr": "Diabète de l'enfant à l'école : PAI, téléphone et capteur",
-      "it": "Diabete di tipo 1 a scuola: piano, telefono e sensore per i genitori"
+      "it": "Diabete di tipo 1 a scuola: piano, telefono e sensore"
     },
     "description": {
       "es": "Guía para padres: qué acordar con el colegio, qué hacer con el móvil que lee el sensor y cómo seguir la glucosa de tu hijo desde el trabajo.",
@@ -3942,13 +3942,13 @@ export const ARTICLES: readonly Article[] = [
       es: "Glucosa en CarPlay: tu Libre o Dexcom en la pantalla del coche",
       en: "Glucose on CarPlay: your Libre or Dexcom on the car screen",
       de: "Glukose in CarPlay: dein Libre oder Dexcom auf dem Autodisplay",
-      fr: "Glycémie sur CarPlay : ton Libre ou Dexcom sur l'écran de la voiture",
-      it: "Glicemia su CarPlay: il tuo Libre o Dexcom sullo schermo dell'auto",
+      fr: "Glycémie sur CarPlay : Libre ou Dexcom dans la voiture",
+      it: "Glicemia su CarPlay: Libre o Dexcom sullo schermo dell'auto",
     },
     description: {
-      es: "Con iOS 26, la Live Activity de Dulce aparece en el panel de CarPlay: tu glucosa, la flecha y la hora de la lectura. Qué necesitas, cómo activarla y qué tarjeta elegir.",
-      en: "With iOS 26, Dulce's Live Activity shows on the CarPlay Dashboard: your glucose, trend arrow and reading time. What you need, how to turn it on, which card to pick.",
-      de: "Mit iOS 26 erscheint Dulces Live-Aktivität im CarPlay-Dashboard: Glukosewert, Trendpfeil und Uhrzeit. Was du brauchst, wie du sie einschaltest, welche Karte passt.",
+      es: "Con iOS 26, la Live Activity de Dulce aparece en el panel de CarPlay: glucosa, flecha y hora de la lectura. Qué necesitas, cómo activarla y qué tarjeta elegir.",
+      en: "With iOS 26, Dulce's Live Activity shows on the CarPlay Dashboard: glucose, trend arrow and reading time. What you need, how to turn it on, which card to pick.",
+      de: "Mit iOS 26 erscheint Dulces Live-Aktivität im CarPlay-Dashboard: Glukosewert, Trendpfeil und Zeit. Was du brauchst, wie du sie aktivierst, welche Karte passt.",
       fr: "Avec iOS 26, l'Activité en direct de Dulce s'affiche sur le Dashboard CarPlay : ta glycémie, la flèche et l'heure. Ce qu'il faut et quelle carte choisir.",
       it: "Con iOS 26 l'Attività in tempo reale di Dulce compare nella Dashboard di CarPlay: glicemia, freccia e ora. Cosa serve e quale scheda scegliere.",
     },
@@ -4110,7 +4110,7 @@ export const ARTICLES: readonly Article[] = [
       it: "nightscout-iphone-schermata-di-blocco-widget-apple-watch",
     },
     title: {
-      es: "Nightscout en el iPhone: pantalla de bloqueo, widget y Apple Watch",
+      es: "Nightscout en el iPhone: bloqueo, widget y Apple Watch",
       en: "Nightscout on iPhone: Lock Screen, widget and Apple Watch",
       de: "Nightscout auf dem iPhone: Sperrbildschirm, Widget, Apple Watch",
       fr: "Nightscout sur iPhone : écran verrouillé, widget et Apple Watch",
