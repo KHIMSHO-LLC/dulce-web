@@ -155,86 +155,86 @@ type ToolCopy = { title: string; description: string };
 export const TOOL_COPY: Record<ToolPath, Record<AppLocale, ToolCopy>> = {
   "/tools/glucose-converter": {
     es: {
-      title: "Conversor de glucosa mg/dL a mmol/L, con tabla",
-      description: "Convierte la glucosa de mg/dL a mmol/L y al revés al instante. Tabla completa de 40 a 400 mg/dL y de 2 a 25 mmol/L, con los rangos objetivo.",
+      title: "Conversor de mg/dL a mmol/L: fórmula y tabla de glucosa",
+      description: "Para pasar de mg/dL a mmol/L, divide entre 18; de mmol/L a mg/dL, multiplica por 18. Conversor al instante y tabla de glucosa de 40 a 400 mg/dL y de 2 a 25 mmol/L.",
     },
     en: {
-      title: "mg/dL to mmol/L converter and chart for blood sugar",
-      description: "Convert blood sugar from mg/dL to mmol/L and back instantly. Full chart from 40 to 400 mg/dL and 2 to 25 mmol/L, with the target ranges.",
+      title: "mg/dL to mmol/L converter, formula and blood sugar chart",
+      description: "To convert mg/dL to mmol/L, divide by 18; for mmol/L to mg/dL, multiply by 18. Instant converter and chart from 40 to 400 mg/dL and 2 to 25 mmol/L.",
     },
     de: {
-      title: "Blutzucker umrechnen: mg/dL in mmol/L, mit Tabelle",
-      description: "Rechne Blutzucker sofort von mg/dL in mmol/L um und zurück. Komplette Tabelle von 40 bis 400 mg/dL und 2 bis 25 mmol/L, mit Zielbereichen.",
+      title: "mg/dL in mmol/L umrechnen: Formel und Blutzucker-Tabelle",
+      description: "Von mg/dL in mmol/L teilst du durch 18, von mmol/L in mg/dL nimmst du mal 18. Sofort-Rechner und Tabelle von 40 bis 400 mg/dL und 2 bis 25 mmol/L.",
     },
     fr: {
-      title: "Convertisseur glycémie mg/dL en mmol/L, avec tableau",
-      description: "Convertis ta glycémie de mg/dL en mmol/L et inversement. Tableau complet de 40 à 400 mg/dL et de 2 à 25 mmol/L, avec les plages cibles.",
+      title: "Convertisseur mg/dL en mmol/L : formule et tableau glycémie",
+      description: "Pour passer de mg/dL en mmol/L, divise par 18 ; de mmol/L en mg/dL, multiplie par 18. Convertisseur instantané et tableau de 40 à 400 mg/dL et de 2 à 25 mmol/L.",
     },
     it: {
-      title: "Convertitore glicemia da mg/dL a mmol/L, con tabella",
-      description: "Converti la glicemia da mg/dL a mmol/L e viceversa all'istante. Tabella completa da 40 a 400 mg/dL e da 2 a 25 mmol/L, con gli intervalli target.",
+      title: "Convertitore da mg/dL a mmol/L: formula e tabella glicemia",
+      description: "Da mg/dL a mmol/L dividi per 18; da mmol/L a mg/dL moltiplica per 18. Convertitore immediato e tabella da 40 a 400 mg/dL e da 2 a 25 mmol/L, con i target.",
     },
     fi: {
-      title: "Verensokerin muunnin mg/dL ↔ mmol/l ja taulukko",
-      description: "Muunna verensokeri mg/dL-arvosta mmol/l-arvoksi ja takaisin heti. Koko taulukko 40–400 mg/dL ja 2–25 mmol/l sekä tavoitealueet.",
+      title: "mg/dL mmol/l-muunnin: kaava ja verensokeritaulukko",
+      description: "Muunna mg/dL mmol/l-arvoksi jakamalla 18:lla ja mmol/l mg/dL-arvoksi kertomalla 18:lla. Pikamuunnin ja taulukko 40–400 mg/dL ja 2–25 mmol/l.",
     },
     nl: {
-      title: "Bloedsuiker omrekenen: mg/dL naar mmol/L, met tabel",
-      description: "Reken je bloedsuiker direct om van mg/dL naar mmol/L en terug. Volledige tabel van 40 tot 400 mg/dL en 2 tot 25 mmol/L, met de streefwaarden.",
+      title: "mg/dL naar mmol/L omrekenen: formule en bloedsuikertabel",
+      description: "Van mg/dL naar mmol/L deel je door 18, van mmol/L naar mg/dL vermenigvuldig je met 18. Directe omrekening en tabel van 40 tot 400 mg/dL en 2 tot 25 mmol/L.",
     },
     nb: {
-      title: "Blodsukkeromregner mg/dL til mmol/L, med tabell",
-      description: "Regn om blodsukkeret fra mg/dL til mmol/L og tilbake med en gang. Full tabell fra 40 til 400 mg/dL og 2 til 25 mmol/L, med målområdene.",
+      title: "Omregning mg/dL til mmol/L: formel og blodsukkertabell",
+      description: "Fra mg/dL til mmol/L deler du på 18, fra mmol/L til mg/dL ganger du med 18. Omregner med en gang og tabell fra 40 til 400 mg/dL og 2 til 25 mmol/L.",
     },
     sv: {
-      title: "Blodsockeromvandlare mg/dL till mmol/L, med tabell",
-      description: "Räkna om blodsockret från mg/dL till mmol/L och tillbaka direkt. Fullständig tabell från 40 till 400 mg/dL och 2 till 25 mmol/L, med målområdena.",
+      title: "Omvandla mg/dL till mmol/L: formel och blodsockertabell",
+      description: "Från mg/dL till mmol/L delar du med 18, från mmol/L till mg/dL multiplicerar du med 18. Direkt omvandlare och tabell från 40 till 400 mg/dL och 2 till 25 mmol/L.",
     },
     ru: {
-      title: "Конвертер глюкозы из мг/дл в ммоль/л с таблицей",
-      description: "Мгновенно переводите глюкозу из мг/дл в ммоль/л и обратно. Полная таблица от 40 до 400 мг/дл и от 2 до 25 ммоль/л с целевыми диапазонами.",
+      title: "Перевод мг/дл в ммоль/л: формула и таблица глюкозы",
+      description: "Чтобы перевести мг/дл в ммоль/л, разделите на 18; ммоль/л в мг/дл, умножьте на 18. Мгновенный конвертер и таблица от 40 до 400 мг/дл и от 2 до 25 ммоль/л.",
     },
   },
   "/tools/a1c-calculator": {
     es: {
-      title: "Calculadora y tabla de hemoglobina glicosilada (HbA1c)",
-      description: "Pasa tu HbA1c a glucosa media estimada y a mmol/mol, o calcula el GMI con la media de tu sensor. Tabla completa de HbA1c del 4 % al 14 %.",
+      title: "Tabla de conversión de HbA1c y calculadora de glucosa media",
+      description: "Glucosa media estimada (mg/dL) = 28,7 × HbA1c − 46,7. Pasa tu HbA1c a glucosa media y mmol/mol, calcula el GMI de tu sensor y mira la tabla del 4 % al 14 %.",
     },
     en: {
-      title: "A1C calculator and chart: A1C to average glucose, GMI",
-      description: "Convert A1C to estimated average glucose and mmol/mol, or get GMI from your sensor average. Full A1C chart from 4% to 14%.",
+      title: "HbA1c conversion table and A1C calculator: average glucose",
+      description: "Estimated average glucose (mg/dL) = 28.7 × A1C − 46.7. Convert HbA1c to average glucose and mmol/mol, get GMI from your sensor, full table from 4% to 14%.",
     },
     de: {
-      title: "HbA1c-Rechner und HbA1c-Tabelle: Ø Blutzucker und GMI",
-      description: "Rechne HbA1c in durchschnittlichen Blutzucker und mmol/mol um oder den GMI aus deinem Sensor-Mittelwert. HbA1c-Tabelle von 4 bis 14 %.",
+      title: "HbA1c-Umrechnungstabelle und Rechner: Ø Blutzucker und GMI",
+      description: "Geschätzter Durchschnittszucker (mg/dL) = 28,7 × HbA1c − 46,7. Rechne HbA1c in Ø Blutzucker und mmol/mol um, GMI aus dem Sensor, Tabelle von 4 bis 14 %.",
     },
     fr: {
-      title: "Calculateur et tableau HbA1c : glycémie moyenne, GMI",
-      description: "Convertis ton HbA1c en glycémie moyenne estimée et en mmol/mol, ou calcule le GMI avec la moyenne de ton capteur. Tableau HbA1c de 4 à 14 %.",
+      title: "Tableau de conversion HbA1c et calcul de la glycémie moyenne",
+      description: "Glycémie moyenne estimée (mg/dL) = 28,7 × HbA1c − 46,7. Convertis ton HbA1c en glycémie moyenne et en mmol/mol, calcule le GMI, tableau de 4 à 14 %.",
     },
     it: {
-      title: "Calcolatore e tabella emoglobina glicata (HbA1c)",
-      description: "Converti la HbA1c in glicemia media stimata e in mmol/mol, o calcola il GMI dalla media del sensore. Tabella HbA1c completa dal 4% al 14%.",
+      title: "Tabella di conversione HbA1c e calcolo della glicemia media",
+      description: "Glicemia media stimata (mg/dL) = 28,7 × HbA1c − 46,7. Converti la HbA1c in glicemia media e mmol/mol, calcola il GMI dal sensore, tabella dal 4% al 14%.",
     },
     fi: {
-      title: "HbA1c-laskuri ja -taulukko: keskiglukoosi ja GMI",
-      description: "Muunna HbA1c arvioiduksi keskiglukoosiksi ja mmol/mol-arvoksi tai laske GMI sensorisi keskiarvosta. HbA1c-taulukko 4–14 %.",
+      title: "HbA1c-muuntotaulukko ja laskuri: keskiglukoosi ja GMI",
+      description: "Arvioitu keskiglukoosi (mg/dL) = 28,7 × HbA1c − 46,7. Muunna HbA1c keskiglukoosiksi ja mmol/mol-arvoksi, laske GMI sensorista, taulukko 4–14 %.",
     },
     nl: {
-      title: "HbA1c berekenen en tabel: gemiddelde glucose en GMI",
-      description: "Reken je HbA1c om naar geschatte gemiddelde glucose en mmol/mol, of bereken de GMI uit het gemiddelde van je sensor. HbA1c-tabel van 4 tot 14%.",
+      title: "HbA1c-omrekentabel en calculator: gemiddelde glucose en GMI",
+      description: "Geschatte gemiddelde glucose (mg/dL) = 28,7 × HbA1c − 46,7. Reken HbA1c om naar gemiddelde glucose en mmol/mol, bereken de GMI, tabel van 4 tot 14%.",
     },
     nb: {
-      title: "HbA1c-kalkulator og tabell: gjennomsnittlig glukose og GMI",
-      description: "Regn om HbA1c til anslått gjennomsnittlig glukose og mmol/mol, eller finn GMI fra sensorens gjennomsnitt. HbA1c-tabell fra 4 til 14 %.",
+      title: "HbA1c-omregningstabell og kalkulator: snittglukose og GMI",
+      description: "Anslått gjennomsnittlig glukose (mg/dL) = 28,7 × HbA1c − 46,7. Regn om HbA1c til snittglukose og mmol/mol, finn GMI fra sensoren, tabell fra 4 til 14 %.",
     },
     sv: {
-      title: "HbA1c-kalkylator och tabell: genomsnittlig glukos och GMI",
-      description: "Räkna om HbA1c till uppskattad genomsnittlig glukos och mmol/mol, eller få GMI från sensorns genomsnitt. HbA1c-tabell från 4 till 14 %.",
+      title: "HbA1c-omräkningstabell och kalkylator: medelglukos och GMI",
+      description: "Uppskattad medelglukos (mg/dL) = 28,7 × HbA1c − 46,7. Räkna om HbA1c till medelglukos och mmol/mol, få GMI från sensorn, tabell från 4 till 14 %.",
     },
     ru: {
-      title: "Калькулятор и таблица HbA1c: средняя глюкоза и GMI",
-      description: "Переведите HbA1c в расчётную среднюю глюкозу и ммоль/моль или узнайте GMI по средней глюкозе сенсора. Таблица HbA1c от 4 до 14 %.",
+      title: "Таблица перевода HbA1c и калькулятор средней глюкозы",
+      description: "Расчётная средняя глюкоза (мг/дл) = 28,7 × HbA1c − 46,7. Переведите HbA1c в среднюю глюкозу и ммоль/моль, узнайте GMI сенсора, таблица от 4 до 14 %.",
     },
   },
   "/tools/sensor-end-date": {
@@ -324,49 +324,49 @@ export const TOOL_COPY: Record<ToolPath, Record<AppLocale, ToolCopy>> = {
   "/tools/gmi-calculator": {
     es: {
       title: "Calculadora de GMI (indicador de gestión de glucosa)",
-      description: "Calcula el GMI a partir de la glucosa media de tu sensor, en mg/dL o mmol/L, en % y en mmol/mol. Con la fórmula de Bergenstal y una tabla completa.",
+      description: "GMI (%) = 3,31 + 0,02392 × glucosa media en mg/dL (Bergenstal 2018). Calcula tu GMI con la media de tu sensor en mg/dL o mmol/L, con una tabla completa.",
     },
     en: {
       title: "GMI calculator: glucose management indicator from CGM",
-      description: "Work out your GMI from your sensor's average glucose, in mg/dL or mmol/L, as % and mmol/mol. Uses the published Bergenstal formula, with a full chart.",
+      description: "GMI (%) = 3.31 + 0.02392 × mean glucose in mg/dL (Bergenstal 2018). Work out your GMI from your sensor's average in mg/dL or mmol/L, with a full chart.",
     },
     de: {
       title: "GMI-Rechner: Glukose-Management-Indikator berechnen",
-      description: "Berechne den GMI aus dem Mittelwert deines Sensors, in mg/dL oder mmol/L, als % und mmol/mol. Mit der Formel von Bergenstal und einer kompletten Tabelle.",
+      description: "GMI (%) = 3,31 + 0,02392 × mittlere Glukose in mg/dL (Bergenstal 2018). Berechne deinen GMI aus dem Sensor-Mittelwert in mg/dL oder mmol/L, mit Tabelle.",
     },
     fr: {
       title: "Calculateur de GMI (indicateur de gestion du glucose)",
-      description: "Calcule ton GMI à partir de la glycémie moyenne de ton capteur, en mg/dL ou mmol/L, en % et en mmol/mol. Formule de Bergenstal et tableau complet.",
+      description: "GMI (%) = 3,31 + 0,02392 × glycémie moyenne en mg/dL (Bergenstal 2018). Calcule ton GMI avec la moyenne de ton capteur, en mg/dL ou mmol/L, avec un tableau.",
     },
     it: {
       title: "Calcolatore GMI (indicatore di gestione del glucosio)",
-      description: "Calcola il GMI dalla glicemia media del tuo sensore, in mg/dL o mmol/L, in % e in mmol/mol. Con la formula di Bergenstal e una tabella completa.",
+      description: "GMI (%) = 3,31 + 0,02392 × glicemia media in mg/dL (Bergenstal 2018). Calcola il GMI dalla media del tuo sensore, in mg/dL o mmol/L, con una tabella completa.",
     },
     fi: {
       title: "GMI-laskuri: glukoosinhallinnan indikaattori sensorista",
-      description: "Laske GMI sensorisi keskiglukoosista, yksikössä mmol/l tai mg/dL, prosentteina ja mmol/mol. Bergenstalin julkaistulla kaavalla, mukana koko taulukko.",
+      description: "GMI (%) = 3,31 + 0,02392 × keskiglukoosi mg/dL (Bergenstal 2018). Laske GMI sensorisi keskiarvosta, yksikössä mmol/l tai mg/dL, ja katso koko taulukko.",
     },
     nl: {
       title: "GMI berekenen: glucosemanagementindicator uit je sensor",
-      description: "Bereken je GMI uit de gemiddelde glucose van je sensor, in mmol/L of mg/dL, als % en mmol/mol. Met de formule van Bergenstal en een volledige tabel.",
+      description: "GMI (%) = 3,31 + 0,02392 × gemiddelde glucose in mg/dL (Bergenstal 2018). Bereken je GMI uit het gemiddelde van je sensor, in mmol/L of mg/dL, met tabel.",
     },
     nb: {
       title: "GMI-kalkulator: glukosestyringsindikator fra sensoren",
-      description: "Regn ut GMI fra sensorens gjennomsnittlige glukose, i mmol/L eller mg/dL, som % og mmol/mol. Med Bergenstals publiserte formel og en full tabell.",
+      description: "GMI (%) = 3,31 + 0,02392 × gjennomsnittlig glukose i mg/dL (Bergenstal 2018). Regn ut GMI fra sensorens snitt, i mmol/L eller mg/dL, med full tabell.",
     },
     sv: {
       title: "GMI-kalkylator: glukoskontrollindikator från sensorn",
-      description: "Räkna ut GMI från sensorns genomsnittliga glukos, i mmol/L eller mg/dL, som % och mmol/mol. Med Bergenstals publicerade formel och en fullständig tabell.",
+      description: "GMI (%) = 3,31 + 0,02392 × medelglukos i mg/dL (Bergenstal 2018). Räkna ut GMI från sensorns medelvärde, i mmol/L eller mg/dL, med en fullständig tabell.",
     },
     ru: {
       title: "Калькулятор GMI: индикатор управления глюкозой",
-      description: "Рассчитайте GMI по средней глюкозе сенсора в ммоль/л или мг/дл, в % и ммоль/моль. По опубликованной формуле Бергенстала, с полной таблицей.",
+      description: "GMI (%) = 3,31 + 0,02392 × средняя глюкоза в мг/дл (Bergenstal 2018). Рассчитайте GMI по средней глюкозе сенсора в ммоль/л или мг/дл, с полной таблицей.",
     },
   },
   "/tools/cgm-glossary": {
     es: {
       title: "Glosario de CGM: sensor, tendencia, TIR y GMI explicados",
-      description: "30 términos que encuentras con un sensor de glucosa, del retraso del sensor y las flechas de tendencia al tiempo en rango, el GMI y la Live Activity, explicados en una o dos frases.",
+      description: "30 términos del sensor de glucosa, del retraso del sensor y las flechas de tendencia al tiempo en rango, el GMI y la Live Activity, en una o dos frases.",
     },
     en: {
       title: "CGM glossary: sensor, trend arrow, TIR and GMI explained",
@@ -374,23 +374,23 @@ export const TOOL_COPY: Record<ToolPath, Record<AppLocale, ToolCopy>> = {
     },
     de: {
       title: "CGM-Glossar: Sensor, Trendpfeil, TIR und GMI erklärt",
-      description: "30 Begriffe, die dir mit einem Glukosesensor begegnen, von Sensorverzögerung und Trendpfeilen bis Time in Range, GMI und Live Activity, jeweils in ein, zwei Sätzen erklärt.",
+      description: "30 Begriffe rund um den Glukosesensor, von Sensorverzögerung und Trendpfeilen bis Time in Range, GMI und Live Activity, jeweils in ein, zwei Sätzen.",
     },
     fr: {
       title: "Glossaire CGM : capteur, flèche de tendance, TIR et GMI",
-      description: "30 termes que tu croises avec un capteur de glucose, du décalage du capteur et des flèches de tendance au temps dans la cible, au GMI et à l'Activité en direct, expliqués en une ou deux phrases.",
+      description: "30 termes du capteur de glucose, du décalage et des flèches de tendance au temps dans la cible, au GMI et à l'Activité en direct, en une ou deux phrases.",
     },
     it: {
       title: "Glossario CGM: sensore, freccia di tendenza, TIR e GMI",
-      description: "30 termini che incontri con un sensore del glucosio, dal ritardo del sensore e le frecce di tendenza al tempo nel range, al GMI e all'Attività in tempo reale, spiegati in una o due frasi.",
+      description: "30 termini del sensore del glucosio, dal ritardo e le frecce di tendenza al tempo nel range, al GMI e all'Attività in tempo reale, in una o due frasi.",
     },
     fi: {
       title: "CGM-sanasto: sensori, trendinuoli, TIR ja GMI selitettynä",
-      description: "30 termiä, joihin törmäät glukoosisensorin kanssa: sensorin viiveestä ja trendinuolista aikaan tavoitealueella, GMI:hin ja Live Activityyn, kukin selitettynä yhdellä tai kahdella lauseella.",
+      description: "30 glukoosisensorin termiä sensorin viiveestä ja trendinuolista aikaan tavoitealueella, GMI:hin ja Live Activityyn, kukin yhdellä tai kahdella lauseella.",
     },
     nl: {
       title: "CGM-woordenlijst: sensor, trendpijl, TIR en GMI uitgelegd",
-      description: "30 termen die je tegenkomt met een glucosesensor, van sensorvertraging en trendpijlen tot tijd binnen bereik, GMI en Live Activity, elk in een of twee zinnen uitgelegd.",
+      description: "30 termen rond je glucosesensor, van sensorvertraging en trendpijlen tot tijd binnen bereik, GMI en Live Activity, elk in een of twee zinnen uitgelegd.",
     },
     nb: {
       title: "CGM-ordliste: sensor, trendpil, TIR og GMI forklart",
@@ -398,11 +398,11 @@ export const TOOL_COPY: Record<ToolPath, Record<AppLocale, ToolCopy>> = {
     },
     sv: {
       title: "CGM-ordlista: sensor, trendpil, TIR och GMI förklarade",
-      description: "30 begrepp du möter med en glukossensor, från sensorfördröjning och trendpilar till tid inom målområdet, GMI och Live Activity, vart och ett förklarat med en eller två meningar.",
+      description: "30 begrepp kring glukossensorn, från sensorfördröjning och trendpilar till tid inom målområdet, GMI och Live Activity, förklarade i en eller två meningar.",
     },
     ru: {
       title: "Глоссарий CGM: сенсор, стрелка тренда, TIR и GMI",
-      description: "30 терминов, которые встречаются с сенсором глюкозы: от задержки сенсора и стрелок тренда до времени в диапазоне, GMI и Live Activity, каждый объяснён в одном-двух предложениях.",
+      description: "30 терминов о сенсоре глюкозы: от задержки и стрелок тренда до времени в диапазоне, GMI и Live Activity, каждый в одном-двух предложениях.",
     },
   },
 };
