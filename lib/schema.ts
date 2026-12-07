@@ -16,6 +16,8 @@ export const ORG_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
 export const APP_ID = `${SITE_URL}/#app`;
 export const APP_STORE_URL = `https://apps.apple.com/app/id${APP_STORE_ID}`;
+/** Small square logo for structured data (public/dulce-logo-512.png, made from dulce-logo.png). */
+export const LOGO_URL = `${SITE_URL}/dulce-logo-512.png`;
 
 const publisher = { "@id": ORG_ID };
 
@@ -34,7 +36,7 @@ export function appOffers() {
     priceCurrency: PRO_PRICES.currency,
   });
   return [
-    { "@type": "Offer", price: "0", priceCurrency: "EUR" },
+    { "@type": "Offer", price: "0", priceCurrency: "USD" },
     sub("Dulce Pro monthly", PRO_PRICES.monthly, "monthly"),
     sub("Dulce Pro yearly", PRO_PRICES.yearly, "yearly"),
   ];
@@ -72,8 +74,8 @@ export function siteSchema(locale: AppLocale, description: string) {
         alternateName: ["Dulce: Glucose Tracker", "Dulce Glucose Tracker", "Dulce Glucosa", "Dulce Glucose"],
         url: SITE_URL,
         email: CONTACT_EMAIL,
-        // Square PNG, 2731 px (Google needs ≥112 px).
-        logo: { "@type": "ImageObject", url: `${SITE_URL}/dulce-logo.png`, width: 2731, height: 2731 },
+        // Square 512 px PNG, ~37 KB (Google needs ≥112 px; the 2731 px original is 1.4 MB).
+        logo: { "@type": "ImageObject", url: LOGO_URL, width: 512, height: 512 },
         sameAs: [APP_STORE_URL, ...SOCIAL.map((s) => s.url)],
         founder: authorPerson("giorgi", locale),
       },

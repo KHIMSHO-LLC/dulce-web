@@ -26,7 +26,7 @@ import { Reviews } from "@/components/landing/Reviews";
 import { Reveal } from "@/components/motion/Reveal";
 import { Split } from "@/components/motion/Split";
 import type { ScreenName } from "@/components/screens/draw";
-import { APP_ID, APP_STORE_URL, ORG_ID, appOffers, faqSchema } from "@/lib/schema";
+import { APP_ID, APP_STORE_URL, LOGO_URL, ORG_ID, appOffers, faqSchema } from "@/lib/schema";
 import { seoFor } from "@/lib/seo";
 import { SECTION, SITE_URL, localeUrl } from "@/lib/site";
 
@@ -49,6 +49,8 @@ const FEATURES: Record<AppLocale, string[]> = {
     "Widgets para la pantalla de inicio, la pantalla de bloqueo y StandBy",
     "App para Apple Watch con complicaciones",
     "App del reloj Garmin, glance, complicación, esfera y campo de datos para entrenar (Connect IQ 3.1 o posterior)",
+    "Tarjeta de glucosa en el panel de CarPlay (iOS 26)",
+    "Extensión de Chrome para ver tu glucosa en el Mac o el PC",
     "Avisos de glucosa baja y alta, aviso crítico de hipo grave y horas tranquilas",
     "Seguidores familiares por enlace de invitación, con sus propios avisos y mensajes de un toque",
     "Diario de hidratos, insulina y glucosa",
@@ -61,6 +63,8 @@ const FEATURES: Record<AppLocale, string[]> = {
     "Home Screen, Lock Screen and StandBy widgets",
     "Apple Watch app with complications",
     "Garmin watch app, glance, complication, watch face and workout data field (Connect IQ 3.1 or later)",
+    "Glucose card on the CarPlay Dashboard (iOS 26)",
+    "Chrome extension to see your glucose on a Mac or PC",
     "Low and high alerts, a critical alert for severe lows, and quiet hours",
     "Family followers by invite link, with their own alerts and one-tap check-in messages",
     "Logbook for carbs, insulin and glucose",
@@ -73,6 +77,8 @@ const FEATURES: Record<AppLocale, string[]> = {
     "Widgets für Home-Bildschirm, Sperrbildschirm und StandBy",
     "Apple Watch App mit Komplikationen",
     "Garmin-Uhr-App, Glance, Komplikation, Zifferblatt und Trainings-Datenfeld (Connect IQ 3.1 oder neuer)",
+    "Glukose-Karte im CarPlay-Dashboard (iOS 26)",
+    "Chrome-Erweiterung für deine Glukose am Mac oder PC",
     "Warnungen bei niedrigen und hohen Werten, kritische Warnung bei schwerem Unterzucker und Ruhezeiten",
     "Familien-Follower per Einladungslink, mit eigenen Warnungen und Nachrichten per Tipp",
     "Logbuch für Kohlenhydrate, Insulin und Glukose",
@@ -85,6 +91,8 @@ const FEATURES: Record<AppLocale, string[]> = {
     "Widgets pour l'écran d'accueil, l'écran verrouillé et StandBy",
     "App Apple Watch avec complications",
     "App montre Garmin, aperçu, complication, cadran et champ de données pour le sport (Connect IQ 3.1 ou plus récent)",
+    "Carte de glycémie sur le Dashboard CarPlay (iOS 26)",
+    "Extension Chrome pour voir ta glycémie sur Mac ou PC",
     "Alertes de glycémie basse et haute, alerte critique d'hypoglycémie sévère et heures calmes",
     "Abonnés de la famille par lien d'invitation, avec leurs propres alertes et des messages en un geste",
     "Journal des glucides, de l'insuline et de la glycémie",
@@ -97,6 +105,8 @@ const FEATURES: Record<AppLocale, string[]> = {
     "Widget per la schermata Home, la schermata di blocco e StandBy",
     "App per Apple Watch con complicazioni",
     "App per orologio Garmin, glance, complicazione, quadrante e campo dati per gli allenamenti (Connect IQ 3.1 o successivo)",
+    "Scheda della glicemia nella Dashboard di CarPlay (iOS 26)",
+    "Estensione per Chrome per vedere la glicemia su Mac o PC",
     "Avvisi di glicemia bassa e alta, avviso critico per ipoglicemia grave e ore di silenzio",
     "Follower di famiglia tramite link di invito, con i propri avvisi e messaggi con un tocco",
     "Diario di carboidrati, insulina e glicemia",
@@ -109,6 +119,8 @@ const FEATURES: Record<AppLocale, string[]> = {
     "Widgetit koti- ja lukitusnäytölle sekä StandByhin",
     "Apple Watch -sovellus komplikaatioineen",
     "Garmin-kellosovellus, pikanäkymä, komplikaatio, kellotaulu ja treenien datakenttä (Connect IQ 3.1 tai uudempi)",
+    "Glukoosikortti CarPlayn kojelaudalla (iOS 26)",
+    "Chrome-laajennus glukoosin seuraamiseen Macilla tai PC:llä",
     "Hälytykset matalista ja korkeista arvoista, kriittinen hälytys vakavasta hypoglykemiasta ja hiljaiset tunnit",
     "Perheenjäsenet seuraajiksi kutsulinkillä, omine hälytyksineen ja yhden napautuksen viesteineen",
     "Päiväkirja hiilihydraateille, insuliinille ja glukoosille",
@@ -121,6 +133,8 @@ const FEATURES: Record<AppLocale, string[]> = {
     "Widgets voor het beginscherm, het toegangsscherm en StandBy",
     "Apple Watch-app met complicaties",
     "Garmin-horloge-app, glance, complicatie, wijzerplaat en gegevensveld voor trainingen (Connect IQ 3.1 of nieuwer)",
+    "Glucosekaart op het CarPlay-dashboard (iOS 26)",
+    "Chrome-extensie om je glucose op een Mac of pc te zien",
     "Meldingen bij lage en hoge waarden, een kritieke melding bij een ernstige hypo en stille uren",
     "Familieleden als volgers via een uitnodigingslink, met eigen meldingen en berichten met één tik",
     "Logboek voor koolhydraten, insuline en glucose",
@@ -133,6 +147,8 @@ const FEATURES: Record<AppLocale, string[]> = {
     "Widgeter for Hjem-skjermen, låseskjermen og StandBy",
     "Apple Watch-app med komplikasjoner",
     "Garmin-klokkeapp, glance, komplikasjon, urskive og treningsdatafelt (Connect IQ 3.1 eller nyere)",
+    "Glukosekort på CarPlay-dashbordet (iOS 26)",
+    "Chrome-utvidelse for å se glukosen på Mac eller PC",
     "Alarmer for lave og høye verdier, kritisk alarm ved alvorlig hypoglykemi og stilletimer",
     "Familiemedlemmer som følgere via invitasjonslenke, med egne alarmer og meldinger med ett trykk",
     "Loggbok for karbohydrater, insulin og glukose",
@@ -145,6 +161,8 @@ const FEATURES: Record<AppLocale, string[]> = {
     "Widgetar för hemskärmen, låsskärmen och Vänteläge",
     "Apple Watch-app med komplikationer",
     "Garmin-klockapp, glance, komplikation, urtavla och datafält för träning (Connect IQ 3.1 eller senare)",
+    "Glukoskort på CarPlay-instrumentpanelen (iOS 26)",
+    "Chrome-tillägg för att se glukosen på Mac eller PC",
     "Larm vid låga och höga värden, kritiskt larm vid allvarlig hypoglykemi och tysta timmar",
     "Familjemedlemmar som följare via inbjudningslänk, med egna larm och meddelanden med ett tryck",
     "Loggbok för kolhydrater, insulin och glukos",
@@ -157,6 +175,8 @@ const FEATURES: Record<AppLocale, string[]> = {
     "Виджеты для экрана «Домой», экрана блокировки и режима ожидания",
     "Приложение для Apple Watch с расширениями",
     "Приложение для часов Garmin, быстрый просмотр, расширение, циферблат и поле данных для тренировок (Connect IQ 3.1 или новее)",
+    "Карточка глюкозы на панели CarPlay (iOS 26)",
+    "Расширение Chrome, чтобы видеть глюкозу на Mac или ПК",
     "Оповещения о низком и высоком уровне, критическое оповещение при тяжёлой гипогликемии и тихие часы",
     "Члены семьи как наблюдатели по ссылке-приглашению, со своими оповещениями и сообщениями в одно касание",
     "Дневник углеводов, инсулина и глюкозы",
@@ -195,7 +215,7 @@ function appSchema(locale: AppLocale, description: string) {
       "Dulce: Glicemia sott'occhio",
     ],
     // dulce-app app.json: ios.deploymentTarget 17.0. The watch app ships inside it; the Garmin apps are in the Connect IQ Store (/garmin).
-    operatingSystem: "iOS 17 or later",
+    operatingSystem: "iOS 17 or later, watchOS",
     applicationCategory: "HealthApplication",
     description,
     inLanguage: [...routing.locales],
@@ -203,10 +223,12 @@ function appSchema(locale: AppLocale, description: string) {
     downloadUrl: APP_STORE_URL,
     installUrl: APP_STORE_URL,
     sameAs: [APP_STORE_URL],
+    image: LOGO_URL,
+    // Compressed 1200 px WebP copies of the PNG screenshots (~25-30 KB each instead of ~1.7 MB).
     screenshot: [
-      `${SITE_URL}/screenshots/home.png`,
-      `${SITE_URL}/screenshots/lock-screen.png`,
-      `${SITE_URL}/screenshots/widgets.png`,
+      `${SITE_URL}/screenshots/home.webp`,
+      `${SITE_URL}/screenshots/lock-screen.webp`,
+      `${SITE_URL}/screenshots/widgets.webp`,
     ],
     featureList: FEATURES[locale],
     audience: { "@type": "PeopleAudience", audienceType: AUDIENCE[locale] },
