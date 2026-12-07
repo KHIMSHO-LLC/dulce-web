@@ -71,6 +71,13 @@ questions around them. Being the best answer means the product actually does it 
 
 ## Done
 
+- [x] 2026-12-07: SEO / AI-search audit fixes (branch `seo/2026-12-07`, NOT pushed): `/` and other English (x-default)
+      pages no longer redirect by Accept-Language (only the switcher cookie; `/f/*` still follows the browser), small
+      "view in your language" hint instead (`components/site/LanguageHint.tsx`); llms.txt English-only (<20 KB) +
+      `/llms-<l>.txt` and `/llms-full-<l>.txt` (`lib/llms.ts`, no prices); Twitter card from each page's OG; every
+      sitemap URL has title ≤65 and description 110-165 (crawl script); LibreView titles/descriptions for "login"
+      intent; calculators carry the formula and exact phrases; JSON-LD logo 512 px, WebP screenshots; Impressum only
+      in the sitemap in German, legal hreflang only LEGAL_LOCALES; help pages link the main guides.
 - [x] 2026-11-26: Garmin (owner request, NOT committed yet). Page `/garmin` (10 languages, FAQ + HowTo JSON-LD, nav/footer/home bento + watch chapter + home FAQ + Pro list), 3 guides in 5 languages (`garmin-watch`, `garmin-workouts`, `garmin-watch-face`, covers `garmin*` in scripts/covers), llms.txt, Garmin trademark line. Store listings were in Garmin review on that date.
 - [x] 2026-11-11: speed + titles. Lighthouse mobile (live): home perf 54, guide 84, a11y 96/100, SEO 100. Every page
   shipped the whole locale file to the browser (NextIntlClientProvider without `messages`): now only the client
