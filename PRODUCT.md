@@ -54,7 +54,8 @@ Made by someone who lives with T1D, for people with T1D wherever they live. Neve
 
 ### When the price changes
 
-1. Edit `lib/pricing.ts` (`PRO_PRICES`). It feeds the Pro page pricing block and FAQ, `app/llms.txt/route.ts` and the JSON-LD offers (`appOffers` in `lib/schema.ts`).
+1. Edit `lib/pricing.ts` (`PRO_PRICES`). It feeds the Pro page pricing block and FAQ and the JSON-LD offers (`appOffers` in `lib/schema.ts`).
+   The llms.txt files (`lib/llms.ts`) carry no prices on purpose.
 2. Edit the Dulce cell of the "Price" row in the 9 comparison article files `content/articles/glucose-apps-compared/{en,de,es,fr,it,nl,sv,fi,nb}.mdx` (MDX cannot import the constant). Leave the competitor's numbers alone.
 3. Check that no other file has a hardcoded Dulce price (`grep -rn "3,99\|3\.99\|29,99\|29\.99" app components content lib messages`); the partner form example uses its own sample figure.
 

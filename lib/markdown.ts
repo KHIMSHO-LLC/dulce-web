@@ -143,7 +143,7 @@ export function articleBySlugAnyLocale(locale: AppLocale, slug: string): Article
 
 type Messages = typeof import("@/messages/en.json");
 
-const MESSAGES: Record<AppLocale, () => Promise<Messages>> = {
+export const MESSAGES: Record<AppLocale, () => Promise<Messages>> = {
   es: () => import("@/messages/es.json").then((m) => m.default as Messages),
   en: () => import("@/messages/en.json").then((m) => m.default as Messages),
   de: () => import("@/messages/de.json").then((m) => m.default as Messages),
