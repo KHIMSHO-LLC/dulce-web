@@ -606,6 +606,11 @@
         "body": "Glukoosikortti auton näytöllä ja Apple Watchin Smart Stackissa."
       },
       {
+        "id": "tv",
+        "title": "Verensokeri televisiossa",
+        "body": "Avaa dulceglucosa.com/tv television selaimessa ja yhdistä se koodilla: iso lukema, käyrä ja ääni matalille ja korkeille arvoille."
+      },
+      {
         "id": "family",
         "title": "Perheen seuranta",
         "body": "Kutsu niin monta seuraajaa kuin haluat. He näkevät lukemasi livenä, saavat omat hälytyksensä eivätkä maksa mitään."

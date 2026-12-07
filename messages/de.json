@@ -606,6 +606,11 @@
         "body": "Eine Glukose-Karte auf dem Display im Auto und im Smart Stack der Apple Watch."
       },
       {
+        "id": "tv",
+        "title": "Glukose auf dem Fernseher",
+        "body": "Öffne dulceglucosa.com/tv im Browser des Fernsehers und verbinde ihn mit einem Code: großer Wert, Verlauf und ein Ton bei Tief- und Hochwerten."
+      },
+      {
         "id": "family",
         "title": "Teilen mit der Familie",
         "body": "Lade so viele Follower ein, wie du möchtest. Sie sehen deine Werte live, bekommen eigene Warnungen und zahlen nichts."

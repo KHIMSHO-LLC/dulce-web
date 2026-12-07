@@ -606,6 +606,11 @@
         "body": "Una tarjeta de glucosa en la pantalla del coche y en el Smart Stack del Apple Watch."
       },
       {
+        "id": "tv",
+        "title": "Tu glucosa en la tele",
+        "body": "Abre dulceglucosa.com/tv en el navegador de la tele y vincúlala con un código: lectura grande, gráfico y un sonido para bajadas y subidas."
+      },
+      {
         "id": "family",
         "title": "Compartir con la familia",
         "body": "Invita a todos los seguidores que quieras. Ven tus lecturas en directo, reciben sus propios avisos y no pagan nada."

@@ -606,6 +606,11 @@
         "body": "Una scheda della glicemia sullo schermo dell'auto e nello Smart Stack di Apple Watch."
       },
       {
+        "id": "tv",
+        "title": "La glicemia sulla TV",
+        "body": "Apri dulceglucosa.com/tv nel browser della TV e collegala con un codice: valore grande, grafico e un suono per ipo e iper."
+      },
+      {
         "id": "family",
         "title": "Condivisione in famiglia",
         "body": "Invita tutti i follower che vuoi. Vedono i tuoi valori in tempo reale, ricevono i loro avvisi e non pagano nulla."

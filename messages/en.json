@@ -606,6 +606,11 @@
         "body": "A glucose card on your car's screen and in the Apple Watch Smart Stack."
       },
       {
+        "id": "tv",
+        "title": "Glucose on your TV",
+        "body": "Open dulceglucosa.com/tv in your TV's browser and link it with a code: a big reading, a chart and a sound for lows and highs."
+      },
+      {
         "id": "family",
         "title": "Family sharing",
         "body": "Invite as many followers as you like. They see your readings live, get their own alerts and pay nothing."

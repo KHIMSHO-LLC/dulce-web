@@ -606,6 +606,11 @@
         "body": "Een glucosekaart op het scherm van je auto en in de Smart Stack van de Apple Watch."
       },
       {
+        "id": "tv",
+        "title": "Glucose op je tv",
+        "body": "Open dulceglucosa.com/tv in de browser van je tv en koppel hem met een code: grote waarde, grafiek en een geluid bij lage en hoge waarden."
+      },
+      {
         "id": "family",
         "title": "Delen met familie",
         "body": "Nodig zoveel volgers uit als je wilt. Ze zien je metingen live, krijgen hun eigen meldingen en betalen niets."

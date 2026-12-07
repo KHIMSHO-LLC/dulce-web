@@ -182,8 +182,9 @@ export const config = {
   // Match all routes except: static files, internal assets, API routes that
   // don't need locale rewriting (the legal forms are Server Actions, not API
   // routes), and /partners (non-localized internal dashboard with its own
-  // root layout — must never get locale-prefix rewriting).
+  // root layout — must never get locale-prefix rewriting), and /tv (the TV
+  // display, same reason).
   matcher: [
-    "/((?!api|_next|_vercel|partners|.*\\..*).*)",
+    "/((?!api|_next|_vercel|partners|tv(?:/|$)|.*\\..*).*)",
   ],
 };

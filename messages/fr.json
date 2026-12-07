@@ -606,6 +606,11 @@
         "body": "Une carte de glycémie sur l'écran de ta voiture et dans le Smart Stack de l'Apple Watch."
       },
       {
+        "id": "tv",
+        "title": "Votre glycémie sur la télé",
+        "body": "Ouvrez dulceglucosa.com/tv dans le navigateur de la télé et associez-la avec un code : grande valeur, courbe et un son pour les hypos et les hypers."
+      },
+      {
         "id": "family",
         "title": "Partage en famille",
         "body": "Invite autant d'abonnés que tu veux. Ils voient tes mesures en direct, reçoivent leurs propres alertes et ne paient rien."

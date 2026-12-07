@@ -1,0 +1,45 @@
+/* dulceglucosa.com/tv: sized in vh/vw so it reads across a room on any TV. */
+html, body { margin: 0; height: 100%; background: #0b0b0c; color: #f3f1ee; }
+body { font-family: -apple-system, "SF Pro Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; overflow: hidden; }
+* { box-sizing: border-box; }
+.tv-root { --bg: #0b0b0c; height: 100vh; display: flex; flex-direction: column; padding: 3vh 4vw 2vh; border: 0.8vh solid transparent; }
+.tv-alarm-low { animation: tv-flash-low 1.2s ease-in-out infinite; }
+.tv-alarm-high { border-color: #f5a52466; }
+@keyframes tv-flash-low { 0%, 100% { border-color: #e8262b; } 50% { border-color: #e8262b22; } }
+
+.tv-top { display: flex; align-items: baseline; gap: 2vw; font-size: 3.2vh; color: #a9a39c; }
+.tv-brand { font-weight: 800; color: #f3f1ee; letter-spacing: 0.02em; }
+.tv-name { font-weight: 600; color: #f3f1ee; }
+.tv-clock { margin-left: auto; font-variant-numeric: tabular-nums; font-size: 4.5vh; color: #f3f1ee; }
+
+.tv-reading { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+.tv-now { display: flex; align-items: center; gap: 4vw; flex: 1 1 auto; min-height: 0; }
+.tv-value { font-size: 34vh; line-height: 0.9; font-weight: 800; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; white-space: nowrap; }
+.tv-arrow { font-size: 0.55em; margin-left: 0.15em; vertical-align: 0.25em; font-weight: 600; }
+.tv-sub { display: flex; flex-direction: column; gap: 1.2vh; font-size: 4vh; color: #c9c3bc; }
+.tv-aging { color: #f5a524; }
+.tv-pill { align-self: flex-start; padding: 0.4vh 1.4vw; border-radius: 99px; font-weight: 800; font-size: 4.2vh; }
+.tv-pill-low { background: #e8262b; color: #fff; }
+.tv-pill-high { background: #f5a524; color: #2a1a00; }
+.tv-chart { flex: 0 0 auto; height: 34vh; color: #f3f1ee; }
+.tv-chart svg { width: 100%; height: 100%; }
+
+.tv-link { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6vw; }
+.tv-link h1 { font-size: 6vh; margin: 0 0 3vh; }
+.tv-link ol { font-size: 3.6vh; line-height: 1.5; margin: 0 0 3vh; padding-left: 1.2em; max-width: 46vw; }
+.tv-code { font-size: 14vh; font-weight: 800; letter-spacing: 0.08em; font-variant-numeric: tabular-nums; margin: 1vh 0 2vh; }
+.tv-qr { background: #fff; padding: 1.5vh; border-radius: 2vh; line-height: 0; }
+.tv-qr svg { width: 42vh; height: 42vh; }
+.tv-muted { color: #a9a39c; font-size: 3vh; margin: 1vh 0; max-width: 60vw; }
+
+.tv-state { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+.tv-state h1 { font-size: 7vh; margin: 0 0 2vh; }
+
+.tv-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 1vw; padding-top: 1.5vh; opacity: 0.55; transition: opacity 0.2s; }
+.tv-bar:hover, .tv-bar:focus-within { opacity: 1; }
+.tv-btn { font: inherit; font-size: 2.6vh; color: #f3f1ee; background: #1d1c1e; border: 0.3vh solid #2c2a2d; border-radius: 99px; padding: 0.8vh 1.8vw; cursor: pointer; }
+.tv-btn-on { background: #2b3a28; border-color: #66c45b; }
+.tv-btn-strong { background: #e8262b; border-color: #e8262b; color: #fff; font-weight: 700; }
+.tv-btn:focus, .tv-btn:focus-visible { outline: 0.5vh solid #f3f1ee; outline-offset: 0.3vh; }
+.tv-alarm .tv-bar { opacity: 1; }
+.tv-note { margin-left: auto; font-size: 2vh; color: #77716b; max-width: 40vw; text-align: right; }

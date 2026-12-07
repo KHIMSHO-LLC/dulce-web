@@ -1,5 +1,5 @@
 import type { ComponentType, SVGProps } from "react";
-import { BellRing, Camera, Car, FileText, HeartPulse, History, Smartphone, Users, Watch } from "lucide-react";
+import { BellRing, Camera, Car, FileText, HeartPulse, History, Smartphone, Tv, Users, Watch } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 
 type Item = { id: string; title: string; body: string };
@@ -10,6 +10,7 @@ const ICONS: Record<string, Icon> = {
   watch: Watch,
   garmin: Watch,
   carPlay: Car,
+  tv: Tv,
   family: Users,
   scan: Camera,
   history: History,

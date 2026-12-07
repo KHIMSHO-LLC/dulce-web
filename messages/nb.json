@@ -606,6 +606,11 @@
         "body": "Et glukosekort på bilens skjerm og i Smart Stack på Apple Watch."
       },
       {
+        "id": "tv",
+        "title": "Blodsukker på TV-en",
+        "body": "Åpne dulceglucosa.com/tv i TV-ens nettleser og koble den til med en kode: stor verdi, graf og lyd ved lave og høye verdier."
+      },
+      {
         "id": "family",
         "title": "Familiedeling",
         "body": "Inviter så mange følgere du vil. De ser målingene dine live, får egne alarmer og betaler ingenting."
