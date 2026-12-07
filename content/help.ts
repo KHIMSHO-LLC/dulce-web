@@ -13,9 +13,9 @@ import { CORE_LOCALES } from "@/i18n/routing";
  * "What Dulce can do" explainers, by id (dulce-app `src/constants/links.ts` `helpUrl`).
  * Never rename an id: installed app versions link to it.
  */
-export type HelpId = "apple-watch" | "iphone-glance" | "alerts" | "family" | "sensor" | "not-updating" | "carelink";
+export type HelpId = "apple-watch" | "iphone-glance" | "alerts" | "family" | "sensor" | "not-updating" | "carelink" | "tv";
 
-export type HelpIcon = "watch" | "lock" | "bell" | "users" | "plug" | "refresh";
+export type HelpIcon = "watch" | "lock" | "bell" | "users" | "plug" | "refresh" | "tv";
 
 export type HelpArticle = {
   id: HelpId;
@@ -158,6 +158,25 @@ export const HELP: readonly HelpArticle[] = [
       it: "Perché un solo account CareLink non basta per due app insieme e come creare un account di care partner per Dulce, così entrambe le app continuano a funzionare.",
     },
     dateModified: "2026-11-16",
+  },
+  {
+    id: "tv",
+    icon: "tv",
+    title: {
+      en: "See your glucose on your TV",
+      es: "Ver tu glucosa en la tele",
+      de: "Glukose auf dem Fernseher sehen",
+      fr: "Voir ta glycémie sur la télé",
+      it: "Vedere la glicemia sulla TV",
+    },
+    description: {
+      en: "Show your glucose full screen on a smart TV: open dulceglucosa.com/tv in the TV's browser, link it with a code from your phone, and turn on the alarm sound.",
+      es: "Muestra tu glucosa a pantalla completa en una smart TV: abre dulceglucosa.com/tv en el navegador de la tele, vincúlala con un código y activa el sonido.",
+      de: "Zeig deine Glukose im Vollbild auf dem Smart-TV: dulceglucosa.com/tv im Browser des Fernsehers öffnen, per Code mit dem Handy verbinden, Alarmton einschalten.",
+      fr: "Affiche ta glycémie en plein écran sur une télé connectée : ouvre dulceglucosa.com/tv dans son navigateur, associe-la avec un code et active le son d'alarme.",
+      it: "Mostra la glicemia a schermo intero su una smart TV: apri dulceglucosa.com/tv nel browser della TV, collegala con un codice e attiva il suono d'allarme.",
+    },
+    dateModified: "2026-12-07",
   },
 ];
 

@@ -37,7 +37,7 @@ body { font-family: -apple-system, "SF Pro Display", "Segoe UI", Roboto, "Helvet
 
 .tv-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 1vw; padding-top: 1.5vh; opacity: 0.55; transition: opacity 0.2s; }
 .tv-bar:hover, .tv-bar:focus-within { opacity: 1; }
-.tv-btn { font: inherit; font-size: 2.6vh; color: #f3f1ee; background: #1d1c1e; border: 0.3vh solid #2c2a2d; border-radius: 99px; padding: 0.8vh 1.8vw; cursor: pointer; }
+.tv-btn { text-decoration: none; display: inline-block; font: inherit; font-size: 2.6vh; color: #f3f1ee; background: #1d1c1e; border: 0.3vh solid #2c2a2d; border-radius: 99px; padding: 0.8vh 1.8vw; cursor: pointer; }
 .tv-btn-on { background: #2b3a28; border-color: #66c45b; }
 .tv-btn-strong { background: #e8262b; border-color: #e8262b; color: #fff; font-weight: 700; }
 .tv-btn:focus, .tv-btn:focus-visible { outline: 0.5vh solid #f3f1ee; outline-offset: 0.3vh; }

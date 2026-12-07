@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Bell, Check, Lock, Minus, Plug, RefreshCw, Sparkles, Users, Watch } from "lucide-react";
+import { Bell, Check, Lock, Minus, Plug, RefreshCw, Sparkles, Tv, Users, Watch } from "lucide-react";
 import type { CoreLocale } from "@/i18n/routing";
 import type { HelpIcon } from "@/content/help";
 import { cn } from "@/lib/utils/cn";
@@ -19,6 +19,7 @@ export const HELP_ICONS: Record<HelpIcon, typeof Watch> = {
   users: Users,
   plug: Plug,
   refresh: RefreshCw,
+  tv: Tv,
 };
 
 /**

@@ -28,7 +28,7 @@ import {
   type View,
 } from "@/extension/src/lib/display";
 import { chartSvg, qrSvg } from "@/extension/src/lib/chart";
-import { pickLang, textsFor, type Texts } from "./tvText";
+import { helpHref, pickLang, textsFor, type Texts } from "./tvText";
 import { alarmOf, type Alarm } from "./tvAlarm";
 
 const STORE_KEY = "dulce-tv";
@@ -346,6 +346,9 @@ export default function TvScreen() {
             {confirmUnlink ? T.tv("pressAgain") : T.tv("unlinkTv")}
           </button>
         ) : null}
+        <a className="tv-btn" href={helpHref(T.lang)} target="_blank" rel="noopener">
+          {T.tv("howItWorks")}
+        </a>
         <span className="tv-note">{T.tv("tvNote")}</span>
       </footer>
     </main>

@@ -42,6 +42,7 @@ const TV_EN = {
   unlinkTv: "Unlink this TV",
   pressAgain: "Press again to unlink",
   person: "Person",
+  howItWorks: "How it works",
   tvNote: "Not a medical device. Keep the alerts on your phone: this TV only sounds while this page is open.",
 };
 type TvKey = keyof typeof TV_EN;
@@ -49,6 +50,7 @@ type TvKey = keyof typeof TV_EN;
 const TV: Record<string, Partial<Record<TvKey, string>>> = {
   en: TV_EN,
   es: {
+    howItWorks: "Cómo funciona",
     tvTitle: "Dulce en tu tele",
     linkTv: "Vincula esta tele",
     soundTurnOn: "Activar el sonido de alarma",
@@ -63,6 +65,7 @@ const TV: Record<string, Partial<Record<TvKey, string>>> = {
     tvNote: "No es un dispositivo médico. Mantén las alertas del móvil activadas: la tele solo suena mientras esta página está abierta.",
   },
   de: {
+    howItWorks: "So funktioniert es",
     tvTitle: "Dulce auf deinem Fernseher",
     linkTv: "Diesen Fernseher verbinden",
     soundTurnOn: "Alarmton einschalten",
@@ -77,6 +80,7 @@ const TV: Record<string, Partial<Record<TvKey, string>>> = {
     tvNote: "Kein Medizinprodukt. Lass die Alarme auf dem Handy an: der Fernseher klingelt nur, solange diese Seite offen ist.",
   },
   fr: {
+    howItWorks: "Comment ça marche",
     tvTitle: "Dulce sur votre télé",
     linkTv: "Associer cette télé",
     soundTurnOn: "Activer le son d’alarme",
@@ -91,6 +95,7 @@ const TV: Record<string, Partial<Record<TvKey, string>>> = {
     tvNote: "Pas un dispositif médical. Gardez les alertes du téléphone : la télé ne sonne que tant que cette page est ouverte.",
   },
   it: {
+    howItWorks: "Come funziona",
     tvTitle: "Dulce sulla tua TV",
     linkTv: "Collega questa TV",
     soundTurnOn: "Attiva il suono d’allarme",
@@ -105,6 +110,7 @@ const TV: Record<string, Partial<Record<TvKey, string>>> = {
     tvNote: "Non è un dispositivo medico. Tieni attivi gli avvisi sul telefono: la TV suona solo mentre questa pagina è aperta.",
   },
   fi: {
+    howItWorks: "Näin se toimii",
     tvTitle: "Dulce televisiossa",
     linkTv: "Yhdistä tämä televisio",
     soundTurnOn: "Laita hälytysääni päälle",
@@ -119,6 +125,7 @@ const TV: Record<string, Partial<Record<TvKey, string>>> = {
     tvNote: "Ei lääkinnällinen laite. Pidä puhelimen hälytykset päällä: televisio hälyttää vain, kun tämä sivu on auki.",
   },
   nl: {
+    howItWorks: "Zo werkt het",
     tvTitle: "Dulce op je tv",
     linkTv: "Deze tv koppelen",
     soundTurnOn: "Alarmgeluid aanzetten",
@@ -133,6 +140,7 @@ const TV: Record<string, Partial<Record<TvKey, string>>> = {
     tvNote: "Geen medisch hulpmiddel. Laat de meldingen op je telefoon aan: de tv geeft alleen geluid zolang deze pagina open is.",
   },
   nb: {
+    howItWorks: "Slik fungerer det",
     tvTitle: "Dulce på TV-en",
     linkTv: "Koble til denne TV-en",
     soundTurnOn: "Slå på alarmlyd",
@@ -147,6 +155,7 @@ const TV: Record<string, Partial<Record<TvKey, string>>> = {
     tvNote: "Ikke medisinsk utstyr. Behold varslene på telefonen: TV-en lager bare lyd mens denne siden er åpen.",
   },
   sv: {
+    howItWorks: "Så fungerar det",
     tvTitle: "Dulce på tv:n",
     linkTv: "Koppla den här tv:n",
     soundTurnOn: "Slå på larmljud",
@@ -161,6 +170,7 @@ const TV: Record<string, Partial<Record<TvKey, string>>> = {
     tvNote: "Inte en medicinteknisk produkt. Behåll larmen i telefonen: tv:n låter bara medan den här sidan är öppen.",
   },
   ru: {
+    howItWorks: "Как это работает",
     tvTitle: "Dulce на телевизоре",
     linkTv: "Подключить этот телевизор",
     soundTurnOn: "Включить звук тревоги",
@@ -185,6 +195,12 @@ export function pickLang(browser: string | undefined): string {
   if (base === "pt") return "pt_PT";
   if (base === "no" || base === "nn") return "nb";
   return SHARED[base] ? base : "en";
+}
+
+/** The help page in the site's language for this TV ("/help/tv" for English). */
+export function helpHref(lang: string): string {
+  const base = lang.split("_")[0]!;
+  return ["es", "de", "fr", "it", "fi", "nl", "nb", "sv", "ru"].includes(base) ? `/${base}/help/tv` : "/help/tv";
 }
 
 export interface Texts {
