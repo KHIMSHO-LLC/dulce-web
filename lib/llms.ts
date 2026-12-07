@@ -86,12 +86,10 @@ function articleUrlById(id: string, locale: AppLocale): string {
   return articleUrl(a, isTranslated(a, locale) ? locale : "en");
 }
 
+/** Title + URL only, to keep the index under ~20 KB; the full text is in the llms-full files. */
 function guides(locale: AppLocale): string {
   return ARTICLES.filter((a) => isTranslated(a, locale))
-    .map(
-      (a) =>
-        `- [${pick(a.title, locale)}](${articleUrl(a, locale)}): ${pick(a.description, locale)} ([Markdown](${absoluteUrl(markdownPath(a, locale))}))`,
-    )
+    .map((a) => `- [${pick(a.title, locale)}](${articleUrl(a, locale)})`)
     .join("\n");
 }
 
@@ -149,7 +147,10 @@ export async function llmsIndex(locale: AppLocale): Promise<string> {
     ? `\n\n## Other languages\n\n${OTHER_LOCALES.map((l) => `- ${LANGUAGE[l]}: ${absoluteUrl(llmsPath(l))} (full text: ${absoluteUrl(llmsFullPath(l))})`).join("\n")}`
     : "";
   const helpSection = `## Help (how-to pages)\n\n${help(locale)}`;
-  const guideSection = isTranslatedAny(locale) ? `## Guides\n\n${guides(locale)}` : "";
+  const firstGuide = ARTICLES.find((a) => isTranslated(a, locale));
+  const guideSection = firstGuide
+    ? `## Guides\n\nEvery guide is also available as Markdown at /md/${locale}/<slug>.md (for example ${absoluteUrl(markdownPath(firstGuide, locale))}).\n\n${guides(locale)}`
+    : "";
   const optional = `## Optional\n\n- [Full text of the site in ${LANGUAGE[locale]} (Markdown)](${absoluteUrl(llmsFullPath(locale))})\n- [Medical disclaimer](${url(locale, "/legal/disclaimer")})\n- [Privacy policy](${url(locale, "/legal/privacy")})`;
   return [
     head,
@@ -164,10 +165,6 @@ export async function llmsIndex(locale: AppLocale): Promise<string> {
     .filter(Boolean)
     .join("\n\n")
     .concat("\n");
-}
-
-function isTranslatedAny(locale: AppLocale): boolean {
-  return ARTICLES.some((a) => isTranslated(a, locale));
 }
 
 /** /llms-full.txt (English) or /llms-full-<locale>.txt: the site's text in one language. */
