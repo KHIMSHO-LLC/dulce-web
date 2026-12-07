@@ -18,6 +18,23 @@ export function generateStaticParams() {
   return routing.locales.flatMap((locale) => Object.values(AUTHORS).map((a) => ({ locale, author: a.slug })));
 }
 
+/**
+ * Meta description from the bio: whole sentences up to 160 characters when that
+ * gives at least 110, else the bio cut at a word with an ellipsis.
+ */
+function snippet(bio: string, max = 160): string {
+  if (bio.length <= max) return bio;
+  let out = "";
+  for (const sentence of bio.split(/(?<=\.)\s/)) {
+    const next = out ? `${out} ${sentence}` : sentence;
+    if (next.length > max) break;
+    out = next;
+  }
+  if (out.length >= 110) return out;
+  const cut = bio.slice(0, max - 1);
+  return `${cut.slice(0, cut.lastIndexOf(" "))}…`;
+}
+
 export async function generateMetadata({ params }: PageProps<"/[locale]/authors/[author]">): Promise<Metadata> {
   const { locale, author: slug } = await params;
   const author = authorBySlug(slug);
@@ -25,8 +42,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/authors/
   // The role makes each language's title distinct (the name alone repeats).
   return {
     title: pageTitle(`${author.name}: ${author.role[locale].split(",")[0]}`),
-    // First sentence of the bio: the whole bio runs past what search shows.
-    description: author.bio[locale].split(/(?<=\.)\s/)[0],
+    description: snippet(author.bio[locale]),
     ...seoFor(
       locale,
       "/authors/[author]",

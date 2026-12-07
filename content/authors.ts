@@ -63,7 +63,7 @@ export const AUTHORS: Record<AuthorId, Author> = {
       fi: "Elää diabeteksen kanssa, kirjoittaa Dulcen oppaat",
       nl: "Leeft met diabetes, schrijft de gidsen van Dulce",
       nb: "Lever med diabetes, skriver Dulces guider",
-      sv: "Lever med diabetes, skriver Dulces guider",
+      sv: "Lever själv med diabetes, skriver Dulces guider",
       ru: "Живёт с диабетом, пишет руководства Dulce",
     },
     bio: {
