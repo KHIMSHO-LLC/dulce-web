@@ -49,7 +49,7 @@ export function LanguageHint() {
     }
     if (document.cookie.split("; ").some((c) => c.startsWith(`${LOCALE_COOKIE}=`))) return;
     const lang = browserLocale();
-    if (!lang || lang === defaultLocale) return;
+    if (!lang || lang === "en") return;
     const alt = document.querySelector<HTMLLinkElement>(`link[rel="alternate"][hreflang="${lang}"]`);
     if (!alt) return;
     // Reading the browser and the DOM is only possible after hydration.
