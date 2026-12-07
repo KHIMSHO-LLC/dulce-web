@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { hasLocale } from "next-intl";
 import { notFound } from "next/navigation";
-import { ENGLISH_LEGAL_LOCALES, TRANSLATED_LEGAL_LOCALES, routing, type AppLocale } from "@/i18n/routing";
-import { seoFor } from "@/lib/seo";
+import { ENGLISH_LEGAL_LOCALES, LEGAL_LOCALES, TRANSLATED_LEGAL_LOCALES, routing, type AppLocale } from "@/i18n/routing";
+import { seoForLocales } from "@/lib/seo";
 import { PRIVACY_UPDATED as LAST_UPDATED } from "@/lib/legalVersions";
 import { LegalChanges } from "@/components/legal/LegalChanges";
 import { LegalLayout } from "@/components/legal/LegalLayout";
@@ -28,7 +28,7 @@ export async function generateMetadata({
   return {
     title: t("title"),
     description: t("description"),
-    ...seoFor(safeLocale, "/legal/privacy", { title: t("title"), description: t("description") }),
+    ...seoForLocales(safeLocale, "/legal/privacy", { title: t("title"), description: t("description") }, LEGAL_LOCALES),
     ...(ENGLISH_LEGAL_LOCALES.includes(safeLocale) ? { robots: { index: false, follow: true } } : {}),
   };
 }

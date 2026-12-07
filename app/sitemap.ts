@@ -16,7 +16,7 @@ function entries(
   only: readonly AppLocale[] = locales,
 ): Entry[] {
   const languages: Record<string, string> = Object.fromEntries(only.map((l) => [l, absoluteUrl(paths[l])]));
-  languages["x-default"] = absoluteUrl(paths[routing.defaultLocale]);
+  if (only.includes(routing.defaultLocale)) languages["x-default"] = absoluteUrl(paths[routing.defaultLocale]);
   return only.map((l) => ({ url: absoluteUrl(paths[l]), alternates: { languages }, ...rest }));
 }
 
@@ -24,6 +24,7 @@ const pathsFor = (internal: AppPathname, params: Record<string, string> = {}) =>
   Object.fromEntries(locales.map((l) => [l, localizedPath(l, internal, params)])) as Record<AppLocale, string>;
 
 const MESSAGES = "messages";
+const IMPRESSUM_LOCALES: readonly AppLocale[] = ["de"];
 
 /** Source files behind each static route, for a real lastmod (lib/lastModified.ts). */
 const SOURCES: Partial<Record<AppPathname, string[]>> = {
@@ -125,7 +126,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
           priority: internal === "/" ? 1 : internal === "/blog" ? 0.8 : legal ? 0.2 : 0.6,
         },
         // Help pages exist in the core languages only (the others show English, noindex).
-        legal ? LEGAL_LOCALES : internal === "/help" ? CORE_LOCALES : locales,
+        // The Impressum is indexed only in German (noindex elsewhere).
+        internal === "/legal/impressum" ? IMPRESSUM_LOCALES : legal ? LEGAL_LOCALES : internal === "/help" ? CORE_LOCALES : locales,
       );
     }),
     ...HELP.flatMap((help) =>

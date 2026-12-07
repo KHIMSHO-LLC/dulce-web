@@ -3,7 +3,7 @@ import { setRequestLocale } from "next-intl/server";
 import { hasLocale } from "next-intl";
 import { notFound } from "next/navigation";
 import { routing, type AppLocale } from "@/i18n/routing";
-import { seoFor } from "@/lib/seo";
+import { absoluteUrl, localizedPath, openGraphFor } from "@/lib/seo";
 import { LegalLayout } from "@/components/legal/LegalLayout";
 
 const LAST_UPDATED = "2026-11-22";
@@ -18,8 +18,13 @@ export async function generateMetadata({
   return {
     title: TITLE,
     description: DESCRIPTION,
-    ...seoFor(safeLocale, "/legal/impressum", { title: TITLE, description: DESCRIPTION }),
-    // One page in every locale: only the German URL is indexed.
+    // One page in every locale: only the German URL is indexed, so no hreflang set
+    // (the other URLs are noindex and are not alternates of anything).
+    alternates: { canonical: absoluteUrl(localizedPath(safeLocale, "/legal/impressum")) },
+    openGraph: openGraphFor(safeLocale, absoluteUrl(localizedPath(safeLocale, "/legal/impressum")), {
+      title: TITLE,
+      description: DESCRIPTION,
+    }),
     ...(safeLocale !== "de" ? { robots: { index: false, follow: true } } : {}),
   };
 }

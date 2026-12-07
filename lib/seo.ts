@@ -120,3 +120,23 @@ export function seoFor(
   const paths = Object.fromEntries(locales.map((l) => [l, localizedPath(l, internal, params)]));
   return seoFromPaths(locale, paths, og);
 }
+
+/**
+ * Like seoFor, but hreflang lists only `only` (e.g. LEGAL_LOCALES: the other languages'
+ * legal pages show the English text and are noindex, so they are no alternates).
+ * The page's own canonical is kept even when its locale is not in `only`.
+ */
+export function seoForLocales(
+  locale: AppLocale,
+  internal: AppPathname,
+  og: OgFields,
+  only: readonly AppLocale[],
+): Pick<Metadata, "alternates" | "openGraph"> {
+  const all = Object.fromEntries(locales.map((l) => [l, localizedPath(l, internal)])) as Record<AppLocale, string>;
+  const listed = Object.fromEntries(only.map((l) => [l, all[l]]));
+  const alternates = alternatesFromPaths(locale, listed);
+  return {
+    alternates: { ...alternates, canonical: absoluteUrl(all[locale]) },
+    openGraph: openGraphFor(locale, absoluteUrl(all[locale]), og),
+  };
+}
