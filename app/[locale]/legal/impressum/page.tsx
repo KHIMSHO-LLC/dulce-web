@@ -8,7 +8,7 @@ import { LegalLayout } from "@/components/legal/LegalLayout";
 
 const LAST_UPDATED = "2026-11-22";
 const TITLE = "Impressum";
-const DESCRIPTION = "Impressum / Legal notice of Dulce (dulceglucosa.com).";
+const DESCRIPTION = "Impressum / Legal notice of Dulce (dulceglucosa.com) under § 5 DDG: who is responsible for the app and the website, how to reach us, consumer dispute resolution.";
 
 export async function generateMetadata({
   params,

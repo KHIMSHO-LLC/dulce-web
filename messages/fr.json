@@ -331,19 +331,19 @@
     "tableOfContents": "Sommaire",
     "privacy": {
       "title": "Politique de confidentialité",
-      "description": "Comment nous collectons, utilisons et protégeons tes informations personnelles."
+      "description": "Comment Dulce collecte, utilise et protège les données personnelles : ce que l'app et ce site gardent, pourquoi, combien de temps, qui les traite, tes droits RGPD."
     },
     "terms": {
       "title": "Conditions d'utilisation",
-      "description": "Les règles qui encadrent ton utilisation de Dulce et de ce site."
+      "description": "Les règles d'utilisation de l'app Dulce, des abonnements Dulce Pro et de ce site : ce que Dulce est et n'est pas, tes responsabilités et les limites des nôtres."
     },
     "disclaimer": {
       "title": "Avertissement médical",
-      "description": "Dulce n'est pas un dispositif médical. Comprends ses limites avant de t'y fier."
+      "description": "Dulce n'est pas un dispositif médical. Les valeurs peuvent arriver en retard ou manquer : garde les alarmes du capteur et décide du traitement avec ton équipe."
     },
     "cookies": {
       "title": "Politique en matière de cookies",
-      "description": "Quels cookies nous utilisons et pourquoi."
+      "description": "Quels cookies et stockages similaires dulceglucosa.com utilise, à quoi sert chacun, sa durée et comment accepter ou refuser les cookies d'analyse facultatifs."
     },
     "translationNotice": "Ceci est une traduction fournie pour information. En cas de divergence, la version espagnole fait foi."
   },

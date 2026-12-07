@@ -331,19 +331,19 @@
     "tableOfContents": "Contents",
     "privacy": {
       "title": "Privacy Policy",
-      "description": "How we collect, use and protect your personal information."
+      "description": "How Dulce collects, uses and protects personal data: what the app and this website store, why, for how long, who processes it and your rights under the GDPR."
     },
     "terms": {
       "title": "Terms of Use",
-      "description": "The rules that govern your use of Dulce and this website."
+      "description": "The rules for using the Dulce app, Dulce Pro subscriptions and this website: what Dulce is and is not, your responsibilities and the limits of our liability."
     },
     "disclaimer": {
       "title": "Medical Disclaimer",
-      "description": "Dulce is not a medical device. Understand its limits before relying on it."
+      "description": "Dulce is not a medical device. Readings can arrive late or be missing, so keep your sensor's own alarms on and decide any treatment change with your care team."
     },
     "cookies": {
       "title": "Cookie Policy",
-      "description": "What cookies we use and why."
+      "description": "Which cookies and similar storage dulceglucosa.com uses, what each one is for, how long it lasts, and how to accept or refuse the optional analytics cookies."
     },
     "translationNotice": ""
   },

@@ -370,7 +370,7 @@
     "noCode": "Tästä linkistä ei löytynyt kutsukoodia. Pyydä uusi kutsu."
   },
   "setup": {
-    "title": "LibreLinkUp-kirjautuminen vai LibreLink: kumpaa tiliä Dulce käyttää",
+    "title": "LibreLinkUp-kirjautuminen vai LibreLink: kumpi tili Dulcessa",
     "description": "Dulce kirjautuu LibreLinkUp-tilillä, ei LibreLinkillä. Tässä ero ja ohjeet jakamisen kytkemiseen päälle, jotta lukemasi tulevat Dulceen.",
     "hero": {
       "headline": "LibreLink vai LibreLinkUp: kumpaa Dulce käyttää?",

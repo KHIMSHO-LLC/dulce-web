@@ -370,7 +370,7 @@
     "noCode": "Ingen inbjudningskod hittades i länken. Be om en ny inbjudan."
   },
   "setup": {
-    "title": "LibreLinkUp-inloggning eller LibreLink: vilket konto Dulce använder",
+    "title": "LibreLinkUp-inloggning eller LibreLink: kontot Dulce använder",
     "description": "Dulce loggar in med ditt LibreLinkUp-konto, inte LibreLink. Här är skillnaden, och så slår du på delning så att dina mätvärden når Dulce.",
     "hero": {
       "headline": "LibreLink eller LibreLinkUp: vilken använder Dulce?",
