@@ -11,6 +11,7 @@ import { ReadingSurface } from "@/components/article/ReadingSurface";
 import { PROSE } from "@/components/article/prose";
 import { ArticleLink, Callout, Figure, PageLink, Step, Steps } from "@/components/article/MdxParts";
 import { Cons, HELP_ICONS, Option, Path, Pros } from "@/components/help/HelpParts";
+import { HelpGuides } from "@/components/help/HelpGuides";
 import { HELP, getHelp, helpLocale } from "@/content/help";
 import { formatDate } from "@/lib/dates";
 import { breadcrumbSchema } from "@/lib/schema";
@@ -113,6 +114,8 @@ export default async function HelpPage({ params }: PageProps<"/[locale]/help/[sl
               {CONTACT_EMAIL}
             </a>
           </section>
+
+          <HelpGuides locale={loc} className="mt-14 max-w-[68ch]" />
 
           <section className="mt-14 max-w-[68ch]" aria-labelledby="more-help">
             <h2 id="more-help" className="text-[1.6rem] font-light tracking-[-0.02em] text-ink">

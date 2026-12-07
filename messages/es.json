@@ -823,13 +823,15 @@
     "eyebrow": "Ayuda",
     "headline": "¿En qué te ayudamos?",
     "sub": "Respuestas cortas para quien ya usa Dulce: tus opciones, en qué destaca cada una y cuál elegiríamos nosotros.",
+    "intro": "Cada página resuelve una tarea: conectar FreeStyle Libre, Dexcom, Medtronic CareLink o Nightscout, ver tu glucosa en la pantalla de bloqueo, el Apple Watch o un reloj Garmin, configurar avisos y compartir con tu familia. Para verlo todo, empieza por las guías principales de abajo.",
     "updated": "Actualizado el {date}",
     "more": "Más ayuda",
     "stuckTitle": "¿Sigues atascado?",
     "stuckBody": "Escríbenos y te responde una persona, normalmente en 48 horas laborables.",
     "englishNotice": "Esta página solo está en inglés por ahora.",
     "medical": "Dulce no es un dispositivo médico. No sustituye las alarmas de tu sensor ni el consejo de tu equipo médico.",
-    "home": "Inicio"
+    "home": "Inicio",
+    "guidesTitle": "Páginas y guías principales"
   },
   "sensors": {
     "nav": "Sensores",

@@ -823,13 +823,15 @@
     "eyebrow": "Ohjeet",
     "headline": "Miten voimme auttaa?",
     "sub": "Lyhyet vastaukset Dulcen käyttäjille: vaihtoehdot, mihin kukin sopii ja minkä me valitsisimme.",
+    "intro": "Jokainen sivu ratkaisee yhden tehtävän: FreeStyle Libren, Dexcomin, Medtronic CareLinkin tai Nightscoutin yhdistäminen, glukoosin näkeminen lukitusnäytöllä, Apple Watchissa tai Garmin-kellossa, hälytysten asetukset ja jakaminen perheelle. Kokonaiskuvan saat alla olevista pääoppaista.",
     "updated": "Päivitetty {date}",
     "more": "Lisää ohjeita",
     "stuckTitle": "Etkö vieläkään pääse eteenpäin?",
     "stuckBody": "Kirjoita meille, niin ihminen vastaa, yleensä 48 työtunnin kuluessa.",
     "englishNotice": "Tämä sivu on toistaiseksi vain englanniksi.",
     "medical": "Dulce ei ole lääkinnällinen laite. Se ei korvaa sensorisi hälytyksiä eikä hoitotiimisi neuvoja.",
-    "home": "Etusivu"
+    "home": "Etusivu",
+    "guidesTitle": "Tärkeimmät sivut ja oppaat"
   },
   "sensors": {
     "nav": "Sensorit",

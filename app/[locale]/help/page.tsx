@@ -8,6 +8,7 @@ import { Link } from "@/i18n/navigation";
 import { JsonLd } from "@/components/JsonLd";
 import { ReadingSurface } from "@/components/article/ReadingSurface";
 import { HELP_ICONS } from "@/components/help/HelpParts";
+import { HelpGuides } from "@/components/help/HelpGuides";
 import { HELP, helpLocale } from "@/content/help";
 import { breadcrumbSchema } from "@/lib/schema";
 import { absoluteUrl, localizedPath, seoFromPaths, pageTitle } from "@/lib/seo";
@@ -57,6 +58,7 @@ export default async function HelpIndex({ params }: PageProps<"/[locale]/help">)
             <p className="text-label text-mute">{t("eyebrow")}</p>
             <h1 className="type-display mt-4 text-[clamp(2.4rem,5vw,4.2rem)] text-ink">{t("headline")}</h1>
             <p className="mt-5 text-[1.125rem] leading-relaxed text-soft">{t("sub")}</p>
+            <p className="mt-4 leading-relaxed text-soft">{t("intro")}</p>
             {text !== loc ? <p className="mt-4 text-label text-mute">{t("englishNotice")}</p> : null}
           </header>
 
@@ -84,7 +86,9 @@ export default async function HelpIndex({ params }: PageProps<"/[locale]/help">)
             })}
           </ul>
 
-          <div className="mt-12 grid gap-4 md:grid-cols-2">
+          <HelpGuides locale={loc} className="mt-12 rounded-[24px] border border-white/8 p-6" />
+
+          <div className="mt-4 grid gap-4 md:grid-cols-2">
             <section className="rounded-[24px] border border-white/8 p-6">
               <h2 className="text-[1.15rem] font-medium text-ink">{t("more")}</h2>
               <ul className="mt-3 space-y-2 text-label">
