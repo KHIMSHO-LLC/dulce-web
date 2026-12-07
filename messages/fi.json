@@ -1,8 +1,8 @@
 {
   "metadata": {
     "siteName": "Dulce",
-    "defaultTitle": "Dulce: FreeStyle Libre -glukoosi Apple Watchissa ja lukitusnäytöllä",
-    "defaultDescription": "FreeStyle Libre -glukoosisi lukitusnäytöllä, Dynamic Islandissa ja Apple Watchissa. Hälytykset, päiväkirja ja perheen seuranta. Tehnyt tyypin 1 diabeetikko.",
+    "defaultTitle": "Dulce: Libre ja Dexcom Apple Watchissa ja lukitusnäytöllä",
+    "defaultDescription": "FreeStyle Libre-, Dexcom-, Medtronic- tai Nightscout-glukoosisi lukitusnäytöllä, Apple Watchissa ja Garminissa. Tekijä elää itse tyypin 1 diabeteksen kanssa.",
     "keywords": "FreeStyle Libre Apple Watch, LibreLinkUp Apple Watch sovellus, glukoosi lukitusnäyttö widget, verensokeri Live Activity, Dynamic Island glukoosi, jaa verensokeri perheen kanssa, tyypin 1 diabetes sovellus, CGM widget iPhone, aika tavoitealueella, diabetespäiväkirja"
   },
   "nav": {
@@ -38,8 +38,8 @@
     "label": "Ladataan Dulcea"
   },
   "home": {
-    "title": "Libre- ja Dexcom-glukoosi Apple Watchissa ja lukitusnäytöllä",
-    "description": "Dulce tuo FreeStyle Libre-, Dexcom- tai Medtronic-glukoosisi lukitusnäytölle, Dynamic Islandiin, StandByhin, Apple Watchiin ja perheesi puhelimeen. Ilmainen App Storessa.",
+    "title": "Libre ja Dexcom Apple Watchissa ja lukitusnäytöllä",
+    "description": "Näe FreeStyle Libre-, Dexcom-, Medtronic- tai Nightscout-glukoosisi iPhonen lukitusnäytöllä, Apple Watchissa, Garminissa ja perheesi puhelimissa.",
     "hero": {
       "line1": "Verensokerisi,",
       "line2": "aina näkyvillä.",
@@ -689,7 +689,7 @@
   },
   "audience": {
     "nav": "Kenelle",
-    "title": "Kenelle Dulce sopii? Vanhemmat, ikääntyneet, työssäkäyvät, kaikki diabetestyypit",
+    "title": "Kenelle Dulce sopii? Perheet, ikääntyneet, kaikki diabetestyypit",
     "description": "Dulce sopii tyypin 1 diabetesta sairastavien lasten vanhemmille, ikääntyneille, vastadiagnosoiduille, työssäkäyville sekä LADA- ja tyypin 2 sensorikäyttäjille.",
     "headline": "Kaikille, jotka elävät glukoosisensorin kanssa, ja kaikille, jotka välittävät",
     "lead": "Dulce tuo sensorisi lukeman lukitusnäytölle, Apple Watchiin ja perheesi iPhoneihin, jotta kenenkään ei tarvitse avata sovellusta jatkuvasti. Dulce ei koskaan kysy diabetestyyppiäsi: jos sensorisi on tuettu, lukema tulee luoksesi.",
@@ -833,8 +833,8 @@
   },
   "sensors": {
     "nav": "Sensorit",
-    "title": "Dulcen kanssa toimivat sensorit: FreeStyle Libre, Dexcom, Medtronic, Nightscout",
-    "description": "Mitkä glukoosisensorit toimivat Dulcen kanssa, miten kukin yhdistetään, mitä tarvitset ensin ja kuinka usein lukema tulee. FreeStyle Libre 2 ja 3, Dexcom G6, G7 ja ONE+, Medtronic Simplera ja MiniMed 780G, Nightscout.",
+    "title": "Dulcen sensorit: Libre, Dexcom, Medtronic ja Nightscout",
+    "description": "Mitkä glukoosisensorit toimivat Dulcen kanssa, miten kukin yhdistetään ja kuinka usein lukema tulee: FreeStyle Libre, Dexcom, Medtronic CareLink ja Nightscout.",
     "headline": "Toimii sensorisi kanssa.",
     "lead": "Dulce ei keskustele sensorin kanssa. Se lukee lukemat, jotka sensorisi oma sovellus jo jakaa, joten sensori, sen sovellus ja hälytykset toimivat kuten ennenkin. Etsi omasi alta ja seuraa vaiheita.",
     "strip": {
@@ -994,7 +994,7 @@
   "garmin": {
     "nav": "Garmin",
     "title": "Glukoosi Garmin-kellossa Dulcen avulla",
-    "description": "Näe CGM-glukoosisi Garmin-kellossa: kellosovellus, pikanäkymä, komplikaatio, kellotaulu ja datakenttä treeneihin. Miten yhdistät, mitä tarvitset ja mitkä kellot toimivat.",
+    "description": "Näe CGM-glukoosisi Garmin-kellossa: kellosovellus, pikanäkymä, komplikaatio, kellotaulu ja datakenttä treeneihin. Näin yhdistät sen ja mitkä kellot toimivat.",
     "kicker": "Dulce Garminille",
     "headline": "Glukoosisi Garminissa.",
     "lead": "Dulce tuo glukoosisi Garmin-kelloihin ja Edge-pyörätietokoneisiin: kellosovellus, pikanäkymä, komplikaatio Garminin omille kellotauluille, Dulce-kellotaulu ja datakenttä treeneihin. Yhdistät kellon kerran lyhyellä koodilla.",
@@ -1273,7 +1273,7 @@
   "affiliates": {
     "nav": "Kumppanuusohjelma",
     "title": "Dulce-kumppanuusohjelma: jaa Dulce ja ansaitse",
-    "description": "Rakennamme Dulcelle kumppanuus- ja suosittelo-ohjelmaa. Sisällöntuottajat, yhteisöjen ylläpitäjät, bloggaajat ja Dulcea käyttävät ihmiset voivat saada oman linkin ja ansaita, kun muut tilaavat. Kirjoita meille, jos haluat mukaan alusta asti.",
+    "description": "Rakennamme Dulcelle kumppanuusohjelmaa: sisällöntuottajat, yhteisöjen ylläpitäjät ja bloggaajat saavat oman linkin ja ansaitsevat tilauksista. Kirjoita meille.",
     "kicker": "Kumppanuusohjelma · Työn alla",
     "headline": "Jaa Dulce. Ansaitse kanssamme.",
     "lead": "Rakennamme kumppanuusohjelmaa: oma linkkisi tai koodisi, tervetuliaistarjous tuomillesi ihmisille ja osuus siitä, mitä he maksavat Dulce Prosta. Ohjelma ei ole vielä kaikille avoin. Jos haluat mukaan, kirjoita meille, niin vastaamme sinulle.",

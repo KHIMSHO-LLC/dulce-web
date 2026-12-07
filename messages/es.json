@@ -1,8 +1,8 @@
 {
   "metadata": {
     "siteName": "Dulce",
-    "defaultTitle": "Dulce: tu glucosa FreeStyle Libre en el Apple Watch y la pantalla de bloqueo",
-    "defaultDescription": "Tu glucosa del FreeStyle Libre en la pantalla de bloqueo, la Dynamic Island y el Apple Watch. Avisos, diario y familia. Hecho por alguien con diabetes tipo 1.",
+    "defaultTitle": "Dulce: glucosa de Libre y Dexcom en Apple Watch y bloqueo",
+    "defaultDescription": "Tu glucosa de FreeStyle Libre, Dexcom, Medtronic o Nightscout en la pantalla de bloqueo, el Apple Watch y Garmin. Hecha por alguien con diabetes tipo 1.",
     "keywords": "FreeStyle Libre Apple Watch, LibreLinkUp Apple Watch, glucosa pantalla de bloqueo, Live Activity glucosa, Dynamic Island glucosa, compartir glucosa familia, diabetes tipo 1 app, widget glucosa iPhone, tiempo en rango, diario diabetes"
   },
   "nav": {
@@ -39,7 +39,7 @@
   },
   "home": {
     "title": "glucosa de Libre y Dexcom en Apple Watch y bloqueo",
-    "description": "Dulce lleva tu glucosa de FreeStyle Libre, Dexcom o Medtronic a la pantalla de bloqueo, la Dynamic Island, StandBy, el Apple Watch y el móvil de tu familia. Gratis en el App Store.",
+    "description": "Mira tu glucosa de FreeStyle Libre, Dexcom, Medtronic o Nightscout en la pantalla de bloqueo del iPhone, el Apple Watch, Garmin y el móvil de tu familia.",
     "hero": {
       "line1": "Tu glucosa,",
       "line2": "siempre a la vista.",
@@ -689,7 +689,7 @@
   },
   "audience": {
     "nav": "Para quién es",
-    "title": "¿Para quién es Dulce? Padres, mayores, trabajo y cada tipo de diabetes",
+    "title": "¿Para quién es Dulce? Padres, mayores y todo tipo de diabetes",
     "description": "Dulce es para padres de niños con diabetes tipo 1, personas mayores y sus familias, recién diagnosticados, trabajadores y quien use sensor con LADA o tipo 2.",
     "headline": "Para quien vive con un sensor de glucosa y para quien le cuida",
     "lead": "Dulce lleva la lectura de tu sensor a la pantalla de bloqueo, al Apple Watch y al iPhone de tu familia, para que nadie tenga que abrir una app a cada rato. Nunca te pregunta qué tipo de diabetes tienes: si tu sensor es compatible, el número llega a ti.",
@@ -833,8 +833,8 @@
   },
   "sensors": {
     "nav": "Sensores",
-    "title": "Sensores compatibles con Dulce: FreeStyle Libre, Dexcom, Medtronic, Nightscout",
-    "description": "Qué sensores de glucosa funcionan con Dulce, cómo se conecta cada uno, qué necesitas antes y cada cuánto llega una lectura. FreeStyle Libre 2 y 3, Dexcom G6, G7 y ONE+, Medtronic Simplera y MiniMed 780G, Nightscout.",
+    "title": "Sensores para Dulce: Libre, Dexcom, Medtronic y Nightscout",
+    "description": "Qué sensores de glucosa funcionan con Dulce, cómo se conecta cada uno y cada cuánto llega una lectura: FreeStyle Libre, Dexcom, Medtronic CareLink y Nightscout.",
     "headline": "Funciona con tu sensor.",
     "lead": "Dulce no habla con el sensor. Lee las lecturas que ya comparte la app de tu sensor, así que el sensor, su app y sus alarmas siguen funcionando igual que antes. Busca el tuyo y sigue los pasos.",
     "strip": {
@@ -994,7 +994,7 @@
   "garmin": {
     "nav": "Garmin",
     "title": "Tu glucosa en el reloj Garmin con Dulce",
-    "description": "Mira tu glucosa del CGM en un reloj Garmin: app del reloj, glance, complicación, esfera y un campo de datos para entrenar. Cómo vincularlo, qué necesitas y qué relojes sirven.",
+    "description": "Mira tu glucosa del CGM en un reloj Garmin: app del reloj, glance, complicación, esfera y campo de datos para entrenar. Cómo vincularlo y qué relojes sirven.",
     "kicker": "Dulce para Garmin",
     "headline": "Tu glucosa en tu Garmin.",
     "lead": "Dulce lleva tu glucosa a los relojes Garmin y a los ciclocomputadores Edge: una app del reloj, un glance, una complicación para las esferas de Garmin, una esfera de Dulce y un campo de datos para entrenar. Vinculas el reloj una sola vez con un código corto.",
@@ -1273,7 +1273,7 @@
   "affiliates": {
     "nav": "Programa de socios",
     "title": "Programa de socios de Dulce: comparte Dulce y gana con nosotros",
-    "description": "Estamos preparando un programa de socios y recomendaciones para Dulce. Creadores, administradores de comunidades, blogueros y personas que usan Dulce podrán tener su propio enlace y ganar cuando otros se suscriban. Escríbenos para unirte pronto.",
+    "description": "Preparamos un programa de socios para Dulce: creadores, administradores de comunidades y blogueros tendrán su enlace y ganarán con cada suscripción. Escríbenos.",
     "kicker": "Programa de socios · En preparación",
     "headline": "Comparte Dulce. Gana con nosotros.",
     "lead": "Estamos preparando un programa de socios: tu propio enlace o código, una oferta de bienvenida para las personas que traigas y una parte de lo que paguen por Dulce Pro. Todavía no está abierto a todo el mundo. Si quieres participar, escríbenos y te responderemos.",

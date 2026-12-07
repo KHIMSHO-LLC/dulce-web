@@ -1,8 +1,8 @@
 {
   "metadata": {
     "siteName": "Dulce",
-    "defaultTitle": "Dulce : la glycémie FreeStyle Libre sur l'Apple Watch et l'écran verrouillé",
-    "defaultDescription": "Ta glycémie FreeStyle Libre sur l'écran verrouillé, la Dynamic Island et l'Apple Watch. Alertes, journal, famille. Créé par une personne diabétique de type 1.",
+    "defaultTitle": "Dulce : Libre & Dexcom sur Apple Watch et écran verrouillé",
+    "defaultDescription": "Ta glycémie FreeStyle Libre, Dexcom, Medtronic ou Nightscout sur l'écran verrouillé, l'Apple Watch et Garmin. Créée par quelqu'un qui vit avec un diabète de type 1.",
     "keywords": "FreeStyle Libre Apple Watch, app LibreLinkUp Apple Watch, widget glycémie écran verrouillé, glycémie Activité en direct, glycémie Dynamic Island, partager sa glycémie en famille, app diabète type 1, widget CGM iPhone, temps dans la cible, carnet diabète"
   },
   "nav": {
@@ -38,8 +38,8 @@
     "label": "Chargement de Dulce"
   },
   "home": {
-    "title": "glycémie Libre et Dexcom sur Apple Watch et écran verrouillé",
-    "description": "Dulce affiche ta glycémie FreeStyle Libre, Dexcom ou Medtronic sur l'écran verrouillé, dans la Dynamic Island, en mode En veille, sur l'Apple Watch et sur le téléphone de ta famille. Gratuit sur l'App Store.",
+    "title": "glycémie Libre & Dexcom : Apple Watch et écran verrouillé",
+    "description": "Vois ta glycémie FreeStyle Libre, Dexcom, Medtronic ou Nightscout sur l'écran verrouillé de l'iPhone, l'Apple Watch, Garmin et le téléphone de ta famille.",
     "hero": {
       "line1": "Ta glycémie,",
       "line2": "toujours sous les yeux.",
@@ -689,7 +689,7 @@
   },
   "audience": {
     "nav": "Pour qui",
-    "title": "Pour qui est Dulce ? Parents, seniors, actifs et tous les types de diabète",
+    "title": "Pour qui est Dulce ? Parents, seniors et tout type de diabète",
     "description": "Dulce s'adresse aux parents d'enfants diabétiques de type 1, aux seniors, aux nouveaux diagnostics, aux actifs et au LADA ou type 2 sous capteur.",
     "headline": "Pour celles et ceux qui vivent avec un capteur, et pour ceux qui veillent sur eux",
     "lead": "Dulce affiche la mesure de ton capteur sur l'écran verrouillé, l'Apple Watch et l'iPhone de tes proches, pour que personne n'ait à ouvrir une app sans arrêt. Dulce ne te demande jamais ton type de diabète : si ton capteur est pris en charge, le chiffre vient à toi.",
@@ -833,8 +833,8 @@
   },
   "sensors": {
     "nav": "Capteurs",
-    "title": "Capteurs compatibles avec Dulce : FreeStyle Libre, Dexcom, Medtronic, Nightscout",
-    "description": "Quels capteurs de glucose fonctionnent avec Dulce, comment chacun se connecte, ce qu'il te faut avant et à quelle fréquence arrive une mesure. FreeStyle Libre 2 et 3, Dexcom G6, G7 et ONE+, Medtronic Simplera et MiniMed 780G, Nightscout.",
+    "title": "Capteurs pour Dulce : Libre, Dexcom, Medtronic et Nightscout",
+    "description": "Quels capteurs marchent avec Dulce, comment chacun se connecte et la fréquence des valeurs : FreeStyle Libre, Dexcom, Medtronic CareLink et Nightscout.",
     "headline": "Compatible avec ton capteur.",
     "lead": "Dulce ne parle pas au capteur. Il lit les mesures que l'app de ton capteur partage déjà : ton capteur, son app et ses alarmes continuent de fonctionner exactement comme avant. Trouve le tien et suis les étapes.",
     "strip": {
@@ -994,7 +994,7 @@
   "garmin": {
     "nav": "Garmin",
     "title": "Ta glycémie sur ta montre Garmin avec Dulce",
-    "description": "Affiche ta glycémie du capteur sur une montre Garmin : app montre, aperçu, complication, cadran et champ de données pour le sport. Comment l'associer, ce qu'il faut et quelles montres conviennent.",
+    "description": "Vois ta glycémie du capteur sur une montre Garmin : app montre, aperçu, complication, cadran et champ de données pour le sport. Comment la relier, quelles montres.",
     "kicker": "Dulce pour Garmin",
     "headline": "Ta glycémie sur ta Garmin.",
     "lead": "Dulce affiche ta glycémie sur les montres Garmin et les compteurs vélo Edge : une app montre, un aperçu, une complication pour les cadrans Garmin, un cadran Dulce et un champ de données pour le sport. Tu associes la montre une seule fois avec un code court.",
@@ -1273,7 +1273,7 @@
   "affiliates": {
     "nav": "Programme partenaire",
     "title": "Programme partenaire Dulce : partagez Dulce et gagnez avec nous",
-    "description": "Nous préparons un programme de partenariat et de parrainage pour Dulce. Créateurs, administrateurs de communautés, blogueurs et utilisateurs de Dulce pourront avoir leur propre lien et gagner quand d'autres s'abonnent. Écris-nous pour participer dès le début.",
+    "description": "Nous préparons un programme partenaire pour Dulce : créateurs, admins de communautés et blogueurs auront leur lien et gagneront à chaque abonnement. Écrivez-nous.",
     "kicker": "Programme partenaire · En préparation",
     "headline": "Partage Dulce. Gagne avec nous.",
     "lead": "Nous préparons un programme partenaire : ton propre lien ou code, une offre de bienvenue pour les personnes que tu amènes et une part de ce qu'elles paient pour Dulce Pro. Il n'est pas encore ouvert à tout le monde. Si tu veux participer, écris-nous et nous te répondrons.",

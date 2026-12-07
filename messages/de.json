@@ -1,8 +1,8 @@
 {
   "metadata": {
     "siteName": "Dulce",
-    "defaultTitle": "Dulce: FreeStyle Libre Glukose auf der Apple Watch und dem Sperrbildschirm",
-    "defaultDescription": "Deine FreeStyle Libre Glukose auf Sperrbildschirm, Dynamic Island und Apple Watch. Warnungen, Tagebuch, Familie. Von jemandem mit Typ-1-Diabetes.",
+    "defaultTitle": "Dulce: Libre & Dexcom Glukose auf Apple Watch und Sperrbildschirm",
+    "defaultDescription": "Deine FreeStyle Libre-, Dexcom-, Medtronic- oder Nightscout-Glukose auf Sperrbildschirm, Apple Watch und Garmin. Gemacht von jemandem mit Typ-1-Diabetes.",
     "keywords": "FreeStyle Libre Apple Watch, LibreLinkUp Apple Watch App, Blutzucker Sperrbildschirm Widget, Glukose Live-Aktivität, Dynamic Island Blutzucker, Blutzucker mit Familie teilen, Typ-1-Diabetes App, CGM Widget iPhone, Zeit im Zielbereich, Diabetes Tagebuch"
   },
   "nav": {
@@ -38,8 +38,8 @@
     "label": "Dulce wird geladen"
   },
   "home": {
-    "title": "Libre und Dexcom Glukose auf Apple Watch und Sperrbildschirm",
-    "description": "Dulce bringt deine FreeStyle Libre-, Dexcom- oder Medtronic-Werte auf den Sperrbildschirm, in die Dynamic Island, in StandBy, auf die Apple Watch und auf das Handy deiner Familie. Kostenlos im App Store.",
+    "title": "Libre & Dexcom Glukose auf Apple Watch und Sperrbildschirm",
+    "description": "Sieh deine FreeStyle Libre-, Dexcom-, Medtronic- oder Nightscout-Glukose auf dem iPhone-Sperrbildschirm, der Apple Watch, Garmin und den Handys deiner Familie.",
     "hero": {
       "line1": "Dein Zucker,",
       "line2": "immer im Blick.",
@@ -689,7 +689,7 @@
   },
   "audience": {
     "nav": "Für wen",
-    "title": "Für wen ist Dulce? Eltern, Senioren, Berufstätige und alle Diabetesformen",
+    "title": "Für wen ist Dulce? Eltern, Senioren und jede Diabetesform",
     "description": "Dulce ist für Eltern von Kindern mit Typ-1-Diabetes, Senioren und ihre Familien, frisch Diagnostizierte, Berufstätige und Sensornutzer mit LADA oder Typ 2.",
     "headline": "Für alle, die mit einem Glukosesensor leben, und alle, die sich kümmern",
     "lead": "Dulce bringt den Wert deines Sensors auf den Sperrbildschirm, die Apple Watch und die iPhones deiner Familie, damit niemand ständig eine App öffnen muss. Dulce fragt nie nach deinem Diabetestyp: Wird dein Sensor unterstützt, kommt der Wert zu dir.",
@@ -833,8 +833,8 @@
   },
   "sensors": {
     "nav": "Sensoren",
-    "title": "Sensoren für Dulce: FreeStyle Libre, Dexcom, Medtronic, Nightscout",
-    "description": "Welche Glukosesensoren mit Dulce funktionieren, wie sich jeder verbindet, was du vorher brauchst und wie oft ein Wert kommt. FreeStyle Libre 2 und 3, Dexcom G6, G7 und ONE+, Medtronic Simplera und MiniMed 780G, Nightscout.",
+    "title": "Sensoren für Dulce: Libre, Dexcom, Medtronic und Nightscout",
+    "description": "Welche Glukosesensoren mit Dulce funktionieren, wie sich jeder verbindet und wie oft ein Wert kommt: FreeStyle Libre, Dexcom, Medtronic CareLink und Nightscout.",
     "headline": "Funktioniert mit deinem Sensor.",
     "lead": "Dulce spricht nicht direkt mit dem Sensor. Es liest die Werte, die die App deines Sensors ohnehin teilt. Sensor, App und Alarme laufen also genau wie vorher weiter. Such dir deinen Sensor aus und folge den Schritten.",
     "strip": {
@@ -994,7 +994,7 @@
   "garmin": {
     "nav": "Garmin",
     "title": "Glukose auf deiner Garmin-Uhr mit Dulce",
-    "description": "Sieh deinen CGM-Glukosewert auf einer Garmin-Uhr: Uhr-App, Glance, Komplikation, Zifferblatt und ein Datenfeld fürs Training. So verbindest du sie, was du brauchst und welche Uhren passen.",
+    "description": "Sieh deine CGM-Glukose auf einer Garmin-Uhr: Uhr-App, Glance, Komplikation, Zifferblatt und Datenfeld fürs Training. So verbindest du sie und welche Uhren passen.",
     "kicker": "Dulce für Garmin",
     "headline": "Dein Glukosewert auf deiner Garmin.",
     "lead": "Dulce zeigt deinen Glukosewert auf Garmin-Uhren und Edge-Radcomputern: eine Uhr-App, einen Glance, eine Komplikation für Garmins eigene Zifferblätter, ein Dulce-Zifferblatt und ein Datenfeld fürs Training. Du verbindest die Uhr einmal mit einem kurzen Code.",
@@ -1273,7 +1273,7 @@
   "affiliates": {
     "nav": "Partnerprogramm",
     "title": "Dulce-Partnerprogramm: Dulce teilen und mitverdienen",
-    "description": "Wir bauen ein Partner- und Empfehlungsprogramm für Dulce auf. Creator, Community-Admins, Blogger und Menschen, die Dulce nutzen, können einen eigenen Link bekommen und verdienen, wenn andere abonnieren. Schreib uns, wenn du früh dabei sein möchtest.",
+    "description": "Wir bauen ein Partnerprogramm für Dulce: Creator, Community-Admins und Blogger bekommen einen eigenen Link und verdienen mit, wenn andere abonnieren. Schreib uns.",
     "kicker": "Partnerprogramm · In Arbeit",
     "headline": "Teile Dulce. Verdiene mit uns.",
     "lead": "Wir bauen ein Partnerprogramm auf: dein eigener Link oder Code, ein Willkommensangebot für die Menschen, die du mitbringst, und ein Anteil an dem, was sie für Dulce Pro zahlen. Noch ist es nicht für alle offen. Wenn du mitmachen möchtest, schreib uns, dann melden wir uns bei dir.",

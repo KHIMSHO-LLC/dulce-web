@@ -1,8 +1,8 @@
 {
   "metadata": {
     "siteName": "Dulce",
-    "defaultTitle": "Dulce: FreeStyle Libre-glucose op je Apple Watch en toegangsscherm",
-    "defaultDescription": "Je FreeStyle Libre-glucose op het toegangsscherm, in het Dynamic Island en op je Apple Watch. Meldingen, logboek en delen met familie. Gemaakt door iemand met diabetes type 1.",
+    "defaultTitle": "Dulce: Libre- en Dexcom-glucose op Apple Watch en toegangsscherm",
+    "defaultDescription": "Je glucose van FreeStyle Libre, Dexcom, Medtronic of Nightscout op het toegangsscherm, je Apple Watch en Garmin. Gemaakt door iemand met diabetes type 1.",
     "keywords": "FreeStyle Libre Apple Watch, LibreLinkUp Apple Watch app, glucose widget toegangsscherm, glucose Live Activity, Dynamic Island glucose, glucose delen met familie, diabetes type 1 app, CGM widget iPhone, tijd binnen bereik, diabetes logboek"
   },
   "nav": {
@@ -38,8 +38,8 @@
     "label": "Dulce laden"
   },
   "home": {
-    "title": "Libre- en Dexcom-glucose op je Apple Watch en toegangsscherm",
-    "description": "Dulce zet je glucose van FreeStyle Libre, Dexcom of Medtronic op het toegangsscherm, in het Dynamic Island, in StandBy, op je Apple Watch en op de telefoon van je familie. Gratis in de App Store.",
+    "title": "Libre- en Dexcom-glucose op Apple Watch en toegangsscherm",
+    "description": "Zie je glucose van FreeStyle Libre, Dexcom, Medtronic of Nightscout op het toegangsscherm van je iPhone, je Apple Watch, Garmin en de telefoons van je familie.",
     "hero": {
       "line1": "Je glucose,",
       "line2": "altijd in beeld.",
@@ -569,7 +569,7 @@
   "pro": {
     "nav": "Gratis of Pro",
     "title": "Dulce Pro: wat is gratis en wat voegt Pro toe",
-    "description": "Wat je gratis krijgt in Dulce en wat Dulce Pro toevoegt: Live Activity op het toegangsscherm, Apple Watch, delen met familie en Apple Gezondheid. 14 dagen gratis proberen.",
+    "description": "Wat gratis is in Dulce en wat Dulce Pro toevoegt: Live Activity op het toegangsscherm, Apple Watch, delen met familie en Apple Gezondheid. 14 dagen gratis.",
     "headline": "Gratis te gebruiken. Pro als je meer wilt.",
     "lead": "Dulce downloaden is gratis en de basis blijft gratis. Dulce Pro voegt de functies toe die je waarde voor je ogen houden en je familie op de hoogte.",
     "freeTitle": "Gratis",
@@ -689,7 +689,7 @@
   },
   "audience": {
     "nav": "Voor wie",
-    "title": "Voor wie is Dulce? Ouders, ouderen, werkenden en elke vorm van diabetes",
+    "title": "Voor wie is Dulce? Ouders, ouderen en elke vorm van diabetes",
     "description": "Dulce is voor ouders van kinderen met diabetes type 1, ouderen en hun familie, pas gediagnosticeerden, werkenden en sensorgebruikers met LADA of type 2.",
     "headline": "Voor iedereen die met een glucosesensor leeft, en iedereen die meekijkt",
     "lead": "Dulce zet de waarde van je sensor op je toegangsscherm, je Apple Watch en de iPhones van je familie, zodat niemand steeds een app hoeft te openen. Dulce vraagt nooit welk type diabetes je hebt: wordt je sensor ondersteund, dan komt het getal naar jou.",
@@ -833,8 +833,8 @@
   },
   "sensors": {
     "nav": "Sensoren",
-    "title": "Sensoren die werken met Dulce: FreeStyle Libre, Dexcom, Medtronic, Nightscout",
-    "description": "Welke glucosesensoren werken met Dulce, hoe elke sensor verbindt, wat je eerst nodig hebt en hoe vaak er een meting komt. FreeStyle Libre 2 en 3, Dexcom G6, G7 en ONE+, Medtronic Simplera en MiniMed 780G, Nightscout.",
+    "title": "Sensoren voor Dulce: Libre, Dexcom, Medtronic en Nightscout",
+    "description": "Welke glucosesensoren werken met Dulce, hoe je elke sensor koppelt en hoe vaak er een meting komt: FreeStyle Libre, Dexcom, Medtronic CareLink en Nightscout.",
     "headline": "Werkt met jouw sensor.",
     "lead": "Dulce praat niet met de sensor zelf. Het leest de metingen die de app van je sensor al deelt, dus je sensor, de app en de alarmen werken precies zoals eerst. Zoek de jouwe hieronder en volg de stappen.",
     "strip": {
@@ -994,7 +994,7 @@
   "garmin": {
     "nav": "Garmin",
     "title": "Glucose op je Garmin-horloge met Dulce",
-    "description": "Bekijk je CGM-glucose op een Garmin-horloge: horloge-app, glance, complicatie, wijzerplaat en een gegevensveld voor trainingen. Hoe je koppelt, wat je nodig hebt en welke horloges werken.",
+    "description": "Zie je CGM-glucose op een Garmin-horloge: horloge-app, glance, complicatie, wijzerplaat en gegevensveld voor trainingen. Zo koppel je het en welke horloges werken.",
     "kicker": "Dulce voor Garmin",
     "headline": "Je glucose op je Garmin.",
     "lead": "Dulce zet je glucose op Garmin-horloges en Edge-fietscomputers: een horloge-app, een glance, een complicatie voor de eigen wijzerplaten van Garmin, een Dulce-wijzerplaat en een gegevensveld voor trainingen. Je koppelt het horloge één keer met een korte code.",
@@ -1273,7 +1273,7 @@
   "affiliates": {
     "nav": "Partnerprogramma",
     "title": "Dulce-partnerprogramma: deel Dulce en verdien mee",
-    "description": "We bouwen een partner- en verwijsprogramma voor Dulce. Creators, beheerders van communities, bloggers en mensen die Dulce gebruiken kunnen een eigen link krijgen en verdienen als anderen zich abonneren. Schrijf ons om er vroeg bij te zijn.",
+    "description": "We bouwen een partnerprogramma voor Dulce: creators, communitybeheerders en bloggers krijgen een eigen link en verdienen mee als anderen abonneren. Schrijf ons.",
     "kicker": "Partnerprogramma · In ontwikkeling",
     "headline": "Deel Dulce. Verdien met ons mee.",
     "lead": "We bouwen een partnerprogramma: je eigen link of code, een welkomstaanbod voor de mensen die je meebrengt en een deel van wat zij betalen voor Dulce Pro. Het is nog niet voor iedereen open. Wil je meedoen? Schrijf ons, dan nemen we contact met je op.",

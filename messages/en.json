@@ -1,8 +1,8 @@
 {
   "metadata": {
     "siteName": "Dulce",
-    "defaultTitle": "Dulce: FreeStyle Libre glucose on Apple Watch and the Lock Screen",
-    "defaultDescription": "Your FreeStyle Libre glucose on the Lock Screen, Dynamic Island and Apple Watch. Alerts, logbook and family sharing. Made by someone with type 1 diabetes.",
+    "defaultTitle": "Dulce: Libre & Dexcom glucose on Apple Watch and Lock Screen",
+    "defaultDescription": "Your FreeStyle Libre, Dexcom, Medtronic or Nightscout glucose on the Lock Screen, Apple Watch and Garmin. Made by someone with type 1 diabetes.",
     "keywords": "FreeStyle Libre Apple Watch, LibreLinkUp Apple Watch app, glucose Lock Screen widget, glucose Live Activity, Dynamic Island glucose, share glucose with family, type 1 diabetes app, CGM widget iPhone, time in range, diabetes logbook"
   },
   "nav": {
@@ -38,8 +38,8 @@
     "label": "Loading Dulce"
   },
   "home": {
-    "title": "Glucose Tracker for Libre and Dexcom on Apple Watch and Lock Screen",
-    "description": "Dulce is a glucose tracker for iPhone and Apple Watch: your FreeStyle Libre, Dexcom or Medtronic glucose on the Lock Screen, Dynamic Island, StandBy and your family's phone. Free on the App Store.",
+    "title": "Libre & Dexcom glucose on Apple Watch and Lock Screen",
+    "description": "See your FreeStyle Libre, Dexcom, Medtronic or Nightscout glucose on the iPhone Lock Screen, Apple Watch, Garmin and your family's phones.",
     "hero": {
       "line1": "Your glucose,",
       "line2": "always in sight.",
@@ -689,7 +689,7 @@
   },
   "audience": {
     "nav": "Who it's for",
-    "title": "Who is Dulce for? Parents, older adults, workers and every type of diabetes",
+    "title": "Who is Dulce for? Parents, older adults and any type of diabetes",
     "description": "Dulce is for parents of children with type 1, older adults and their families, the newly diagnosed, busy workers and LADA, type 2 and other sensor users.",
     "headline": "For everyone who lives with a glucose sensor, and everyone who cares",
     "lead": "Dulce puts the reading from your sensor on your Lock Screen, your Apple Watch and your family's iPhones, so nobody has to keep opening an app. It never asks what type of diabetes you have: if your sensor is supported, the number comes to you.",
@@ -833,8 +833,8 @@
   },
   "sensors": {
     "nav": "Sensors",
-    "title": "Sensors that work with Dulce: FreeStyle Libre, Dexcom, Medtronic, Nightscout",
-    "description": "Which CGM sensors work with Dulce, how each one connects, what you need first and how often a reading arrives. FreeStyle Libre 2 and 3, Dexcom G6, G7 and ONE+, Medtronic Simplera and MiniMed 780G, Nightscout.",
+    "title": "Sensors for Dulce: Libre, Dexcom, Medtronic and Nightscout",
+    "description": "Which CGM sensors work with Dulce, how each one connects and how often a reading arrives: FreeStyle Libre, Dexcom, Medtronic CareLink and Nightscout.",
     "headline": "Works with your sensor.",
     "lead": "Dulce doesn't talk to the sensor itself. It reads the readings your sensor's own app already shares, so your sensor, its app and its alarms keep working exactly as before. Find yours below and follow the steps.",
     "strip": {
@@ -994,7 +994,7 @@
   "garmin": {
     "nav": "Garmin",
     "title": "Glucose on your Garmin watch with Dulce",
-    "description": "See your CGM glucose on a Garmin watch: watch app, glance, complication, watch face and a data field for workouts. How to link it, what you need and which watches work.",
+    "description": "See your CGM glucose on a Garmin watch: watch app, glance, complication, watch face and a workout data field. How to link it and which watches work.",
     "kicker": "Dulce for Garmin",
     "headline": "Your glucose on your Garmin.",
     "lead": "Dulce puts your glucose on Garmin watches and Edge bike computers: a watch app, a glance, a complication for Garmin's own faces, a Dulce watch face and a data field for workouts. You link the watch once with a short code.",
@@ -1273,7 +1273,7 @@
   "affiliates": {
     "nav": "Partner program",
     "title": "Dulce partner program: share Dulce and earn",
-    "description": "We are building a partner and referral program for Dulce. Creators, community admins, bloggers and people who use Dulce can get their own link and earn when others subscribe. Write to us to join early.",
+    "description": "We are building a partner program for Dulce: creators, community admins and bloggers get their own link and earn when others subscribe. Write to join.",
     "kicker": "Partner program · In the works",
     "headline": "Share Dulce. Earn with us.",
     "lead": "We are building a partner program: your own link or code, a welcome offer for the people you bring, and a share of what they pay for Dulce Pro. It is not open to everyone yet. If you would like to take part, write to us and we will get back to you.",
