@@ -6,8 +6,7 @@ import { Reveal } from "@/components/motion/Reveal";
 import { Split } from "@/components/motion/Split";
 import { DeviceFrame } from "@/components/screens/DeviceFrame";
 import { ScreenCanvas } from "@/components/screens/ScreenCanvas";
-import { AppStoreBadge } from "@/components/ui/AppStoreBadge";
-import { PlayBadge } from "@/components/ui/PlayBadge";
+import { StoreBadges } from "@/components/ui/StoreBadges";
 import type { AppLocale } from "@/i18n/routing";
 import { DownloadButton } from "@/components/site/DownloadButton";
 import { DropMark } from "@/components/site/DropMark";
@@ -111,10 +110,7 @@ export async function Hero() {
                 {t("made")}
               </p>
               <div className="mt-4" data-depth="1">
-                <div className="flex origin-left scale-[0.84] flex-wrap gap-2">
-                  <AppStoreBadge campaign="web_hero" locale={siteLocale} />
-                  <PlayBadge campaign="web_hero" locale={siteLocale} />
-                </div>
+                <StoreBadges campaign="web_hero" locale={siteLocale} />
               </div>
             </TiltCard>
 

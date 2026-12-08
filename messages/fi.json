@@ -10,6 +10,10 @@
     "openMenu": "Avaa valikko",
     "closeMenu": "Sulje valikko",
     "download": "Lataa",
+    "storesTitle": "Lataa Dulce",
+    "storesSub": "Ilmainen iPhonelle ja Androidille.",
+    "storesScan": "Tai skannaa puhelimen kameralla",
+    "storesClose": "Sulje",
     "home": "Etusivu",
     "skipToContent": "Siirry sisältöön",
     "sections": {
@@ -47,7 +51,7 @@
       "sub": "Lukemasi lukitusnäytöllä, ranteessa ja perheesi puhelimessa. Avaamatta sovellusta.",
       "cta": "Lataa ilmaiseksi",
       "qrOpen": "Näytä QR-koodi latausta varten",
-      "qrCaption": "Skannaa iPhonella ja lataa Dulce.",
+      "qrCaption": "Skannaa iPhonella tai Android-puhelimella ja lataa Dulce.",
       "made": "Tehnyt tyypin 1 diabeetikko kaikille, jotka elävät sen kanssa joka päivä.",
       "watchTile": "Katso Dulce Apple Watchissa",
       "phoneAlt": "Dulcen aloitusnäkymä, glukoosi tavoitealueella ja viimeisen 12 tunnin käyrä"
@@ -275,12 +279,12 @@
     "download": {
       "title": "Lukemasi\nminne katsotkin.",
       "sub": "Ilmainen App Storessa ja Google Playssa. Dulce Prossa on 14 päivän kokeilu.",
-      "qr": "Skannaa iPhonella"
+      "qr": "Skannaa puhelimella"
     },
     "guideLink": "Lue opas"
   },
   "footer": {
-    "scan": "Skannaa koodi ja lataa Dulce iPhoneesi.",
+    "scan": "Skannaa koodi ja lataa Dulce iPhoneen tai Android-puhelimeen.",
     "onPage": "Tällä sivulla",
     "help": "Ohjeet",
     "legal": "Juridiset tiedot",
@@ -1067,7 +1071,7 @@
         "body": "Kello näyttää 6 merkin koodin ja värinäytöillä myös QR-koodin."
       },
       {
-        "title": "Avaa Dulce iPhonessa",
+        "title": "Avaa Dulce puhelimessa",
         "body": "Siirry kohtaan Asetukset › Garmin-kello."
       },
       {
@@ -1153,7 +1157,7 @@
     "faq": [
       {
         "q": "Toimiiko Dulce Garmin-kelloissa?",
-        "a": "Kyllä. Dulcella on kellosovellus pikanäkymällä ja komplikaatiolla, kellotaulu ja datakenttä Garmin Connect IQ Storessa. Ne näyttävät glukoosin, joka tavoittaa Dulcen iPhonessasi."
+        "a": "Kyllä. Dulcella on kellosovellus pikanäkymällä ja komplikaatiolla, kellotaulu ja datakenttä Garmin Connect IQ Storessa. Ne näyttävät glukoosin, joka tavoittaa Dulcen puhelimessasi."
       },
       {
         "q": "Tarvitsenko Dulce Pron Garminia varten?",
@@ -1183,7 +1187,7 @@
     "guidesTitle": "Garmin-oppaat",
     "cta": {
       "title": "Dulce ranteessasi, myös Garminissa.",
-      "subtitle": "Dulce on ilmainen App Storessa. Garmin-kellot kuuluvat Dulce Prohon, jossa on 14 päivän ilmainen kokeilu."
+      "subtitle": "Dulce on ilmainen iPhonelle ja Androidille. Garmin-kellot kuuluvat Dulce Prohon, jota voi kokeilla ilmaiseksi."
     },
     "proLink": "Mitä Dulce Pro sisältää",
     "disclaimer": "Garmin, Connect IQ, fēnix, epix, Forerunner, Venu, vívoactive, Instinct, Enduro, MARQ, Descent, Approach, D2 ja Edge ovat Garmin Ltd:n tai sen tytäryhtiöiden tavaramerkkejä. Dulce on riippumaton eikä ole Garminin kumppani tai sen hyväksymä. Dulce ei ole lääkinnällinen laite eikä korvaa sensorisi hälytyksiä. Kellokuvat ovat Garminin simulaattorista esimerkkidatalla."
@@ -1273,7 +1277,7 @@
     ],
     "cta": {
       "title": "Glukoosisi siellä, missä teet töitä.",
-      "subtitle": "Dulce on ilmainen App Storessa. Chrome tietokoneella kuuluu Dulce Prohon, ja sitä voi kokeilla ilmaiseksi 14 päivää."
+      "subtitle": "Dulce on ilmainen iPhonelle ja Androidille. Chrome tietokoneella kuuluu Dulce Prohon, jota voi kokeilla ilmaiseksi."
     },
     "disclaimer": "Chrome ja Chrome Web Store ovat Google LLC:n tavaramerkkejä. Microsoft Edge on Microsoft Corporationin tavaramerkki. Brave on Brave Software, Inc:n tavaramerkki. Dulce on itsenäinen eikä ole niihin sidoksissa tai niiden hyväksymä. Dulce ei ole lääkinnällinen laite eikä korvaa sensorisi hälytyksiä. Kuvissa on esimerkkitietoja."
   },

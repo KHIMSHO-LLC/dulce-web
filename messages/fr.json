@@ -10,6 +10,10 @@
     "openMenu": "Ouvrir le menu",
     "closeMenu": "Fermer le menu",
     "download": "Télécharger",
+    "storesTitle": "Télécharge Dulce",
+    "storesSub": "Gratuit sur iPhone et Android.",
+    "storesScan": "Ou scanne avec l'appareil photo de ton téléphone",
+    "storesClose": "Fermer",
     "home": "Accueil",
     "skipToContent": "Aller au contenu",
     "sections": {
@@ -47,7 +51,7 @@
       "sub": "Ton chiffre sur l'écran verrouillé, à ton poignet et sur le téléphone de ta famille. Sans ouvrir d'app.",
       "cta": "Télécharger gratuitement",
       "qrOpen": "Afficher le QR code pour télécharger",
-      "qrCaption": "Scanne avec ton iPhone pour télécharger Dulce.",
+      "qrCaption": "Scanne-le avec ton iPhone ou ton Android pour télécharger Dulce.",
       "made": "Créé par une personne atteinte de diabète de type 1, pour toutes celles et ceux qui le vivent au quotidien.",
       "watchTile": "Voir Dulce sur l'Apple Watch",
       "phoneAlt": "Écran d'accueil de Dulce avec la glycémie dans la cible et la courbe des 12 dernières heures"
@@ -275,12 +279,12 @@
     "download": {
       "title": "Ton chiffre,\nlà où tu regardes.",
       "sub": "Gratuit sur l'App Store et Google Play. Dulce Pro inclut un essai de 14 jours.",
-      "qr": "Scanne avec ton iPhone"
+      "qr": "Scanne avec ton téléphone"
     },
     "guideLink": "Lire le guide"
   },
   "footer": {
-    "scan": "Scanne le code pour télécharger Dulce sur ton iPhone.",
+    "scan": "Scanne le code pour télécharger Dulce sur ton iPhone ou ton Android.",
     "onPage": "Sur cette page",
     "help": "Aide",
     "legal": "Mentions légales",
@@ -1067,7 +1071,7 @@
         "body": "La montre affiche un code de 6 caractères et, sur les écrans couleur, un code QR."
       },
       {
-        "title": "Ouvre Dulce sur ton iPhone",
+        "title": "Ouvre Dulce sur ton téléphone",
         "body": "Va dans Réglages › Montre Garmin."
       },
       {
@@ -1153,7 +1157,7 @@
     "faq": [
       {
         "q": "Dulce fonctionne-t-il sur les montres Garmin ?",
-        "a": "Oui. Dulce propose dans le Garmin Connect IQ Store une app montre avec aperçu et complication, un cadran et un champ de données. Ils affichent la glycémie qui arrive dans Dulce sur ton iPhone."
+        "a": "Oui. Dulce propose dans le Garmin Connect IQ Store une app montre avec aperçu et complication, un cadran et un champ de données. Ils affichent la glycémie qui arrive dans Dulce sur ton téléphone."
       },
       {
         "q": "Faut-il Dulce Pro pour Garmin ?",
@@ -1183,7 +1187,7 @@
     "guidesTitle": "Guides Garmin",
     "cta": {
       "title": "Dulce à ton poignet, sur Garmin aussi.",
-      "subtitle": "Dulce est gratuit sur l'App Store. Les montres Garmin font partie de Dulce Pro, avec 14 jours d'essai gratuit."
+      "subtitle": "Dulce est gratuit sur iPhone et Android. Les montres Garmin font partie de Dulce Pro, avec un essai gratuit."
     },
     "proLink": "Ce que comprend Dulce Pro",
     "disclaimer": "Garmin, Connect IQ, fēnix, epix, Forerunner, Venu, vívoactive, Instinct, Enduro, MARQ, Descent, Approach, D2 et Edge sont des marques de Garmin Ltd. ou de ses filiales. Dulce est indépendant et n'est ni affilié à Garmin ni approuvé par Garmin. Dulce n'est pas un dispositif médical et ne remplace pas les alarmes de ton capteur. Les images de montres proviennent du simulateur de Garmin, avec des données d'exemple."
@@ -1273,7 +1277,7 @@
     ],
     "cta": {
       "title": "Ta glycémie, là où tu travailles.",
-      "subtitle": "Dulce est gratuit sur l’App Store. Chrome sur un ordinateur fait partie de Dulce Pro, avec 14 jours d’essai gratuit."
+      "subtitle": "Dulce est gratuit sur iPhone et Android. Chrome sur un ordinateur fait partie de Dulce Pro, avec un essai gratuit."
     },
     "disclaimer": "Chrome et Chrome Web Store sont des marques de Google LLC. Microsoft Edge est une marque de Microsoft Corporation. Brave est une marque de Brave Software, Inc. Dulce est indépendant et n’est ni affilié à elles ni soutenu par elles. Dulce n’est pas un dispositif médical et ne remplace pas les alarmes de ton capteur. Les captures montrent des données d’exemple."
   },

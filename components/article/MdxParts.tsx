@@ -1,11 +1,11 @@
 import Image from "next/image";
 import type { ReactNode } from "react";
-import { ArrowUpRight, Info, TriangleAlert } from "lucide-react";
+import { Info, TriangleAlert } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import type { AppLocale } from "@/i18n/routing";
 import { ARTICLES } from "@/content/articles";
-import { appStoreUrl, type StoreCampaign } from "@/lib/appStore";
-import { playStoreUrl } from "@/lib/play";
+import type { StoreCampaign } from "@/lib/appStore";
+import { StoreBadges } from "@/components/ui/StoreBadges";
 import { cn } from "@/lib/utils/cn";
 
 /** A screenshot or picture with a caption. Images live in /public/guides. */
@@ -59,90 +59,59 @@ export function Callout({ type = "note", children }: { type?: "note" | "warning"
   );
 }
 
-/** `play`: the small Google Play link under the button (the articles are about iPhone features, so the App Store stays the main button). */
-const CTA_COPY: Record<AppLocale, { title: string; body: string; button: string; play: string }> = {
+/** Store-neutral copy: the official App Store and Google Play badges sit under it. No trial length (14 days on iOS, 7 on Android). */
+const CTA_COPY: Record<AppLocale, { title: string; body: string }> = {
   es: {
-    title: "Pruébalo en tu iPhone",
-    body: "Dulce es gratis en la App Store. Las funciones Pro tienen 14 días de prueba gratis.",
-    button: "Descargar Dulce gratis",
-    play: "¿Android? Descárgalo en Google Play",
+    title: "Descarga Dulce",
+    body: "Dulce es gratis en iPhone y Android. Las funciones Pro tienen una prueba gratis.",
   },
   en: {
-    title: "Try it on your iPhone",
-    body: "Dulce is free on the App Store. Pro features come with a 14-day free trial.",
-    button: "Download Dulce free",
-    play: "On Android? Get it on Google Play",
+    title: "Get Dulce",
+    body: "Dulce is free on iPhone and Android. Pro features come with a free trial.",
   },
   de: {
-    title: "Probier es auf deinem iPhone",
-    body: "Dulce ist kostenlos im App Store. Pro-Funktionen kannst du 14 Tage kostenlos testen.",
-    button: "Dulce kostenlos laden",
-    play: "Android? Bei Google Play laden",
+    title: "Hol dir Dulce",
+    body: "Dulce ist kostenlos für iPhone und Android. Pro-Funktionen kannst du kostenlos testen.",
   },
   fr: {
-    title: "Essaie-le sur ton iPhone",
-    body: "Dulce est gratuit sur l'App Store. Les fonctions Pro ont un essai gratuit de 14 jours.",
-    button: "Télécharger Dulce gratuitement",
-    play: "Sur Android ? Disponible sur Google Play",
+    title: "Télécharge Dulce",
+    body: "Dulce est gratuit sur iPhone et Android. Les fonctions Pro ont un essai gratuit.",
   },
   it: {
-    title: "Provalo sul tuo iPhone",
-    body: "Dulce è gratis sull'App Store. Le funzioni Pro hanno una prova gratuita di 14 giorni.",
-    button: "Scarica Dulce gratis",
-    play: "Su Android? Scaricalo da Google Play",
+    title: "Scarica Dulce",
+    body: "Dulce è gratis su iPhone e Android. Le funzioni Pro hanno una prova gratuita.",
   },
   fi: {
-    title: "Kokeile iPhonellasi",
-    body: "Dulce on ilmainen App Storessa. Pro-ominaisuuksia voi kokeilla 14 päivää maksutta.",
-    button: "Lataa Dulce ilmaiseksi",
-    play: "Android? Lataa Google Playsta",
+    title: "Lataa Dulce",
+    body: "Dulce on ilmainen iPhonelle ja Androidille. Pro-ominaisuuksia voi kokeilla maksutta.",
   },
   nl: {
-    title: "Probeer het op je iPhone",
-    body: "Dulce is gratis in de App Store. Pro-functies kun je 14 dagen gratis proberen.",
-    button: "Download Dulce gratis",
-    play: "Android? Download via Google Play",
+    title: "Download Dulce",
+    body: "Dulce is gratis op iPhone en Android. Pro-functies kun je gratis proberen.",
   },
   nb: {
-    title: "Prøv det på iPhonen din",
-    body: "Dulce er gratis i App Store. Pro-funksjonene kan du prøve gratis i 14 dager.",
-    button: "Last ned Dulce gratis",
-    play: "Android? Last ned fra Google Play",
+    title: "Last ned Dulce",
+    body: "Dulce er gratis på iPhone og Android. Pro-funksjonene kan du prøve gratis.",
   },
   sv: {
-    title: "Prova på din iPhone",
-    body: "Dulce är gratis i App Store. Pro-funktionerna kan du prova gratis i 14 dagar.",
-    button: "Hämta Dulce gratis",
-    play: "Android? Hämta på Google Play",
+    title: "Hämta Dulce",
+    body: "Dulce är gratis på iPhone och Android. Pro-funktionerna kan du prova gratis.",
   },
   ru: {
-    title: "Попробуйте на своём iPhone",
-    body: "Dulce бесплатно в App Store. Функции Pro можно попробовать бесплатно 14 дней.",
-    button: "Скачать Dulce бесплатно",
-    play: "Android? Скачайте в Google Play",
+    title: "Скачайте Dulce",
+    body: "Dulce бесплатно на iPhone и Android. Функции Pro можно попробовать бесплатно.",
   },
 };
 
-/** The install call to action. Placed mid-article and at the end. */
+/** The install call to action: official store badges. Placed mid-article and at the end. */
 export function AppCta({ locale, campaign, title }: { locale: AppLocale; campaign: StoreCampaign; title?: string }) {
   const copy = CTA_COPY[locale];
   return (
     <aside className="my-10 rounded-[24px] border border-ember/25 bg-ember/[0.07] p-6 md:p-7">
-      {/* "!" because the PROSE wrapper styles every <p> and <a> (orange, underlined links), which hid the label on the orange button. */}
+      {/* "!" because the PROSE wrapper styles every <p> and <a> (orange, underlined links). */}
       <p className="!mt-0 !text-[1.15rem] font-medium !leading-snug !text-ink">{title ?? copy.title}</p>
       <p className="!mt-1 !text-label !leading-relaxed !text-soft">{copy.body}</p>
-      <a
-        href={appStoreUrl(campaign)}
-        className="mt-5 inline-flex h-11 items-center gap-2 rounded-full bg-ember pl-5 pr-4 text-label font-semibold !text-ember-ink !no-underline transition-colors hover:bg-ember-hi hover:!text-ember-ink"
-      >
-        {copy.button}
-        <ArrowUpRight className="h-4 w-4" aria-hidden />
-      </a>
-      <p className="!mt-3 !text-label !leading-relaxed">
-        <a href={playStoreUrl(campaign)} className="!text-soft underline-offset-4 hover:!text-ink">
-          {copy.play}
-        </a>
-      </p>
+      <StoreBadges campaign={campaign} locale={locale} className="mt-5 [&_a]:!no-underline" />
     </aside>
   );
 }

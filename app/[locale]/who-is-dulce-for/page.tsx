@@ -122,7 +122,7 @@ export default async function AudiencePage({ params }: PageProps<"/[locale]/who-
             {t("cta")}
           </p>
           <div data-fade className="mt-6 flex justify-center">
-            <StoreBadges campaign="web_audience" locale={loc} className="justify-center" />
+            <StoreBadges campaign="web_audience" locale={loc} center />
           </div>
         </Reveal>
       </div>

@@ -6,7 +6,7 @@ import { notFound } from "next/navigation";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { routing, type AppLocale } from "@/i18n/routing";
 import { Link } from "@/i18n/navigation";
-import { AppStoreBadge } from "@/components/ui/AppStoreBadge";
+import { StoreBadges } from "@/components/ui/StoreBadges";
 import { JsonLd } from "@/components/JsonLd";
 import { Reveal } from "@/components/motion/Reveal";
 import { Split } from "@/components/motion/Split";
@@ -219,8 +219,8 @@ export default async function ChromePage({ params }: PageProps<"/[locale]/chrome
           <p data-fade className="mt-4 text-body text-soft">
             {t("cta.subtitle")}
           </p>
-          <div data-fade className="mt-8 flex justify-center">
-            <AppStoreBadge campaign="web_chrome" locale={loc} />
+          <div data-fade className="mt-8">
+            <StoreBadges campaign="web_chrome" locale={loc} center />
           </div>
           <p data-fade className="mx-auto mt-12 max-w-3xl text-caption leading-relaxed text-mute">
             {t("disclaimer")}

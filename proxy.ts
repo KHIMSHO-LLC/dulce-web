@@ -185,6 +185,6 @@ export const config = {
   // root layout — must never get locale-prefix rewriting), and /tv (the TV
   // display, same reason).
   matcher: [
-    "/((?!api|_next|_vercel|partners|tv(?:/|$)|.*\\..*).*)",
+    "/((?!api|_next|_vercel|partners|get(?:/|$)|tv(?:/|$)|.*\\..*).*)",
   ],
 };

@@ -158,7 +158,7 @@ export default async function ProPage({ params }: PageProps<"/[locale]/pro">) {
             {t("cta")}
           </p>
           <div data-fade className="mt-6 flex justify-center">
-            <StoreBadges campaign="web_page" locale={loc} className="justify-center" />
+            <StoreBadges campaign="web_page" locale={loc} center />
           </div>
         </Reveal>
       </div>

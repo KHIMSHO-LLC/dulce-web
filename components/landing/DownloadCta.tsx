@@ -2,8 +2,7 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { Parallax } from "@/components/motion/Parallax";
 import { Reveal } from "@/components/motion/Reveal";
 import { Split } from "@/components/motion/Split";
-import { AppStoreBadge } from "@/components/ui/AppStoreBadge";
-import { PlayBadge } from "@/components/ui/PlayBadge";
+import { StoreBadges } from "@/components/ui/StoreBadges";
 import { SECTION } from "@/lib/site";
 import type { AppLocale } from "@/i18n/routing";
 
@@ -26,12 +25,11 @@ export async function DownloadCta() {
           {t("sub")}
         </p>
         <div data-fade className="mt-10 flex flex-wrap items-center justify-center gap-6">
-          <AppStoreBadge campaign="web_final" locale={locale} />
-          <PlayBadge campaign="web_final" locale={locale} />
+          <StoreBadges campaign="web_final" locale={locale} className="w-[min(100%,340px)]" />
           <div className="hidden items-center gap-3 md:flex">
             <div className="rounded-[14px] bg-[#f6f0ea] p-2">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/appstore-qr.svg" alt="" width={76} height={76} className="h-[76px] w-[76px]" />
+              <img src="/get-qr.svg" alt="" width={76} height={76} className="h-[76px] w-[76px]" />
             </div>
             <span className="max-w-[12ch] text-left text-label text-mute">{t("qr")}</span>
           </div>

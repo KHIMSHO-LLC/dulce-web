@@ -5,8 +5,9 @@ import { QrCode, X } from "lucide-react";
 import { cn } from "@/lib/utils/cn";
 
 /**
- * Desktop hand-off: a round button that opens a small card with the App Store
- * QR code (public/appstore-qr.svg encodes the `web_qr` campaign link).
+ * Desktop hand-off: a round button that opens a small card with one QR code for
+ * both phones (public/get-qr.svg → dulceglucosa.com/get?c=web_qr, which opens the
+ * App Store on an iPhone and Google Play on Android).
  */
 export function QrButton({
   openLabel,
@@ -61,7 +62,7 @@ export function QrButton({
       >
         <div className="rounded-[14px] bg-[#f6f0ea] p-3">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/appstore-qr.svg" alt="" width={176} height={176} className="h-auto w-full" />
+          <img src="/get-qr.svg" alt="" width={176} height={176} className="h-auto w-full" />
         </div>
         <p className="px-1 pb-1 pt-3 text-label text-soft">{caption}</p>
       </div>

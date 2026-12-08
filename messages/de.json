@@ -10,6 +10,10 @@
     "openMenu": "Menü öffnen",
     "closeMenu": "Menü schließen",
     "download": "Laden",
+    "storesTitle": "Hol dir Dulce",
+    "storesSub": "Kostenlos für iPhone und Android.",
+    "storesScan": "Oder mit der Handykamera scannen",
+    "storesClose": "Schließen",
     "home": "Start",
     "skipToContent": "Zum Inhalt springen",
     "sections": {
@@ -47,7 +51,7 @@
       "sub": "Dein Wert auf dem Sperrbildschirm, am Handgelenk und auf dem Handy deiner Familie. Ohne eine App zu öffnen.",
       "cta": "Kostenlos laden",
       "qrOpen": "QR-Code zum Laden anzeigen",
-      "qrCaption": "Mit dem iPhone scannen und Dulce laden.",
+      "qrCaption": "Scanne ihn mit deinem iPhone oder Android-Handy, um Dulce zu laden.",
       "made": "Gemacht von jemandem mit Typ-1-Diabetes, für alle, die ihn jeden Tag erleben.",
       "watchTile": "Dulce auf der Apple Watch ansehen",
       "phoneAlt": "Startbildschirm von Dulce mit Glukose im Zielbereich und dem Verlauf der letzten 12 Stunden"
@@ -275,12 +279,12 @@
     "download": {
       "title": "Dein Wert,\nwo immer du hinschaust.",
       "sub": "Kostenlos im App Store und bei Google Play. Dulce Pro kannst du 14 Tage testen.",
-      "qr": "Mit dem iPhone scannen"
+      "qr": "Mit dem Handy scannen"
     },
     "guideLink": "Zur Anleitung"
   },
   "footer": {
-    "scan": "Scanne den Code, um Dulce auf deinem iPhone zu laden.",
+    "scan": "Scanne den Code, um Dulce auf dein iPhone oder Android-Handy zu laden.",
     "onPage": "Auf dieser Seite",
     "help": "Hilfe",
     "legal": "Rechtliches",
@@ -1067,7 +1071,7 @@
         "body": "Die Uhr zeigt einen 6-stelligen Code und, auf Farbbildschirmen, einen QR-Code."
       },
       {
-        "title": "Dulce auf dem iPhone öffnen",
+        "title": "Dulce auf dem Handy öffnen",
         "body": "Geh zu Einstellungen › Garmin-Uhr."
       },
       {
@@ -1153,7 +1157,7 @@
     "faq": [
       {
         "q": "Funktioniert Dulce auf Garmin-Uhren?",
-        "a": "Ja. Dulce hat im Garmin Connect IQ Store eine Uhr-App mit Glance und Komplikation, ein Zifferblatt und ein Datenfeld. Sie zeigen die Glukose, die bei Dulce auf deinem iPhone ankommt."
+        "a": "Ja. Dulce hat im Garmin Connect IQ Store eine Uhr-App mit Glance und Komplikation, ein Zifferblatt und ein Datenfeld. Sie zeigen die Glukose, die bei Dulce auf deinem Handy ankommt."
       },
       {
         "q": "Brauche ich Dulce Pro für Garmin?",
@@ -1183,7 +1187,7 @@
     "guidesTitle": "Garmin-Ratgeber",
     "cta": {
       "title": "Dulce am Handgelenk, auch auf Garmin.",
-      "subtitle": "Dulce ist kostenlos im App Store. Garmin-Uhren gehören zu Dulce Pro, mit 14 Tagen kostenlosem Test."
+      "subtitle": "Dulce ist kostenlos für iPhone und Android. Garmin-Uhren gehören zu Dulce Pro, kostenlos zum Testen."
     },
     "proLink": "Was Dulce Pro enthält",
     "disclaimer": "Garmin, Connect IQ, fēnix, epix, Forerunner, Venu, vívoactive, Instinct, Enduro, MARQ, Descent, Approach, D2 und Edge sind Marken von Garmin Ltd. oder ihren Tochtergesellschaften. Dulce ist unabhängig und weder mit Garmin verbunden noch von Garmin empfohlen. Dulce ist kein Medizinprodukt und ersetzt nicht die Alarme deines Sensors. Die Uhrbilder stammen aus Garmins Simulator mit Beispieldaten."
@@ -1273,7 +1277,7 @@
     ],
     "cta": {
       "title": "Deine Glukose, wo du arbeitest.",
-      "subtitle": "Dulce ist kostenlos im App Store. Chrome auf einem Computer gehört zu Dulce Pro, mit 14 Tagen kostenlos testen."
+      "subtitle": "Dulce ist kostenlos für iPhone und Android. Chrome auf einem Computer gehört zu Dulce Pro, kostenlos zum Testen."
     },
     "disclaimer": "Chrome und Chrome Web Store sind Marken von Google LLC. Microsoft Edge ist eine Marke der Microsoft Corporation. Brave ist eine Marke von Brave Software, Inc. Dulce ist unabhängig und weder mit ihnen verbunden noch von ihnen unterstützt. Dulce ist kein Medizinprodukt und ersetzt nicht die Alarme deines Sensors. Die Bilder zeigen Beispieldaten."
   },
