@@ -36,7 +36,9 @@
     "language": "Language",
     "guides": "Guides",
     "pricing": "Pricing",
-    "tools": "Calculators"
+    "tools": "Calculators",
+    "chrome": "Chrome extension",
+    "new": "New"
   },
   "preloader": {
     "label": "Loading Dulce"
@@ -187,6 +189,14 @@
         "body": "A watch app, a glance, a watch face and a data field that can save your glucose into the workout.",
         "link": "Dulce on Garmin",
         "alt": "Dulce watch app on a Garmin Venu 3 showing glucose 120 with an up arrow"
+      },
+      "chrome": {
+        "title": "Your glucose in Chrome",
+        "body": "A Chrome extension shows your glucose on the toolbar of your Mac or PC, updated every minute. Link it once with a code from Dulce on your phone.",
+        "pro": "With Dulce Pro.",
+        "link": "Get the Chrome extension",
+        "alt": "The Dulce extension's window in Chrome with glucose, trend arrow and chart",
+        "new": "New"
       }
     },
     "video": {

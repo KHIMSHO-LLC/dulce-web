@@ -36,7 +36,9 @@
     "language": "Lingua",
     "guides": "Guide",
     "pricing": "Prezzi",
-    "tools": "Calcolatori"
+    "tools": "Calcolatori",
+    "chrome": "Estensione Chrome",
+    "new": "Novità"
   },
   "preloader": {
     "label": "Caricamento di Dulce"
@@ -187,6 +189,14 @@
         "body": "Un'app per l'orologio, un glance, un quadrante e un campo dati che può salvare la tua glicemia nell'allenamento.",
         "link": "Dulce su Garmin",
         "alt": "App Dulce su un Garmin Venu 3 con glicemia 120 e una freccia verso l'alto"
+      },
+      "chrome": {
+        "title": "La tua glicemia in Chrome",
+        "body": "Un’estensione di Chrome mostra la tua glicemia nella barra degli strumenti del tuo Mac o PC, aggiornata ogni minuto. La colleghi una volta con un codice da Dulce sul telefono.",
+        "pro": "Con Dulce Pro.",
+        "link": "Scarica l’estensione per Chrome",
+        "alt": "La finestra dell’estensione Dulce in Chrome con glicemia, freccia di tendenza e grafico",
+        "new": "Novità"
       }
     },
     "video": {

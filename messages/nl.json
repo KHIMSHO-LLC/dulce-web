@@ -36,7 +36,9 @@
     "language": "Taal",
     "guides": "Gidsen",
     "pricing": "Prijzen",
-    "tools": "Rekenhulpen"
+    "tools": "Rekenhulpen",
+    "chrome": "Chrome-extensie",
+    "new": "Nieuw"
   },
   "preloader": {
     "label": "Dulce laden"
@@ -187,6 +189,14 @@
         "body": "Een horloge-app, een glance, een wijzerplaat en een gegevensveld dat je glucose in de training kan opslaan.",
         "link": "Dulce op Garmin",
         "alt": "Dulce-horloge-app op een Garmin Venu 3 met glucose 120 en een pijl omhoog"
+      },
+      "chrome": {
+        "title": "Je glucose in Chrome",
+        "body": "Een Chrome-extensie zet je glucose in de werkbalk van je Mac of pc, elke minuut bijgewerkt. Je koppelt hem één keer met een code uit Dulce op je telefoon.",
+        "pro": "Met Dulce Pro.",
+        "link": "Naar de Chrome-extensie",
+        "alt": "Het venster van de Dulce-extensie in Chrome met glucose, trendpijl en grafiek",
+        "new": "Nieuw"
       }
     },
     "video": {
