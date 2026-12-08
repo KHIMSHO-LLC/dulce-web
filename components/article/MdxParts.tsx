@@ -5,6 +5,7 @@ import { Link } from "@/i18n/navigation";
 import type { AppLocale } from "@/i18n/routing";
 import { ARTICLES } from "@/content/articles";
 import { appStoreUrl, type StoreCampaign } from "@/lib/appStore";
+import { playStoreUrl } from "@/lib/play";
 import { cn } from "@/lib/utils/cn";
 
 /** A screenshot or picture with a caption. Images live in /public/guides. */
@@ -58,56 +59,67 @@ export function Callout({ type = "note", children }: { type?: "note" | "warning"
   );
 }
 
-const CTA_COPY: Record<AppLocale, { title: string; body: string; button: string }> = {
+/** `play`: the small Google Play link under the button (the articles are about iPhone features, so the App Store stays the main button). */
+const CTA_COPY: Record<AppLocale, { title: string; body: string; button: string; play: string }> = {
   es: {
     title: "Pruébalo en tu iPhone",
     body: "Dulce es gratis en la App Store. Las funciones Pro tienen 14 días de prueba gratis.",
     button: "Descargar Dulce gratis",
+    play: "¿Android? Descárgalo en Google Play",
   },
   en: {
     title: "Try it on your iPhone",
     body: "Dulce is free on the App Store. Pro features come with a 14-day free trial.",
     button: "Download Dulce free",
+    play: "On Android? Get it on Google Play",
   },
   de: {
     title: "Probier es auf deinem iPhone",
     body: "Dulce ist kostenlos im App Store. Pro-Funktionen kannst du 14 Tage kostenlos testen.",
     button: "Dulce kostenlos laden",
+    play: "Android? Bei Google Play laden",
   },
   fr: {
     title: "Essaie-le sur ton iPhone",
     body: "Dulce est gratuit sur l'App Store. Les fonctions Pro ont un essai gratuit de 14 jours.",
     button: "Télécharger Dulce gratuitement",
+    play: "Sur Android ? Disponible sur Google Play",
   },
   it: {
     title: "Provalo sul tuo iPhone",
     body: "Dulce è gratis sull'App Store. Le funzioni Pro hanno una prova gratuita di 14 giorni.",
     button: "Scarica Dulce gratis",
+    play: "Su Android? Scaricalo da Google Play",
   },
   fi: {
     title: "Kokeile iPhonellasi",
     body: "Dulce on ilmainen App Storessa. Pro-ominaisuuksia voi kokeilla 14 päivää maksutta.",
     button: "Lataa Dulce ilmaiseksi",
+    play: "Android? Lataa Google Playsta",
   },
   nl: {
     title: "Probeer het op je iPhone",
     body: "Dulce is gratis in de App Store. Pro-functies kun je 14 dagen gratis proberen.",
     button: "Download Dulce gratis",
+    play: "Android? Download via Google Play",
   },
   nb: {
     title: "Prøv det på iPhonen din",
     body: "Dulce er gratis i App Store. Pro-funksjonene kan du prøve gratis i 14 dager.",
     button: "Last ned Dulce gratis",
+    play: "Android? Last ned fra Google Play",
   },
   sv: {
     title: "Prova på din iPhone",
     body: "Dulce är gratis i App Store. Pro-funktionerna kan du prova gratis i 14 dagar.",
     button: "Hämta Dulce gratis",
+    play: "Android? Hämta på Google Play",
   },
   ru: {
     title: "Попробуйте на своём iPhone",
     body: "Dulce бесплатно в App Store. Функции Pro можно попробовать бесплатно 14 дней.",
     button: "Скачать Dulce бесплатно",
+    play: "Android? Скачайте в Google Play",
   },
 };
 
@@ -126,6 +138,11 @@ export function AppCta({ locale, campaign, title }: { locale: AppLocale; campaig
         {copy.button}
         <ArrowUpRight className="h-4 w-4" aria-hidden />
       </a>
+      <p className="!mt-3 !text-label !leading-relaxed">
+        <a href={playStoreUrl(campaign)} className="!text-soft underline-offset-4 hover:!text-ink">
+          {copy.play}
+        </a>
+      </p>
     </aside>
   );
 }

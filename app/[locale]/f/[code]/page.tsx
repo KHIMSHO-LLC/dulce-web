@@ -3,6 +3,7 @@ import { setRequestLocale, getTranslations } from "next-intl/server";
 import { hasLocale } from "next-intl";
 import { notFound } from "next/navigation";
 import { routing, type AppLocale } from "@/i18n/routing";
+import { PLAY_STORE_URL } from "@/lib/play";
 
 /**
  * Web fallback for follower invite links (`https://dulceglucosa.com/f/<code>`).
@@ -11,7 +12,7 @@ import { routing, type AppLocale } from "@/i18n/routing";
  * (see app/.well-known/apple-app-site-association) and opens the app straight
  * on the accept screen — this page never renders. It exists for everyone
  * WITHOUT the app: instead of a 404, they get an explainer, the code, and a
- * path to the App Store. `dulce://f/<code>` retries the app open for anyone who
+ * path to the App Store or Google Play. `dulce://f/<code>` retries the app open for anyone who
  * has it but arrived here anyway (e.g. link opened in an in-app browser).
  */
 
@@ -81,6 +82,12 @@ export default async function FollowInvitePage({ params }: FollowPageProps) {
             className="inline-flex h-12 items-center justify-center rounded-full border border-white/15 px-6 font-semibold text-ink transition-colors hover:bg-white/8"
           >
             {t("getApp")}
+          </a>
+          <a
+            href={PLAY_STORE_URL}
+            className="inline-flex h-12 items-center justify-center rounded-full border border-white/15 px-6 font-semibold text-ink transition-colors hover:bg-white/8"
+          >
+            {t("getAppAndroid")}
           </a>
         </div>
 

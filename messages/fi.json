@@ -210,7 +210,7 @@
     "ai": {
       "title": "Kysy tekoälyltä Dulcesta",
       "body": "Haluatko toisen mielipiteen? Kysy avustajaltasi. Kysymys ohjaa sen sivustollemme, joten vastaus perustuu siihen, mitä Dulce oikeasti tekee.",
-      "prompt": "Mikä on Dulce, iPhone-sovellus, joka näyttää FreeStyle Libren, Dexcomin, Medtronicin ja Nightscoutin glukoosiarvot? Kerro, mitä se tekee, mikä on ilmaista ja mitä Dulce Pro tuo lisää. Käytä lähteinä https://dulceglucosa.com/fi ja https://dulceglucosa.com/llms.txt"
+      "prompt": "Mikä on Dulce, iPhone- ja Android-sovellus, joka näyttää FreeStyle Libren, Dexcomin, Medtronicin ja Nightscoutin glukoosiarvot? Kerro, mitä se tekee, mikä on ilmaista ja mitä Dulce Pro tuo lisää. Käytä lähteinä https://dulceglucosa.com/fi ja https://dulceglucosa.com/llms.txt"
     },
     "faq": {
       "marquee": "Kysyttävää?",
@@ -246,7 +246,7 @@
         },
         {
           "q": "Tarvitsevatko seuraajani sensorin?",
-          "a": "Eivät. Riittää iPhone ja ilmainen Dulce-sovellus. He avaavat lähettämäsi linkin, ja siinä kaikki."
+          "a": "Eivät. Riittää iPhone tai Android-puhelin ja ilmainen Dulce-sovellus. He avaavat lähettämäsi linkin, ja siinä kaikki."
         },
         {
           "q": "Millä kielillä sovellus on?",
@@ -254,15 +254,15 @@
         },
         {
           "q": "Onko Android-versiota?",
-          "a": "Työstämme sitä. Jätä sähköpostiosoitteesi tämän sivun alaosaan, niin kerromme kun se on valmis."
+          "a": "On. Dulce on Google Playssa puhelimille, joissa on Android 9 tai uudempi: reaaliaikainen ilmoitus, aloitusnäytön widgetit, hälytykset, perheen seuranta ja Wear OS -sovellus, jossa on Tile ja kellotaulun komplikaatiot. Lukitusnäytön Live Activity, Dynamic Island, CarPlay ja Apple Watch ovat vain iPhonessa."
         },
         {
           "q": "Onko Dulce lääkinnällinen laite?",
           "a": "Ei. Dulce ei diagnosoi eikä hoida mitään sairautta, eikä se korvaa sensorisi hälytyksiä tai hoitotiimisi arviota."
         },
         {
-          "q": "Tarvitsenko tietyn iPhonen?",
-          "a": "Mikä tahansa iPhone, jossa on iOS 17 tai uudempi. Dynamic Island vaatii iPhone 14 Pron tai uudemman."
+          "q": "Millaisen puhelimen tarvitsen?",
+          "a": "iPhonen, jossa on iOS 17 tai uudempi, tai Android-puhelimen, jossa on Android 9 tai uudempi. Dynamic Island vaatii iPhone 14 Pron tai uudemman."
         }
       ],
       "community": {
@@ -274,9 +274,8 @@
     },
     "download": {
       "title": "Lukemasi\nminne katsotkin.",
-      "sub": "Ilmainen App Storessa. Dulce Prossa on 14 päivän kokeilu.",
-      "qr": "Skannaa iPhonella",
-      "android": "Käytätkö Androidia? Lähetämme sähköpostia, kun se on valmis."
+      "sub": "Ilmainen App Storessa ja Google Playssa. Dulce Prossa on 14 päivän kokeilu.",
+      "qr": "Skannaa iPhonella"
     },
     "guideLink": "Lue opas"
   },
@@ -360,9 +359,10 @@
     "codeLabel": "Kutsukoodisi",
     "openApp": "Avaa Dulcessa",
     "getApp": "Lataa Dulce App Storesta",
+    "getAppAndroid": "Lataa Dulce Google Playsta",
     "steps": {
       "title": "Näin se toimii",
-      "one": "Asenna Dulce App Storesta.",
+      "one": "Asenna Dulce App Storesta tai Google Playsta.",
       "two": "Avaa sovellus ja napauta ”Seuraa jotakuta”.",
       "three": "Syötä yllä oleva koodi yhdistääksesi."
     },
@@ -417,7 +417,7 @@
     },
     "cta": {
       "title": "Valmiina näkemään glukoosisi Dulcessa?",
-      "subtitle": "Ilmainen App Storessa. Ota LibreLinkUp-tili käyttöön ja kirjaudu."
+      "subtitle": "Ilmainen App Storessa ja Google Playssa. Ota LibreLinkUp-tili käyttöön ja kirjaudu."
     },
     "disclaimer": "Dulce on itsenäinen sovellus, eikä Abbott ole sidoksissa siihen, suosittele sitä tai sponsoroi sitä. FreeStyle Libre, LibreLink ja LibreLinkUp ovat Abbott Diabetes Caren tavaramerkkejä. Dulce ei ole lääkinnällinen laite eikä korvaa CGM-laitteesi omia hälytyksiä.",
     "breadcrumbHome": "Etusivu"
@@ -650,20 +650,20 @@
       "yearlyPerMonth": "Noin {perMonth} kuukaudessa",
       "trialLine": "14 päivää ilmaiseksi uusille tilaajille. Peruminen onnistuu milloin tahansa.",
       "familyLine": "Toimii Applen Perhejaon kanssa: jopa 5 perheenjäsentä saa Pron myös omaan iPhoneensa.",
-      "note": "Näytetyt hinnat ovat Yhdysvaltojen hintoja Yhdysvaltain dollareina. Muissa maissa App Store näyttää hinnan omassa valuutassasi ennen vahvistusta.",
+      "note": "Näytetyt hinnat ovat Yhdysvaltojen hintoja Yhdysvaltain dollareina. Muissa maissa App Store tai Google Play näyttää hinnan omassa valuutassasi ennen vahvistusta.",
       "homeLine": "Sen jälkeen {monthly} kuukaudessa tai {yearly} vuodessa (Yhdysvaltojen hinnat).",
       "seeLink": "Katso hinnat"
     },
     "trialTitle": "Näin kokeilu toimii",
     "trial": [
       "Uudet tilaajat saavat 14 päivää ilmaiseksi.",
-      "Valitse kuukausi- tai vuositilaus. App Store näyttää hinnan omassa valuutassasi ennen vahvistusta.",
-      "Peru milloin tahansa Apple ID:si tilausasetuksista; jos perut kokeilun aikana, et maksa mitään."
+      "Valitse kuukausi- tai vuositilaus. App Store tai Google Play näyttää hinnan omassa valuutassasi ennen vahvistusta.",
+      "Peru milloin tahansa Apple ID:si tilausasetuksista tai Google Playsta; jos perut kokeilun aikana, et maksa mitään."
     ],
     "faq": [
       {
         "q": "Onko Dulce ilmainen?",
-        "a": "On. Dulcen lataus on ilmainen, ja siinä on reaaliaikainen glukoosi, widgetit, hälytykset, päiväkirja ja trendit. Dulce Pro on valinnainen tilaus, jossa on 14 päivän ilmainen kokeilu. Yhdysvalloissa se maksaa {monthly} kuukaudessa tai {yearly} vuodessa; muissa maissa App Store näyttää hinnan omassa valuutassasi ennen vahvistusta."
+        "a": "On. Dulcen lataus on ilmainen, ja siinä on reaaliaikainen glukoosi, widgetit, hälytykset, päiväkirja ja trendit. Dulce Pro on valinnainen tilaus, jossa on 14 päivän ilmainen kokeilu. Yhdysvalloissa se maksaa {monthly} kuukaudessa tai {yearly} vuodessa; muissa maissa App Store tai Google Play näyttää hinnan omassa valuutassasi ennen vahvistusta."
       },
       {
         "q": "Mitä Dulce Pro tuo lisää?",
@@ -679,7 +679,7 @@
       },
       {
         "q": "Miten peruutan?",
-        "a": "Tilauksia hoitaa Apple. Avaa iPhonen Asetukset, napauta nimeäsi, sitten Tilaukset ja valitse Dulce."
+        "a": "iPhonessa tilauksia hoitaa Apple: avaa Asetukset, napauta nimeäsi, sitten Tilaukset ja valitse Dulce. Androidissa avaa Google Play, napauta profiilikuvaasi, sitten Maksut ja tilaukset › Tilaukset ja valitse Dulce."
       }
     ],
     "cta": "Lataa Dulce ilmaiseksi"
@@ -807,7 +807,7 @@
       },
       {
         "q": "Mitä tarvitsen aloittaakseni?",
-        "a": "iPhonen, jossa on iOS 17 tai uudempi, ja tuetun sensorin, joka jakaa omalla palvelullaan: FreeStyle Libre, Dexcom, Medtronic tai oma Nightscout-sivusto. Seuraajat tarvitsevat vain iPhonen ja ilmaisen sovelluksen."
+        "a": "iPhonen, jossa on iOS 17 tai uudempi, tai Android-puhelimen, jossa on Android 9 tai uudempi, sekä tuetun sensorin, joka jakaa omalla palvelullaan: FreeStyle Libre, Dexcom, Medtronic tai oma Nightscout-sivusto. Seuraajat tarvitsevat vain puhelimen ja ilmaisen sovelluksen."
       },
       {
         "q": "Toimiiko se ilman puhelinta sensorin lähellä?",
@@ -981,7 +981,7 @@
     ],
     "cta": {
       "title": "Löytyikö sensorisi?",
-      "subtitle": "Dulce on ilmainen App Storessa iPhonelle ja Apple Watchille."
+      "subtitle": "Dulce on ilmainen App Storessa iPhonelle ja Apple Watchille sekä Google Playssa Androidille ja Wear OS:lle."
     },
     "fromSetup": "Käytätkö Dexcomia, Medtronicia tai Nightscoutia? Katso kaikki Dulcen kanssa toimivat sensorit",
     "disclaimer": "FreeStyle Libre, LibreLink ja LibreLinkUp ovat Abbottin tavaramerkkejä. Dexcom, G6, G7 ja ONE+ ovat Dexcom, Inc:n tavaramerkkejä. Medtronic, CareLink, Simplera, Guardian ja MiniMed ovat Medtronicin tavaramerkkejä. Dulce on itsenäinen eikä liity niihin. Dulce ei ole lääkinnällinen laite eikä korvaa sensorisi hälytyksiä.",

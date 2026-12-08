@@ -210,7 +210,7 @@
     "ai": {
       "title": "Demande à une IA ce qu'est Dulce",
       "body": "Envie d'un deuxième avis ? Demande à ton assistant. La question l'envoie vers notre site, pour que la réponse parte de ce que Dulce fait vraiment.",
-      "prompt": "Qu'est-ce que Dulce, l'app iPhone qui affiche la glycémie des FreeStyle Libre, Dexcom, Medtronic et Nightscout ? Explique ce qu'elle fait, ce qui est gratuit et ce que Dulce Pro ajoute. Utilise https://dulceglucosa.com/fr et https://dulceglucosa.com/llms.txt"
+      "prompt": "Qu'est-ce que Dulce, l'app iPhone et Android qui affiche la glycémie des FreeStyle Libre, Dexcom, Medtronic et Nightscout ? Explique ce qu'elle fait, ce qui est gratuit et ce que Dulce Pro ajoute. Utilise https://dulceglucosa.com/fr et https://dulceglucosa.com/llms.txt"
     },
     "faq": {
       "marquee": "Des questions ?",
@@ -246,7 +246,7 @@
         },
         {
           "q": "Mes abonnés ont-ils besoin d'un capteur ?",
-          "a": "Non. Juste un iPhone et l'app Dulce gratuite. Ils ouvrent le lien que tu leur envoies, et c'est tout."
+          "a": "Non. Juste un iPhone ou un téléphone Android et l'app Dulce gratuite. Ils ouvrent le lien que tu leur envoies, et c'est tout."
         },
         {
           "q": "L'app est-elle en français ?",
@@ -254,15 +254,15 @@
         },
         {
           "q": "Existe-t-il une version Android ?",
-          "a": "Nous y travaillons. Laisse ton e-mail en bas de cette page et nous te préviendrons quand elle sera prête."
+          "a": "Oui. Dulce est sur Google Play pour les téléphones sous Android 9 ou plus récent, avec une notification en direct, des widgets sur l'écran d'accueil, des alertes, le suivi en famille et une app Wear OS avec une Tuile et des complications de cadran. L'activité en direct sur l'écran verrouillé, la Dynamic Island, CarPlay et l'Apple Watch sont réservés à l'iPhone."
         },
         {
           "q": "Dulce est-il un dispositif médical ?",
           "a": "Non. Dulce ne diagnostique ni ne traite aucune maladie, et ne remplace ni les alarmes de ton capteur ni l'avis de ton équipe soignante."
         },
         {
-          "q": "Faut-il un iPhone particulier ?",
-          "a": "N'importe quel iPhone sous iOS 17 ou plus récent. La Dynamic Island nécessite un iPhone 14 Pro ou plus récent."
+          "q": "Quel téléphone me faut-il ?",
+          "a": "Un iPhone sous iOS 17 ou plus récent, ou un téléphone Android sous Android 9 ou plus récent. La Dynamic Island nécessite un iPhone 14 Pro ou plus récent."
         }
       ],
       "community": {
@@ -274,9 +274,8 @@
     },
     "download": {
       "title": "Ton chiffre,\nlà où tu regardes.",
-      "sub": "Gratuit sur l'App Store. Dulce Pro inclut un essai de 14 jours.",
-      "qr": "Scanne avec ton iPhone",
-      "android": "Sur Android ? Nous t'écrirons quand ce sera prêt."
+      "sub": "Gratuit sur l'App Store et Google Play. Dulce Pro inclut un essai de 14 jours.",
+      "qr": "Scanne avec ton iPhone"
     },
     "guideLink": "Lire le guide"
   },
@@ -360,9 +359,10 @@
     "codeLabel": "Ton code d'invitation",
     "openApp": "Ouvrir dans Dulce",
     "getApp": "Télécharger Dulce sur l'App Store",
+    "getAppAndroid": "Télécharger Dulce sur Google Play",
     "steps": {
       "title": "Comment ça marche",
-      "one": "Installe Dulce depuis l'App Store.",
+      "one": "Installe Dulce depuis l'App Store ou Google Play.",
       "two": "Ouvre l'app et touche « Suivre quelqu'un ».",
       "three": "Saisis le code ci-dessus pour te connecter."
     },
@@ -417,7 +417,7 @@
     },
     "cta": {
       "title": "Prêt à voir ta glycémie dans Dulce ?",
-      "subtitle": "Gratuit sur l'App Store. Configure ton compte LibreLinkUp et connecte-toi."
+      "subtitle": "Gratuit sur l'App Store et Google Play. Configure ton compte LibreLinkUp et connecte-toi."
     },
     "disclaimer": "Dulce est une app indépendante, non affiliée à Abbott, ni approuvée ni sponsorisée par Abbott. FreeStyle Libre, LibreLink et LibreLinkUp sont des marques d'Abbott Diabetes Care. Dulce n'est pas un dispositif médical et ne remplace pas les alarmes de ton capteur.",
     "breadcrumbHome": "Accueil"
@@ -650,20 +650,20 @@
       "yearlyPerMonth": "Environ {perMonth} par mois",
       "trialLine": "14 jours gratuits pour les nouveaux abonnés. Résiliation à tout moment.",
       "familyLine": "Compatible avec le Partage familial d'Apple : jusqu'à 5 membres de la famille ont aussi Pro sur leur iPhone.",
-      "note": "Les prix indiqués sont ceux des États-Unis, en dollars américains. Dans les autres pays, l'App Store t'affiche le prix dans ta devise avant de confirmer.",
+      "note": "Les prix indiqués sont ceux des États-Unis, en dollars américains. Dans les autres pays, l'App Store ou Google Play t'affiche le prix dans ta devise avant de confirmer.",
       "homeLine": "Ensuite, {monthly} par mois ou {yearly} par an (prix aux États-Unis).",
       "seeLink": "Voir les tarifs"
     },
     "trialTitle": "Comment fonctionne l'essai",
     "trial": [
       "Les nouveaux abonnés ont 14 jours gratuits.",
-      "Choisis mensuel ou annuel. L'App Store t'affiche le prix dans ta devise avant de confirmer.",
-      "Résilie quand tu veux dans les abonnements de ton identifiant Apple ; si tu résilies pendant l'essai, tu ne paies rien."
+      "Choisis mensuel ou annuel. L'App Store ou Google Play t'affiche le prix dans ta devise avant de confirmer.",
+      "Résilie quand tu veux dans les abonnements de ton identifiant Apple ou dans Google Play ; si tu résilies pendant l'essai, tu ne paies rien."
     ],
     "faq": [
       {
         "q": "Dulce est-il gratuit ?",
-        "a": "Oui. Dulce se télécharge gratuitement, avec la glycémie en direct, les widgets, les alertes, le Journal et les Tendances. Dulce Pro est un abonnement facultatif avec 14 jours d'essai gratuit. Aux États-Unis, il coûte {monthly} par mois ou {yearly} par an ; dans les autres pays, l'App Store t'affiche le prix dans ta devise avant de confirmer."
+        "a": "Oui. Dulce se télécharge gratuitement, avec la glycémie en direct, les widgets, les alertes, le Journal et les Tendances. Dulce Pro est un abonnement facultatif avec 14 jours d'essai gratuit. Aux États-Unis, il coûte {monthly} par mois ou {yearly} par an ; dans les autres pays, l'App Store ou Google Play t'affiche le prix dans ta devise avant de confirmer."
       },
       {
         "q": "Qu'ajoute Dulce Pro ?",
@@ -679,7 +679,7 @@
       },
       {
         "q": "Comment résilier ?",
-        "a": "Les abonnements sont gérés par Apple. Ouvre Réglages sur ton iPhone, touche ton nom, puis Abonnements, et choisis Dulce."
+        "a": "Sur iPhone, les abonnements sont gérés par Apple : ouvre Réglages, touche ton nom, puis Abonnements, et choisis Dulce. Sur Android, ouvre Google Play, touche ta photo de profil, puis Paiements et abonnements › Abonnements, et choisis Dulce."
       }
     ],
     "cta": "Télécharger Dulce gratuitement"
@@ -807,7 +807,7 @@
       },
       {
         "q": "De quoi ai-je besoin pour commencer ?",
-        "a": "Un iPhone sous iOS 17 ou plus récent et un capteur pris en charge, partagé par son propre service : FreeStyle Libre, Dexcom, Medtronic ou ton site Nightscout. Les abonnés n'ont besoin que d'un iPhone et de l'app gratuite."
+        "a": "Un iPhone sous iOS 17 ou plus récent ou un téléphone Android sous Android 9 ou plus récent, et un capteur pris en charge, partagé par son propre service : FreeStyle Libre, Dexcom, Medtronic ou ton site Nightscout. Les abonnés n'ont besoin que d'un téléphone et de l'app gratuite."
       },
       {
         "q": "Ça marche sans téléphone près du capteur ?",
@@ -981,7 +981,7 @@
     ],
     "cta": {
       "title": "Tu as trouvé ton capteur ?",
-      "subtitle": "Dulce est gratuit sur l'App Store, pour iPhone et Apple Watch."
+      "subtitle": "Dulce est gratuit sur l'App Store pour iPhone et Apple Watch, et sur Google Play pour Android et Wear OS."
     },
     "fromSetup": "Tu utilises Dexcom, Medtronic ou Nightscout ? Voir tous les capteurs compatibles avec Dulce",
     "disclaimer": "FreeStyle Libre, LibreLink et LibreLinkUp sont des marques d'Abbott. Dexcom, G6, G7 et ONE+ sont des marques de Dexcom, Inc. Medtronic, CareLink, Simplera, Guardian et MiniMed sont des marques de Medtronic. Dulce est indépendant et sans lien avec eux. Dulce n'est pas un dispositif médical et ne remplace pas les alarmes de ton capteur.",

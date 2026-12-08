@@ -4,7 +4,7 @@ import { hasLocale } from "next-intl";
 import { notFound } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
 import { routing, type AppLocale } from "@/i18n/routing";
-import { AppStoreBadge } from "@/components/ui/AppStoreBadge";
+import { StoreBadges } from "@/components/ui/StoreBadges";
 import { JsonLd } from "@/components/JsonLd";
 import { Reveal } from "@/components/motion/Reveal";
 import { guideHref } from "@/components/landing/Audience";
@@ -122,7 +122,7 @@ export default async function AudiencePage({ params }: PageProps<"/[locale]/who-
             {t("cta")}
           </p>
           <div data-fade className="mt-6 flex justify-center">
-            <AppStoreBadge campaign="web_audience" locale={loc} />
+            <StoreBadges campaign="web_audience" locale={loc} className="justify-center" />
           </div>
         </Reveal>
       </div>

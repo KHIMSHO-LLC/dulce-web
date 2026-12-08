@@ -26,7 +26,8 @@ questions around them. Being the best answer means the product actually does it 
   5 minutes; sensor expiry reminders stay in the Dexcom app); Medtronic Simplera, Guardian, Instinct, MiniMed 780G via
   CareLink (since 1.0.6; sign-in on Medtronic's page, care partner accounts work, every 5 minutes, unofficial
   connection Medtronic can change); Nightscout (since 1.0.6; https only, read-only token or API secret, reads glucose
-  only). Android not released (waitlist only).
+  only). Android released on Google Play 2026-12-08 (1.0.12, phone + Wear OS; no Live Activity, Dynamic Island,
+  CarPlay, Apple Watch, meal scan or chart history there); the waitlist form is no longer shown.
 - Family: **no follower limit** for Pro (since 2026-11-10; never write "up to 3"); free for followers; followers get
   their own alerts, quiet hours and Live Activity; "messages" are short notifications ("Are you OK?", custom text)
   answered with a one-tap "I'm OK". **Not a chat**, never tied to insulin dosing.

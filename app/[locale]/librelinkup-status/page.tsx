@@ -4,7 +4,7 @@ import { hasLocale } from "next-intl";
 import { notFound } from "next/navigation";
 import { routing, type AppLocale } from "@/i18n/routing";
 import { Link } from "@/i18n/navigation";
-import { AppStoreBadge } from "@/components/ui/AppStoreBadge";
+import { StoreBadges } from "@/components/ui/StoreBadges";
 import { JsonLd } from "@/components/JsonLd";
 import { Reveal } from "@/components/motion/Reveal";
 import { getArticle, isTranslated, pick } from "@/content/articles";
@@ -196,7 +196,7 @@ export default async function LluStatusPage({ params }: PageProps<"/[locale]/lib
 
         <Reveal className="container-page mt-16 text-center">
           <div data-fade className="flex justify-center">
-            <AppStoreBadge campaign="web_status" locale={loc} />
+            <StoreBadges campaign="web_status" locale={loc} className="justify-center" />
           </div>
           <p data-fade className="mx-auto mt-10 max-w-3xl text-caption leading-relaxed text-mute">
             {t("disclaimer")}

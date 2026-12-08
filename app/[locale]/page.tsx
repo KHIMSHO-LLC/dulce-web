@@ -27,6 +27,7 @@ import { Reveal } from "@/components/motion/Reveal";
 import { Split } from "@/components/motion/Split";
 import type { ScreenName } from "@/components/screens/draw";
 import { APP_ID, APP_STORE_URL, LOGO_URL, ORG_ID, appOffers, faqSchema } from "@/lib/schema";
+import { PLAY_STORE_URL } from "@/lib/play";
 import { seoFor } from "@/lib/seo";
 import { SECTION, SITE_URL, localeUrl } from "@/lib/site";
 
@@ -214,15 +215,16 @@ function appSchema(locale: AppLocale, description: string) {
       "Dulce : Glycémie en direct",
       "Dulce: Glicemia sott'occhio",
     ],
-    // dulce-app app.json: ios.deploymentTarget 17.0. The watch app ships inside it; the Garmin apps are in the Connect IQ Store (/garmin).
-    operatingSystem: "iOS 17 or later, watchOS",
+    // dulce-app app.json: ios.deploymentTarget 17.0 (watch app inside it), Android minSdkVersion 28 = Android 9
+    // (Wear OS app in the same Play listing, minSdk 30 = Wear OS 3); the Garmin apps are in the Connect IQ Store (/garmin).
+    operatingSystem: "iOS 17 or later, watchOS, Android 9 or later, Wear OS",
     applicationCategory: "HealthApplication",
     description,
     inLanguage: [...routing.locales],
     url: localeUrl(locale),
-    downloadUrl: APP_STORE_URL,
-    installUrl: APP_STORE_URL,
-    sameAs: [APP_STORE_URL],
+    downloadUrl: [APP_STORE_URL, PLAY_STORE_URL],
+    installUrl: [APP_STORE_URL, PLAY_STORE_URL],
+    sameAs: [APP_STORE_URL, PLAY_STORE_URL],
     image: LOGO_URL,
     // Compressed 1200 px WebP copies of the PNG screenshots (~25-30 KB each instead of ~1.7 MB).
     screenshot: [

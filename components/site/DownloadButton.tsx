@@ -1,8 +1,11 @@
+"use client";
+
 import { ArrowUpRight } from "lucide-react";
-import { appStoreUrl, type StoreCampaign } from "@/lib/appStore";
+import type { StoreCampaign } from "@/lib/appStore";
+import { useStoreHref } from "@/components/site/useStoreHref";
 import { cn } from "@/lib/utils/cn";
 
-/** The ember action. Always the install, always one intent: download. */
+/** The ember action. Always the install, always one intent: download (App Store, or Google Play on Android). */
 export function DownloadButton({
   label,
   campaign,
@@ -14,9 +17,10 @@ export function DownloadButton({
   className?: string;
   size?: "md" | "lg";
 }) {
+  const href = useStoreHref(campaign);
   return (
     <a
-      href={appStoreUrl(campaign)}
+      href={href}
       className={cn(
         "group inline-flex shrink-0 items-center gap-2 whitespace-nowrap rounded-full bg-ember font-semibold text-ember-ink",
         "shadow-[var(--shadow-cta-rest)] transition-[background-color,transform,box-shadow] duration-200 ease-[var(--ease-out-expo)]",

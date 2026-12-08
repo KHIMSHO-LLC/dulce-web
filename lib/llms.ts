@@ -21,9 +21,10 @@ import { articleUrl } from "@/lib/articles";
 import { GARMIN_STORE } from "@/lib/garmin";
 import { CHROME_STORE_URL } from "@/lib/chrome";
 import { MESSAGES, articleMarkdown, markdownPath, sitePagesMarkdown, toolMarkdown } from "@/lib/markdown";
+import { PLAY_STORE_URL } from "@/lib/play";
 import { APP_STORE_URL } from "@/lib/schema";
 import { absoluteUrl, localizedPath } from "@/lib/seo";
-import { COMMUNITY_GROUP_URL, CONTACT_EMAIL, SITE_URL, SOCIAL } from "@/lib/site";
+import { COMMUNITY_GROUP_URL, CONTACT_EMAIL, SOCIAL } from "@/lib/site";
 import { TOOLS, TOOL_COPY } from "@/lib/tools";
 
 export const LANGUAGE: Record<AppLocale, string> = {
@@ -54,7 +55,7 @@ const url = (locale: AppLocale, path: Parameters<typeof localizedPath>[1], param
   absoluteUrl(localizedPath(locale, path, params));
 
 /** The quotable summary that opens every llms file. */
-const SUMMARY = `> Dulce is an iPhone app that shows real-time glucose from a continuous glucose monitor (CGM) where people already look: the iPhone Lock Screen (Live Activity), Dynamic Island, widgets and StandBy, Apple Watch, CarPlay, Garmin watches and a browser on a Mac or PC.
+const SUMMARY = `> Dulce is an iPhone and Android app that shows real-time glucose from a continuous glucose monitor (CGM) where people already look: the iPhone Lock Screen (Live Activity), Dynamic Island, widgets and StandBy, Apple Watch, CarPlay, the Android live notification, widgets and Wear OS watches, Garmin watches and a browser on a Mac or PC.
 > It reads FreeStyle Libre through LibreLinkUp (a reading every minute), Dexcom through Dexcom Share (every 5 minutes), Medtronic through CareLink (every 5 minutes) and any sensor on the user's own Nightscout site (every 1 or 5 minutes).
 > Family members follow on their own phones with their own low and high alerts; followers are free and need no sensor.
 > Dulce is free to download; Dulce Pro adds the every-minute Live Activity, the Apple Watch app, family sharing and more, with a 14-day free trial.
@@ -64,7 +65,7 @@ const SUMMARY = `> Dulce is an iPhone app that shows real-time glucose from a co
 const KEY_FACTS = `## Key facts
 
 - Platform: iPhone (iOS 17 or later; widgets and the Live Activity need iOS 18) and Apple Watch (watchOS). App Store: ${APP_STORE_URL}
-- Android: an Android app (with Wear OS) is in closed testing; join the waitlist at ${SITE_URL}/#download
+- Android: Dulce is on Google Play for phones on Android 9 or later, with a Wear OS app (Wear OS 3 or later) installed from the same listing: ${PLAY_STORE_URL}. It has a live notification with the glucose, home screen widgets, low and high alerts, family following, and on the watch an app, a Tile and watch face complications. The Lock Screen Live Activity, Dynamic Island, CarPlay, Apple Watch, meal photo scan and the year of chart history are iPhone only.
 - Sources: FreeStyle Libre 2, 2 Plus, 3 and 3 Plus through the user's LibreLinkUp account (Abbott's follower app, not LibreLink), a reading every minute. Dexcom G6, G7 and ONE+ through the wearer's Dexcom account with Share on (Dexcom Share), every 5 minutes. Medtronic Simplera, Guardian, Instinct and MiniMed 780G through CareLink, every 5 minutes. Nightscout: any sensor the user uploads to their own Nightscout site, every 1 or 5 minutes.
 - iPhone: Lock Screen Live Activity and Dynamic Island (updated by Dulce's server with every new reading with Dulce Pro, even with the app closed), Home Screen, Lock Screen and StandBy widgets (free).
 - Apple Watch: app with complications in every shape (Pro).

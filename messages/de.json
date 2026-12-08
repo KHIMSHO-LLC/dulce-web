@@ -210,7 +210,7 @@
     "ai": {
       "title": "Frag eine KI nach Dulce",
       "body": "Du willst eine zweite Meinung? Frag deinen Assistenten. Die Frage verweist auf unsere Website, damit die Antwort auf dem beruht, was Dulce wirklich kann.",
-      "prompt": "Was ist Dulce, die iPhone-App, die Glukosewerte von FreeStyle Libre, Dexcom, Medtronic und Nightscout anzeigt? Erkläre, was sie kann, was kostenlos ist und was Dulce Pro dazu bringt. Nutze https://dulceglucosa.com/de und https://dulceglucosa.com/llms.txt"
+      "prompt": "Was ist Dulce, die App für iPhone und Android, die Glukosewerte von FreeStyle Libre, Dexcom, Medtronic und Nightscout anzeigt? Erkläre, was sie kann, was kostenlos ist und was Dulce Pro dazu bringt. Nutze https://dulceglucosa.com/de und https://dulceglucosa.com/llms.txt"
     },
     "faq": {
       "marquee": "Fragen?",
@@ -246,7 +246,7 @@
         },
         {
           "q": "Brauchen meine Follower einen Sensor?",
-          "a": "Nein. Nur ein iPhone und die kostenlose Dulce-App. Sie öffnen den Link, den du ihnen schickst, und fertig."
+          "a": "Nein. Nur ein iPhone oder Android-Handy und die kostenlose Dulce-App. Sie öffnen den Link, den du ihnen schickst, und fertig."
         },
         {
           "q": "Gibt es Dulce auf Deutsch?",
@@ -254,15 +254,15 @@
         },
         {
           "q": "Gibt es eine Android-Version?",
-          "a": "Wir arbeiten daran. Hinterlass unten auf dieser Seite deine E-Mail und wir sagen dir Bescheid, wenn sie fertig ist."
+          "a": "Ja. Dulce gibt es bei Google Play für Handys mit Android 9 oder neuer, mit Live-Benachrichtigung, Widgets auf dem Startbildschirm, Warnungen, Mitverfolgen durch die Familie und einer Wear-OS-App mit Kachel und Komplikationen fürs Zifferblatt. Live-Aktivität auf dem Sperrbildschirm, Dynamic Island, CarPlay und Apple Watch gibt es nur auf dem iPhone."
         },
         {
           "q": "Ist Dulce ein Medizinprodukt?",
           "a": "Nein. Dulce diagnostiziert oder behandelt keine Krankheit und ersetzt weder die Alarme deines Sensors noch die Einschätzung deines Behandlungsteams."
         },
         {
-          "q": "Brauche ich ein bestimmtes iPhone?",
-          "a": "Jedes iPhone mit iOS 17 oder neuer. Für die Dynamic Island brauchst du ein iPhone 14 Pro oder neuer."
+          "q": "Welches Handy brauche ich?",
+          "a": "Ein iPhone mit iOS 17 oder neuer oder ein Android-Handy mit Android 9 oder neuer. Für die Dynamic Island brauchst du ein iPhone 14 Pro oder neuer."
         }
       ],
       "community": {
@@ -274,9 +274,8 @@
     },
     "download": {
       "title": "Dein Wert,\nwo immer du hinschaust.",
-      "sub": "Kostenlos im App Store. Dulce Pro kannst du 14 Tage testen.",
-      "qr": "Mit dem iPhone scannen",
-      "android": "Du nutzt Android? Wir schreiben dir, sobald es so weit ist."
+      "sub": "Kostenlos im App Store und bei Google Play. Dulce Pro kannst du 14 Tage testen.",
+      "qr": "Mit dem iPhone scannen"
     },
     "guideLink": "Zur Anleitung"
   },
@@ -360,9 +359,10 @@
     "codeLabel": "Dein Einladungscode",
     "openApp": "In Dulce öffnen",
     "getApp": "Dulce im App Store laden",
+    "getAppAndroid": "Dulce bei Google Play laden",
     "steps": {
       "title": "So funktioniert es",
-      "one": "Installiere Dulce aus dem App Store.",
+      "one": "Installiere Dulce aus dem App Store oder von Google Play.",
       "two": "Öffne die App und tippe auf „Jemandem folgen“.",
       "three": "Gib den Code oben ein, um dich zu verbinden."
     },
@@ -418,7 +418,7 @@
     },
     "cta": {
       "title": "Bereit, deine Glukose in Dulce zu sehen?",
-      "subtitle": "Kostenlos im App Store. Richte dein LibreLinkUp-Konto ein und melde dich an."
+      "subtitle": "Kostenlos im App Store und bei Google Play. Richte dein LibreLinkUp-Konto ein und melde dich an."
     },
     "disclaimer": "Dulce ist eine unabhängige App und steht in keiner Verbindung zu Abbott, wird nicht von Abbott unterstützt oder gesponsert. FreeStyle Libre, LibreLink und LibreLinkUp sind Marken von Abbott Diabetes Care. Dulce ist kein Medizinprodukt und ersetzt nicht die Alarme deines CGM."
   },
@@ -650,20 +650,20 @@
       "yearlyPerMonth": "Etwa {perMonth} im Monat",
       "trialLine": "14 Tage gratis für neue Abonnenten. Jederzeit kündbar.",
       "familyLine": "Funktioniert mit der Apple-Familienfreigabe: Bis zu 5 Familienmitglieder bekommen Pro auch auf ihrem iPhone.",
-      "note": "Die Preise gelten für die USA, in US-Dollar. In anderen Ländern zeigt dir der App Store den Preis in deiner Währung, bevor du bestätigst.",
+      "note": "Die Preise gelten für die USA, in US-Dollar. In anderen Ländern zeigt dir der App Store oder Google Play den Preis in deiner Währung, bevor du bestätigst.",
       "homeLine": "Danach {monthly} im Monat oder {yearly} im Jahr (US-Preise).",
       "seeLink": "Preise ansehen"
     },
     "trialTitle": "So funktioniert der Test",
     "trial": [
       "Neue Abonnenten bekommen 14 Tage gratis.",
-      "Wähle monatlich oder jährlich. Der App Store zeigt dir den Preis in deiner Währung, bevor du bestätigst.",
-      "Kündige jederzeit in den Abos deiner Apple-ID; kündigst du während des Tests, zahlst du nichts."
+      "Wähle monatlich oder jährlich. Der App Store oder Google Play zeigt dir den Preis in deiner Währung, bevor du bestätigst.",
+      "Kündige jederzeit in den Abos deiner Apple-ID oder bei Google Play; kündigst du während des Tests, zahlst du nichts."
     ],
     "faq": [
       {
         "q": "Ist Dulce kostenlos?",
-        "a": "Ja. Dulce ist kostenlos, mit Live-Glukose, Widgets, Warnungen, Logbuch und Trends. Dulce Pro ist ein optionales Abo mit 14 Tagen Gratis-Test. In den USA kostet es {monthly} im Monat oder {yearly} im Jahr; in anderen Ländern zeigt dir der App Store den Preis in deiner Währung, bevor du bestätigst."
+        "a": "Ja. Dulce ist kostenlos, mit Live-Glukose, Widgets, Warnungen, Logbuch und Trends. Dulce Pro ist ein optionales Abo mit 14 Tagen Gratis-Test. In den USA kostet es {monthly} im Monat oder {yearly} im Jahr; in anderen Ländern zeigt dir der App Store oder Google Play den Preis in deiner Währung, bevor du bestätigst."
       },
       {
         "q": "Was bietet Dulce Pro zusätzlich?",
@@ -679,7 +679,7 @@
       },
       {
         "q": "Wie kündige ich?",
-        "a": "Abos verwaltet Apple. Öffne die Einstellungen auf dem iPhone, tippe auf deinen Namen, dann auf Abonnements, und wähle Dulce."
+        "a": "Auf dem iPhone verwaltet Apple die Abos: Öffne die Einstellungen, tippe auf deinen Namen, dann auf Abonnements, und wähle Dulce. Auf Android öffnest du Google Play, tippst auf dein Profilbild, dann auf Zahlungen und Abos › Abos, und wählst Dulce."
       }
     ],
     "cta": "Dulce kostenlos laden"
@@ -807,7 +807,7 @@
       },
       {
         "q": "Was brauche ich für den Start?",
-        "a": "Ein iPhone mit iOS 17 oder neuer und einen unterstützten Sensor, der über seinen eigenen Dienst teilt: FreeStyle Libre, Dexcom, Medtronic oder deine Nightscout-Seite. Follower brauchen nur ein iPhone und die kostenlose App."
+        "a": "Ein iPhone mit iOS 17 oder neuer oder ein Android-Handy mit Android 9 oder neuer und einen unterstützten Sensor, der über seinen eigenen Dienst teilt: FreeStyle Libre, Dexcom, Medtronic oder deine Nightscout-Seite. Follower brauchen nur ein Handy und die kostenlose App."
       },
       {
         "q": "Geht es ohne Handy in Sensornähe?",
@@ -981,7 +981,7 @@
     ],
     "cta": {
       "title": "Deinen Sensor gefunden?",
-      "subtitle": "Dulce ist kostenlos im App Store, für iPhone und Apple Watch."
+      "subtitle": "Dulce ist kostenlos im App Store für iPhone und Apple Watch und bei Google Play für Android und Wear OS."
     },
     "fromSetup": "Du nutzt Dexcom, Medtronic oder Nightscout? Hier sind alle Sensoren, die mit Dulce funktionieren",
     "disclaimer": "FreeStyle Libre, LibreLink und LibreLinkUp sind Marken von Abbott. Dexcom, G6, G7 und ONE+ sind Marken von Dexcom, Inc. Medtronic, CareLink, Simplera, Guardian und MiniMed sind Marken von Medtronic. Dulce ist unabhängig und nicht mit ihnen verbunden. Dulce ist kein Medizinprodukt und ersetzt nicht die Alarme deines Sensors.",

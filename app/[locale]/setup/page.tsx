@@ -4,7 +4,7 @@ import { hasLocale } from "next-intl";
 import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import { routing, type AppLocale } from "@/i18n/routing";
-import { AppStoreBadge } from "@/components/ui/AppStoreBadge";
+import { StoreBadges } from "@/components/ui/StoreBadges";
 import { Link } from "@/i18n/navigation";
 import { Byline } from "@/components/article/Byline";
 import { JsonLd } from "@/components/JsonLd";
@@ -132,7 +132,7 @@ export default async function SetupPage({ params }: PageProps<"/[locale]/setup">
           <h2 data-fade className="type-display text-[clamp(2rem,4vw,3.4rem)] text-ink">{t("cta.title")}</h2>
           <p data-fade className="mt-4 text-body text-soft">{t("cta.subtitle")}</p>
           <div data-fade className="mt-8 flex justify-center">
-            <AppStoreBadge campaign="web_page" locale={loc} />
+            <StoreBadges campaign="web_page" locale={loc} className="justify-center" />
           </div>
           <p data-fade className="mx-auto mt-12 max-w-3xl text-caption leading-relaxed text-mute">
             {t("disclaimer")}

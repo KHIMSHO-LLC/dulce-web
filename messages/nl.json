@@ -210,7 +210,7 @@
     "ai": {
       "title": "Vraag een AI naar Dulce",
       "body": "Wil je een tweede mening? Vraag het je assistent. De vraag verwijst naar onze site, zodat het antwoord uitgaat van wat Dulce echt doet.",
-      "prompt": "Wat is Dulce, de iPhone-app die glucose van FreeStyle Libre, Dexcom, Medtronic en Nightscout laat zien? Leg uit wat de app doet, wat gratis is en wat Dulce Pro toevoegt. Gebruik https://dulceglucosa.com/nl en https://dulceglucosa.com/llms.txt"
+      "prompt": "Wat is Dulce, de app voor iPhone en Android die glucose van FreeStyle Libre, Dexcom, Medtronic en Nightscout laat zien? Leg uit wat de app doet, wat gratis is en wat Dulce Pro toevoegt. Gebruik https://dulceglucosa.com/nl en https://dulceglucosa.com/llms.txt"
     },
     "faq": {
       "marquee": "Vragen?",
@@ -246,7 +246,7 @@
         },
         {
           "q": "Hebben mijn volgers een sensor nodig?",
-          "a": "Nee. Alleen een iPhone en de gratis Dulce-app. Ze openen de link die je stuurt en klaar."
+          "a": "Nee. Alleen een iPhone of Android-telefoon en de gratis Dulce-app. Ze openen de link die je stuurt en klaar."
         },
         {
           "q": "In welke talen is de app?",
@@ -254,15 +254,15 @@
         },
         {
           "q": "Is er een Android-versie?",
-          "a": "We werken eraan. Laat je e-mailadres onderaan deze pagina achter, dan laten we het weten zodra hij klaar is."
+          "a": "Ja. Dulce staat op Google Play voor telefoons met Android 9 of nieuwer, met een live melding, widgets op het startscherm, meldingen bij hoog en laag, familie die meekijkt en een Wear OS-app met een Tegel en complicaties voor de wijzerplaat. De Live Activity op het toegangsscherm, het Dynamic Island, CarPlay en de Apple Watch zijn alleen voor iPhone."
         },
         {
           "q": "Is Dulce een medisch hulpmiddel?",
           "a": "Nee. Dulce stelt geen diagnose en behandelt geen ziekte, en vervangt de alarmen van je sensor en het oordeel van je zorgteam niet."
         },
         {
-          "q": "Heb ik een bepaalde iPhone nodig?",
-          "a": "Elke iPhone met iOS 17 of nieuwer. Voor het Dynamic Island heb je een iPhone 14 Pro of nieuwer nodig."
+          "q": "Welke telefoon heb ik nodig?",
+          "a": "Een iPhone met iOS 17 of nieuwer, of een Android-telefoon met Android 9 of nieuwer. Voor het Dynamic Island heb je een iPhone 14 Pro of nieuwer nodig."
         }
       ],
       "community": {
@@ -274,9 +274,8 @@
     },
     "download": {
       "title": "Je waarde,\nwaar je ook kijkt.",
-      "sub": "Gratis in de App Store. Dulce Pro kun je 14 dagen proberen.",
-      "qr": "Scan met je iPhone",
-      "android": "Gebruik je Android? We mailen je zodra hij klaar is."
+      "sub": "Gratis in de App Store en op Google Play. Dulce Pro kun je 14 dagen proberen.",
+      "qr": "Scan met je iPhone"
     },
     "guideLink": "Lees de gids"
   },
@@ -360,9 +359,10 @@
     "codeLabel": "Je uitnodigingscode",
     "openApp": "Openen in Dulce",
     "getApp": "Dulce in de App Store",
+    "getAppAndroid": "Dulce op Google Play",
     "steps": {
       "title": "Zo werkt het",
-      "one": "Installeer Dulce uit de App Store.",
+      "one": "Installeer Dulce uit de App Store of via Google Play.",
       "two": "Open de app en tik op ‘Iemand volgen’.",
       "three": "Vul de code hierboven in om te koppelen."
     },
@@ -417,7 +417,7 @@
     },
     "cta": {
       "title": "Klaar om je glucose in Dulce te zien?",
-      "subtitle": "Gratis in de App Store. Stel je LibreLinkUp-account in en log in."
+      "subtitle": "Gratis in de App Store en op Google Play. Stel je LibreLinkUp-account in en log in."
     },
     "disclaimer": "Dulce is een onafhankelijke app en is niet verbonden aan, goedgekeurd of gesponsord door Abbott. FreeStyle Libre, LibreLink en LibreLinkUp zijn handelsmerken van Abbott Diabetes Care. Dulce is geen medisch hulpmiddel en vervangt de alarmen van je CGM niet.",
     "breadcrumbHome": "Home"
@@ -650,20 +650,20 @@
       "yearlyPerMonth": "Ongeveer {perMonth} per maand",
       "trialLine": "14 dagen gratis voor nieuwe abonnees. Altijd opzegbaar.",
       "familyLine": "Werkt met Delen met gezin van Apple: tot 5 gezinsleden krijgen Pro ook op hun iPhone.",
-      "note": "De getoonde prijzen gelden voor de Verenigde Staten, in Amerikaanse dollars. In andere landen toont de App Store de prijs in je eigen valuta voordat je bevestigt.",
+      "note": "De getoonde prijzen gelden voor de Verenigde Staten, in Amerikaanse dollars. In andere landen toont de App Store of Google Play de prijs in je eigen valuta voordat je bevestigt.",
       "homeLine": "Daarna {monthly} per maand of {yearly} per jaar (prijzen in de VS).",
       "seeLink": "Bekijk de prijzen"
     },
     "trialTitle": "Hoe de proefperiode werkt",
     "trial": [
       "Nieuwe abonnees krijgen 14 dagen gratis.",
-      "Kies maandelijks of jaarlijks. De App Store toont de prijs in je eigen valuta voordat je bevestigt.",
-      "Zeg op wanneer je wilt in de abonnementsinstellingen van je Apple ID; zeg je op tijdens de proefperiode, dan betaal je niets."
+      "Kies maandelijks of jaarlijks. De App Store of Google Play toont de prijs in je eigen valuta voordat je bevestigt.",
+      "Zeg op wanneer je wilt in de abonnementsinstellingen van je Apple ID of in Google Play; zeg je op tijdens de proefperiode, dan betaal je niets."
     ],
     "faq": [
       {
         "q": "Is Dulce gratis?",
-        "a": "Ja. Dulce downloaden is gratis, met live glucose, widgets, meldingen, het logboek en trends. Dulce Pro is een optioneel abonnement met 14 dagen gratis proberen. In de Verenigde Staten kost het {monthly} per maand of {yearly} per jaar; in andere landen toont de App Store de prijs in je eigen valuta voordat je bevestigt."
+        "a": "Ja. Dulce downloaden is gratis, met live glucose, widgets, meldingen, het logboek en trends. Dulce Pro is een optioneel abonnement met 14 dagen gratis proberen. In de Verenigde Staten kost het {monthly} per maand of {yearly} per jaar; in andere landen toont de App Store of Google Play de prijs in je eigen valuta voordat je bevestigt."
       },
       {
         "q": "Wat voegt Dulce Pro toe?",
@@ -679,7 +679,7 @@
       },
       {
         "q": "Hoe zeg ik op?",
-        "a": "Abonnementen lopen via Apple. Open Instellingen op je iPhone, tik op je naam, dan op Abonnementen en kies Dulce."
+        "a": "Op de iPhone lopen abonnementen via Apple: open Instellingen, tik op je naam, dan op Abonnementen en kies Dulce. Op Android open je Google Play, tik je op je profielfoto, dan op Betalingen en abonnementen › Abonnementen en kies je Dulce."
       }
     ],
     "cta": "Download Dulce gratis"
@@ -807,7 +807,7 @@
       },
       {
         "q": "Wat heb ik nodig om te beginnen?",
-        "a": "Een iPhone met iOS 17 of nieuwer en een ondersteunde sensor die via zijn eigen dienst deelt: FreeStyle Libre, Dexcom, Medtronic of je eigen Nightscout-site. Volgers hebben alleen een iPhone en de gratis app nodig."
+        "a": "Een iPhone met iOS 17 of nieuwer of een Android-telefoon met Android 9 of nieuwer, en een ondersteunde sensor die via zijn eigen dienst deelt: FreeStyle Libre, Dexcom, Medtronic of je eigen Nightscout-site. Volgers hebben alleen een telefoon en de gratis app nodig."
       },
       {
         "q": "Werkt het zonder telefoon bij de sensor?",
@@ -981,7 +981,7 @@
     ],
     "cta": {
       "title": "Je sensor gevonden?",
-      "subtitle": "Dulce is gratis in de App Store, voor iPhone en Apple Watch."
+      "subtitle": "Dulce is gratis in de App Store voor iPhone en Apple Watch, en op Google Play voor Android en Wear OS."
     },
     "fromSetup": "Gebruik je Dexcom, Medtronic of Nightscout? Bekijk alle sensoren die met Dulce werken",
     "disclaimer": "FreeStyle Libre, LibreLink en LibreLinkUp zijn handelsmerken van Abbott. Dexcom, G6, G7 en ONE+ zijn handelsmerken van Dexcom, Inc. Medtronic, CareLink, Simplera, Guardian en MiniMed zijn handelsmerken van Medtronic. Dulce is onafhankelijk en niet aan hen verbonden. Dulce is geen medisch hulpmiddel en vervangt de alarmen van je sensor niet.",

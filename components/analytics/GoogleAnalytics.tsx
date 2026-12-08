@@ -12,7 +12,8 @@ type Gtag = (...args: unknown[]) => void;
  * signals and ad personalization stay off everywhere. GA4's enhanced measurement records the client-side page
  * changes. Every tap on an App Store link is sent as `app_store_click` with the
  * link's campaign token (`ct`, e.g. web_hero or blog_alerts), so GA shows which
- * page sends people to the App Store.
+ * page sends people to the App Store. Google Play links are sent the same way as
+ * `play_store_click`, with the campaign read from the Play `referrer` (lib/play.ts).
  */
 export function GoogleAnalytics() {
   const consent = useSyncExternalStore(subscribeConsent, readConsent, () => null);
@@ -20,13 +21,18 @@ export function GoogleAnalytics() {
   useEffect(() => {
     if (!GA_ID || consent !== "granted") return;
     const onClick = (e: MouseEvent) => {
-      const a = (e.target as Element | null)?.closest?.("a[href*='apps.apple.com']");
+      const a = (e.target as Element | null)?.closest?.("a[href*='apps.apple.com'], a[href*='play.google.com']");
       if (!a) return;
       const gtag = (window as unknown as { gtag?: Gtag }).gtag;
       if (!gtag) return;
       let campaign = "";
+      let play = false;
       try {
-        campaign = new URL((a as HTMLAnchorElement).href).searchParams.get("ct") ?? "";
+        const href = new URL((a as HTMLAnchorElement).href);
+        play = href.hostname === "play.google.com";
+        campaign = play
+          ? (new URLSearchParams(href.searchParams.get("referrer") ?? "").get("utm_campaign") ?? "")
+          : (href.searchParams.get("ct") ?? "");
       } catch {}
       const segments = window.location.pathname.split("/").filter(Boolean);
       const supportedLocales = new Set(["es", "en", "de", "fr", "it"]);
@@ -34,7 +40,7 @@ export function GoogleAnalytics() {
       const ctaLocation = campaign.startsWith("blog_")
         ? "blog"
         : campaign.replace(/^web_/, "") || "unknown";
-      gtag("event", "app_store_click", {
+      gtag("event", play ? "play_store_click" : "app_store_click", {
         campaign,
         source_campaign: campaign,
         cta_location: ctaLocation,

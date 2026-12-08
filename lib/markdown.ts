@@ -4,6 +4,7 @@ import type { AppLocale, AppPathname } from "@/i18n/routing";
 import { ARTICLES, getArticle, isTranslated, pick, type Article } from "@/content/articles";
 import { AUTHORS } from "@/content/authors";
 import { appStoreUrl, type StoreCampaign } from "./appStore";
+import { playStoreUrl } from "./play";
 import { articleUrl } from "./articles";
 import { absoluteUrl, localizedPath } from "./seo";
 import { A1C_CHART_HEAD, GMI_CHART_HEAD, TOOL_COPY, a1cChartRows, glucoseChartRows, gmiChartRows, type ToolPath } from "./tools";
@@ -54,7 +55,7 @@ export function mdxToMarkdown(source: string, locale: AppLocale, campaign: Store
   // Install button.
   s = s.replace(/<AppCta\b[^>]*\/>/g, (tag) => {
     const title = attr(tag, "title") ?? APP_CTA[locale];
-    return `[${title}](${appStoreUrl(campaign)})`;
+    return `[${title}](${appStoreUrl(campaign)}) · [Google Play](${playStoreUrl(campaign)})`;
   });
   // Figures.
   s = s.replace(/<Figure\b[\s\S]*?\/>/g, (tag) => {

@@ -2,12 +2,12 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { Parallax } from "@/components/motion/Parallax";
 import { Reveal } from "@/components/motion/Reveal";
 import { Split } from "@/components/motion/Split";
-import { WaitlistForm } from "@/components/forms/WaitlistForm";
 import { AppStoreBadge } from "@/components/ui/AppStoreBadge";
+import { PlayBadge } from "@/components/ui/PlayBadge";
 import { SECTION } from "@/lib/site";
 import type { AppLocale } from "@/i18n/routing";
 
-/** The real close: install on iPhone, or leave an email for Android. */
+/** The real close: install from the App Store (iPhone) or Google Play (Android). */
 export async function DownloadCta() {
   const locale = (await getLocale()) as AppLocale;
   const t = await getTranslations("home.download");
@@ -27,6 +27,7 @@ export async function DownloadCta() {
         </p>
         <div data-fade className="mt-10 flex flex-wrap items-center justify-center gap-6">
           <AppStoreBadge campaign="web_final" locale={locale} />
+          <PlayBadge campaign="web_final" locale={locale} />
           <div className="hidden items-center gap-3 md:flex">
             <div className="rounded-[14px] bg-[#f6f0ea] p-2">
               {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -34,11 +35,6 @@ export async function DownloadCta() {
             </div>
             <span className="max-w-[12ch] text-left text-label text-mute">{t("qr")}</span>
           </div>
-        </div>
-
-        <div data-fade className="mx-auto mt-16 max-w-md text-left">
-          <p className="mb-3 text-label font-semibold text-soft">{t("android")}</p>
-          <WaitlistForm source="android" variant="inline" />
         </div>
       </Reveal>
     </section>

@@ -5,7 +5,7 @@ import { hasLocale } from "next-intl";
 import { notFound } from "next/navigation";
 import { Check } from "lucide-react";
 import { routing, type AppLocale } from "@/i18n/routing";
-import { AppStoreBadge } from "@/components/ui/AppStoreBadge";
+import { StoreBadges } from "@/components/ui/StoreBadges";
 import { JsonLd } from "@/components/JsonLd";
 import { ProFeatureList } from "@/components/landing/ProFeatureList";
 import { Reveal } from "@/components/motion/Reveal";
@@ -129,7 +129,7 @@ export default async function ProPage({ params }: PageProps<"/[locale]/pro">) {
               <p className="mt-2 max-w-[60ch] text-[0.875rem] leading-relaxed text-mute">{t("pricing.note")}</p>
             </div>
             <div className="shrink-0">
-              <AppStoreBadge campaign="web_page" locale={loc} />
+              <StoreBadges campaign="web_page" locale={loc} />
             </div>
           </div>
         </Reveal>
@@ -158,7 +158,7 @@ export default async function ProPage({ params }: PageProps<"/[locale]/pro">) {
             {t("cta")}
           </p>
           <div data-fade className="mt-6 flex justify-center">
-            <AppStoreBadge campaign="web_page" locale={loc} />
+            <StoreBadges campaign="web_page" locale={loc} className="justify-center" />
           </div>
         </Reveal>
       </div>

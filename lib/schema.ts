@@ -7,6 +7,7 @@
 import type { AppLocale } from "@/i18n/routing";
 import { AUTHORS, type AuthorId } from "@/content/authors";
 import { APP_STORE_ID } from "./appStore";
+import { PLAY_STORE_URL } from "./play";
 import { authorPath } from "./articles";
 import { PRO_PRICES } from "./pricing";
 import { absoluteUrl } from "./seo";
@@ -76,7 +77,7 @@ export function siteSchema(locale: AppLocale, description: string) {
         email: CONTACT_EMAIL,
         // Square 512 px PNG, ~37 KB (Google needs ≥112 px; the 2731 px original is 1.4 MB).
         logo: { "@type": "ImageObject", url: LOGO_URL, width: 512, height: 512 },
-        sameAs: [APP_STORE_URL, ...SOCIAL.map((s) => s.url)],
+        sameAs: [APP_STORE_URL, PLAY_STORE_URL, ...SOCIAL.map((s) => s.url)],
         founder: authorPerson("giorgi", locale),
       },
       {

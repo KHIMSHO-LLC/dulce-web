@@ -5,7 +5,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { X } from "lucide-react";
 import { Link, usePathname } from "@/i18n/navigation";
 import { supportMailto } from "@/lib/supportMailto";
-import { appStoreUrl } from "@/lib/appStore";
+import { useStoreHref } from "@/components/site/useStoreHref";
 import { SECTION, homeSection } from "@/lib/site";
 import type { AppLocale } from "@/i18n/routing";
 import { cn } from "@/lib/utils/cn";
@@ -32,6 +32,7 @@ export function PillNav() {
   const sensorsT = useTranslations("sensors");
   const garminT = useTranslations("garmin");
   const affiliatesT = useTranslations("affiliates");
+  const storeHref = useStoreHref("web_header");
   const locale = useLocale();
   const pathname = usePathname();
   const onHome = pathname === "/";
@@ -210,7 +211,7 @@ export function PillNav() {
               <DropMark className="h-6" />
             </Link>
             <a
-              href={appStoreUrl("web_header")}
+              href={storeHref}
               className="ml-1 inline-flex h-11 items-center whitespace-nowrap rounded-full bg-[#1b1714] px-5 text-label font-semibold text-ink transition-[background-color,transform] duration-200 hover:bg-black active:translate-y-px"
             >
               {t("download")}
@@ -298,7 +299,7 @@ export function PillNav() {
 
             <a
               data-item
-              href={appStoreUrl("web_header")}
+              href={storeHref}
               className="mt-5 flex h-12 w-full items-center justify-center rounded-full bg-[#1b1714] text-label font-semibold text-ink transition-colors hover:bg-black"
             >
               {t("download")}
