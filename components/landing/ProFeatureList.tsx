@@ -33,12 +33,12 @@ export async function ProFeatureList({ wide = false }: { wide?: boolean }) {
         const Icon = ICONS[item.id] ?? Smartphone;
         return (
           <li key={item.id} className="flex gap-4">
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-ember/25 bg-ember/10">
+            <span className="icon-tile">
               <Icon aria-hidden className="h-5 w-5 text-ember-hi" />
             </span>
             <span className="min-w-0">
-              <span className="block text-[1.05rem] font-medium leading-snug text-ink">{item.title}</span>
-              <span className="mt-1 block text-label leading-relaxed text-soft">{item.body}</span>
+              <span className="pf-title">{item.title}</span>
+              <span className="mt-1 label-soft">{item.body}</span>
             </span>
           </li>
         );

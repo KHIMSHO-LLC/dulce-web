@@ -32,7 +32,7 @@ export async function AskAi() {
                 href={a.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-full border border-white/12 px-5 py-2.5 text-label font-medium text-ink transition-colors hover:border-white/30 hover:bg-white/5"
+                className="chip-btn"
               >
                 {a.name}
                 <ArrowUpRight aria-hidden className="h-4 w-4 text-mute" />

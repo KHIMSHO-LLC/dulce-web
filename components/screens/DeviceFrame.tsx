@@ -25,13 +25,12 @@ export function DeviceFrame({
   return (
     <div
       className={cn(
-        "relative bg-[#0a0909] shadow-[0_40px_80px_-30px_rgba(0,0,0,0.9),inset_0_0_0_1.5px_rgba(255,255,255,0.08)]",
-        kind === "phone" ? "rounded-[13%/6%] p-[3.2%]" : "rounded-[24%/20%] p-[5%]",
-        "ring-[5px] ring-[#4d4036]",
+        "dev-frame",
+        kind === "phone" ? "dev-phone" : "dev-watch",
         className,
       )}
     >
-      <div className={cn("overflow-hidden", kind === "phone" ? "rounded-[10.5%/4.9%]" : "rounded-[20%/16%]")}>
+      <div className={kind === "phone" ? "dev-screen-phone" : "dev-screen-watch"}>
         <ScreenCanvas name={name} locale={locale} label={label} progress={progress} />
       </div>
     </div>

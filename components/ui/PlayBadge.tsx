@@ -57,8 +57,7 @@ export function PlayBadge({ campaign, locale, className, fullWidth, fluid }: Pro
       href={playStoreUrl(campaign)}
       aria-label={ARIA[locale]}
       className={cn(
-        "inline-flex items-center transition-transform duration-150 hover:scale-[1.02] active:scale-[0.98]",
-        "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 rounded-[10px]",
+        "store-badge",
         fullWidth && "w-full justify-center",
         fluid && "min-w-0",
         className,

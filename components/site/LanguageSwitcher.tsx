@@ -52,7 +52,7 @@ export function LanguageSwitcher({ className, tone = "dark" }: { className?: str
             // Starts with the visible code so voice control ("click DE") finds it.
             aria-label={`${l.toUpperCase()}, ${t(l)}`}
             className={cn(
-              "h-9 min-w-9 rounded-full px-2.5 text-label font-semibold uppercase tracking-wide transition-colors duration-200",
+              "lang-btn",
               tone === "dark"
                 ? active
                   ? "text-ink"

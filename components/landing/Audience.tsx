@@ -33,12 +33,12 @@ export async function Audience() {
         <ul data-fade className="mt-10 grid gap-x-10 md:mt-14 md:grid-cols-2">
           {segments.map((s) => (
             <li key={s.id} className="border-t border-white/12">
-              <a href={guideHref(s.guide, locale)} className="group flex items-start justify-between gap-6 py-6">
+              <a href={guideHref(s.guide, locale)} className="group aud-row">
                 <span>
-                  <span className="block text-[clamp(1.2rem,1.7vw,1.5rem)] font-light tracking-[-0.015em] text-ink">{s.title}</span>
-                  <span className="mt-1.5 block max-w-[42ch] text-body leading-relaxed text-soft">{s.short}</span>
+                  <span className="block lead-q">{s.title}</span>
+                  <span className="mt-1.5 block max-w-[42ch] body-soft">{s.short}</span>
                 </span>
-                <ArrowUpRight className="mt-1 h-5 w-5 shrink-0 text-mute transition-colors group-hover:text-ember" strokeWidth={1.6} aria-hidden />
+                <ArrowUpRight className="go-icon" strokeWidth={1.6} aria-hidden />
               </a>
             </li>
           ))}

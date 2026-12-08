@@ -195,9 +195,8 @@ export function PillNav() {
     }, 260);
   };
 
-  const linkClass =
-    "block py-1 text-[1.6rem] font-light leading-tight tracking-[-0.02em] text-[#1b1714] transition-colors hover:text-ember-deep";
-  const smallClass = "text-[#4a413a] transition-colors hover:text-[#1b1714]";
+  const linkClass = "nav-big";
+  const smallClass = "nav-small";
 
   return (
     <>

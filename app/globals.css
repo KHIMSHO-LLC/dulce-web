@@ -328,6 +328,35 @@ html.webgl-on [data-webgl-fallback] {
   animation: beam-drift-alt 34s ease-in-out infinite;
 }
 
+/* Atmosphere layers (components/site/Atmosphere.tsx). Kept here, not inline, so they are
+   not repeated in every page's HTML. Beams: a bell-shaped falloff across, faded at both ends. */
+.atm-beam,
+.atm-cross {
+  mask-image: linear-gradient(to bottom, transparent 4%, #000 30%, #000 70%, transparent 96%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 4%, #000 30%, #000 70%, transparent 96%);
+}
+.atm-beam {
+  transform: rotate(-32deg);
+  background: linear-gradient(90deg, transparent 0%, color-mix(in srgb, var(--mood-b) 4%, transparent) 8%, color-mix(in srgb, var(--mood-b) 10%, transparent) 18%, color-mix(in srgb, var(--mood-b) 18%, transparent) 28%, color-mix(in srgb, var(--mood-a) 26%, transparent) 38%, color-mix(in srgb, var(--mood-a) 32%, transparent) 50%, color-mix(in srgb, var(--mood-a) 26%, transparent) 62%, color-mix(in srgb, var(--mood-b) 18%, transparent) 72%, color-mix(in srgb, var(--mood-b) 10%, transparent) 82%, color-mix(in srgb, var(--mood-b) 4%, transparent) 92%, transparent 100%);
+}
+.atm-cross {
+  transform: rotate(22deg);
+  background: linear-gradient(90deg, transparent 0%, color-mix(in srgb, var(--mood-a) 2%, transparent) 8%, color-mix(in srgb, var(--mood-a) 5%, transparent) 18%, color-mix(in srgb, var(--mood-a) 9%, transparent) 28%, color-mix(in srgb, var(--mood-a) 13%, transparent) 38%, color-mix(in srgb, var(--mood-a) 16%, transparent) 50%, color-mix(in srgb, var(--mood-a) 13%, transparent) 62%, color-mix(in srgb, var(--mood-a) 9%, transparent) 72%, color-mix(in srgb, var(--mood-a) 5%, transparent) 82%, color-mix(in srgb, var(--mood-a) 2%, transparent) 92%, transparent 100%);
+}
+.atm-counter {
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--mood-c) 55%, transparent), transparent);
+}
+.atm-bloom {
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--mood-b) 22%, transparent), transparent);
+}
+.atm-vignette {
+  background: radial-gradient(120% 90% at 50% 40%, rgba(13, 12, 11, 0) 55%, rgba(7, 5, 4, 0.8) 100%);
+}
+/* Warm-tinted noise (R > G > B) so grain never cools the blacks. */
+.atm-grain {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 0.86 0 0 0 0 0.72 0 0 0 0.5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
 @keyframes marquee {
   from {
     transform: translate3d(0, 0, 0);
@@ -361,5 +390,135 @@ details[data-faq][open]::details-content {
   }
   details[data-faq]::details-content {
     transition: none;
+  }
+}
+
+/*
+ * Short names for class lists that repeat many times on a page. Each page's HTML carries
+ * every class string twice (markup + React payload), and Vercel bills ISR reads by size:
+ * one short name instead of the full list keeps pages small. Same look as the utilities.
+ * Component layer: a utility added next to one of these still wins.
+ */
+@layer components {
+  .lnk {
+    @apply text-soft transition-colors duration-200 hover:text-ink;
+  }
+  .dev-frame {
+    @apply relative bg-[#0a0909] shadow-[0_40px_80px_-30px_rgba(0,0,0,0.9),inset_0_0_0_1.5px_rgba(255,255,255,0.08)] ring-[5px] ring-[#4d4036];
+  }
+  .dev-phone {
+    @apply rounded-[13%/6%] p-[3.2%];
+  }
+  .dev-watch {
+    @apply rounded-[24%/20%] p-[5%];
+  }
+  .dev-screen-phone {
+    @apply overflow-hidden rounded-[10.5%/4.9%];
+  }
+  .dev-screen-watch {
+    @apply overflow-hidden rounded-[20%/16%];
+  }
+  .store-badge {
+    @apply inline-flex items-center rounded-[10px] transition-transform duration-150 hover:scale-[1.02] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2;
+  }
+  .lang-btn {
+    @apply h-9 min-w-9 rounded-full px-2.5 text-label font-semibold uppercase tracking-wide transition-colors duration-200;
+  }
+  .icon-tile {
+    @apply flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-ember/25 bg-ember/10;
+  }
+  .social-btn {
+    @apply grid h-10 w-10 place-items-center rounded-full text-soft transition-colors hover:bg-white/8 hover:text-ink;
+  }
+  .lead-q {
+    @apply text-[clamp(1.2rem,1.7vw,1.5rem)] font-light tracking-[-0.015em] text-ink;
+  }
+  .faq-item {
+    @apply border-t border-white/12 last:border-b;
+  }
+  .faq-sum {
+    @apply flex cursor-pointer list-none items-start justify-between gap-6 py-6 [&::-webkit-details-marker]:hidden;
+  }
+  .faq-plus {
+    @apply mt-1 h-5 w-5 shrink-0 text-mute transition-transform duration-500 ease-[var(--ease-out-expo)] group-open:rotate-45 group-open:text-ember;
+  }
+  .body-soft {
+    @apply text-body leading-relaxed text-soft;
+  }
+  .label-soft {
+    @apply block text-label leading-relaxed text-soft;
+  }
+  .go-icon {
+    @apply mt-1 h-5 w-5 shrink-0 text-mute transition-colors group-hover:text-ember;
+  }
+  .card-glass {
+    @apply rounded-[28px] border border-white/8 bg-glass;
+  }
+  .tilt-glare {
+    @apply pointer-events-none absolute inset-0 rounded-[inherit] opacity-0 transition-opacity duration-500 group-data-[hover]/tilt:opacity-100;
+    background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(255, 236, 220, 0.13), rgba(255, 236, 220, 0) 45%);
+  }
+  .tilt-zoom {
+    @apply absolute inset-0 transition-transform duration-700 ease-[var(--ease-out-expo)] group-data-[hover]/tilt:scale-[1.06];
+  }
+  .nav-big {
+    @apply block py-1 text-[1.6rem] font-light leading-tight tracking-[-0.02em] text-[#1b1714] transition-colors hover:text-ember-deep;
+  }
+  .nav-small {
+    @apply text-[#4a413a] transition-colors hover:text-[#1b1714];
+  }
+  .guide-link {
+    @apply inline-flex items-center gap-2 text-ink underline decoration-ember/60 underline-offset-4;
+  }
+  .chip-btn {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-white/12 px-5 py-2.5 text-label font-medium text-ink transition-colors hover:border-white/30 hover:bg-white/5;
+  }
+  .pf-title {
+    @apply block text-[1.05rem] font-medium leading-snug text-ink;
+  }
+  .aud-row {
+    @apply flex items-start justify-between gap-6 py-6;
+  }
+  /* Article teaser card (ArticleCard): 78 of them on the blog index. */
+  .art-card {
+    @apply flex h-full flex-col overflow-hidden rounded-[24px] border border-white/8 bg-glass transition-colors hover:border-white/20;
+  }
+  .art-pic {
+    @apply relative aspect-[16/10] overflow-hidden bg-ground-2;
+  }
+  .art-img {
+    @apply object-cover object-[50%_58%] opacity-90 transition-transform duration-500 group-hover:scale-[1.03];
+  }
+  .art-body {
+    @apply flex flex-1 flex-col p-5;
+  }
+  .art-cat {
+    @apply text-caption uppercase tracking-wide text-mute;
+  }
+  .art-title {
+    @apply mt-2 font-medium leading-snug text-ink;
+  }
+  .art-more {
+    @apply mt-auto pt-4 text-label text-ember;
+  }
+  /* Odometer glyph cells (RollingNumber, Preloader): many per page. */
+  .g1 {
+    display: block;
+    height: 1em;
+  }
+  .g82 {
+    display: block;
+    height: 0.82em;
+    line-height: 0.82;
+  }
+}
+
+/* Same layer as the utilities they replace, so they win over a child's own utility as before. */
+@layer utilities {
+  .prose-d {
+    @apply [&_h2]:mb-3 [&_h2]:mt-14 [&_h2]:scroll-mt-24 [&_h2]:text-[1.6rem] [&_h2]:font-light [&_h2]:tracking-[-0.02em] [&_h2]:text-ink [&_h3]:mb-2 [&_h3]:mt-8 [&_h3]:text-[1.15rem] [&_h3]:font-medium [&_h3]:text-ink [&_p]:mt-4 [&_p]:text-[1.0625rem] [&_p]:leading-[1.75] [&_p]:text-soft [&_ul]:mt-4 [&_ul]:list-disc [&_ul]:space-y-2 [&_ul]:pl-6 [&_ul]:text-[1.0625rem] [&_ul]:leading-relaxed [&_ul]:text-soft [&_ol]:mt-3 [&_ol]:list-decimal [&_ol]:space-y-2 [&_ol]:pl-6 [&_ol]:text-body [&_ol]:text-soft [&_a]:text-ember [&_a]:underline [&_a]:underline-offset-2 hover:[&_a]:text-ember-hi [&_strong]:font-semibold [&_strong]:text-ink [&_blockquote]:my-6 [&_blockquote]:rounded-[18px] [&_blockquote]:border [&_blockquote]:border-ember/30 [&_blockquote]:bg-ember/10 [&_blockquote]:px-5 [&_blockquote]:py-3 [&_blockquote_p]:font-medium [&_blockquote_p]:text-ink [&_table]:mt-6 [&_table]:block [&_table]:w-full [&_table]:max-w-full [&_table]:overflow-x-auto [&_table]:border-collapse [&_table]:text-label md:[&_table]:table [&_th]:border-b [&_th]:border-white/15 [&_th]:py-2 [&_th]:pr-4 [&_th]:text-left [&_th]:font-medium [&_th]:text-ink [&_td]:border-b [&_td]:border-white/8 [&_td]:py-2 [&_td]:pr-4 [&_td]:align-top [&_td]:text-soft;
+  }
+  .how-step {
+    @apply relative mt-6 pl-12 [counter-increment:step] before:absolute before:left-0 before:top-0 before:flex before:h-8 before:w-8 before:items-center before:justify-center before:rounded-full before:bg-ember/15 before:text-label before:font-semibold before:text-ember before:content-[counter(step)];
   }
 }

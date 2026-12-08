@@ -49,7 +49,7 @@ export async function SiteFooter() {
     { id: "family-sharing", label: nav("sections.family") },
   ];
 
-  const linkClass = "text-soft transition-colors duration-200 hover:text-ink";
+  const linkClass = "lnk";
 
   return (
     <footer className="relative z-10 overflow-hidden pt-14 md:pt-20">
@@ -152,7 +152,7 @@ export async function SiteFooter() {
                   rel="me noopener noreferrer"
                   aria-label={s.name}
                   title={s.name}
-                  className="grid h-10 w-10 place-items-center rounded-full text-soft transition-colors hover:bg-white/8 hover:text-ink"
+                  className="social-btn"
                 >
                   <SocialIcon name={s.icon} className="h-[18px] w-[18px]" />
                 </a>

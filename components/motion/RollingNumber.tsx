@@ -79,7 +79,7 @@ export function RollingNumber({
               style={{ transform: `translateY(-${((d + 10) / 20) * 100}%)` }}
             >
               {DIGITS.map((n, k) => (
-                <span key={k} className="block h-[1em]" data-glyph={n} />
+                <span key={k} className="g1" data-glyph={n} />
               ))}
             </span>
           </span>

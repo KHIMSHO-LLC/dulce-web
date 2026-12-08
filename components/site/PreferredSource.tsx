@@ -27,7 +27,7 @@ export async function PreferredSourceLink({
         target="_blank"
         rel="noopener"
         title={t("cta")}
-        className={`inline-flex items-center gap-1.5 text-soft transition-colors duration-200 hover:text-ink ${className}`}
+        className={`inline-flex items-center gap-1.5 lnk ${className}`}
       >
         <Star className="h-3.5 w-3.5 shrink-0 text-ember" aria-hidden />
         {t("short")}

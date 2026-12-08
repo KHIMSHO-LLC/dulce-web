@@ -90,14 +90,7 @@ export function TiltCard({
     >
       {children}
       {glare ? (
-        <span
-          aria-hidden
-          className="pointer-events-none absolute inset-0 rounded-[inherit] opacity-0 transition-opacity duration-500 group-data-[hover]/tilt:opacity-100"
-          style={{
-            background:
-              "radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(255,236,220,0.13), rgba(255,236,220,0) 45%)",
-          }}
-        />
+        <span aria-hidden className="tilt-glare" />
       ) : null}
     </Tag>
   );

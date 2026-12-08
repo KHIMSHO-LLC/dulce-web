@@ -1,4 +1,4 @@
-import type { ElementType, ReactNode } from "react";
+import { Fragment, type ElementType, type ReactNode } from "react";
 import { cn } from "@/lib/utils/cn";
 
 /**
@@ -29,8 +29,10 @@ export function Split({
         <span key={li} aria-hidden className="block">
           {line.split(" ").map((word, wi, arr) => {
             const i = index++;
+            // No wrapper element per word: headings are repeated in every page's HTML
+            // and React payload, and the extra span added nothing to the layout.
             return (
-              <span key={wi}>
+              <Fragment key={wi}>
                 <span className="split-word">
                   <span>{word}</span>
                 </span>
@@ -41,7 +43,7 @@ export function Split({
                   </>
                 ) : null}
                 {wi < arr.length - 1 ? " " : null}
-              </span>
+              </Fragment>
             );
           })}
         </span>

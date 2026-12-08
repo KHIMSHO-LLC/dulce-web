@@ -95,7 +95,7 @@ export function Preloader() {
             <span data-place={place} className="flex flex-col">
               {COL.map((n, i) => (
                 // CSS-generated digits (globals.css): no digit soup in the page text.
-                <span key={i} className="block h-[0.82em] leading-[0.82]" data-glyph={n} />
+                <span key={i} className="g82" data-glyph={n} />
               ))}
             </span>
           </span>

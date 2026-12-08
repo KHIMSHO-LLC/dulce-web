@@ -9,7 +9,7 @@ export function GuideLink({ href, label, className }: { href: string; label: str
   return (
     <a
       href={href}
-      className={`inline-flex items-center gap-2 text-label text-ink underline decoration-ember/60 underline-offset-4 ${className ?? ""}`}
+      className={`guide-link text-label ${className ?? ""}`}
     >
       {label}
       <ArrowRight className="h-4 w-4 text-ember" aria-hidden />

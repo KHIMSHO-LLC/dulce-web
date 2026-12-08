@@ -166,7 +166,7 @@ export function Steps({ children }: { children: ReactNode }) {
 
 export function Step({ title, children }: { title: string; children: ReactNode }) {
   return (
-    <li className="relative mt-6 pl-12 [counter-increment:step] before:absolute before:left-0 before:top-0 before:flex before:h-8 before:w-8 before:items-center before:justify-center before:rounded-full before:bg-ember/15 before:text-label before:font-semibold before:text-ember before:content-[counter(step)]">
+    <li className="how-step">
       <p className="!mt-0 font-medium text-ink">{title}</p>
       <div className="[&>p:first-child]:!mt-1">{children}</div>
     </li>

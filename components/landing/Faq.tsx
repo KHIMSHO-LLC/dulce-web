@@ -63,7 +63,7 @@ export async function Faq() {
                     rel="me noopener noreferrer"
                     aria-label={s.name}
                     title={s.name}
-                    className="grid h-10 w-10 place-items-center rounded-full text-soft transition-colors hover:bg-white/8 hover:text-ink"
+                    className="social-btn"
                   >
                     <SocialIcon name={s.icon} className="h-5 w-5" />
                   </a>
@@ -75,22 +75,22 @@ export async function Faq() {
 
         <div data-fade>
           {items.map((item) => (
-            <details key={item.q} data-faq className="group border-t border-white/12 last:border-b">
-              <summary className="flex cursor-pointer list-none items-start justify-between gap-6 py-6 [&::-webkit-details-marker]:hidden">
+            <details key={item.q} data-faq className="group faq-item">
+              <summary className="faq-sum">
                 <span
-                  className="text-[clamp(1.2rem,1.7vw,1.5rem)] font-light tracking-[-0.015em] text-ink"
+                  className="lead-q"
                   style={{ fontVariationSettings: '"wdth" 102' }}
                 >
                   {item.q}
                 </span>
                 <Plus
-                  className="mt-1 h-5 w-5 shrink-0 text-mute transition-transform duration-500 ease-[var(--ease-out-expo)] group-open:rotate-45 group-open:text-ember"
+                  className="faq-plus"
                   strokeWidth={1.6}
                   aria-hidden
                 />
               </summary>
               <div className="pb-7 pr-10">
-                <p className="max-w-[60ch] text-body leading-relaxed text-soft">{item.a}</p>
+                <p className="max-w-[60ch] body-soft">{item.a}</p>
                 {item.link ? (
                   <Link href="/setup" className="mt-3 inline-block text-label font-semibold text-ember hover:text-ember-hi">
                     {item.link}

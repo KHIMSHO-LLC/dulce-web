@@ -44,6 +44,11 @@ const nextConfig: NextConfig = {
   pageExtensions: ["js", "jsx", "md", "mdx", "ts", "tsx"],
   images: {
     formats: ["image/avif", "image/webp"],
+    // Fewer widths than Next's defaults (8 + 7): every <img srcset> lists all of them, and
+    // the blog index carried 31 KB of srcset (Vercel bills ISR reads by page size; fewer
+    // widths also means fewer image transformations). The browser takes the next width up.
+    deviceSizes: [640, 828, 1080, 1600, 2048],
+    imageSizes: [64, 128, 256, 384],
   },
   // The Apple App Site Association is served by the route handler at
   // app/.well-known/apple-app-site-association/route.ts (it sets its own

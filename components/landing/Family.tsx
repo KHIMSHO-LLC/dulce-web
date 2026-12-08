@@ -43,7 +43,7 @@ export async function Family({ guideHref, guideLabel }: { guideHref: string; gui
                 className="relative aspect-[4/5] overflow-hidden rounded-[28px] border border-white/8"
                 max={6}
               >
-                <div className="absolute inset-0 transition-transform duration-700 ease-[var(--ease-out-expo)] group-data-[hover]/tilt:scale-[1.06]" style={{ background: FIELDS[i % FIELDS.length] }} />
+                <div className="tilt-zoom" style={{ background: FIELDS[i % FIELDS.length] }} />
                 <div className="absolute left-1/2 top-[12%] w-[64%] -translate-x-1/2" data-depth="1.2">
                   <DeviceFrame name={card.screen} locale={locale} label={card.alt} />
                 </div>

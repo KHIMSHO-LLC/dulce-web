@@ -34,7 +34,7 @@ export async function Reviews() {
               <figure
                 key={r.id}
                 data-fade
-                className="flex flex-col rounded-[28px] border border-white/8 bg-glass p-7 md:p-8"
+                className="flex flex-col card-glass p-7 md:p-8"
               >
                 {r.stars ? (
                   <div className="mb-5 flex gap-1 text-ember-hi" role="img" aria-label={t("stars", { n: r.stars })}>
