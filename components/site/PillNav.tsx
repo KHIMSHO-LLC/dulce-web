@@ -141,7 +141,7 @@ export function PillNav() {
         focusAfter.current?.focus();
         focusAfter.current = null;
       });
-      // The store card's entrance is longer (badges, QR scan), so it leaves faster.
+      // The store card's entrance is longer (the QR scan), so it leaves faster.
       tl?.timeScale(fast ? 4 : shown.current === "stores" ? 2.6 : 1.6).reverse();
     }
   }, [panel]);

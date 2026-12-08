@@ -14,7 +14,7 @@ const useIsoLayoutEffect = typeof window === "undefined" ? useEffect : useLayout
 /**
  * The ember action. On a phone it goes straight to that phone's store. On a
  * computer or tablet it opens the store picker above the button: the cream card
- * blooms out of the button as a circle, the badges flip up and the QR is
+ * blooms out of the button as a circle with both badges, and the QR is
  * scanned once. Escape, a click outside or the button again closes it.
  */
 export function DownloadButton({
