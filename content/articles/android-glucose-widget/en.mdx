@@ -1,0 +1,84 @@
+People with a FreeStyle Libre or a Dexcom and an Android phone ask the same thing: how do I see my glucose without opening an app? On Android there are three places that work well: a widget on the home screen, a notification on the lock screen, and, on newer phones, a small chip next to the clock. Dulce does all three with your Libre, Dexcom, Medtronic or Nightscout readings. This guide shows how to set each one up and what's free.
+
+## The short answer
+
+- **Home screen widget**: add Dulce's **Glucose** or **Glucose chart** widget. Widgets are free.
+- **Lock screen**: turn on Dulce's **live notification**. It keeps your number, trend arrow and last update on the lock screen and in the notification shade. Part of Dulce Pro.
+- **Next to the clock**: on Android 16 phones that support it, the **status bar chip** shows your number in the status bar on every screen. Part of the live notification.
+
+All of them work with FreeStyle Libre 2, 3 and 3 Plus through LibreLinkUp, Dexcom G6, G7 and ONE+ through Dexcom Share, Medtronic CareLink and Nightscout.
+
+## Home screen widgets
+
+Dulce has two widgets:
+
+- **Glucose**: your latest value in its range colour, with the trend arrow and how long ago the reading was. 2×2 by default; stretch it to 4×2 for the medium layout.
+- **Glucose chart**: the last 12 hours as a line over your target range, with the current reading underneath. 4×2 by default.
+
+Both have a refresh button. When a reading gets old, the widget says so with a warning instead of showing an old value as current.
+
+<Steps>
+<Step title="Open Dulce's settings">
+In Dulce, go to **Settings › Lock Screen and watch**.
+</Step>
+<Step title="Add the widget">
+Tap **Add widget to Home screen** or **Add chart widget**, then confirm. It appears on your home screen.
+</Step>
+</Steps>
+
+You can also touch and hold an empty spot on your home screen, tap **Widgets** and find Dulce.
+
+<Figure src="/guides/android/home-screen-widgets.webp" alt="An Android home screen with Dulce's two widgets: 7.2 mmol/L with a down arrow, 3 min ago, 73% in range, and the chart widget with the last 12 hours" caption="The Glucose and Glucose chart widgets on the home screen (emulator, sample data)." width={1080} height={2424} />
+
+**How widgets stay up to date:** with the live notification on, they update in the background with each new reading. With it off, they update while Dulce is open or when you tap the widget's refresh button.
+
+## Your glucose on the lock screen
+
+<Figure src="/guides/android/lock-screen-notification.webp" alt="An Android lock screen with Dulce's live notification: 8.8 mmol/L, steady arrow, last update 7:20 PM" caption="The live notification on the lock screen (emulator, sample data)." width={1080} height={2424} />
+
+The **live notification** is a quiet, ongoing notification that shows your latest reading, its arrow and the time of the last update. It sits on the lock screen and at the top of the notification shade, and updates with each new reading even when Dulce is closed.
+
+To turn it on: **Settings › Lock Screen and watch › Live notification**. You can pick how it looks in the notification design settings.
+
+If you don't see it on the lock screen, Android may have minimized it. Dulce tells you when that happens, and **Notification settings** on the same screen takes you to the system options to change it back.
+
+## The status bar chip
+
+<Figure src="/guides/android/status-bar-chip.webp" alt="An Android home screen with Dulce's status bar chip next to the clock showing a smiley, 8.8 and a steady arrow" caption="The status bar chip next to the clock (emulator, sample data)." width={1080} height={2424} />
+
+On phones with **Android 16** that support Live Updates, Dulce can also show a **status bar chip**: your number and arrow next to the clock, on every screen. Turn it on or off with **Status bar chip** in **Settings › Lock Screen and watch**.
+
+It isn't available on Samsung phones. One UI only shows Live Updates from apps Samsung allows, so on a Galaxy phone Dulce uses the live notification alone.
+
+## Quick Settings tile
+
+Dulce also has a free **Quick Settings tile**: swipe down from the top of the screen to see your glucose among your toggles. Add it with **Add Quick Settings tile** in the same settings screen.
+
+<AppCta title="Get Dulce" />
+
+## What's free and what's Pro
+
+| Feature | Free | Dulce Pro |
+| --- | --- | --- |
+| Home screen widgets | Yes | Yes |
+| Quick Settings tile | Yes | Yes |
+| Live notification on the lock screen | | Yes |
+| Status bar chip (Android 16) | | Yes |
+| Widgets updating in the background | | Yes |
+| Wear OS watch app | | Yes |
+
+Dulce Pro has a 14-day free trial. See <PageLink to="/pro">what Dulce Pro includes</PageLink>.
+
+## How fresh the number is
+
+FreeStyle Libre through LibreLinkUp gives about one reading a minute; Dexcom Share and CareLink about every 5 minutes. Every place shows how old the reading is.
+
+## On your watch too
+
+The same reading can go to your wrist: see <ArticleLink to="wear-os-glucose">glucose on a Galaxy Watch or Pixel Watch</ArticleLink>. Low and high alerts at your own limits come from the Dulce app as notifications, separately from the widget; our <ArticleLink to="alerts">alerts guide</ArticleLink> explains them.
+
+If Dulce can't connect to LibreLinkUp, see <ArticleLink to="librelinkup-not-working">LibreLinkUp not working</ArticleLink>.
+
+<Callout type="warning">
+Dulce shows readings your sensor already made. It is not a medical device and doesn't replace your sensor's app or alarms. Before you act on a number, confirm it with your sensor and follow your care team's plan.
+</Callout>

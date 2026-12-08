@@ -1,0 +1,84 @@
+Chi ha un FreeStyle Libre o un Dexcom e un telefono Android prima o poi si chiede la stessa cosa: come vedo la glicemia senza aprire un'app? Su Android ci sono tre posti che funzionano bene: un widget nella schermata Home, una notifica sulla schermata di blocco e, sui telefoni più recenti, un piccolo chip accanto all'ora. Dulce li offre tutti e tre con le letture del tuo Libre, Dexcom, Medtronic o Nightscout. In questa guida vedi come configurare ciascuno e cosa è gratuito.
+
+## In breve
+
+- **Widget nella schermata Home**: aggiungi il widget **Glicemia** o **Grafico glicemia** di Dulce. I widget sono gratuiti.
+- **Schermata di blocco**: attiva la **notifica in tempo reale** di Dulce. Tiene il numero, la freccia di tendenza e l'ultimo aggiornamento sulla schermata di blocco e nell'area notifiche. Fa parte di Dulce Pro.
+- **Accanto all'ora**: sui telefoni con Android 16 che lo supportano, il **chip nella barra di stato** mostra il tuo numero nella barra di stato su ogni schermata. Fa parte della notifica in tempo reale.
+
+Funzionano tutti con FreeStyle Libre 2, 3 e 3 Plus tramite LibreLinkUp, Dexcom G6, G7 e ONE+ tramite Dexcom Share, Medtronic CareLink e Nightscout.
+
+## Widget nella schermata Home
+
+Dulce ha due widget:
+
+- **Glicemia**: il tuo ultimo valore nel colore della sua zona, con la freccia di tendenza e quanto tempo fa è arrivata la lettura. È 2×2 di base; allargalo a 4×2 per il formato medio.
+- **Grafico glicemia**: le ultime 12 ore come una linea sopra il tuo range target, con la lettura attuale sotto. È 4×2 di base.
+
+Entrambi hanno un pulsante per aggiornare. Quando una lettura diventa vecchia, il widget lo segnala con un avviso invece di mostrare un valore vecchio come se fosse attuale.
+
+<Steps>
+<Step title="Apri le impostazioni di Dulce">
+In Dulce vai in **Impostazioni › Schermata di blocco e orologio**.
+</Step>
+<Step title="Aggiungi il widget">
+Tocca **Aggiungi widget alla schermata Home** o **Aggiungi widget grafico** e conferma. Il widget compare nella schermata Home.
+</Step>
+</Steps>
+
+Puoi anche tenere premuto su uno spazio vuoto della schermata Home, toccare **Widget** e cercare Dulce.
+
+<Figure src="/guides/android/home-screen-widgets.webp" alt="Schermata Home di Android con i due widget di Dulce: 7,2 mmol/L con freccia verso il basso, 3 min fa, 73% nell'intervallo, e il widget grafico con le ultime 12 ore" caption="I widget Glicemia e Grafico glicemia nella schermata Home (emulatore, dati di esempio)." width={1080} height={2424} />
+
+**Come restano aggiornati i widget:** con la notifica in tempo reale attiva, si aggiornano in background a ogni nuova lettura. Se è disattivata, si aggiornano mentre Dulce è aperta o quando tocchi il pulsante per aggiornare del widget.
+
+## La glicemia sulla schermata di blocco
+
+<Figure src="/guides/android/lock-screen-notification.webp" alt="Una schermata di blocco Android con la notifica in tempo reale di Dulce: 8,8 mmol/L, freccia stabile, ultimo aggiornamento alle 7:20 PM" caption="La notifica in tempo reale sulla schermata di blocco (emulatore, dati di esempio)." width={1080} height={2424} />
+
+La **notifica in tempo reale** è una notifica silenziosa e sempre presente che mostra la tua ultima lettura, la sua freccia e l'ora dell'ultimo aggiornamento. Resta sulla schermata di blocco e in cima all'area notifiche, e si aggiorna a ogni nuova lettura anche con Dulce chiusa.
+
+Per attivarla: **Impostazioni › Schermata di blocco e orologio › Notifica in tempo reale**. Puoi scegliere il suo aspetto nelle impostazioni di design della notifica.
+
+Se non la vedi sulla schermata di blocco, può darsi che Android l'abbia ridotta a icona. Dulce te lo segnala quando succede, e **Impostazioni notifica**, nella stessa schermata, ti porta alle opzioni di sistema per ripristinarla.
+
+## Il chip nella barra di stato
+
+<Figure src="/guides/android/status-bar-chip.webp" alt="Una schermata Home Android con il chip di Dulce nella barra di stato accanto all'ora: una faccina sorridente, 8,8 e una freccia stabile" caption="Il chip nella barra di stato accanto all'ora (emulatore, dati di esempio)." width={1080} height={2424} />
+
+Sui telefoni con **Android 16** che supportano i Live Updates, Dulce può mostrare anche un **chip nella barra di stato**: il tuo numero e la freccia accanto all'ora, su ogni schermata. Lo attivi o disattivi con **Chip nella barra di stato** in **Impostazioni › Schermata di blocco e orologio**.
+
+Non è disponibile sui telefoni Samsung. One UI mostra i Live Updates solo delle app autorizzate da Samsung, quindi su un Galaxy Dulce usa soltanto la notifica in tempo reale.
+
+## Riquadro delle Impostazioni rapide
+
+Dulce ha anche un **riquadro delle Impostazioni rapide** gratuito: scorri verso il basso dall'alto dello schermo per vedere la glicemia tra i tuoi interruttori. Lo aggiungi con **Aggiungi alle Impostazioni rapide** nella stessa schermata delle impostazioni.
+
+<AppCta title="Scarica Dulce" />
+
+## Cosa è gratuito e cosa è Pro
+
+| Funzione | Gratis | Dulce Pro |
+| --- | --- | --- |
+| Widget nella schermata Home | Sì | Sì |
+| Riquadro delle Impostazioni rapide | Sì | Sì |
+| Notifica in tempo reale sulla schermata di blocco | | Sì |
+| Chip nella barra di stato (Android 16) | | Sì |
+| Widget aggiornati in background | | Sì |
+| App per orologi Wear OS | | Sì |
+
+Dulce Pro ha 14 giorni di prova gratuita. Vedi <PageLink to="/pro">cosa include Dulce Pro</PageLink>.
+
+## Quanto è recente il numero
+
+Il FreeStyle Libre tramite LibreLinkUp dà circa una lettura al minuto; Dexcom Share e CareLink circa ogni 5 minuti. Ovunque compaia, vedi l'età della lettura.
+
+## Anche sull'orologio
+
+La stessa lettura può arrivarti al polso: guarda la <ArticleLink to="wear-os-glucose">glicemia su Galaxy Watch o Pixel Watch</ArticleLink>. Gli avvisi di glicemia bassa e alta, ai limiti che scegli tu, arrivano dall'app Dulce come notifiche, indipendentemente dal widget; la nostra <ArticleLink to="alerts">guida agli avvisi</ArticleLink> li spiega.
+
+Se Dulce non riesce a collegarsi a LibreLinkUp, leggi <ArticleLink to="librelinkup-not-working">LibreLinkUp non funziona</ArticleLink>.
+
+<Callout type="warning">
+Dulce mostra letture che il tuo sensore ha già fatto. Non è un dispositivo medico e non sostituisce l'app o gli allarmi del tuo sensore. Prima di agire in base a un numero, confermalo con il tuo sensore e segui il piano del tuo team diabetologico.
+</Callout>
