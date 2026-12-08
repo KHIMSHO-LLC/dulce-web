@@ -25,6 +25,7 @@ export default function GlobalNotFound() {
           </p>
           <Link
             href="/"
+            prefetch={false}
             style={{
               display: "inline-block",
               padding: "0.75rem 1.25rem",

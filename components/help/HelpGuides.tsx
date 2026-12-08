@@ -47,7 +47,7 @@ export async function HelpGuides({ locale, className }: { locale: AppLocale; cla
           return (
             <li key={a.id}>
               {/* Plain path: next-intl's Link with locale="en" would add an /en prefix that 308s. */}
-              <NextLink href={articlePath(a, lang)} hrefLang={lang} className="flex items-center gap-2 text-soft hover:text-ink">
+              <NextLink href={articlePath(a, lang)} prefetch={false} hrefLang={lang} className="flex items-center gap-2 text-soft hover:text-ink">
                 <ArrowUpRight className="h-4 w-4 shrink-0 text-ember" aria-hidden />
                 {pick(a.title, lang)}
               </NextLink>
