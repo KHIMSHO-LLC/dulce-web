@@ -1494,7 +1494,7 @@ export const ARTICLES: readonly Article[] = [
     category: "guide",
     author: "giorgi",
     datePublished: "2026-10-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-08",
     slug: {
       es: "alternativa-sweet-dreams",
       en: "sweet-dreams-alternative",

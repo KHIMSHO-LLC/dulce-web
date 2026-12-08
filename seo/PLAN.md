@@ -72,6 +72,12 @@ questions around them. Being the best answer means the product actually does it 
 
 ## Done
 
+- [x] 2026-12-08: Android on Google Play (store buttons, FAQ, JSON-LD, llms.txt: Giorgi's d472bbb). Follow-up branch
+      `feature/play-badge-official`: Google's official "Get it on Google Play" badge per language
+      (`public/badges/google-play-badge-<l>.png`, only the transparent margin trimmed) instead of a drawn button; Google
+      trademark line in the footer; home meta description says iPhone or Android (≤160); `glucose-apps-compared`
+      mentions the Play app and what is iPhone only. `/garmin` and `/chrome` stay App Store only until the Android
+      build that has those screens is live.
 - [x] 2026-12-07: SEO / AI-search audit fixes (branch `seo/2026-12-07`, NOT pushed): `/` and other English (x-default)
       pages no longer redirect by Accept-Language (only the switcher cookie; `/f/*` still follows the browser), small
       "view in your language" hint instead (`components/site/LanguageHint.tsx`); llms.txt English-only (<20 KB) +
