@@ -39,7 +39,7 @@
   },
   "home": {
     "title": "Libre- og Dexcom-glukose på Apple Watch og låseskjermen",
-    "description": "Se FreeStyle Libre-, Dexcom-, Medtronic- eller Nightscout-glukosen din på låseskjermen på iPhone, Apple Watch, Garmin og telefonene til familien din.",
+    "description": "FreeStyle Libre-, Dexcom-, Medtronic- eller Nightscout-glukosen din på iPhone eller Android: låseskjermen, Apple Watch, Wear OS, Garmin og familiens telefoner.",
     "hero": {
       "line1": "Glukosen din,",
       "line2": "alltid i syne.",
@@ -285,7 +285,7 @@
     "help": "Hjelp",
     "legal": "Juridisk",
     "disclaimer": "Dulce er ikke medisinsk utstyr. Den erstatter ikke sensorens alarmer eller vurderingen til behandlerne dine. Skjermene på denne siden viser eksempeldata.",
-    "trademarks": "FreeStyle Libre og LibreLinkUp er varemerker for Abbott. Apple Watch og Apple Helse er varemerker for Apple Inc. Garmin og Connect IQ er varemerker som tilhører Garmin Ltd. eller datterselskaper. Dulce er en uavhengig app.",
+    "trademarks": "FreeStyle Libre og LibreLinkUp er varemerker for Abbott. Apple Watch og Apple Helse er varemerker for Apple Inc. Garmin og Connect IQ er varemerker som tilhører Garmin Ltd. eller datterselskaper. Google Play, Google Play-logoen og Wear OS er varemerker for Google LLC. Dulce er en uavhengig app.",
     "copyright": "© {year} Dulce",
     "top": "Til toppen",
     "wordmark": "dulce",

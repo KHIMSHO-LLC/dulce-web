@@ -39,7 +39,7 @@
   },
   "home": {
     "title": "Libre & Dexcom glucose on Apple Watch and Lock Screen",
-    "description": "See your FreeStyle Libre, Dexcom, Medtronic or Nightscout glucose on the iPhone Lock Screen, Apple Watch, Garmin and your family's phones.",
+    "description": "See your FreeStyle Libre, Dexcom, Medtronic or Nightscout glucose on iPhone or Android: Lock Screen, Apple Watch, Wear OS, Garmin and your family's phones.",
     "hero": {
       "line1": "Your glucose,",
       "line2": "always in sight.",
@@ -285,7 +285,7 @@
     "help": "Help",
     "legal": "Legal",
     "disclaimer": "Dulce is not a medical device. It doesn't replace your sensor's alarms or your care team's judgment. Screens on this page show sample data.",
-    "trademarks": "FreeStyle Libre and LibreLinkUp are trademarks of Abbott. Apple Watch and Apple Health are trademarks of Apple Inc. Garmin and Connect IQ are trademarks of Garmin Ltd. or its subsidiaries. Dulce is an independent app.",
+    "trademarks": "FreeStyle Libre and LibreLinkUp are trademarks of Abbott. Apple Watch and Apple Health are trademarks of Apple Inc. Garmin and Connect IQ are trademarks of Garmin Ltd. or its subsidiaries. Google Play, the Google Play logo and Wear OS are trademarks of Google LLC. Dulce is an independent app.",
     "copyright": "© {year} Dulce: Glucose Tracker",
     "top": "Back to top",
     "wordmark": "dulce",

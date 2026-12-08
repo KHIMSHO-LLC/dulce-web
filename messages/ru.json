@@ -39,7 +39,7 @@
   },
   "home": {
     "title": "Глюкоза Libre и Dexcom на Apple Watch и экране блокировки",
-    "description": "Глюкоза FreeStyle Libre, Dexcom, Medtronic или Nightscout на экране блокировки iPhone, Apple Watch, часах Garmin и телефонах вашей семьи.",
+    "description": "Глюкоза FreeStyle Libre, Dexcom, Medtronic или Nightscout на iPhone и Android: экран блокировки, Apple Watch, Wear OS, часы Garmin и телефоны вашей семьи.",
     "hero": {
       "line1": "Ваша глюкоза",
       "line2": "всегда на виду.",
@@ -285,7 +285,7 @@
     "help": "Помощь",
     "legal": "Правовая информация",
     "disclaimer": "Dulce не является медицинским изделием. Приложение не заменяет сигналы сенсора или мнение вашей лечащей команды. На экранах этой страницы — примерные данные.",
-    "trademarks": "FreeStyle Libre и LibreLinkUp — товарные знаки Abbott. Apple Watch и Apple Здоровье — товарные знаки Apple Inc. Garmin и Connect IQ являются товарными знаками Garmin Ltd. или её дочерних компаний. Dulce — независимое приложение.",
+    "trademarks": "FreeStyle Libre и LibreLinkUp — товарные знаки Abbott. Apple Watch и Apple Здоровье — товарные знаки Apple Inc. Garmin и Connect IQ являются товарными знаками Garmin Ltd. или её дочерних компаний. Google Play, логотип Google Play и Wear OS — товарные знаки Google LLC. Dulce — независимое приложение.",
     "copyright": "© {year} Dulce",
     "top": "Наверх",
     "wordmark": "dulce",

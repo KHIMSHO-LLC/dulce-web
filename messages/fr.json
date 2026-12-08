@@ -39,7 +39,7 @@
   },
   "home": {
     "title": "glycémie Libre & Dexcom : Apple Watch et écran verrouillé",
-    "description": "Vois ta glycémie FreeStyle Libre, Dexcom, Medtronic ou Nightscout sur l'écran verrouillé de l'iPhone, l'Apple Watch, Garmin et le téléphone de ta famille.",
+    "description": "Ta glycémie FreeStyle Libre, Dexcom, Medtronic ou Nightscout sur iPhone ou Android : écran verrouillé, Apple Watch, Wear OS, Garmin et téléphone de ta famille.",
     "hero": {
       "line1": "Ta glycémie,",
       "line2": "toujours sous les yeux.",
@@ -285,7 +285,7 @@
     "help": "Aide",
     "legal": "Mentions légales",
     "disclaimer": "Dulce n'est pas un dispositif médical. Il ne remplace ni les alarmes de ton capteur ni l'avis de ton équipe soignante. Les écrans de cette page montrent des données d'exemple.",
-    "trademarks": "FreeStyle Libre et LibreLinkUp sont des marques d'Abbott. Apple Watch et Apple Santé sont des marques d'Apple Inc. Garmin et Connect IQ sont des marques de Garmin Ltd. ou de ses filiales. Dulce est une app indépendante.",
+    "trademarks": "FreeStyle Libre et LibreLinkUp sont des marques d'Abbott. Apple Watch et Apple Santé sont des marques d'Apple Inc. Garmin et Connect IQ sont des marques de Garmin Ltd. ou de ses filiales. Google Play, le logo Google Play et Wear OS sont des marques de Google LLC. Dulce est une app indépendante.",
     "copyright": "© {year} Dulce",
     "top": "Retour en haut",
     "wordmark": "dulce",

@@ -39,7 +39,7 @@
   },
   "home": {
     "title": "glucosa de Libre y Dexcom en Apple Watch y bloqueo",
-    "description": "Mira tu glucosa de FreeStyle Libre, Dexcom, Medtronic o Nightscout en la pantalla de bloqueo del iPhone, el Apple Watch, Garmin y el móvil de tu familia.",
+    "description": "Tu glucosa de FreeStyle Libre, Dexcom, Medtronic o Nightscout en iPhone o Android: pantalla de bloqueo, Apple Watch, Wear OS, Garmin y el móvil de tu familia.",
     "hero": {
       "line1": "Tu glucosa,",
       "line2": "siempre a la vista.",
@@ -285,7 +285,7 @@
     "help": "Ayuda",
     "legal": "Legal",
     "disclaimer": "Dulce no es un dispositivo médico. No sustituye las alarmas de tu sensor ni el criterio de tu equipo sanitario. Las pantallas de esta página muestran datos de ejemplo.",
-    "trademarks": "FreeStyle Libre y LibreLinkUp son marcas de Abbott. Apple Watch y Apple Salud son marcas de Apple Inc. Garmin y Connect IQ son marcas de Garmin Ltd. o de sus filiales. Dulce es una app independiente.",
+    "trademarks": "FreeStyle Libre y LibreLinkUp son marcas de Abbott. Apple Watch y Apple Salud son marcas de Apple Inc. Garmin y Connect IQ son marcas de Garmin Ltd. o de sus filiales. Google Play, el logotipo de Google Play y Wear OS son marcas de Google LLC. Dulce es una app independiente.",
     "copyright": "© {year} Dulce",
     "top": "Volver arriba",
     "wordmark": "dulce",
