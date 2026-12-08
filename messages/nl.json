@@ -1067,7 +1067,7 @@
         "body": "Het horloge toont een code van 6 tekens en, op kleurenschermen, een QR-code."
       },
       {
-        "title": "Open Dulce op je iPhone",
+        "title": "Open Dulce op je telefoon",
         "body": "Ga naar Instellingen › Garmin-horloge."
       },
       {
@@ -1153,7 +1153,7 @@
     "faq": [
       {
         "q": "Werkt Dulce op Garmin-horloges?",
-        "a": "Ja. Dulce heeft een horloge-app met een glance en een complicatie, een wijzerplaat en een gegevensveld in de Garmin Connect IQ Store. Ze tonen de glucose die Dulce op je iPhone bereikt."
+        "a": "Ja. Dulce heeft een horloge-app met een glance en een complicatie, een wijzerplaat en een gegevensveld in de Garmin Connect IQ Store. Ze tonen de glucose die Dulce op je telefoon bereikt."
       },
       {
         "q": "Heb ik Dulce Pro nodig voor Garmin?",
@@ -1183,7 +1183,7 @@
     "guidesTitle": "Garmin-gidsen",
     "cta": {
       "title": "Dulce om je pols, ook op Garmin.",
-      "subtitle": "Dulce is gratis in de App Store. Garmin-horloges horen bij Dulce Pro, met 14 dagen gratis proberen."
+      "subtitle": "Dulce is gratis op iPhone en Android. Garmin-horloges horen bij Dulce Pro, die je gratis kunt proberen."
     },
     "proLink": "Wat Dulce Pro bevat",
     "disclaimer": "Garmin, Connect IQ, fēnix, epix, Forerunner, Venu, vívoactive, Instinct, Enduro, MARQ, Descent, Approach, D2 en Edge zijn handelsmerken van Garmin Ltd. of haar dochterondernemingen. Dulce is onafhankelijk en niet verbonden aan of goedgekeurd door Garmin. Dulce is geen medisch hulpmiddel en vervangt de alarmen van je sensor niet. Afbeeldingen van horloges komen uit de simulator van Garmin met voorbeeldgegevens."
@@ -1273,7 +1273,7 @@
     ],
     "cta": {
       "title": "Je glucose, waar je werkt.",
-      "subtitle": "Dulce is gratis in de App Store. Chrome op een computer hoort bij Dulce Pro, met 14 dagen gratis proberen."
+      "subtitle": "Dulce is gratis op iPhone en Android. Chrome op een computer hoort bij Dulce Pro, die je gratis kunt proberen."
     },
     "disclaimer": "Chrome en Chrome Web Store zijn handelsmerken van Google LLC. Microsoft Edge is een handelsmerk van Microsoft Corporation. Brave is een handelsmerk van Brave Software, Inc. Dulce is onafhankelijk en niet verbonden aan of goedgekeurd door hen. Dulce is geen medisch hulpmiddel en vervangt de alarmen van je sensor niet. De afbeeldingen tonen voorbeeldgegevens."
   },

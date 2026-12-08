@@ -1067,7 +1067,7 @@
         "body": "Klokken viser en kode på 6 tegn og, på fargeskjermer, en QR-kode."
       },
       {
-        "title": "Åpne Dulce på iPhone",
+        "title": "Åpne Dulce på telefonen",
         "body": "Gå til Innstillinger › Garmin-klokke."
       },
       {
@@ -1153,7 +1153,7 @@
     "faq": [
       {
         "q": "Virker Dulce på Garmin-klokker?",
-        "a": "Ja. Dulce har en klokkeapp med glance og komplikasjon, en urskive og et datafelt i Garmin Connect IQ Store. De viser glukosen som når Dulce på iPhonen din."
+        "a": "Ja. Dulce har en klokkeapp med glance og komplikasjon, en urskive og et datafelt i Garmin Connect IQ Store. De viser glukosen som når Dulce på telefonen din."
       },
       {
         "q": "Trenger jeg Dulce Pro for Garmin?",
@@ -1183,7 +1183,7 @@
     "guidesTitle": "Garmin-guider",
     "cta": {
       "title": "Dulce på håndleddet, også på Garmin.",
-      "subtitle": "Dulce er gratis i App Store. Garmin-klokker er en del av Dulce Pro, med 14 dagers gratis prøveperiode."
+      "subtitle": "Dulce er gratis på iPhone og Android. Garmin-klokker er en del av Dulce Pro, med gratis prøveperiode."
     },
     "proLink": "Hva Dulce Pro inneholder",
     "disclaimer": "Garmin, Connect IQ, fēnix, epix, Forerunner, Venu, vívoactive, Instinct, Enduro, MARQ, Descent, Approach, D2 og Edge er varemerker som tilhører Garmin Ltd. eller datterselskaper. Dulce er uavhengig og ikke tilknyttet eller godkjent av Garmin. Dulce er ikke medisinsk utstyr og erstatter ikke sensorens alarmer. Klokkebildene er fra Garmins simulator med eksempeldata."
@@ -1273,7 +1273,7 @@
     ],
     "cta": {
       "title": "Glukosen din, der du jobber.",
-      "subtitle": "Dulce er gratis i App Store. Chrome på en datamaskin er en del av Dulce Pro, med 14 dagers gratis prøveperiode."
+      "subtitle": "Dulce er gratis på iPhone og Android. Chrome på en datamaskin er en del av Dulce Pro, med gratis prøveperiode."
     },
     "disclaimer": "Chrome og Chrome Nettmarked er varemerker for Google LLC. Microsoft Edge er et varemerke for Microsoft Corporation. Brave er et varemerke for Brave Software, Inc. Dulce er uavhengig og ikke tilknyttet eller godkjent av dem. Dulce er ikke medisinsk utstyr og erstatter ikke sensorens alarmer. Bildene viser eksempeldata."
   },

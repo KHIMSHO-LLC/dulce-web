@@ -1067,7 +1067,7 @@
         "body": "Часы покажут код из 6 символов, а на цветных экранах ещё и QR-код."
       },
       {
-        "title": "Откройте Dulce на iPhone",
+        "title": "Откройте Dulce на телефоне",
         "body": "Перейдите в Настройки › Часы Garmin."
       },
       {
@@ -1153,7 +1153,7 @@
     "faq": [
       {
         "q": "Работает ли Dulce на часах Garmin?",
-        "a": "Да. В Garmin Connect IQ Store есть приложение Dulce для часов с быстрым просмотром и расширением, циферблат и поле данных. Они показывают глюкозу, которая доходит до Dulce на вашем iPhone."
+        "a": "Да. В Garmin Connect IQ Store есть приложение Dulce для часов с быстрым просмотром и расширением, циферблат и поле данных. Они показывают глюкозу, которая доходит до Dulce на вашем телефоне."
       },
       {
         "q": "Нужен ли Dulce Pro для Garmin?",
@@ -1183,7 +1183,7 @@
     "guidesTitle": "Руководства по Garmin",
     "cta": {
       "title": "Dulce на запястье, в том числе на Garmin.",
-      "subtitle": "Dulce бесплатно в App Store. Часы Garmin входят в Dulce Pro, 14 дней бесплатно."
+      "subtitle": "Dulce бесплатно на iPhone и Android. Часы Garmin входят в Dulce Pro, есть бесплатный пробный период."
     },
     "proLink": "Что входит в Dulce Pro",
     "disclaimer": "Garmin, Connect IQ, fēnix, epix, Forerunner, Venu, vívoactive, Instinct, Enduro, MARQ, Descent, Approach, D2 и Edge являются товарными знаками Garmin Ltd. или её дочерних компаний. Dulce независимо и не связано с Garmin и не одобрено компанией. Dulce не является медицинским изделием и не заменяет сигналы вашего сенсора. Изображения часов получены в симуляторе Garmin с примерными данными."
@@ -1273,7 +1273,7 @@
     ],
     "cta": {
       "title": "Ваша глюкоза там, где вы работаете.",
-      "subtitle": "Dulce бесплатно в App Store. Chrome на компьютере входит в Dulce Pro, 14 дней бесплатно."
+      "subtitle": "Dulce бесплатно на iPhone и Android. Chrome на компьютере входит в Dulce Pro, есть бесплатный пробный период."
     },
     "disclaimer": "Chrome и Chrome Web Store — товарные знаки Google LLC. Microsoft Edge — товарный знак Microsoft Corporation. Brave — товарный знак Brave Software, Inc. Dulce — независимый продукт, не связанный с ними и не одобренный ими. Dulce не является медицинским изделием и не заменяет оповещения вашего сенсора. На снимках — примерные данные."
   },

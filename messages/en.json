@@ -1067,7 +1067,7 @@
         "body": "The watch shows a 6-character code and, on colour screens, a QR code."
       },
       {
-        "title": "Open Dulce on your iPhone",
+        "title": "Open Dulce on your phone",
         "body": "Go to Settings › Garmin watch."
       },
       {
@@ -1153,7 +1153,7 @@
     "faq": [
       {
         "q": "Does Dulce work on Garmin watches?",
-        "a": "Yes. Dulce has a watch app with a glance and a complication, a watch face and a data field in the Garmin Connect IQ Store. They show the glucose that reaches Dulce on your iPhone."
+        "a": "Yes. Dulce has a watch app with a glance and a complication, a watch face and a data field in the Garmin Connect IQ Store. They show the glucose that reaches Dulce on your phone."
       },
       {
         "q": "Do I need Dulce Pro for Garmin?",
@@ -1183,7 +1183,7 @@
     "guidesTitle": "Garmin guides",
     "cta": {
       "title": "Dulce on your wrist, on Garmin too.",
-      "subtitle": "Dulce is free on the App Store. Garmin watches are part of Dulce Pro, with a 14-day free trial."
+      "subtitle": "Dulce is free on iPhone and Android. Garmin watches are part of Dulce Pro, with a free trial."
     },
     "proLink": "What Dulce Pro includes",
     "disclaimer": "Garmin, Connect IQ, fēnix, epix, Forerunner, Venu, vívoactive, Instinct, Enduro, MARQ, Descent, Approach, D2 and Edge are trademarks of Garmin Ltd. or its subsidiaries. Dulce is independent and not affiliated with or endorsed by Garmin. Dulce is not a medical device and does not replace your sensor's alarms. Watch images are from Garmin's simulator with sample data."
@@ -1273,7 +1273,7 @@
     ],
     "cta": {
       "title": "Your glucose, where you work.",
-      "subtitle": "Dulce is free on the App Store. Chrome on a computer is part of Dulce Pro, with a 14-day free trial."
+      "subtitle": "Dulce is free on iPhone and Android. Chrome on a computer is part of Dulce Pro, with a free trial."
     },
     "disclaimer": "Chrome and Chrome Web Store are trademarks of Google LLC. Microsoft Edge is a trademark of Microsoft Corporation. Brave is a trademark of Brave Software, Inc. Dulce is independent and not affiliated with or endorsed by them. Dulce is not a medical device and does not replace your sensor's alarms. Screenshots show sample data."
   },

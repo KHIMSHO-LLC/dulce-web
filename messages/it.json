@@ -1067,7 +1067,7 @@
         "body": "L'orologio mostra un codice di 6 caratteri e, sugli schermi a colori, un codice QR."
       },
       {
-        "title": "Apri Dulce sul tuo iPhone",
+        "title": "Apri Dulce sul tuo telefono",
         "body": "Vai in Impostazioni › Orologio Garmin."
       },
       {
@@ -1153,7 +1153,7 @@
     "faq": [
       {
         "q": "Dulce funziona sugli orologi Garmin?",
-        "a": "Sì. Dulce ha un'app per l'orologio con glance e complicazione, un quadrante e un campo dati nel Connect IQ Store di Garmin. Mostrano la glicemia che arriva a Dulce sul tuo iPhone."
+        "a": "Sì. Dulce ha un'app per l'orologio con glance e complicazione, un quadrante e un campo dati nel Connect IQ Store di Garmin. Mostrano la glicemia che arriva a Dulce sul tuo telefono."
       },
       {
         "q": "Mi serve Dulce Pro per Garmin?",
@@ -1183,7 +1183,7 @@
     "guidesTitle": "Guide su Garmin",
     "cta": {
       "title": "Dulce al polso, anche su Garmin.",
-      "subtitle": "Dulce è gratis sull'App Store. Gli orologi Garmin fanno parte di Dulce Pro, con 14 giorni di prova gratuita."
+      "subtitle": "Dulce è gratis su iPhone e Android. Gli orologi Garmin fanno parte di Dulce Pro, con una prova gratuita."
     },
     "proLink": "Cosa include Dulce Pro",
     "disclaimer": "Garmin, Connect IQ, fēnix, epix, Forerunner, Venu, vívoactive, Instinct, Enduro, MARQ, Descent, Approach, D2 ed Edge sono marchi di Garmin Ltd. o delle sue consociate. Dulce è indipendente e non è affiliata a Garmin né approvata da Garmin. Dulce non è un dispositivo medico e non sostituisce gli allarmi del tuo sensore. Le immagini dell'orologio provengono dal simulatore di Garmin con dati di esempio."
@@ -1273,7 +1273,7 @@
     ],
     "cta": {
       "title": "La tua glicemia, dove lavori.",
-      "subtitle": "Dulce è gratis sull’App Store. Chrome su un computer fa parte di Dulce Pro, con 14 giorni di prova gratuita."
+      "subtitle": "Dulce è gratis su iPhone e Android. Chrome su un computer fa parte di Dulce Pro, con una prova gratuita."
     },
     "disclaimer": "Chrome e Chrome Web Store sono marchi di Google LLC. Microsoft Edge è un marchio di Microsoft Corporation. Brave è un marchio di Brave Software, Inc. Dulce è indipendente e non è affiliata né approvata da loro. Dulce non è un dispositivo medico e non sostituisce gli allarmi del tuo sensore. Le schermate mostrano dati di esempio."
   },
