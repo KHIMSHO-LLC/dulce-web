@@ -10,6 +10,10 @@
     "openMenu": "Menü öffnen",
     "closeMenu": "Menü schließen",
     "download": "Laden",
+    "storesTitle": "Hol dir Dulce",
+    "storesSub": "Kostenlos für iPhone und Android.",
+    "storesScan": "Oder mit der Handykamera scannen",
+    "storesClose": "Schließen",
     "home": "Start",
     "skipToContent": "Zum Inhalt springen",
     "sections": {
@@ -47,7 +51,7 @@
       "sub": "Dein Wert auf dem Sperrbildschirm, am Handgelenk und auf dem Handy deiner Familie. Ohne eine App zu öffnen.",
       "cta": "Kostenlos laden",
       "qrOpen": "QR-Code zum Laden anzeigen",
-      "qrCaption": "Mit dem iPhone scannen und Dulce laden.",
+      "qrCaption": "Scanne ihn mit deinem iPhone oder Android-Handy, um Dulce zu laden.",
       "made": "Gemacht von jemandem mit Typ-1-Diabetes, für alle, die ihn jeden Tag erleben.",
       "watchTile": "Dulce auf der Apple Watch ansehen",
       "phoneAlt": "Startbildschirm von Dulce mit Glukose im Zielbereich und dem Verlauf der letzten 12 Stunden"
@@ -275,12 +279,12 @@
     "download": {
       "title": "Dein Wert,\nwo immer du hinschaust.",
       "sub": "Kostenlos im App Store und bei Google Play. Dulce Pro kannst du 14 Tage testen.",
-      "qr": "Mit dem iPhone scannen"
+      "qr": "Mit dem Handy scannen"
     },
     "guideLink": "Zur Anleitung"
   },
   "footer": {
-    "scan": "Scanne den Code, um Dulce auf deinem iPhone zu laden.",
+    "scan": "Scanne den Code, um Dulce auf dein iPhone oder Android-Handy zu laden.",
     "onPage": "Auf dieser Seite",
     "help": "Hilfe",
     "legal": "Rechtliches",

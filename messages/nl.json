@@ -10,6 +10,10 @@
     "openMenu": "Menu openen",
     "closeMenu": "Menu sluiten",
     "download": "Downloaden",
+    "storesTitle": "Download Dulce",
+    "storesSub": "Gratis op iPhone en Android.",
+    "storesScan": "Of scan met de camera van je telefoon",
+    "storesClose": "Sluiten",
     "home": "Home",
     "skipToContent": "Naar de inhoud",
     "sections": {
@@ -47,7 +51,7 @@
       "sub": "Je waarde op het toegangsscherm, om je pols en op de telefoon van je familie. Zonder een app te openen.",
       "cta": "Gratis downloaden",
       "qrOpen": "QR-code tonen om te downloaden",
-      "qrCaption": "Scan met je iPhone om Dulce te downloaden.",
+      "qrCaption": "Scan met je iPhone of Android-telefoon om Dulce te downloaden.",
       "made": "Gemaakt door iemand met diabetes type 1, voor iedereen die er elke dag mee leeft.",
       "watchTile": "Bekijk Dulce op de Apple Watch",
       "phoneAlt": "Startscherm van Dulce met glucose binnen bereik en de grafiek van de laatste 12 uur"
@@ -275,12 +279,12 @@
     "download": {
       "title": "Je waarde,\nwaar je ook kijkt.",
       "sub": "Gratis in de App Store en op Google Play. Dulce Pro kun je 14 dagen proberen.",
-      "qr": "Scan met je iPhone"
+      "qr": "Scan met je telefoon"
     },
     "guideLink": "Lees de gids"
   },
   "footer": {
-    "scan": "Scan de code om Dulce op je iPhone te downloaden.",
+    "scan": "Scan de code om Dulce op je iPhone of Android-telefoon te downloaden.",
     "onPage": "Op deze pagina",
     "help": "Hulp",
     "legal": "Juridisch",

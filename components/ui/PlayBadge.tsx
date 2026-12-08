@@ -31,7 +31,15 @@ type Props = {
   locale: AppLocale;
   className?: string;
   fullWidth?: boolean;
+  /** Fill the width it is given (StoreBadges uses this to keep both badges the same height). */
+  fluid?: boolean;
 };
+
+/** Width / height of each language's artwork. */
+export function playBadgeRatio(locale: AppLocale): number {
+  const [w, h] = BADGE_SIZE[locale];
+  return w / h;
+}
 
 /**
  * Official "Get it on Google Play" badge (Google's PNG per language, from
@@ -42,7 +50,7 @@ type Props = {
  * clear space around it comes from the surrounding gap. Norwegian uses Google's `no` file.
  * The footer carries Google's trademark line.
  */
-export function PlayBadge({ campaign, locale, className, fullWidth }: Props) {
+export function PlayBadge({ campaign, locale, className, fullWidth, fluid }: Props) {
   const [w, h] = BADGE_SIZE[locale];
   return (
     <a
@@ -52,8 +60,10 @@ export function PlayBadge({ campaign, locale, className, fullWidth }: Props) {
         "inline-flex items-center transition-transform duration-150 hover:scale-[1.02] active:scale-[0.98]",
         "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 rounded-[10px]",
         fullWidth && "w-full justify-center",
+        fluid && "min-w-0",
         className,
       )}
+      style={fluid ? { flex: `${w / h} 1 0%` } : undefined}
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
@@ -62,7 +72,7 @@ export function PlayBadge({ campaign, locale, className, fullWidth }: Props) {
         aria-hidden
         width={w}
         height={h}
-        className="h-[50px] w-auto"
+        className={fluid ? "h-auto w-full" : "h-[50px] w-auto"}
       />
     </a>
   );

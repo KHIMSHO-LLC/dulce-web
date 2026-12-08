@@ -58,7 +58,7 @@ export async function SiteFooter() {
           <div className="flex items-start gap-4">
             <div className="shrink-0 rounded-[14px] bg-[#f6f0ea] p-2">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/appstore-qr.svg" alt="" width={84} height={84} className="h-[84px] w-[84px]" />
+              <img src="/get-qr.svg" alt="" width={84} height={84} className="h-[84px] w-[84px]" />
             </div>
             <p className="max-w-[22ch] pt-1 text-label text-soft">{t("scan")}</p>
           </div>

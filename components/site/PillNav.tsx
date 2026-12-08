@@ -5,7 +5,9 @@ import { useLocale, useTranslations } from "next-intl";
 import { X } from "lucide-react";
 import { Link, usePathname } from "@/i18n/navigation";
 import { supportMailto } from "@/lib/supportMailto";
-import { useStoreHref } from "@/components/site/useStoreHref";
+import { phoneStore, useStoreHref } from "@/components/site/useStoreHref";
+import { StoreChoice, addStoreChoiceIn } from "@/components/site/StoreChoice";
+import { StoreBadges } from "@/components/ui/StoreBadges";
 import { SECTION, homeSection } from "@/lib/site";
 import type { AppLocale } from "@/i18n/routing";
 import { cn } from "@/lib/utils/cn";
@@ -24,6 +26,9 @@ const useIsoLayoutEffect = typeof window === "undefined" ? useEffect : useLayout
  * (menu, mark, download). Opening plays one morph: the page dims, the pill
  * stretches into a bar, grows into a card, the links rise in, and a round
  * close button takes the pill's place. Closing runs it backwards, faster.
+ * On a computer or tablet, Download plays the same morph into the store card
+ * (both badges and one QR for either phone); on a phone it goes straight to
+ * that phone's store.
  */
 export function PillNav() {
   const t = useTranslations("nav");
@@ -36,13 +41,17 @@ export function PillNav() {
   const locale = useLocale();
   const pathname = usePathname();
   const onHome = pathname === "/";
-  const [open, setOpen] = useState(false);
+  const [panel, setPanel] = useState<null | "menu" | "stores">(null);
+  const open = panel !== null;
   const [tucked, setTucked] = useState(false);
   const cardId = useId();
 
   const shellRef = useRef<HTMLDivElement>(null);
   const pillRef = useRef<HTMLDivElement>(null);
   const cardRef = useRef<HTMLDivElement>(null);
+  const storeCardRef = useRef<HTMLDivElement>(null);
+  const storeTlRef = useRef<gsap.core.Timeline | null>(null);
+  const downloadRef = useRef<HTMLAnchorElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
   const toggleRef = useRef<HTMLButtonElement>(null);
   const backdropRef = useRef<HTMLDivElement>(null);
@@ -64,26 +73,17 @@ export function PillNav() {
     const shell = shellRef.current;
     const pill = pillRef.current;
     const card = cardRef.current;
+    const storeCard = storeCardRef.current;
     const close = closeRef.current;
     const backdrop = backdropRef.current;
-    if (!shell || !pill || !card || !close || !backdrop) return;
+    if (!shell || !pill || !card || !storeCard || !close || !backdrop) return;
 
-    const build = () => {
-      const progress = tlRef.current?.progress() ?? 0;
-      tlRef.current?.kill();
-      const pillW = pill.scrollWidth;
-      const cardW = Math.min(window.innerWidth * 0.92, 384);
-      card.style.width = `${cardW}px`;
-      const cardH = Math.min(card.scrollHeight, window.innerHeight - LIFT - 48);
-      const items = card.querySelectorAll<HTMLElement>("[data-item]");
-      const fast = prefersReducedMotion();
-
-      gsap.set(shell, { width: pillW, height: PILL_H, borderRadius: PILL_H / 2, y: 0, xPercent: -50 });
-      gsap.set(card, { autoAlpha: 0 });
-      gsap.set(items, { autoAlpha: 0, y: 14 });
-      gsap.set(close, { autoAlpha: 0, scale: 0.6 });
-      gsap.set(backdrop, { autoAlpha: 0 });
-
+    // One morph, two destinations: the menu card or the store card.
+    const morph = (target: HTMLElement, maxW: number, fill: (tl: gsap.core.Timeline) => void) => {
+      const cardW = Math.min(window.innerWidth * 0.92, maxW);
+      target.style.width = `${cardW}px`;
+      const cardH = Math.min(target.scrollHeight, window.innerHeight - LIFT - 48);
+      gsap.set(target, { autoAlpha: 0 });
       const tl = gsap.timeline({ paused: true, defaults: { ease: "power3.inOut" } });
       tl.to(backdrop, { autoAlpha: 1, duration: 0.4 }, 0)
         .to(pill, { autoAlpha: 0, duration: 0.14, ease: "power1.out" }, 0)
@@ -91,12 +91,29 @@ export function PillNav() {
         .to(shell, { width: cardW, duration: 0.3 }, 0.04)
         // Stage two: the bar grows into the card and lifts to clear the close button.
         .to(shell, { height: cardH, borderRadius: 30, y: -LIFT, duration: 0.42 }, 0.3)
-        .set(card, { autoAlpha: 1 }, 0.5)
-        .to(items, { autoAlpha: 1, y: 0, duration: 0.36, stagger: 0.03, ease: "power3.out" }, 0.52)
+        .set(target, { autoAlpha: 1 }, 0.5)
         .to(close, { autoAlpha: 1, scale: 1, duration: 0.32, ease: "back.out(2.2)" }, 0.56);
-      if (fast) tl.timeScale(4);
-      tl.progress(progress);
-      tlRef.current = tl;
+      fill(tl);
+      if (prefersReducedMotion()) tl.timeScale(4);
+      return tl;
+    };
+
+    const build = () => {
+      const progress = tlRef.current?.progress() ?? 0;
+      const storeProgress = storeTlRef.current?.progress() ?? 0;
+      tlRef.current?.kill();
+      storeTlRef.current?.kill();
+      const pillW = pill.scrollWidth;
+      gsap.set(shell, { width: pillW, height: PILL_H, borderRadius: PILL_H / 2, y: 0, xPercent: -50 });
+      gsap.set(close, { autoAlpha: 0, scale: 0.6 });
+      gsap.set(backdrop, { autoAlpha: 0 });
+
+      const items = card.querySelectorAll<HTMLElement>("[data-item]");
+      gsap.set(items, { autoAlpha: 0, y: 14 });
+      tlRef.current = morph(card, 384, (tl) =>
+        tl.to(items, { autoAlpha: 1, y: 0, duration: 0.36, stagger: 0.03, ease: "power3.out" }, 0.52),
+      ).progress(progress);
+      storeTlRef.current = morph(storeCard, 400, (tl) => addStoreChoiceIn(tl, storeCard, 0.5)).progress(storeProgress);
     };
     build();
     const onResize = () => build();
@@ -104,26 +121,50 @@ export function PillNav() {
     return () => {
       window.removeEventListener("resize", onResize);
       tlRef.current?.kill();
+      storeTlRef.current?.kill();
     };
   }, [locale]);
 
+  // Which card is showing; closing reverses the one that was open, and focus
+  // goes back to the pill once it is visible again (end of the reverse).
+  const shown = useRef<null | "menu" | "stores">(null);
+  const focusAfter = useRef<HTMLElement | null>(null);
   useEffect(() => {
-    const tl = tlRef.current;
-    if (!tl) return;
-    if (open) tl.timeScale(prefersReducedMotion() ? 4 : 1).play();
-    else tl.timeScale(prefersReducedMotion() ? 4 : 1.6).reverse();
-  }, [open]);
+    const fast = prefersReducedMotion();
+    const tlFor = (p: "menu" | "stores") => (p === "menu" ? tlRef.current : storeTlRef.current);
+    if (panel) {
+      tlFor(panel)?.timeScale(fast ? 4 : 1).play();
+      shown.current = panel;
+    } else if (shown.current) {
+      const tl = tlFor(shown.current);
+      tl?.eventCallback("onReverseComplete", () => {
+        focusAfter.current?.focus();
+        focusAfter.current = null;
+      });
+      // The store card's entrance is longer (badges, QR scan), so it leaves faster.
+      tl?.timeScale(fast ? 4 : shown.current === "stores" ? 2.6 : 1.6).reverse();
+    }
+  }, [panel]);
 
   const close = useCallback((returnFocus = true) => {
-    setOpen(false);
-    if (returnFocus) window.setTimeout(() => toggleRef.current?.focus(), 60);
+    focusAfter.current = returnFocus ? (shown.current === "stores" ? downloadRef.current : toggleRef.current) : null;
+    setPanel(null);
   }, []);
+
+  const onDownload = (e: React.MouseEvent) => {
+    if (phoneStore()) return; // a phone: straight to its store
+    e.preventDefault();
+    setPanel("stores");
+  };
 
   useEffect(() => {
     if (!open) return;
     const id = window.setTimeout(
-      () => cardRef.current?.querySelector<HTMLElement>("a,button")?.focus({ preventScroll: true }),
-      500,
+      () =>
+        (panel === "stores" ? storeCardRef : cardRef).current
+          ?.querySelector<HTMLElement>("a,button")
+          ?.focus({ preventScroll: true }),
+      700, // after the card turns visible at 0.5 s (a hidden element can't take focus)
     );
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && close();
     window.addEventListener("keydown", onKey);
@@ -131,7 +172,7 @@ export function PillNav() {
       window.clearTimeout(id);
       window.removeEventListener("keydown", onKey);
     };
-  }, [open, close]);
+  }, [open, panel, close]);
 
   // Step aside while the footer wordmark (the page's last image) is in view.
   useEffect(() => {
@@ -191,10 +232,10 @@ export function PillNav() {
             <button
               ref={toggleRef}
               type="button"
-              aria-expanded={open}
+              aria-expanded={panel === "menu"}
               aria-controls={cardId}
               aria-label={t("openMenu")}
-              onClick={() => setOpen(true)}
+              onClick={() => setPanel("menu")}
               className="grid h-11 w-11 cursor-pointer place-items-center rounded-full transition-colors hover:bg-black/5"
             >
               <span className="relative block h-3 w-5" aria-hidden>
@@ -211,7 +252,11 @@ export function PillNav() {
               <DropMark className="h-6" />
             </Link>
             <a
+              ref={downloadRef}
               href={storeHref}
+              onClick={onDownload}
+              aria-haspopup="dialog"
+              aria-expanded={panel === "stores"}
               className="ml-1 inline-flex h-11 items-center whitespace-nowrap rounded-full bg-[#1b1714] px-5 text-label font-semibold text-ink transition-[background-color,transform] duration-200 hover:bg-black active:translate-y-px"
             >
               {t("download")}
@@ -222,7 +267,7 @@ export function PillNav() {
           <div
             ref={cardRef}
             id={cardId}
-            inert={!open}
+            inert={panel !== "menu"}
             data-lenis-prevent
             className="no-scrollbar invisible absolute left-0 top-0 max-h-full overflow-y-auto p-6 opacity-0"
           >
@@ -297,13 +342,20 @@ export function PillNav() {
               <LanguageSwitcher tone="light" />
             </div>
 
-            <a
-              data-item
-              href={storeHref}
-              className="mt-5 flex h-12 w-full items-center justify-center rounded-full bg-[#1b1714] text-label font-semibold text-ink transition-colors hover:bg-black"
-            >
-              {t("download")}
-            </a>
+            <div data-item className="mt-5">
+              <StoreBadges campaign="web_header" locale={locale as AppLocale} />
+            </div>
+          </div>
+
+          {/* Open: the store card (computer and tablet) */}
+          <div
+            ref={storeCardRef}
+            role="dialog"
+            aria-label={t("storesTitle")}
+            inert={panel !== "stores"}
+            className="invisible absolute left-0 top-0 p-6 opacity-0"
+          >
+            <StoreChoice campaign="web_header" />
           </div>
         </div>
 
@@ -311,7 +363,7 @@ export function PillNav() {
         <button
           ref={closeRef}
           type="button"
-          aria-label={t("closeMenu")}
+          aria-label={panel === "stores" ? t("storesClose") : t("closeMenu")}
           onClick={() => close()}
           tabIndex={open ? 0 : -1}
           className="invisible absolute bottom-0.5 left-1/2 -ml-6 grid h-12 w-12 cursor-pointer place-items-center rounded-full border border-white/15 bg-[#1d1916]/90 text-ink opacity-0 backdrop-blur transition-colors hover:bg-[#29241f]"

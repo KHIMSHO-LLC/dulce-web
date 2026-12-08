@@ -10,6 +10,10 @@
     "openMenu": "Ouvrir le menu",
     "closeMenu": "Fermer le menu",
     "download": "Télécharger",
+    "storesTitle": "Télécharge Dulce",
+    "storesSub": "Gratuit sur iPhone et Android.",
+    "storesScan": "Ou scanne avec l'appareil photo de ton téléphone",
+    "storesClose": "Fermer",
     "home": "Accueil",
     "skipToContent": "Aller au contenu",
     "sections": {
@@ -47,7 +51,7 @@
       "sub": "Ton chiffre sur l'écran verrouillé, à ton poignet et sur le téléphone de ta famille. Sans ouvrir d'app.",
       "cta": "Télécharger gratuitement",
       "qrOpen": "Afficher le QR code pour télécharger",
-      "qrCaption": "Scanne avec ton iPhone pour télécharger Dulce.",
+      "qrCaption": "Scanne-le avec ton iPhone ou ton Android pour télécharger Dulce.",
       "made": "Créé par une personne atteinte de diabète de type 1, pour toutes celles et ceux qui le vivent au quotidien.",
       "watchTile": "Voir Dulce sur l'Apple Watch",
       "phoneAlt": "Écran d'accueil de Dulce avec la glycémie dans la cible et la courbe des 12 dernières heures"
@@ -275,12 +279,12 @@
     "download": {
       "title": "Ton chiffre,\nlà où tu regardes.",
       "sub": "Gratuit sur l'App Store et Google Play. Dulce Pro inclut un essai de 14 jours.",
-      "qr": "Scanne avec ton iPhone"
+      "qr": "Scanne avec ton téléphone"
     },
     "guideLink": "Lire le guide"
   },
   "footer": {
-    "scan": "Scanne le code pour télécharger Dulce sur ton iPhone.",
+    "scan": "Scanne le code pour télécharger Dulce sur ton iPhone ou ton Android.",
     "onPage": "Sur cette page",
     "help": "Aide",
     "legal": "Mentions légales",

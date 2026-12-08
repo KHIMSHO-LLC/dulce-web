@@ -10,6 +10,10 @@
     "openMenu": "Åpne meny",
     "closeMenu": "Lukk meny",
     "download": "Last ned",
+    "storesTitle": "Last ned Dulce",
+    "storesSub": "Gratis på iPhone og Android.",
+    "storesScan": "Eller skann med kameraet på telefonen",
+    "storesClose": "Lukk",
     "home": "Hjem",
     "skipToContent": "Gå til innholdet",
     "sections": {
@@ -47,7 +51,7 @@
       "sub": "Tallet ditt på låseskjermen, på håndleddet og på telefonen til familien. Uten å åpne en app.",
       "cta": "Last ned gratis",
       "qrOpen": "Vis QR-kode for nedlasting",
-      "qrCaption": "Skann med iPhonen for å laste ned Dulce.",
+      "qrCaption": "Skann med iPhone eller Android-telefonen for å laste ned Dulce.",
       "made": "Laget av en som har diabetes type 1, for alle som lever med det hver dag.",
       "watchTile": "Se Dulce på Apple Watch",
       "phoneAlt": "Dulce-hjemskjermen med glukose i målområdet og grafen for de siste 12 timene"
@@ -275,12 +279,12 @@
     "download": {
       "title": "Tallet ditt,\nder du ser.",
       "sub": "Gratis i App Store og på Google Play. Dulce Pro kommer med 14 dagers prøveperiode.",
-      "qr": "Skann med iPhonen"
+      "qr": "Skann med telefonen"
     },
     "guideLink": "Les veiledningen"
   },
   "footer": {
-    "scan": "Skann koden for å laste ned Dulce på iPhonen.",
+    "scan": "Skann koden for å laste ned Dulce på iPhone eller Android.",
     "onPage": "På denne siden",
     "help": "Hjelp",
     "legal": "Juridisk",

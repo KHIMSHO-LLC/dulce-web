@@ -196,7 +196,7 @@ export default async function LluStatusPage({ params }: PageProps<"/[locale]/lib
 
         <Reveal className="container-page mt-16 text-center">
           <div data-fade className="flex justify-center">
-            <StoreBadges campaign="web_status" locale={loc} className="justify-center" />
+            <StoreBadges campaign="web_status" locale={loc} center />
           </div>
           <p data-fade className="mx-auto mt-10 max-w-3xl text-caption leading-relaxed text-mute">
             {t("disclaimer")}

@@ -220,7 +220,7 @@ export default async function ChromePage({ params }: PageProps<"/[locale]/chrome
             {t("cta.subtitle")}
           </p>
           <div data-fade className="mt-8">
-            <StoreBadges campaign="web_chrome" locale={loc} className="justify-center" />
+            <StoreBadges campaign="web_chrome" locale={loc} center />
           </div>
           <p data-fade className="mx-auto mt-12 max-w-3xl text-caption leading-relaxed text-mute">
             {t("disclaimer")}

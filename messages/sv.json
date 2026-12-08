@@ -10,6 +10,10 @@
     "openMenu": "Öppna meny",
     "closeMenu": "Stäng meny",
     "download": "Hämta",
+    "storesTitle": "Hämta Dulce",
+    "storesSub": "Gratis på iPhone och Android.",
+    "storesScan": "Eller skanna med mobilens kamera",
+    "storesClose": "Stäng",
     "home": "Hem",
     "skipToContent": "Gå till innehållet",
     "sections": {
@@ -47,7 +51,7 @@
       "sub": "Ditt värde på låsskärmen, på handleden och på familjens telefon. Utan att öppna en app.",
       "cta": "Hämta gratis",
       "qrOpen": "Visa QR-kod för nedladdning",
-      "qrCaption": "Skanna med din iPhone för att hämta Dulce.",
+      "qrCaption": "Skanna med din iPhone eller Android-telefon för att hämta Dulce.",
       "made": "Gjord av någon med typ 1-diabetes, för alla som lever med det varje dag.",
       "watchTile": "Se Dulce på Apple Watch",
       "phoneAlt": "Dulces hemskärm med glukos inom målområdet och diagrammet för de senaste 12 timmarna"
@@ -275,12 +279,12 @@
     "download": {
       "title": "Ditt värde,\nvar du än tittar.",
       "sub": "Gratis i App Store och på Google Play. Dulce Pro har 14 dagars provperiod.",
-      "qr": "Skanna med din iPhone"
+      "qr": "Skanna med mobilen"
     },
     "guideLink": "Läs guiden"
   },
   "footer": {
-    "scan": "Skanna koden för att hämta Dulce till din iPhone.",
+    "scan": "Skanna koden för att hämta Dulce till din iPhone eller Android.",
     "onPage": "På den här sidan",
     "help": "Hjälp",
     "legal": "Juridiskt",

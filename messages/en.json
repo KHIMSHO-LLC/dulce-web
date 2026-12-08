@@ -10,6 +10,10 @@
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "download": "Download",
+    "storesTitle": "Get Dulce",
+    "storesSub": "Free on iPhone and Android.",
+    "storesScan": "Or scan with your phone's camera",
+    "storesClose": "Close",
     "home": "Home",
     "skipToContent": "Skip to content",
     "sections": {
@@ -47,7 +51,7 @@
       "sub": "Your number on the Lock Screen, on your wrist and on your family's phone. Without opening an app.",
       "cta": "Download free",
       "qrOpen": "Show QR code to download",
-      "qrCaption": "Scan with your iPhone to download Dulce.",
+      "qrCaption": "Scan with your iPhone or Android phone to download Dulce.",
       "made": "Made by someone with type 1 diabetes, for everyone who lives it every day.",
       "watchTile": "See Dulce on Apple Watch",
       "phoneAlt": "Dulce home screen with glucose in range and the last 12 hours chart"
@@ -275,12 +279,12 @@
     "download": {
       "title": "Your number,\nwherever you look.",
       "sub": "Free on the App Store and Google Play. Dulce Pro comes with a 14-day trial.",
-      "qr": "Scan with your iPhone"
+      "qr": "Scan with your phone"
     },
     "guideLink": "Read the guide"
   },
   "footer": {
-    "scan": "Scan the code to download Dulce on your iPhone.",
+    "scan": "Scan the code to download Dulce on your iPhone or Android phone.",
     "onPage": "On this page",
     "help": "Help",
     "legal": "Legal",
