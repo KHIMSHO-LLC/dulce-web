@@ -36,7 +36,9 @@
     "language": "Sprache",
     "guides": "Ratgeber",
     "pricing": "Preise",
-    "tools": "Rechner"
+    "tools": "Rechner",
+    "chrome": "Chrome-Erweiterung",
+    "new": "Neu"
   },
   "preloader": {
     "label": "Dulce wird geladen"
@@ -187,6 +189,14 @@
         "body": "Eine Uhr-App, ein Glance, ein Zifferblatt und ein Datenfeld, das deine Glukose im Training mitspeichern kann.",
         "link": "Dulce auf Garmin",
         "alt": "Dulce-Uhr-App auf einer Garmin Venu 3 mit Glukose 120 und Pfeil nach oben"
+      },
+      "chrome": {
+        "title": "Deine Glukose in Chrome",
+        "body": "Eine Chrome-Erweiterung zeigt deine Glukose in der Symbolleiste deines Mac oder PC, jede Minute aktualisiert. Du verbindest sie einmal mit einem Code aus Dulce auf deinem Handy.",
+        "pro": "Mit Dulce Pro.",
+        "link": "Zur Chrome-Erweiterung",
+        "alt": "Das Fenster der Dulce-Erweiterung in Chrome mit Glukosewert, Trendpfeil und Verlauf",
+        "new": "Neu"
       }
     },
     "video": {

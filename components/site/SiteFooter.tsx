@@ -82,6 +82,9 @@ export async function SiteFooter() {
               <Link href="/garmin" className={linkClass}>
                 {garminT("nav")}
               </Link>
+              <Link href="/chrome" className={linkClass}>
+                {nav("chrome")}
+              </Link>
             </nav>
           </div>
 

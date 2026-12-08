@@ -36,7 +36,9 @@
     "language": "Språk",
     "guides": "Guider",
     "pricing": "Priser",
-    "tools": "Kalkylatorer"
+    "tools": "Kalkylatorer",
+    "chrome": "Chrome-tillägg",
+    "new": "Nytt"
   },
   "preloader": {
     "label": "Läser in Dulce"
@@ -187,6 +189,14 @@
         "body": "En klockapp, en glance, en urtavla och ett datafält som kan spara din glukos i träningspasset.",
         "link": "Dulce på Garmin",
         "alt": "Dulce-klockapp på en Garmin Venu 3 som visar glukos 120 med pil uppåt"
+      },
+      "chrome": {
+        "title": "Din glukos i Chrome",
+        "body": "Ett Chrome-tillägg visar din glukos i verktygsfältet på din Mac eller pc, uppdaterad varje minut. Du länkar det en gång med en kod från Dulce i telefonen.",
+        "pro": "Med Dulce Pro.",
+        "link": "Hämta Chrome-tillägget",
+        "alt": "Dulce-tilläggets fönster i Chrome med glukos, trendpil och diagram",
+        "new": "Nytt"
       }
     },
     "video": {

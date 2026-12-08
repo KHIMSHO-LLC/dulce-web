@@ -8,14 +8,16 @@ import { Reveal } from "@/components/motion/Reveal";
 import { Split } from "@/components/motion/Split";
 import { DeviceFrame } from "@/components/screens/DeviceFrame";
 import { screenLocale } from "@/components/screens/strings";
+import { CHROME_SHOTS } from "@/lib/chrome";
 import { GARMIN_SHOTS } from "@/lib/garmin";
 import { SECTION } from "@/lib/site";
 import { NudgeDemo } from "./NudgeDemo";
 
 /**
- * Six things that did not get a chapter, each in its own tile and material:
+ * Seven things that did not get a chapter, each in its own tile and material:
  * family (interactive), widgets (device), time in range (data), sensors
- * (setup path), privacy (a promise), Garmin watches (a real watch screen).
+ * (setup path), privacy (a promise), Garmin watches (a real watch screen),
+ * Chrome on a computer (the real extension popup, marked New).
  */
 export async function MoreBento() {
   const locale = screenLocale(await getLocale());
@@ -145,9 +147,9 @@ export async function MoreBento() {
           </div>
 
           {/* Garmin: the other wrist, a real watch-app screen */}
-          <div data-fade className="md:col-span-6">
+          <div data-fade className="md:col-span-3">
           <TiltCard as="article" max={3} className="h-full overflow-hidden rounded-[28px] border border-white/8 bg-[linear-gradient(160deg,#16181a,#0d0e0f)]">
-            <div className="relative grid items-center gap-6 p-7 md:grid-cols-[minmax(0,1fr)_200px] md:p-10">
+            <div className="relative grid items-center gap-6 p-7 md:p-10 lg:grid-cols-[minmax(0,1fr)_170px]">
               <div>
                 <h3 className="type-display text-[clamp(1.9rem,3.4vw,3.2rem)] text-ink">{t("garmin.title")}</h3>
                 <p className="mt-4 max-w-[46ch] text-body leading-relaxed text-soft">{t("garmin.body")}</p>
@@ -159,7 +161,7 @@ export async function MoreBento() {
                   <ArrowUpRight className="h-4 w-4" strokeWidth={2} aria-hidden />
                 </Link>
               </div>
-              <div className="mx-auto w-[60%] max-w-[200px] transition-transform duration-700 ease-[var(--ease-out-expo)] group-data-[hover]/tilt:-translate-y-2 md:w-full">
+              <div className="mx-auto w-[60%] max-w-[200px] transition-transform duration-700 ease-[var(--ease-out-expo)] group-data-[hover]/tilt:-translate-y-2 lg:w-full">
                 <Image
                   src={GARMIN_SHOTS.hero.src}
                   alt={t("garmin.alt")}
@@ -167,6 +169,42 @@ export async function MoreBento() {
                   height={GARMIN_SHOTS.hero.height}
                   sizes="200px"
                   className="h-auto w-full"
+                />
+              </div>
+            </div>
+          </TiltCard>
+          </div>
+          {/* Chrome: the same glucose on a computer, the real extension popup */}
+          <div data-fade className="md:col-span-3">
+          <TiltCard
+            as="article"
+            max={3}
+            className="h-full overflow-hidden rounded-[28px] border border-ember/25 bg-[radial-gradient(90%_80%_at_100%_0%,rgba(243,102,56,0.22),rgba(243,102,56,0)_60%),linear-gradient(160deg,#1a1512,#0e0c0b)]"
+          >
+            <div className="relative grid items-center gap-6 p-7 md:p-10 lg:grid-cols-[minmax(0,1fr)_170px]">
+              <div>
+                <span className="inline-flex items-center rounded-full bg-ember px-3 py-1 text-caption font-semibold text-ember-ink">
+                  {t("chrome.new")}
+                </span>
+                <h3 className="type-display mt-4 text-[clamp(1.9rem,3.4vw,3.2rem)] text-ink">{t("chrome.title")}</h3>
+                <p className="mt-4 max-w-[46ch] text-body leading-relaxed text-soft">{t("chrome.body")}</p>
+                <p className="mt-3 text-label font-semibold text-ember-hi">{t("chrome.pro")}</p>
+                <Link
+                  href="/chrome"
+                  className="mt-6 inline-flex items-center gap-2 text-label font-semibold text-ember transition-colors hover:text-ember-hi"
+                >
+                  {t("chrome.link")}
+                  <ArrowUpRight className="h-4 w-4" strokeWidth={2} aria-hidden />
+                </Link>
+              </div>
+              <div className="mx-auto w-[60%] max-w-[200px] transition-transform duration-700 ease-[var(--ease-out-expo)] group-data-[hover]/tilt:-translate-y-2 lg:w-full">
+                <Image
+                  src={CHROME_SHOTS.reading.src}
+                  alt={t("chrome.alt")}
+                  width={CHROME_SHOTS.reading.width}
+                  height={CHROME_SHOTS.reading.height}
+                  sizes="200px"
+                  className="h-auto w-full rounded-[14px] shadow-[0_18px_40px_rgba(0,0,0,0.45)]"
                 />
               </div>
             </div>

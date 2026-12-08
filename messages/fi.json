@@ -36,7 +36,9 @@
     "language": "Kieli",
     "guides": "Oppaat",
     "pricing": "Hinnat",
-    "tools": "Laskurit"
+    "tools": "Laskurit",
+    "chrome": "Chrome-laajennus",
+    "new": "Uusi"
   },
   "preloader": {
     "label": "Ladataan Dulcea"
@@ -187,6 +189,14 @@
         "body": "Kellosovellus, pikanäkymä, kellotaulu ja datakenttä, joka voi tallentaa glukoosisi treeniin.",
         "link": "Dulce Garminilla",
         "alt": "Dulce-kellosovellus Garmin Venu 3:ssa näyttää glukoosin 120 ja nuolen ylöspäin"
+      },
+      "chrome": {
+        "title": "Glukoosisi Chromessa",
+        "body": "Chrome-laajennus näyttää glukoosisi Macin tai PC:n työkalupalkissa ja päivittyy minuutin välein. Yhdistät sen kerran koodilla puhelimesi Dulcesta.",
+        "pro": "Dulce Prolla.",
+        "link": "Hae Chrome-laajennus",
+        "alt": "Dulce-laajennuksen ikkuna Chromessa: glukoosi, trendinuoli ja kaavio",
+        "new": "Uusi"
       }
     },
     "video": {

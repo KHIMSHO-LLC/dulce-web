@@ -286,6 +286,14 @@ export function PillNav() {
                     </li>
                   ))}
                   <li data-item>
+                    <Link href="/chrome" className={linkClass}>
+                      {t("chrome")}
+                      <span className="ml-2.5 inline-block rounded-full bg-ember px-2.5 py-0.5 align-middle text-caption font-semibold tracking-normal text-ember-ink">
+                        {t("new")}
+                      </span>
+                    </Link>
+                  </li>
+                  <li data-item>
                     <Link href="/pro" className={linkClass}>
                       {t("pricing")}
                     </Link>
