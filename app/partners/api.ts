@@ -468,6 +468,30 @@ export async function fetchCancelFeedback(adminKey: string): Promise<CancelAnswe
   return data.answers;
 }
 
+/** One AI answer a user reported in the app (relay routes/ai.ts, /ai/report). Kept 90 days. */
+export interface AiReport {
+  /** The report's key on the relay; pass it to deleteAiReport. */
+  id: string;
+  at: number;
+  /** The device's 8-hex log tag (not the device id). */
+  tag: string;
+  kind: string;
+  lang: string;
+  question: string | null;
+  text: string;
+}
+
+export async function fetchAiReports(adminKey: string): Promise<AiReport[]> {
+  const data = await request<{ reports: AiReport[] }>(adminKey, "/ref/admin/ai-reports");
+  return data.reports;
+}
+
+export async function deleteAiReport(adminKey: string, id: string): Promise<void> {
+  await request<{ ok: boolean }>(adminKey, `/ref/admin/ai-reports?id=${encodeURIComponent(id)}`, {
+    method: "DELETE",
+  });
+}
+
 /** Banner (service notice) admin: relay routes /ref/admin/notice[/auto]. */
 export type BannerLevel = "notice" | "maintenance";
 

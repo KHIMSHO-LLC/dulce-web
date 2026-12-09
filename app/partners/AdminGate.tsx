@@ -40,6 +40,7 @@ const TABS = [
   { href: "/partners/usage", label: "Usage" },
   { href: "/partners/sources", label: "Sources" },
   { href: "/partners/cancellations", label: "Cancellations" },
+  { href: "/partners/ai-reports", label: "AI reports" },
   { href: "/partners/users", label: "Users" },
   { href: "/partners/banners", label: "Banners" },
 ] as const;
