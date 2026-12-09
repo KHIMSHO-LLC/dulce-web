@@ -4526,7 +4526,7 @@ export const ARTICLES: readonly Article[] = [
     category: "guide",
     author: "levan",
     datePublished: "2026-12-08",
-    dateModified: "2026-12-08",
+    dateModified: "2026-12-09",
     slug: {
       es: "libre-dexcom-glucosa-en-galaxy-watch-wear-os",
       en: "libre-dexcom-glucose-on-galaxy-watch-wear-os",
