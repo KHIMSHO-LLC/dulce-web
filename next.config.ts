@@ -54,6 +54,23 @@ const nextConfig: NextConfig = {
   // app/.well-known/apple-app-site-association/route.ts (it sets its own
   // application/json content-type). A public/.well-known dot-folder was not
   // reliably served by Next/Vercel, so don't depend on it.
+  // Baseline security headers on every path. CSP is frame-ancestors only on purpose: a full
+  // policy would break Google Analytics, inline JSON-LD and the /partners dashboard.
+  async headers() {
+    return [
+      {
+        source: "/:path*",
+        headers: [
+          { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains" },
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "X-Frame-Options", value: "DENY" },
+          { key: "Content-Security-Policy", value: "frame-ancestors 'none'" },
+          { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+        ],
+      },
+    ];
+  },
   async redirects() {
     const sections = retired.map((r) => ({ ...r, permanent: true }));
     const articles = ARTICLE_REDIRECTS.map(({ source, destination }) => ({
