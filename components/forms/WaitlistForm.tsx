@@ -7,6 +7,7 @@ import { joinWaitlist, type WaitlistState } from "@/app/actions/waitlist";
 import { Button } from "@/components/ui/Button";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils/cn";
+import { useFormToken } from "./useFormToken";
 
 const initial: WaitlistState = { status: "idle" };
 
@@ -24,6 +25,7 @@ export function WaitlistForm({
 
   const [state, formAction, pending] = useActionState(joinWaitlist, initial);
   const sentSignupEvent = useRef(false);
+  const formToken = useFormToken();
 
   useEffect(() => {
     if (state.status !== "success" || sentSignupEvent.current) return;
@@ -66,16 +68,27 @@ export function WaitlistForm({
       // Submitting through onSubmit keeps what the visitor typed when the server
       // answers with an error; a bare form action resets the fields after every
       // submit, so the email and the tick vanished next to the error message.
-      onSubmit={(e) => {
+      onSubmit={async (e) => {
         e.preventDefault();
         const data = new FormData(e.currentTarget);
+        data.set("ft", await formToken.ensure());
         startTransition(() => formAction(data));
       }}
+      onFocusCapture={formToken.prepare}
+      onPointerDownCapture={formToken.prepare}
       className="space-y-3"
       noValidate
     >
       <input type="hidden" name="locale" value={locale} />
       <input type="hidden" name="source" value={source} />
+
+      {/* Honeypot for bots: off-screen and skipped by keyboard and screen readers. */}
+      <div aria-hidden="true" className="absolute -left-[9999px] h-px w-px overflow-hidden">
+        <label>
+          Website
+          <input type="text" name="website" tabIndex={-1} autoComplete="off" defaultValue="" />
+        </label>
+      </div>
 
       <div className={cn(variant === "inline" ? "flex flex-col sm:flex-row gap-2" : "space-y-2")}>
         <div className="flex-1">

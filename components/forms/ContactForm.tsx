@@ -1,11 +1,12 @@
 "use client";
 
-import { useActionState, useId } from "react";
+import { startTransition, useActionState, useId } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { CheckCircle2, Loader2 } from "lucide-react";
 import { sendContactMessage, type ContactState } from "@/app/actions/contact";
 import { Button } from "@/components/ui/Button";
 import { cn } from "@/lib/utils/cn";
+import { useFormToken } from "./useFormToken";
 
 const initial: ContactState = { status: "idle" };
 
@@ -27,6 +28,7 @@ export function ContactForm() {
   const messageId = useId();
 
   const [state, formAction, pending] = useActionState(sendContactMessage, initial);
+  const formToken = useFormToken();
 
   if (state.status === "success") {
     return (
@@ -53,7 +55,21 @@ export function ContactForm() {
       : null;
 
   return (
-    <form action={formAction} className="space-y-5" noValidate>
+    <form
+      action={formAction}
+      // Submit through onSubmit so the signed token can be added (and, for a very fast
+      // submit, waited for); it also keeps what was typed when the server answers with an error.
+      onSubmit={async (e) => {
+        e.preventDefault();
+        const data = new FormData(e.currentTarget);
+        data.set("ft", await formToken.ensure());
+        startTransition(() => formAction(data));
+      }}
+      onFocusCapture={formToken.prepare}
+      onPointerDownCapture={formToken.prepare}
+      className="space-y-5"
+      noValidate
+    >
       <input type="hidden" name="locale" value={locale} />
 
       {/* Honeypot for bots: off-screen and skipped by keyboard and screen readers. */}
