@@ -958,7 +958,7 @@
         "via": "Your site's address, read only",
         "need": "An https address, and an access token if your site isn't open",
         "cadence": "As often as your site gets readings",
-        "intro": "If your readings already reach your own Nightscout site, Dulce can read them from there. Dulce only reads glucose: it never writes to your site and ignores treatments.",
+        "intro": "If your readings already reach your own Nightscout site, Dulce can read them from there. Dulce only reads from your site and never writes to it. Boluses and carbs a loop app uploads there show on Home and in your logbook.",
         "steps": [
           {
             "title": "Make a read-only token",

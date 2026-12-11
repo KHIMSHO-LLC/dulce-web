@@ -958,7 +958,7 @@
         "via": "L'indirizzo del tuo sito, in sola lettura",
         "need": "Un indirizzo https e un token di accesso se il sito non è aperto",
         "cadence": "Ogni volta che il tuo sito riceve letture",
-        "intro": "Se le tue letture arrivano già al tuo sito Nightscout, Dulce può leggerle da lì. Dulce legge solo la glicemia: non scrive mai sul tuo sito e ignora i trattamenti.",
+        "intro": "Se le tue letture arrivano già al tuo sito Nightscout, Dulce può leggerle da lì. Dulce si limita a leggere il tuo sito e non ci scrive mai. I boli e i carboidrati che un'app di loop vi carica compaiono nella Home e nel tuo diario.",
         "steps": [
           {
             "title": "Crea un token in sola lettura",

@@ -1,4 +1,4 @@
-Sí, si tus lecturas llegan a tu propio sitio de Nightscout, Dulce puede mostrarlas en la pantalla de bloqueo del iPhone, en widgets y en el Apple Watch. Le das a Dulce la dirección https de tu sitio y, si el sitio no es abierto, un token de acceso de solo lectura. Dulce solo lee glucosa: nunca escribe en tu sitio e ignora los tratamientos.
+Sí, si tus lecturas llegan a tu propio sitio de Nightscout, Dulce puede mostrarlas en la pantalla de bloqueo del iPhone, en widgets y en el Apple Watch. Le das a Dulce la dirección https de tu sitio y, si el sitio no es abierto, un token de acceso de solo lectura. Dulce solo lee de tu sitio y nunca escribe en él. Si una app de loop sube ahí bolos y carbohidratos, Dulce también puede mostrarlos.
 
 <Callout>
 Dulce es una app independiente y no es un producto sanitario. No sustituye las alarmas de tu sensor ni las de tu uploader. Déjalas activadas.
@@ -43,6 +43,16 @@ Dulce nunca escribe en tu sitio. La dirección y el token se guardan cifrados en
 - **Familia** (Pro): los seguidores ven tu glucosa en su propio iPhone. Mira <ArticleLink to="family-sharing">compartir con la familia</ArticleLink>.
 
 Dulce Pro tiene 14 días de prueba gratis. Conectar Nightscout y los widgets es gratis.
+
+## Bolos y carbohidratos de una app de loop
+
+Si una app de loop o un puente sube tratamientos a tu Nightscout, Dulce puede mostrarlos. Loop, Trio, iAPS y AAPS suben bolos y carbohidratos, y tconnectsync los sube desde una bomba Tandem. No tienes que configurar nada en Dulce: los lee con la misma dirección y el mismo token.
+
+- **Inicio:** tu último bolo y la insulina activa que informa tu app de loop, siempre con su origen y su antigüedad, por ejemplo «según Loop, hace 3 min». Pasados 15 minutos se marca como dato antiguo y después de una hora deja de mostrarse.
+- **Diario:** tus bolos y carbohidratos como entradas de solo lectura marcadas «De Nightscout». Puedes borrar una, pero no editarla. Si compartes tu diario con la familia, ven estas entradas como cualquier otra.
+- **Lo que no se añade:** las basales temporales y los bolos automáticos (SMB) no pasan al diario. Si ya apuntaste la misma dosis a mano, o la tiene Apple Health, Dulce la muestra una sola vez.
+
+Dulce nunca calcula la insulina activa ni suma dosis. Solo muestra lo que informó tu app de loop, y los datos de la bomba nunca activan una alerta: las alertas siguen saliendo solo de tus lecturas de glucosa. Para cualquier decisión de tratamiento, sigue el plan de tu equipo médico.
 
 ## Límites que conviene conocer
 

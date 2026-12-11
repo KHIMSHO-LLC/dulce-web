@@ -1,4 +1,4 @@
-Oui, si tes mesures arrivent sur ton propre site Nightscout, Dulce peut les afficher sur l'écran verrouillé de l'iPhone, dans des widgets et sur l'Apple Watch. Tu donnes à Dulce l'adresse https de ton site et, si le site n'est pas ouvert, un jeton d'accès en lecture seule. Dulce lit seulement la glycémie : il n'écrit jamais sur ton site et ignore les traitements.
+Oui, si tes mesures arrivent sur ton propre site Nightscout, Dulce peut les afficher sur l'écran verrouillé de l'iPhone, dans des widgets et sur l'Apple Watch. Tu donnes à Dulce l'adresse https de ton site et, si le site n'est pas ouvert, un jeton d'accès en lecture seule. Dulce ne fait que lire ton site et n'y écrit jamais. Si une app de boucle y envoie des bolus et des glucides, Dulce peut aussi les afficher.
 
 <Callout>
 Dulce est une app indépendante et n'est pas un dispositif médical. Elle ne remplace ni les alarmes de ton capteur ni celles de ton uploader. Garde-les activées.
@@ -43,6 +43,16 @@ Dulce n'écrit jamais sur ton site. L'adresse et le jeton sont gardés chiffrés
 - **Famille** (Pro) : les abonnés voient ta glycémie sur leur propre iPhone. Voir <ArticleLink to="family-sharing">le partage en famille</ArticleLink>.
 
 Dulce Pro a 14 jours d'essai gratuit. Connecter Nightscout et les widgets sont gratuits.
+
+## Bolus et glucides d'une app de boucle
+
+Si une app de boucle ou un pont envoie des traitements vers ton Nightscout, Dulce peut les afficher. Loop, Trio, iAPS et AAPS envoient les bolus et les glucides, et tconnectsync les envoie depuis une pompe Tandem. Tu n'as rien à régler dans Dulce : il les lit avec la même adresse et le même jeton.
+
+- **Accueil :** ton dernier bolus et l'insuline active indiquée par ton app de boucle, toujours avec sa source et son ancienneté, par exemple « selon Loop, il y a 3 min ». Au bout de 15 minutes, la valeur est marquée comme ancienne, et après une heure elle n'est plus affichée.
+- **Journal :** tes bolus et tes glucides en entrées en lecture seule marquées « De Nightscout ». Tu peux en supprimer une, mais pas la modifier. Si tu partages ton journal avec ta famille, elle voit ces entrées comme les autres.
+- **Non ajoutés :** les basales temporaires et les bolus automatiques (SMB) ne deviennent pas des entrées du journal. Si tu as déjà noté la même dose à la main, ou si Apple Health l'a, Dulce ne l'affiche qu'une fois.
+
+Dulce ne calcule jamais l'insuline active et n'additionne pas les doses. Il affiche seulement ce que ton app de boucle a indiqué, et les données de la pompe ne déclenchent jamais d'alerte : les alertes viennent toujours uniquement de tes glycémies. Pour toute décision de traitement, suis le plan de ton équipe soignante.
 
 ## Limites à connaître
 

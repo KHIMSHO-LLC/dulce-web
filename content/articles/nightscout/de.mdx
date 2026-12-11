@@ -1,4 +1,4 @@
-Ja, wenn deine Werte auf deiner eigenen Nightscout-Seite landen, kann Dulce sie auf dem iPhone-Sperrbildschirm, in Widgets und auf der Apple Watch zeigen. Du gibst Dulce die https-Adresse deiner Seite und, wenn die Seite nicht offen ist, ein Zugriffstoken mit reinem Leserecht. Dulce liest nur Glukosewerte: Es schreibt nie auf deine Seite und ignoriert Behandlungen.
+Ja, wenn deine Werte auf deiner eigenen Nightscout-Seite landen, kann Dulce sie auf dem iPhone-Sperrbildschirm, in Widgets und auf der Apple Watch zeigen. Du gibst Dulce die https-Adresse deiner Seite und, wenn die Seite nicht offen ist, ein Zugriffstoken mit reinem Leserecht. Dulce liest nur von deiner Seite und schreibt nie darauf. Lädt eine Loop-App Boli und Kohlenhydrate dorthin hoch, kann Dulce auch diese zeigen.
 
 <Callout>
 Dulce ist eine unabhängige App und kein Medizinprodukt. Sie ersetzt weder die Alarme deines Sensors noch die deines Uploaders. Lass sie eingeschaltet.
@@ -43,6 +43,16 @@ Dulce schreibt nie auf deine Seite. Adresse und Token werden verschlüsselt auf 
 - **Familie** (Pro): Follower sehen deinen Wert auf ihrem eigenen iPhone. Siehe <ArticleLink to="family-sharing">Familie teilen</ArticleLink>.
 
 Dulce Pro hat 14 Tage kostenlose Testzeit. Nightscout zu verbinden und die Widgets sind kostenlos.
+
+## Boli und Kohlenhydrate aus einer Loop-App
+
+Wenn eine Loop-App oder eine Bridge Behandlungen in dein Nightscout hochlädt, kann Dulce sie zeigen. Loop, Trio, iAPS und AAPS laden Boli und Kohlenhydrate hoch, tconnectsync tut das für eine Tandem-Pumpe. Du musst in Dulce nichts einrichten: Es liest sie mit derselben Adresse und demselben Token.
+
+- **Start:** dein letzter Bolus und das aktive Insulin, das deine Loop-App meldet, immer mit Quelle und Alter, zum Beispiel „laut Loop, vor 3 Min.“. Nach 15 Minuten wird der Wert als alt markiert, nach einer Stunde nicht mehr gezeigt.
+- **Logbuch:** deine Boli und Kohlenhydrate als schreibgeschützte Einträge mit „Von Nightscout“. Du kannst einen löschen, aber nicht bearbeiten. Teilst du dein Logbuch mit der Familie, sieht sie diese Einträge wie alle anderen.
+- **Nicht übernommen:** temporäre Basalraten und automatische Boli (SMB) werden keine Logbuch-Einträge. Hast du dieselbe Dosis schon von Hand eingetragen oder steht sie in Apple Health, zeigt Dulce sie nur einmal.
+
+Dulce berechnet nie aktives Insulin und zählt keine Dosen zusammen. Es zeigt nur, was deine Loop-App gemeldet hat, und Pumpendaten lösen nie einen Alarm aus: Alarme kommen weiterhin nur von deinen Glukosewerten. Für jede Behandlungsentscheidung folge dem Plan deines Behandlungsteams.
 
 ## Einschränkungen, die du kennen solltest
 

@@ -958,7 +958,7 @@
         "via": "L'adresse de ton site, en lecture seule",
         "need": "Une adresse https, et un jeton d'accès si ton site n'est pas ouvert",
         "cadence": "Aussi souvent que ton site reçoit des mesures",
-        "intro": "Si tes mesures arrivent déjà sur ton site Nightscout, Dulce peut les lire là. Dulce ne lit que la glycémie : il n'écrit jamais sur ton site et ignore les traitements.",
+        "intro": "Si tes mesures arrivent déjà sur ton site Nightscout, Dulce peut les lire là. Dulce ne fait que lire ton site et n'y écrit jamais. Les bolus et glucides qu'une app de boucle y envoie apparaissent sur l'Accueil et dans ton journal.",
         "steps": [
           {
             "title": "Crée un jeton en lecture seule",
