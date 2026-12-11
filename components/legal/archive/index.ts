@@ -1,5 +1,10 @@
 import type { AppLocale } from "@/i18n/routing";
 import type { LegalDoc } from "@/lib/legalVersions";
+import { PrivacyDe20261201 } from "./PrivacyDe20261201";
+import { PrivacyEn20261201 } from "./PrivacyEn20261201";
+import { PrivacyEs20261201 } from "./PrivacyEs20261201";
+import { PrivacyFr20261201 } from "./PrivacyFr20261201";
+import { PrivacyIt20261201 } from "./PrivacyIt20261201";
 import { PrivacyDe20261129 } from "./PrivacyDe20261129";
 import { PrivacyEn20261129 } from "./PrivacyEn20261129";
 import { PrivacyEs20261129 } from "./PrivacyEs20261129";
@@ -56,6 +61,13 @@ type ByLocale = Partial<Record<AppLocale, Doc>> & { en: Doc };
 
 export const ARCHIVED: Record<LegalDoc, Record<string, ByLocale>> = {
   privacy: {
+    "2026-12-01": {
+      es: PrivacyEs20261201,
+      en: PrivacyEn20261201,
+      de: PrivacyDe20261201,
+      fr: PrivacyFr20261201,
+      it: PrivacyIt20261201,
+    },
     "2026-11-29": {
       es: PrivacyEs20261129,
       en: PrivacyEn20261129,

@@ -503,6 +503,22 @@ export function PrivacyEs() {
         (apartado 8).
       </p>
 
+      <p>
+        <strong>Código de barras de alimentos envasados (iPhone).</strong> También puedes escanear
+        el código de barras de un alimento envasado; el escaneo es opcional y solo ocurre cuando tú
+        lo inicias. Entonces el teléfono envía únicamente el número del código de barras,
+        directamente y sin pasar por los servidores de Dulce, a Open Food Facts
+        (world.openfoodfacts.org), una base de datos de alimentos pública y abierta gestionada por
+        una asociación sin ánimo de lucro con sede en Francia, para obtener el nombre del producto y
+        sus valores nutricionales por 100 g. La petición no lleva datos de glucosa, ningún
+        identificador de cuenta o del dispositivo ni ninguna foto, solo el nombre y la versión de
+        la app; como en cualquier petición por internet, Open Food Facts puede ver la dirección IP
+        de tu teléfono, y a esa petición se aplica su política de privacidad. Dulce no guarda nada
+        del escaneo en sus servidores: el resultado (nombre del producto y carbohidratos para la
+        cantidad que escribes) se guarda solo en el diario de tu teléfono, como cualquier otra
+        entrada del diario (apartados 2.2 y 2.6).
+      </p>
+
       <h3>2.9 Relojes Garmin (opcional)</h3>
       <p>
         Si quieres, puedes vincular un reloj Garmin a Dulce: la app de Dulce para el reloj, la esfera o el campo de datos de la tienda Connect IQ de Garmin. Una vez vinculado, el reloj pide a nuestro relay tu último valor de glucosa, la tendencia y el cambio, la gráfica reciente (hasta 12 horas), tu rango objetivo y tus límites de alerta, la unidad y, si sigues a familiares, el nombre de pila que haya puesto cada persona a la que sigues, y lo muestra en el reloj.
@@ -778,6 +794,9 @@ export function PrivacyEs() {
         </li>
         <li>
           <strong>Garmin</strong> — solo si vinculas un reloj Garmin: la app Garmin Connect de tu móvil transporta los datos que pide el reloj, y Garmin guarda en tu cuenta de Garmin las actividades con la glucosa del campo de datos (apartado 2.9). Se aplica la política de privacidad de Garmin.
+        </li>
+        <li>
+          <strong>Open Food Facts</strong> — base de datos de alimentos pública y abierta (asociación sin ánimo de lucro, Francia): solo si escaneas un código de barras, tu teléfono le envía directamente el número del código de barras (apartado 2.8). Se aplica la política de privacidad de Open Food Facts.
         </li>
         <li>
           <strong>Supabase</strong> (almacenamiento de la beta) — alojado en

@@ -20,7 +20,7 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Previous version (valid until ${until})`,
     items: {
       privacy: [
-        "Garmin watches and Chrome extension: the relay also keeps your provider account identifier with each link, only to remove the links if a different sensor account signs in on the phone; “Unlink this computer” in the extension now also removes the link from our relay (sections 2.9 and 2.10).",
+        "Added: barcode lookup of packaged food through Open Food Facts (iPhone, optional): only the barcode number is sent, directly from your phone; nothing about the scan passes through or is kept on Dulce’s servers (sections 2.8 and 7).",
       ],
       terms: [
         "Saved chart history now includes your logbook, and sharing shows followers only the shared entries (sections 2 and 8.1).",
@@ -32,7 +32,7 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Versión anterior (vigente hasta el ${until})`,
     items: {
       privacy: [
-        "Relojes Garmin y extensión para Chrome: el relay guarda también el identificador de tu cuenta CGM con cada vinculación, solo para eliminar las vinculaciones si en el móvil se inicia sesión con otra cuenta del sensor; «Desvincular este ordenador» en la extensión ahora también elimina la vinculación de nuestro relay (apartados 2.9 y 2.10).",
+        "Añadido: consulta del código de barras de alimentos envasados a través de Open Food Facts (iPhone, opcional): solo se envía el número del código de barras, directamente desde tu teléfono; nada del escaneo pasa por los servidores de Dulce ni se guarda en ellos (apartados 2.8 y 7).",
       ],
       terms: [
         "El historial guardado incluye ahora tu diario, y al compartir los seguidores solo ven las entradas compartidas (apartados 2 y 8.1).",
@@ -44,7 +44,7 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Vorherige Fassung (gültig bis ${until})`,
     items: {
       privacy: [
-        "Garmin-Uhren und Chrome-Erweiterung: Das Relay speichert zu jeder Verbindung auch die Kennung deines CGM-Kontos, nur um die Verbindungen zu entfernen, wenn sich auf dem Telefon ein anderes Sensorkonto anmeldet; „Verknüpfung dieses Computers lösen“ in der Erweiterung entfernt die Verbindung jetzt auch auf unserem Relay (Abschnitte 2.9 und 2.10).",
+        "Neu: Barcode-Abfrage verpackter Lebensmittel über Open Food Facts (iPhone, freiwillig): Gesendet wird nur die Barcode-Nummer, direkt von deinem Telefon; nichts vom Scan läuft über die Server von Dulce oder wird dort gespeichert (Abschnitte 2.8 und 7).",
       ],
       terms: [
         "Der gespeicherte Kurvenverlauf umfasst jetzt dein Logbuch; beim Teilen sehen Follower nur die geteilten Einträge (Abschnitte 2 und 8.1).",
@@ -56,7 +56,7 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Version précédente (en vigueur jusqu'au ${until})`,
     items: {
       privacy: [
-        "Montres Garmin et extension pour Chrome : le relais garde aussi l’identifiant de ton compte CGM avec chaque association, uniquement pour supprimer les associations si un autre compte capteur se connecte sur le téléphone ; « Dissocier cet ordinateur » dans l’extension supprime désormais aussi l’association sur notre relais (sections 2.9 et 2.10).",
+        "Ajout : recherche du code-barres des aliments emballés via Open Food Facts (iPhone, facultatif) : seul le numéro du code-barres est envoyé, directement depuis ton téléphone ; rien du scan ne passe par les serveurs de Dulce ni n’y est conservé (sections 2.8 et 7).",
       ],
       terms: [
         "L’historique enregistré inclut maintenant ton journal ; en partageant, tes abonnés ne voient que les entrées partagées (sections 2 et 8.1).",
@@ -68,7 +68,7 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Versione precedente (valida fino al ${until})`,
     items: {
       privacy: [
-        "Orologi Garmin ed estensione per Chrome: il relay conserva anche l’identificativo del tuo account CGM con ogni collegamento, solo per rimuovere i collegamenti se sul telefono si accede con un altro account del sensore; «Scollega questo computer» nell’estensione ora rimuove il collegamento anche dal nostro relay (sezioni 2.9 e 2.10).",
+        "Aggiunto: ricerca del codice a barre degli alimenti confezionati tramite Open Food Facts (iPhone, facoltativa): viene inviato solo il numero del codice a barre, direttamente dal tuo telefono; nulla della scansione passa dai server di Dulce né vi viene conservato (sezioni 2.8 e 7).",
       ],
       terms: [
         "La cronologia salvata include ora il tuo diario; condividendo, i follower vedono solo le voci condivise (sezioni 2 e 8.1).",

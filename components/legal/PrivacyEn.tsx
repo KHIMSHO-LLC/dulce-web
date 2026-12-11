@@ -476,6 +476,20 @@ export function PrivacyEn() {
         using the feature. Anthropic processes the photo in the United States (section 8).
       </p>
 
+      <p>
+        <strong>Barcode of packaged food (iPhone).</strong> You can also scan the barcode of a
+        packaged food; scanning is optional and only happens when you start it. Your phone then
+        sends only the barcode number, directly and without passing through Dulce&apos;s servers,
+        to Open Food Facts (world.openfoodfacts.org), a public, open food database run by a
+        non-profit association based in France, to look up the product&apos;s name and its
+        nutrition values per 100 g. The request carries no glucose data, no account or device
+        identifier and no photo, only the app&apos;s name and version; as with any internet
+        request, Open Food Facts can see your phone&apos;s IP address, and its privacy policy
+        applies to that request. Dulce keeps nothing about the scan on its servers: the result
+        (product name and carbs for the amount you type) is saved only in the logbook on your
+        phone, like any other logbook entry (sections 2.2 and 2.6).
+      </p>
+
       <h3>2.9 Garmin watches (optional)</h3>
       <p>
         If you want, you can link a Garmin watch to Dulce: the Dulce watch app, watch face or data field from Garmin&apos;s Connect IQ store. Once linked, the watch asks our relay for your latest glucose value, trend and change, the recent graph (up to 12 hours), your target range and alert limits, your unit and, if you follow family members, the first name each person you follow has set, and shows them on the watch.
@@ -736,6 +750,9 @@ export function PrivacyEn() {
         </li>
         <li>
           <strong>Garmin</strong> — only if you link a Garmin watch: the Garmin Connect app on your phone carries the data the watch requests, and Garmin stores the activities with glucose from the data field in your Garmin account (section 2.9). Garmin&apos;s privacy policy applies.
+        </li>
+        <li>
+          <strong>Open Food Facts</strong> — public, open food database (non-profit association, France): only if you scan a barcode, your phone sends it the barcode number directly (section 2.8). Open Food Facts&apos; privacy policy applies.
         </li>
         <li>
           <strong>Supabase</strong> (beta storage) — hosted in the EU (eu-west-3).

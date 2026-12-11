@@ -488,6 +488,22 @@ export function PrivacyIt() {
         Uniti (sezione 8).
       </p>
 
+      <p>
+        <strong>Codice a barre degli alimenti confezionati (iPhone).</strong> Puoi anche
+        scansionare il codice a barre di un alimento confezionato; la scansione è facoltativa e
+        avviene solo quando la avvii tu. Il telefono invia allora solo il numero del codice a
+        barre, direttamente e senza passare dai server di Dulce, a Open Food Facts
+        (world.openfoodfacts.org), una banca dati alimentare pubblica e aperta gestita da
+        un&apos;associazione senza scopo di lucro con sede in Francia, per ottenere il nome del
+        prodotto e i suoi valori nutrizionali per 100 g. La richiesta non contiene dati di
+        glicemia, nessun identificativo dell&apos;account o del dispositivo né alcuna foto, solo il
+        nome e la versione dell&apos;app; come per qualsiasi richiesta su internet, Open Food Facts
+        può vedere l&apos;indirizzo IP del tuo telefono, e a quella richiesta si applica la sua
+        informativa sulla privacy. Dulce non conserva nulla della scansione sui propri server: il
+        risultato (nome del prodotto e carboidrati per la quantità che inserisci) viene salvato solo
+        nel diario sul tuo telefono, come qualsiasi altra voce del diario (sezioni 2.2 e 2.6).
+      </p>
+
       <h3>2.9 Orologi Garmin (facoltativo)</h3>
       <p>
         Se vuoi, puoi collegare un orologio Garmin a Dulce: l&apos;app Dulce per l&apos;orologio, il quadrante o il campo dati dallo store Connect IQ di Garmin. Una volta collegato, l&apos;orologio chiede al nostro relay il tuo ultimo valore di glicemia, l&apos;andamento e la variazione, il grafico recente (fino a 12 ore), il tuo intervallo target e le soglie dei tuoi avvisi, l&apos;unità di misura e, se segui dei familiari, il nome che ogni persona seguita ha impostato, e li mostra sull&apos;orologio.
@@ -759,6 +775,9 @@ export function PrivacyIt() {
         </li>
         <li>
           <strong>Garmin</strong>: solo se colleghi un orologio Garmin. L&apos;app Garmin Connect sul tuo telefono trasporta i dati che l&apos;orologio richiede, e Garmin conserva nel tuo account Garmin le attività con la glicemia del campo dati (sezione 2.9). Si applica l&apos;informativa sulla privacy di Garmin.
+        </li>
+        <li>
+          <strong>Open Food Facts</strong>: banca dati alimentare pubblica e aperta (associazione senza scopo di lucro, Francia). Solo se scansioni un codice a barre, il telefono le invia direttamente il numero del codice a barre (sezione 2.8). Si applica l&apos;informativa sulla privacy di Open Food Facts.
         </li>
         <li>
           <strong>Supabase</strong> (archivio della beta): ospitato nell&apos;UE

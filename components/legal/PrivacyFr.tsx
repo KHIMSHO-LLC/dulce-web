@@ -505,6 +505,22 @@ export function PrivacyFr() {
         Anthropic traite la photo aux États-Unis (section 8).
       </p>
 
+      <p>
+        <strong>Code-barres des aliments emballés (iPhone).</strong> Tu peux aussi scanner le
+        code-barres d&apos;un aliment emballé ; le scan est facultatif et n&apos;a lieu que lorsque
+        tu le lances. Ton téléphone envoie alors uniquement le numéro du code-barres, directement et
+        sans passer par les serveurs de Dulce, à Open Food Facts (world.openfoodfacts.org), une base
+        de données alimentaire publique et ouverte gérée par une association à but non lucratif
+        établie en France, pour obtenir le nom du produit et ses valeurs nutritionnelles pour 100 g.
+        La requête ne contient aucune donnée de glycémie, aucun identifiant de compte ou
+        d&apos;appareil ni aucune photo, seulement le nom et la version de l&apos;app ; comme pour
+        toute requête sur internet, Open Food Facts peut voir l&apos;adresse IP de ton téléphone, et
+        sa politique de confidentialité s&apos;applique à cette requête. Dulce ne garde rien du scan
+        sur ses serveurs : le résultat (nom du produit et glucides pour la quantité que tu saisis)
+        est enregistré uniquement dans le journal de ton téléphone, comme toute autre entrée du
+        journal (sections 2.2 et 2.6).
+      </p>
+
       <h3>2.9 Montres Garmin (facultatif)</h3>
       <p>
         Si tu le souhaites, tu peux associer une montre Garmin à Dulce : l&apos;app Dulce pour montre, le cadran ou le champ de données de la boutique Connect IQ de Garmin. Une fois associée, la montre demande à notre relais ta dernière valeur de glycémie, la tendance et la variation, la courbe récente (jusqu&apos;à 12 heures), ta plage cible et tes seuils d&apos;alerte, l&apos;unité et, si tu suis des membres de ta famille, le prénom que chaque personne suivie a indiqué, et les affiche sur la montre.
@@ -781,6 +797,9 @@ export function PrivacyFr() {
         </li>
         <li>
           <strong>Garmin</strong> : uniquement si tu associes une montre Garmin. L&apos;app Garmin Connect de ton téléphone transporte les données que demande la montre, et Garmin enregistre dans ton compte Garmin les activités contenant la glycémie du champ de données (section 2.9). La politique de confidentialité de Garmin s&apos;applique.
+        </li>
+        <li>
+          <strong>Open Food Facts</strong> : base de données alimentaire publique et ouverte (association à but non lucratif, France). Uniquement si tu scannes un code-barres, ton téléphone lui envoie directement le numéro du code-barres (section 2.8). La politique de confidentialité d&apos;Open Food Facts s&apos;applique.
         </li>
         <li>
           <strong>Supabase</strong> (stockage de la bêta) : hébergé

@@ -490,6 +490,21 @@ export function PrivacyDe() {
         Anthropic verarbeitet das Foto in den USA (Abschnitt 8).
       </p>
 
+      <p>
+        <strong>Barcode verpackter Lebensmittel (iPhone).</strong> Du kannst auch den Barcode
+        eines verpackten Lebensmittels scannen; das Scannen ist freiwillig und geschieht nur, wenn
+        du es startest. Dein Telefon sendet dann nur die Barcode-Nummer, direkt und ohne Umweg über
+        die Server von Dulce, an Open Food Facts (world.openfoodfacts.org), eine öffentliche, offene
+        Lebensmitteldatenbank, die ein gemeinnütziger Verein mit Sitz in Frankreich betreibt, um den
+        Namen des Produkts und seine Nährwerte pro 100 g abzurufen. Die Anfrage enthält keine
+        Glukosedaten, keine Konto- oder Gerätekennung und kein Foto, nur den Namen und die Version
+        der App; wie bei jeder Anfrage über das Internet kann Open Food Facts die IP-Adresse deines
+        Telefons sehen, und für diese Anfrage gilt seine Datenschutzerklärung. Dulce speichert
+        nichts über den Scan auf seinen Servern: Das Ergebnis (Produktname und Kohlenhydrate für
+        die Menge, die du eingibst) wird nur im Logbuch auf deinem Telefon gespeichert, wie jeder
+        andere Logbuch-Eintrag (Abschnitte 2.2 und 2.6).
+      </p>
+
       <h3>2.9 Garmin-Uhren (optional)</h3>
       <p>
         Wenn du möchtest, kannst du eine Garmin-Uhr mit Dulce verbinden: die Dulce-Uhr-App, das Zifferblatt oder das Datenfeld aus Garmins Connect IQ Store. Nach dem Verbinden fragt die Uhr bei unserem Relay deinen aktuellen Glukosewert, den Trend und die Veränderung, die Kurve der letzten Stunden (bis zu 12 Stunden), deinen Zielbereich und deine Alarmgrenzen, die Einheit und, wenn du Familienmitgliedern folgst, den Vornamen ab, den jede Person, der du folgst, eingetragen hat, und zeigt sie auf der Uhr an.
@@ -761,6 +776,9 @@ export function PrivacyDe() {
         </li>
         <li>
           <strong>Garmin</strong>: nur wenn du eine Garmin-Uhr verbindest. Die Garmin Connect App auf deinem Telefon überträgt die Daten, die die Uhr abfragt, und Garmin speichert die Aktivitäten mit Glukosewerten aus dem Datenfeld in deinem Garmin-Konto (Abschnitt 2.9). Es gilt Garmins Datenschutzerklärung.
+        </li>
+        <li>
+          <strong>Open Food Facts</strong>: öffentliche, offene Lebensmitteldatenbank (gemeinnütziger Verein, Frankreich). Nur wenn du einen Barcode scannst, sendet dein Telefon ihr direkt die Barcode-Nummer (Abschnitt 2.8). Es gilt die Datenschutzerklärung von Open Food Facts.
         </li>
         <li>
           <strong>Supabase</strong> (Speicher für die Beta): gehostet in der EU
