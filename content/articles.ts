@@ -4101,7 +4101,7 @@ export const ARTICLES: readonly Article[] = [
     category: "guide",
     author: "giorgi",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-27",
+    dateModified: "2026-12-11",
     slug: {
       es: "nightscout-iphone-pantalla-de-bloqueo-widget-apple-watch",
       en: "nightscout-on-iphone-lock-screen-widget-apple-watch",
