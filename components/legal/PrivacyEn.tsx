@@ -109,6 +109,10 @@ export function PrivacyEn() {
         , including the Limited Use requirements.
       </p>
 
+      <p>
+        On iPhone, if you turn on Workouts in Dulce&apos;s Apple Health settings, Dulce also reads your workouts (type, start and end time) to show them on your chart and in your logbook. Like the other Health data, they stay on your phone (the last 90 days) and are not sent to the Dulce relay or to us; the only exception is the optional AI texts, whose facts can include the type and length of a workout (section 2.11).
+      </p>
+
       <h3>2.2.2 Ad measurement (iOS)</h3>
       <p>
         To measure whether Dulce&apos;s own ads lead to installs and subscriptions, the iOS app
@@ -207,6 +211,10 @@ export function PrivacyEn() {
         or pause sharing (see 2.6).
         Messages between you and your followers, including text you write, pass through the relay and Apple’s or Google’s push service to reach their devices. The relay doesn’t keep the message text or a message history. You can revoke a follower’s access at any time, and you can turn off
         follower messages entirely.
+      </p>
+
+      <p>
+        You can also set sharing hours for a follower (days of the week, a time window and, if you like, a last day). This schedule is stored on the relay with that follower&apos;s link; outside those hours that follower receives no readings, history or alerts from you. You can change or remove it at any time.
       </p>
 
       <h3>2.5 Purchases</h3>
@@ -534,6 +542,34 @@ export function PrivacyEn() {
         <strong>Legal basis:</strong> your explicit consent (Art. 9(2)(a) GDPR), as for the other features that show your glucose on your devices (section 4). <strong>How long:</strong> links are kept until you remove the computer or your data is deleted with Delete account.
       </p>
 
+      <h3>2.11 AI texts (optional)</h3>
+      <p>
+        Dulce can put your numbers into plain words with the help of AI: a review of your night, what repeats in your days, what was different about a moment on your chart, and answers to your questions in Ask Dulce. These texts are optional and stay off until you agree to them in the app; you can turn them off at any time in Settings (Account). The feature is not offered in some countries.
+      </p>
+      <ul>
+        <li>
+          <strong>Where the data goes.</strong> When you ask for a text, the app works out summary facts on your phone and sends them through the Dulce relay to Anthropic (Anthropic, PBC, United States), an AI service provider that writes the text on our behalf. In Ask Dulce, your question and up to the last four exchanges of that chat are sent as well.
+        </li>
+        <li>
+          <strong>What the facts contain.</strong> Glucose numbers, clock times, time in range, durations and counts, the carbs of meals you logged, when insulin was logged and the type and length of your workouts. They contain no name, email address, sensor account, notes, food names or insulin names, and nothing about the people you follow; the request to Anthropic carries no device identifier.
+        </li>
+        <li>
+          <strong>Logged carbs and insulin (separate agreement).</strong> Only if you agreed to the second version of the AI consent, which the app asks for once (“Keep as before” leaves it out), the facts also include your own logged carbs and insulin entries (date, time, grams or units, rapid or long-acting, and whether typed, from a pen or from a pump) and daily totals, so that the text can say what you logged and when. Priming shots are not included. The texts only describe your data: Dulce never tells you how much insulin to take, the texts can be wrong and they are not medical advice.
+        </li>
+        <li>
+          <strong>What Dulce keeps.</strong> The relay does not store or log the facts, your question or the text. It keeps only a count of how many AI texts your device has used that day, to apply the daily limit; the count is deleted after two days. The app keeps your latest texts and recent Ask Dulce chats only on your phone and deletes them when you turn AI texts off.
+        </li>
+        <li>
+          <strong>What Anthropic keeps.</strong> Anthropic deletes API inputs and outputs within 30 days. If its automated safety systems flag a request as a possible violation of its usage policy, it may keep that input and output for up to 2 years and the safety classification scores for up to 7 years. Anthropic does not use this data to train its models.
+        </li>
+        <li>
+          <strong>Report this answer.</strong> If you tap “Report this answer”, the text you report, the question (in Ask Dulce), the app language and the kind of text are sent to Dulce, stored for 90 days and emailed to our support inbox (hola@dulceglucosa.com, delivered by Resend) so that we can review the answer. They carry none of the facts and no device identifier, only the same short pseudonymous code as the operational logs (section 2.3). Nothing is sent unless you tap.
+        </li>
+      </ul>
+      <p>
+        <strong>Legal basis:</strong> your consent (Art. 6(1)(a) GDPR) and, because the facts are health data, your explicit consent (Art. 9(2)(a) GDPR), which the app asks for before the first AI text and, for the logged carbs and insulin amounts, separately. You can withdraw it at any time by turning AI texts off in Settings. Anthropic processes the data in the United States (section 8).
+      </p>
+
       <h2 id="purpose">3. Why we use your data</h2>
       <ul>
         <li>Show your glucose on your devices and, if you choose, your followers’ devices.</li>
@@ -598,6 +634,9 @@ export function PrivacyEn() {
           can withdraw it at any time by no longer using the feature.
         </li>
         <li>
+          <strong>Consent</strong> (Art. 6(1)(a) GDPR) and <strong>explicit consent</strong> (Art. 9(2)(a) GDPR): for the optional AI texts in section 2.11, asked in the app before the first text and, for sending your logged carbs and insulin amounts, separately; you can withdraw it at any time by turning AI texts off in Settings.
+        </li>
+        <li>
           <strong>Legitimate interest</strong> (Art. 6(1)(f) GDPR): site security and answering
           questions you send us through the contact form or by email. Website analytics: your
           consent where our Cookie Policy asks for it (in the EEA, the UK and Switzerland, or when
@@ -627,6 +666,9 @@ export function PrivacyEn() {
           If you use the carb estimate from a photo, the meal photo goes through the relay to
           Anthropic only to produce the estimate, without your glucose readings or other health
           data (section 2.8).
+        </li>
+        <li>
+          If you use AI texts, summary facts worked out on your phone (and, only with your separate agreement, your logged carbs and insulin amounts) go through the relay to Anthropic only to write the text, without your name or sensor account (section 2.11).
         </li>
         <li>They are always encrypted in transit (TLS).</li>
         <li>
@@ -663,6 +705,9 @@ export function PrivacyEn() {
           <strong>Carb estimate from a photo:</strong> Dulce does not store the photo or the result
           on its servers; the daily photo count is deleted after two days. Anthropic deletes the
           photo and the result within 30 days, except as described in section 2.8.
+        </li>
+        <li>
+          <strong>AI texts:</strong> Dulce does not store the facts, your question or the text on its servers; the daily usage count is deleted after two days. Anthropic deletes the data within 30 days, except as described in section 2.11. An answer you report is kept for 90 days and emailed to our support inbox (copies may remain in our and Resend&apos;s mail systems).
         </li>
         <li>
           <strong>Garmin watches:</strong> links are kept until you unlink the watch, use Delete account or sign in with a different sensor account (section 2.9). Link codes expire after 15 minutes.
@@ -723,7 +768,10 @@ export function PrivacyEn() {
         <li>
           <strong>Anthropic (Anthropic, PBC, United States)</strong> — AI service provider that
           estimates the carbohydrates in a meal photo when you use “Estimate carbs from a photo”
-          (section 2.8), as our processor.
+          (section 2.8), as our processor. It also writes the AI texts when you use them (section 2.11).
+        </li>
+        <li>
+          <strong>Resend</strong> — also delivers an AI answer you report to our support inbox (section 2.11).
         </li>
         <li>
           <strong>Apple</strong> — push notifications (APNs), Live Activities, Apple Health
@@ -805,6 +853,10 @@ export function PrivacyEn() {
         Meal photos you send for a carb estimate (section 2.8) are processed by Anthropic in the
         United States under its Data Processing Addendum, which includes the European
         Commission’s Standard Contractual Clauses and the UK addendum to them.
+      </p>
+
+      <p>
+        The facts for AI texts (section 2.11) are processed by Anthropic in the United States under the same Data Processing Addendum.
       </p>
 
       <h2 id="rights">9. Your rights</h2>

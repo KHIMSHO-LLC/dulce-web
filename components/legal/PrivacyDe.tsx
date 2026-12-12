@@ -89,6 +89,10 @@ export function PrivacyDe() {
         </li>
       </ul>
 
+      <p>
+        Auf dem iPhone liest Dulce, wenn du in den Apple-Health-Einstellungen von Dulce Workouts einschaltest, auch deine Workouts (Art, Start- und Endzeit), um sie in deiner Kurve und deinem Logbuch zu zeigen. Wie die übrigen Health-Daten bleiben sie auf deinem Telefon (die letzten 90 Tage) und werden weder an das Dulce-Relay noch an uns gesendet; die einzige Ausnahme sind die optionalen KI-Texte, deren Angaben die Art und Dauer eines Workouts enthalten können (Abschnitt 2.11).
+      </p>
+
       <h3>2.2.2 Werbemessung (iOS)</h3>
       <p>
         Um zu messen, ob Dulces eigene Anzeigen zu Installationen und Abonnements führen, nutzt
@@ -193,6 +197,10 @@ export function PrivacyDe() {
         sie das gespeicherte Logbuch der letzten 90 Tage); sie sehen ihn nicht mehr, sobald du
         ihnen den Zugang entziehst oder das Teilen pausierst (siehe 2.6). Nachrichten zwischen dir und deinen Followern, auch selbst geschriebener Text, laufen über das Relay und den Push-Dienst von Apple oder Google, um ihre Geräte zu erreichen. Das Relay speichert weder den Nachrichtentext noch einen Nachrichtenverlauf. Du kannst einem Follower den Zugang jederzeit
         entziehen und Follower-Nachrichten ganz ausschalten.
+      </p>
+
+      <p>
+        Du kannst für eine Person, die dir folgt, auch Freigabezeiten festlegen (Wochentage, ein Zeitfenster und auf Wunsch einen letzten Tag). Dieser Zeitplan wird mit der Verknüpfung dieser Person auf dem Relay gespeichert; außerhalb dieser Zeiten erhält sie keine Messwerte, keinen Verlauf und keine Alarme von dir. Du kannst ihn jederzeit ändern oder entfernen.
       </p>
 
       <h3>2.5 Käufe</h3>
@@ -549,6 +557,34 @@ export function PrivacyDe() {
         <strong>Rechtsgrundlage:</strong> deine ausdrückliche Einwilligung (Art. 9 Abs. 2 lit. a DSGVO), wie bei den anderen Funktionen, die deinen Glukosewert auf deinen Geräten anzeigen (Abschnitt 4). <strong>Wie lange:</strong> Die Verbindungen bleiben gespeichert, bis du den Computer entfernst oder deine Daten mit „Konto löschen“ gelöscht werden.
       </p>
 
+      <h3>2.11 KI-Texte (optional)</h3>
+      <p>
+        Dulce kann deine Zahlen mithilfe von KI in einfache Worte fassen: eine Auswertung deiner Nacht, was sich in deinen Tagen wiederholt, was an einem Moment deiner Kurve anders war, und Antworten auf deine Fragen in Frag Dulce. Diese Texte sind optional und bleiben aus, bis du ihnen in der App zustimmst; du kannst sie jederzeit in den Einstellungen (Konto) ausschalten. Die Funktion wird in einigen Ländern nicht angeboten.
+      </p>
+      <ul>
+        <li>
+          <strong>Wohin die Daten gehen.</strong> Wenn du einen Text anforderst, berechnet die App auf deinem Telefon zusammengefasste Angaben und sendet sie über das Dulce-Relay an Anthropic (Anthropic, PBC, USA), einen KI-Dienstleister, der den Text in unserem Auftrag schreibt. Bei Frag Dulce werden außerdem deine Frage und bis zu die letzten vier Wortwechsel dieses Chats gesendet.
+        </li>
+        <li>
+          <strong>Was die Angaben enthalten.</strong> Glukosewerte, Uhrzeiten, Zeit im Zielbereich, Dauern und Anzahlen, die Kohlenhydrate eingetragener Mahlzeiten, wann Insulin eingetragen wurde sowie Art und Dauer deiner Workouts. Sie enthalten keinen Namen, keine E-Mail-Adresse, kein Sensorkonto, keine Notizen, keine Lebensmittel- oder Insulinnamen und nichts über Personen, denen du folgst; die Anfrage an Anthropic enthält keine Gerätekennung.
+        </li>
+        <li>
+          <strong>Eingetragene Kohlenhydrate und Insulin (gesonderte Zustimmung).</strong> Nur wenn du der zweiten Fassung der KI-Einwilligung zugestimmt hast, nach der die App einmal fragt („Wie bisher lassen“ lässt sie weg), enthalten die Angaben auch deine eigenen eingetragenen Kohlenhydrat- und Insulineinträge (Datum, Uhrzeit, Gramm oder Einheiten, schnell oder lang wirksam, und ob von Hand, per Pen oder per Pumpe) und Tagessummen, damit der Text sagen kann, was du wann eingetragen hast. Vorfüllungen (Priming) sind nicht enthalten. Die Texte beschreiben nur deine Daten: Dulce sagt dir nie, wie viel Insulin du nehmen sollst, die Texte können falsch sein und sind keine medizinische Beratung.
+        </li>
+        <li>
+          <strong>Was Dulce speichert.</strong> Das Relay speichert oder protokolliert weder die Angaben noch deine Frage oder den Text. Es hält nur eine Zählung, wie viele KI-Texte dein Gerät an dem Tag genutzt hat, um die Tagesgrenze anzuwenden; die Zählung wird nach zwei Tagen gelöscht. Die App behält deine letzten Texte und die letzten Frag-Dulce-Chats nur auf deinem Telefon und löscht sie, wenn du KI-Texte ausschaltest.
+        </li>
+        <li>
+          <strong>Was Anthropic speichert.</strong> Anthropic löscht API-Eingaben und -Ausgaben innerhalb von 30 Tagen. Wenn seine automatischen Sicherheitssysteme eine Anfrage als möglichen Verstoß gegen die Nutzungsrichtlinie markieren, darf es diese Eingabe und Ausgabe bis zu 2 Jahre und die Sicherheitsbewertungen bis zu 7 Jahre behalten. Anthropic verwendet diese Daten nicht zum Training seiner Modelle.
+        </li>
+        <li>
+          <strong>Antwort melden.</strong> Wenn du „Diese Antwort melden“ tippst, werden der gemeldete Text, die Frage (bei Frag Dulce), die App-Sprache und die Art des Textes an Dulce gesendet, 90 Tage gespeichert und per E-Mail an unser Support-Postfach (hola@dulceglucosa.com, zugestellt über Resend) geschickt, damit wir die Antwort prüfen können. Sie enthalten keine der Angaben und keine Gerätekennung, nur denselben kurzen Pseudonym-Code wie die Betriebsprotokolle (Abschnitt 2.3). Ohne dein Tippen wird nichts gesendet.
+        </li>
+      </ul>
+      <p>
+        <strong>Rechtsgrundlage:</strong> deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) und, weil die Angaben Gesundheitsdaten sind, deine ausdrückliche Einwilligung (Art. 9 Abs. 2 lit. a DSGVO), die die App vor dem ersten KI-Text und, für eingetragene Kohlenhydrate und Insulinmengen, gesondert einholt. Du kannst sie jederzeit widerrufen, indem du KI-Texte in den Einstellungen ausschaltest. Anthropic verarbeitet die Daten in den USA (Abschnitt 8).
+      </p>
+
       <h2 id="purpose">3. Wofür wir deine Daten verwenden</h2>
       <ul>
         <li>Deine Glukose auf deinen Geräten und, wenn du willst, auf denen deiner Follower anzeigen.</li>
@@ -620,6 +656,9 @@ export function PrivacyDe() {
           erfragt und jederzeit widerrufbar, indem du die Funktion nicht mehr nutzt.
         </li>
         <li>
+          <strong>Einwilligung</strong> (Art. 6 Abs. 1 lit. a DSGVO) und <strong>ausdrückliche Einwilligung</strong> (Art. 9 Abs. 2 lit. a DSGVO): für die optionalen KI-Texte in Abschnitt 2.11, in der App vor dem ersten Text eingeholt und, für das Senden deiner eingetragenen Kohlenhydrate und Insulinmengen, gesondert; du kannst sie jederzeit widerrufen, indem du KI-Texte in den Einstellungen ausschaltest.
+        </li>
+        <li>
           <strong>Berechtigtes Interesse</strong> (Art. 6 Abs. 1 lit. f DSGVO): grundlegende
           Sicherheit der Website und Beantwortung der Anfragen, die du uns über das
           Kontaktformular oder per E-Mail schickst. Website-Analyse: deine Einwilligung, wo unsere
@@ -652,6 +691,9 @@ export function PrivacyDe() {
           Wenn du die Kohlenhydrat-Schätzung per Foto nutzt, geht das Foto der Mahlzeit über das
           Relay an Anthropic, nur um die Schätzung zu erstellen, ohne deine Glukosewerte oder
           andere Gesundheitsdaten (Abschnitt 2.8).
+        </li>
+        <li>
+          Wenn du KI-Texte nutzt, gehen auf deinem Telefon berechnete zusammengefasste Angaben (und nur mit deiner gesonderten Zustimmung deine eingetragenen Kohlenhydrate und Insulinmengen) über das Relay an Anthropic, nur um den Text zu schreiben, ohne deinen Namen oder dein Sensorkonto (Abschnitt 2.11).
         </li>
         <li>Bei der Übertragung sind sie immer verschlüsselt (TLS).</li>
         <li>
@@ -721,6 +763,9 @@ export function PrivacyDe() {
           Abschnitt 2.8 beschriebenen Fällen.
         </li>
         <li>
+          <strong>KI-Texte:</strong> Dulce speichert die Angaben, deine Frage und den Text nicht auf seinen Servern; die tägliche Nutzungszählung wird nach zwei Tagen gelöscht. Anthropic löscht die Daten innerhalb von 30 Tagen, außer wie in Abschnitt 2.11 beschrieben. Eine Antwort, die du meldest, wird 90 Tage aufbewahrt und per E-Mail an unser Support-Postfach geschickt (Kopien können in unseren und in Resends Mailsystemen verbleiben).
+        </li>
+        <li>
           <strong>Garmin-Uhren:</strong> Die Verbindungen bleiben gespeichert, bis du die Uhr trennst, „Konto löschen“ nutzt oder dich mit einem anderen Sensorkonto anmeldest (Abschnitt 2.9). Verbindungscodes laufen nach 15 Minuten ab.
         </li>
         <li>
@@ -753,7 +798,10 @@ export function PrivacyDe() {
         <li>
           <strong>Anthropic (Anthropic, PBC, USA)</strong>: Anbieter von KI-Diensten, der als unser
           Auftragsverarbeiter die Kohlenhydrate in einem Foto einer Mahlzeit schätzt, wenn du
-          „Kohlenhydrate per Foto schätzen“ nutzt (Abschnitt 2.8).
+          „Kohlenhydrate per Foto schätzen“ nutzt (Abschnitt 2.8). Er schreibt auch die KI-Texte, wenn du sie nutzt (Abschnitt 2.11).
+        </li>
+        <li>
+          <strong>Resend</strong> — stellt außerdem eine von dir gemeldete KI-Antwort an unser Support-Postfach zu (Abschnitt 2.11).
         </li>
         <li>
           <strong>Apple</strong>: Push-Mitteilungen (APNs), Live-Aktivitäten, Apple Health (auf
@@ -833,6 +881,10 @@ export function PrivacyDe() {
         verarbeitet Anthropic in den USA auf Grundlage seines Data Processing Addendum
         (Auftragsverarbeitungsvereinbarung), das die Standardvertragsklauseln der Europäischen
         Kommission und den britischen Zusatz dazu (UK Addendum) enthält.
+      </p>
+
+      <p>
+        Die Angaben für KI-Texte (Abschnitt 2.11) werden von Anthropic in den USA auf Grundlage desselben Auftragsverarbeitungsvertrags verarbeitet.
       </p>
 
       <h2 id="rights">9. Deine Rechte</h2>

@@ -112,6 +112,10 @@ export function PrivacyEs() {
         , incluidos los requisitos de uso limitado.
       </p>
 
+      <p>
+        En iPhone, si activas Entrenamientos en los ajustes de Apple Salud de Dulce, Dulce también lee tus entrenamientos (tipo, hora de inicio y de fin) para mostrarlos en tu gráfico y en tu diario. Como el resto de datos de Salud, se quedan en tu teléfono (los últimos 90 días) y no se envían al relay de Dulce ni a nosotros; la única excepción son los textos de IA opcionales, cuyos datos pueden incluir el tipo y la duración de un entrenamiento (apartado 2.11).
+      </p>
+
       <h3>2.2.2 Medición de anuncios (iOS)</h3>
       <p>
         Para medir si los anuncios propios de Dulce llevan a instalaciones y suscripciones, la
@@ -215,6 +219,10 @@ export function PrivacyEs() {
         verán el diario guardado de los últimos 90 días); dejan de verlo cuando revocas su
         acceso o pausas el uso compartido (ver 2.6). Los mensajes entre tú y tus seguidores, incluido el texto que escribas, pasan por el relay y por el servicio de notificaciones de Apple o Google para llegar a sus dispositivos. El relay no guarda el texto de los mensajes ni un historial. Puedes revocar el acceso de un
         seguidor en cualquier momento y desactivar por completo esos mensajes.
+      </p>
+
+      <p>
+        También puedes fijar un horario de uso compartido para un seguidor (días de la semana, una franja horaria y, si quieres, un último día). Este horario se guarda en el relay junto con el vínculo de ese seguidor; fuera de ese horario, ese seguidor no recibe de ti lecturas, historial ni alertas. Puedes cambiarlo o quitarlo en cualquier momento.
       </p>
 
       <h3>2.5 Compras</h3>
@@ -563,6 +571,34 @@ export function PrivacyEs() {
         <strong>Base jurídica:</strong> tu consentimiento explícito (art. 9.2.a RGPD), como para las demás funciones que muestran tu glucosa en tus dispositivos (apartado 4). <strong>Plazo:</strong> las vinculaciones se conservan hasta que quitas el ordenador o hasta que se borran tus datos con «Eliminar cuenta».
       </p>
 
+      <h3>2.11 Textos con IA (opcionales)</h3>
+      <p>
+        Dulce puede poner tus números en palabras sencillas con ayuda de IA: un repaso de tu noche, lo que se repite en tus días, qué fue distinto en un momento de tu gráfico y respuestas a tus preguntas en Pregunta a Dulce. Estos textos son opcionales y siguen desactivados hasta que los aceptes en la app; puedes desactivarlos en cualquier momento en Ajustes (Cuenta). La función no se ofrece en algunos países.
+      </p>
+      <ul>
+        <li>
+          <strong>Adónde van los datos.</strong> Cuando pides un texto, la app calcula en tu teléfono unos datos resumidos y los envía, a través del relay de Dulce, a Anthropic (Anthropic, PBC, Estados Unidos), un proveedor de servicios de IA que escribe el texto por encargo nuestro. En Pregunta a Dulce se envían además tu pregunta y hasta los últimos cuatro intercambios de esa conversación.
+        </li>
+        <li>
+          <strong>Qué contienen esos datos.</strong> Valores de glucosa, horas, tiempo en rango, duraciones y recuentos, los carbohidratos de las comidas que registraste, cuándo registraste insulina y el tipo y la duración de tus entrenamientos. No incluyen nombre, correo electrónico, cuenta del sensor, notas, nombres de alimentos ni nombres de insulinas, ni nada de las personas a las que sigues; la petición a Anthropic no lleva ningún identificador del dispositivo.
+        </li>
+        <li>
+          <strong>Carbohidratos e insulina registrados (aceptación aparte).</strong> Solo si aceptaste la segunda versión del consentimiento de IA, que la app pide una vez («Dejarlo como antes» la omite), los datos incluyen también tus propias entradas de carbohidratos e insulina (fecha, hora, gramos o unidades, rápida o lenta, y si se anotó a mano, con un bolígrafo o con una bomba) y los totales diarios, para que el texto pueda decir qué registraste y cuándo. No se incluyen los cebados. Los textos solo describen tus datos: Dulce nunca te dice cuánta insulina ponerte, los textos pueden equivocarse y no son consejo médico.
+        </li>
+        <li>
+          <strong>Qué conserva Dulce.</strong> El relay no guarda ni registra los datos, tu pregunta ni el texto. Solo guarda un recuento de cuántos textos de IA ha usado tu dispositivo ese día, para aplicar el límite diario; el recuento se borra a los dos días. La app guarda tus últimos textos y las conversaciones recientes de Pregunta a Dulce solo en tu teléfono y los borra cuando desactivas los textos de IA.
+        </li>
+        <li>
+          <strong>Qué conserva Anthropic.</strong> Anthropic elimina las entradas y salidas de la API en un plazo de 30 días. Si sus sistemas automáticos de seguridad marcan una solicitud como posible infracción de su política de uso, puede conservar esa entrada y salida hasta 2 años y las puntuaciones de clasificación de seguridad hasta 7 años. Anthropic no usa estos datos para entrenar sus modelos.
+        </li>
+        <li>
+          <strong>Informar de una respuesta.</strong> Si pulsas «Informar de esta respuesta», el texto que informas, la pregunta (en Pregunta a Dulce), el idioma de la app y el tipo de texto se envían a Dulce, se guardan 90 días y se envían por correo a nuestro buzón de soporte (hola@dulceglucosa.com, entregado por Resend) para que podamos revisar la respuesta. No llevan ninguno de los datos resumidos ni ningún identificador del dispositivo, solo el mismo código seudónimo corto de los registros operativos (apartado 2.3). No se envía nada si no pulsas.
+        </li>
+      </ul>
+      <p>
+        <strong>Base jurídica:</strong> tu consentimiento (art. 6.1.a RGPD) y, como los datos son datos de salud, tu consentimiento explícito (art. 9.2.a RGPD), que la app pide antes del primer texto de IA y, para los carbohidratos e insulina registrados, por separado. Puedes retirarlo en cualquier momento desactivando los textos de IA en Ajustes. Anthropic trata los datos en Estados Unidos (apartado 8).
+      </p>
+
       <h2 id="purpose">3. Para qué usamos tus datos</h2>
       <ul>
         <li>
@@ -633,6 +669,9 @@ export function PrivacyEs() {
           app antes de la primera foto y puedes retirarlo cuando quieras dejando de usar la función.
         </li>
         <li>
+          <strong>Consentimiento</strong> (art. 6.1.a RGPD) y <strong>consentimiento explícito</strong> (art. 9.2.a RGPD): para los textos de IA opcionales del apartado 2.11, pedido en la app antes del primer texto y, para enviar tus carbohidratos e insulina registrados, por separado; puedes retirarlo en cualquier momento desactivando los textos de IA en Ajustes.
+        </li>
+        <li>
           <strong>Interés legítimo</strong> (art. 6.1.f RGPD): seguridad básica del sitio y
           respuesta a las consultas que nos envías mediante el formulario de contacto o por email.
           Analítica web: tu consentimiento donde nuestra Política de Cookies lo pide (en el EEE, el
@@ -663,6 +702,9 @@ export function PrivacyEs() {
           Si usas la estimación de carbohidratos con una foto, la foto de la comida pasa por el
           relay hasta Anthropic solo para obtener la estimación, sin tus lecturas de glucosa ni
           otros datos de salud (apartado 2.8).
+        </li>
+        <li>
+          Si usas los textos de IA, unos datos resumidos calculados en tu teléfono (y, solo con tu aceptación aparte, tus carbohidratos e insulina registrados) pasan por el relay a Anthropic únicamente para escribir el texto, sin tu nombre ni tu cuenta del sensor (apartado 2.11).
         </li>
         <li>Siempre van cifrados en tránsito (TLS).</li>
         <li>
@@ -702,6 +744,9 @@ export function PrivacyEs() {
           resultado en sus servidores; el recuento diario de fotos se borra a los dos días.
           Anthropic borra la foto y el resultado en un plazo de 30 días, salvo en los casos
           descritos en el apartado 2.8.
+        </li>
+        <li>
+          <strong>Textos de IA:</strong> Dulce no guarda en sus servidores los datos, tu pregunta ni el texto; el recuento diario de uso se borra a los dos días. Anthropic elimina los datos en un plazo de 30 días, salvo lo descrito en el apartado 2.11. Una respuesta que informas se conserva 90 días y se envía por correo a nuestro buzón de soporte (pueden quedar copias en nuestros sistemas de correo y en los de Resend).
         </li>
         <li>
           <strong>Relojes Garmin:</strong> las vinculaciones se conservan hasta que desvinculas el reloj, usas «Eliminar cuenta» o inicias sesión con otra cuenta del sensor (apartado 2.9). Los códigos de vinculación caducan a los 15 minutos.
@@ -767,7 +812,10 @@ export function PrivacyEs() {
         <li>
           <strong>Anthropic (Anthropic, PBC, Estados Unidos)</strong> — proveedor de servicios de
           inteligencia artificial que estima los carbohidratos de una foto de comida cuando usas
-          «Estimar carbohidratos con una foto» (apartado 2.8), como encargado del tratamiento.
+          «Estimar carbohidratos con una foto» (apartado 2.8), como encargado del tratamiento. También escribe los textos de IA cuando los usas (apartado 2.11).
+        </li>
+        <li>
+          <strong>Resend</strong> — entrega además a nuestro buzón de soporte una respuesta de IA que informas (apartado 2.11).
         </li>
         <li>
           <strong>Apple</strong> — notificaciones push (APNs), Live Activities, Apple Salud
@@ -851,6 +899,10 @@ export function PrivacyEs() {
         Anthropic en Estados Unidos conforme a su Anexo de Tratamiento de Datos (Data Processing
         Addendum), que incluye las Cláusulas Contractuales Tipo de la Comisión Europea y su anexo
         para el Reino Unido.
+      </p>
+
+      <p>
+        Los datos de los textos de IA (apartado 2.11) los trata Anthropic en Estados Unidos con el mismo Anexo de Tratamiento de Datos.
       </p>
 
       <h2 id="rights">9. Tus derechos</h2>

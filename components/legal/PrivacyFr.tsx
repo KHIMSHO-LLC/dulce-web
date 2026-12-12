@@ -92,6 +92,10 @@ export function PrivacyFr() {
         </li>
       </ul>
 
+      <p>
+        Sur iPhone, si tu actives Séances de sport dans les réglages Apple Santé de Dulce, Dulce lit aussi tes séances (type, heure de début et de fin) pour les afficher sur ta courbe et dans ton journal. Comme les autres données Santé, elles restent sur ton téléphone (les 90 derniers jours) et ne sont envoyées ni au relais de Dulce ni à nous ; la seule exception concerne les textes IA facultatifs, dont les éléments peuvent inclure le type et la durée d&apos;une séance (section 2.11).
+      </p>
+
       <h3>2.2.2 Mesure publicitaire (iOS)</h3>
       <p>
         Pour mesurer si les publicités de Dulce mènent à des installations et à des abonnements,
@@ -198,6 +202,10 @@ export function PrivacyFr() {
         cessent de le voir quand tu retires leur accès ou que tu mets le partage en pause (voir
         2.6). Les messages entre toi et tes abonnés, y compris le texte que tu écris, passent par le relais et par le service de notification d&apos;Apple ou de Google pour atteindre leurs appareils. Le relais ne conserve ni le texte des messages ni d&apos;historique. Tu peux
         retirer l&apos;accès d&apos;un abonné à tout moment et désactiver complètement ces messages.
+      </p>
+
+      <p>
+        Tu peux aussi fixer des heures de partage pour un abonné (jours de la semaine, une plage horaire et, si tu veux, un dernier jour). Ce planning est enregistré sur le relais avec le lien de cet abonné ; en dehors de ces heures, cet abonné ne reçoit de ta part ni mesures, ni historique, ni alertes. Tu peux le modifier ou le supprimer à tout moment.
       </p>
 
       <h3>2.5 Achats</h3>
@@ -565,6 +573,34 @@ export function PrivacyFr() {
         <strong>Base juridique :</strong> ton consentement explicite (art. 9, par. 2, point a) du RGPD), comme pour les autres fonctions qui affichent ta glycémie sur tes appareils (section 4). <strong>Durée :</strong> les associations sont conservées jusqu&apos;à ce que tu retires l&apos;ordinateur ou que tes données soient supprimées avec « Supprimer le compte ».
       </p>
 
+      <h3>2.11 Textes par IA (facultatifs)</h3>
+      <p>
+        Dulce peut mettre tes chiffres en mots simples grâce à l&apos;IA : un bilan de ta nuit, ce qui se répète dans tes journées, ce qui était différent à un moment de ta courbe, et des réponses à tes questions dans Demande à Dulce. Ces textes sont facultatifs et restent désactivés tant que tu ne les acceptes pas dans l&apos;app ; tu peux les désactiver à tout moment dans les Réglages (Compte). La fonction n&apos;est pas proposée dans certains pays.
+      </p>
+      <ul>
+        <li>
+          <strong>Où vont les données.</strong> Quand tu demandes un texte, l&apos;app calcule sur ton téléphone des éléments résumés et les envoie, via le relais de Dulce, à Anthropic (Anthropic, PBC, États-Unis), un prestataire de services d&apos;IA qui rédige le texte pour notre compte. Dans Demande à Dulce, ta question et jusqu&apos;aux quatre derniers échanges de cette conversation sont envoyés aussi.
+        </li>
+        <li>
+          <strong>Ce que contiennent ces éléments.</strong> Des valeurs de glycémie, des heures, le temps dans la cible, des durées et des nombres, les glucides des repas que tu as notés, le moment où de l&apos;insuline a été notée, ainsi que le type et la durée de tes séances de sport. Ils ne contiennent ni nom, ni adresse e-mail, ni compte du capteur, ni notes, ni noms d&apos;aliments ou d&apos;insulines, ni rien sur les personnes que tu suis ; la requête envoyée à Anthropic ne porte aucun identifiant d&apos;appareil.
+        </li>
+        <li>
+          <strong>Glucides et insuline notés (accord distinct).</strong> Seulement si tu as accepté la deuxième version du consentement IA, que l&apos;app demande une fois (« Garder comme avant » la laisse de côté), les éléments incluent aussi tes propres entrées de glucides et d&apos;insuline (date, heure, grammes ou unités, rapide ou lente, et saisie à la main, par stylo ou par pompe) et les totaux par jour, pour que le texte puisse dire ce que tu as noté et quand. Les amorçages ne sont pas inclus. Les textes décrivent seulement tes données : Dulce ne te dit jamais quelle dose d&apos;insuline prendre, les textes peuvent se tromper et ne sont pas un avis médical.
+        </li>
+        <li>
+          <strong>Ce que Dulce conserve.</strong> Le relais ne stocke ni ne journalise les éléments, ta question ou le texte. Il garde seulement un compteur du nombre de textes IA utilisés ce jour-là par ton appareil, pour appliquer la limite quotidienne ; ce compteur est supprimé au bout de deux jours. L&apos;app garde tes derniers textes et les conversations récentes de Demande à Dulce uniquement sur ton téléphone et les supprime quand tu désactives les textes IA.
+        </li>
+        <li>
+          <strong>Ce que conserve Anthropic.</strong> Anthropic supprime les entrées et sorties de l&apos;API dans un délai de 30 jours. Si ses systèmes de sécurité automatiques signalent une requête comme une possible violation de sa politique d&apos;utilisation, il peut conserver cette entrée et cette sortie jusqu&apos;à 2 ans et les scores de classification de sécurité jusqu&apos;à 7 ans. Anthropic n&apos;utilise pas ces données pour entraîner ses modèles.
+        </li>
+        <li>
+          <strong>Signaler une réponse.</strong> Si tu touches « Signaler cette réponse », le texte signalé, la question (dans Demande à Dulce), la langue de l&apos;app et le type de texte sont envoyés à Dulce, conservés 90 jours et envoyés par e-mail à notre boîte de support (hola@dulceglucosa.com, acheminé par Resend) pour que nous puissions examiner la réponse. Ils ne portent aucun des éléments résumés ni identifiant d&apos;appareil, seulement le même court code pseudonyme que les journaux techniques (section 2.3). Rien n&apos;est envoyé si tu ne touches pas.
+        </li>
+      </ul>
+      <p>
+        <strong>Base juridique :</strong> ton consentement (art. 6, § 1, a) RGPD) et, comme ces éléments sont des données de santé, ton consentement explicite (art. 9, § 2, a) RGPD), que l&apos;app demande avant le premier texte IA et, pour les glucides et les doses d&apos;insuline notés, séparément. Tu peux le retirer à tout moment en désactivant les textes IA dans les Réglages. Anthropic traite les données aux États-Unis (section 8).
+      </p>
+
       <h2 id="purpose">3. Pourquoi nous utilisons tes données</h2>
       <ul>
         <li>Afficher ta glycémie sur tes appareils et, si tu le choisis, sur ceux de tes abonnés.</li>
@@ -636,6 +672,9 @@ export function PrivacyFr() {
           tu peux le retirer à tout moment en cessant d&apos;utiliser la fonction.
         </li>
         <li>
+          <strong>Consentement</strong> (art. 6, § 1, a) RGPD) et <strong>consentement explicite</strong> (art. 9, § 2, a) RGPD) : pour les textes IA facultatifs de la section 2.11, demandé dans l&apos;app avant le premier texte et, pour l&apos;envoi de tes glucides et doses d&apos;insuline notés, séparément ; tu peux le retirer à tout moment en désactivant les textes IA dans les Réglages.
+        </li>
+        <li>
           <strong>Intérêt légitime</strong> (art. 6, par. 1, point f) du RGPD) : sécurité de base
           du site et réponse aux demandes que tu nous envoies par le formulaire de contact ou par
           e-mail. Statistiques du site : ton consentement là où notre politique relative aux
@@ -667,6 +706,9 @@ export function PrivacyFr() {
           Si tu utilises l&apos;estimation des glucides à partir d&apos;une photo, la photo du repas
           passe par le relais jusqu&apos;à Anthropic uniquement pour obtenir l&apos;estimation, sans
           tes mesures de glycémie ni d&apos;autres données de santé (section 2.8).
+        </li>
+        <li>
+          Si tu utilises les textes IA, des éléments résumés calculés sur ton téléphone (et, seulement avec ton accord distinct, tes glucides et doses d&apos;insuline notés) passent par le relais jusqu&apos;à Anthropic uniquement pour rédiger le texte, sans ton nom ni ton compte du capteur (section 2.11).
         </li>
         <li>Elles sont toujours chiffrées pendant le transfert (TLS).</li>
         <li>
@@ -739,6 +781,9 @@ export function PrivacyFr() {
           jours, sauf dans les cas décrits à la section 2.8.
         </li>
         <li>
+          <strong>Textes par IA :</strong> Dulce ne conserve sur ses serveurs ni les éléments, ni ta question, ni le texte ; le compteur d&apos;utilisation quotidien est supprimé au bout de deux jours. Anthropic supprime les données dans un délai de 30 jours, sauf selon la section 2.11. Une réponse que tu signales est conservée 90 jours et envoyée par e-mail à notre boîte de support (des copies peuvent rester dans nos systèmes de messagerie et dans ceux de Resend).
+        </li>
+        <li>
           <strong>Montres Garmin :</strong> les associations sont conservées jusqu&apos;à ce que tu dissocies la montre, que tu utilises « Supprimer le compte » ou que tu te connectes avec un autre compte capteur (section 2.9). Les codes d&apos;association expirent au bout de 15 minutes.
         </li>
         <li>
@@ -773,7 +818,10 @@ export function PrivacyFr() {
           <strong>Anthropic (Anthropic, PBC, États-Unis)</strong> : fournisseur de services
           d&apos;intelligence artificielle qui estime les glucides d&apos;une photo de repas quand tu
           utilises « Estimer les glucides à partir d&apos;une photo » (section 2.8), en tant que
-          notre sous-traitant.
+          notre sous-traitant. Il rédige aussi les textes IA quand tu les utilises (section 2.11).
+        </li>
+        <li>
+          <strong>Resend</strong> — achemine aussi vers notre boîte de support une réponse IA que tu signales (section 2.11).
         </li>
         <li>
           <strong>Apple</strong> : notifications (APNs), Activités en direct, Apple Santé (sur
@@ -854,6 +902,10 @@ export function PrivacyFr() {
         traitées par Anthropic aux États-Unis en vertu de son avenant relatif au traitement des
         données (Data Processing Addendum), qui comprend les clauses contractuelles types de la
         Commission européenne et leur addendum pour le Royaume-Uni.
+      </p>
+
+      <p>
+        Les éléments des textes IA (section 2.11) sont traités par Anthropic aux États-Unis dans le cadre du même addendum de traitement des données.
       </p>
 
       <h2 id="rights">9. Tes droits</h2>
