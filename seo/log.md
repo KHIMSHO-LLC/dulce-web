@@ -385,3 +385,10 @@ Apple granted the critical-alert entitlement. Site copy now says the critical lo
   Sources added: Diabetes UK (reviewed 2024-11-06), NIDDK (2021-07), NHS (2023-08); the ADA consumer page 404'd.
   Compare position for "como evitar hipoglucemia nocturna" / "nocturnal hypoglycemia" from ~2026-12-06.
 - check:content 0/0, build passed. check:jsonld not run (needs a running server).
+
+## 2026-12-13 (interactive, owner request: 3 high-demand articles + better LLM answers)
+
+- New: `libre-3-plus` (Keyword Planner: "freestyle libre 3 plus" 1K-10K/month DE, 100-1K ES, no article before), `dexcom-g7` (G7 + G7 15 Day, wear time, Share/Follow, direct-to-watch vs Dulce), `follow-several-people` (multi-follow, live since 1.0.18, Beta, max 3). 5 languages each; facts from Abbott/Dexcom pages (Sources in each article), app labels from tag `testflight-1.0.18-128`.
+- Backlinks added from `lock-screen`, `family-sharing`, `dexcom` (dateModified bumped). Calculator guides lists updated.
+- `/llms.txt`: "Common questions" block (8 answers in the words people ask AI assistants, each with its guide URL) + key fact on following several people. Index ~22 KB.
+- Covers pending (seo/covers-needed.md). After deploy: `npm run indexnow`, request indexing for the 3 English URLs.

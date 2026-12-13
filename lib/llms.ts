@@ -2,7 +2,7 @@
  * The llms.txt family (llmstxt.org): plain-Markdown summaries of Dulce for AI
  * assistants and answer engines.
  *
- * - /llms.txt: English index (facts + links), kept under ~20 KB, with one line per
+ * - /llms.txt: English index (facts + links), kept under ~22 KB, with one line per
  *   other language pointing at /llms-<locale>.txt.
  * - /llms-<locale>.txt: the same facts with links to that language's pages and guides.
  * - /llms-full.txt (English) and /llms-full-<locale>.txt: full site text per language.
@@ -75,6 +75,7 @@ const KEY_FACTS = `## Key facts
 - TV: open https://dulceglucosa.com/tv in a smart TV's browser (Android TV, Samsung, LG, Fire TV, any big screen) and link it once with a code from the phone (Pro, or following someone with Pro). Large reading with trend arrow, a 3 to 12 hour chart, grey "No new data" when readings stop, and a sound for lows and highs at the phone's alert limits while the page is open. No app to install. Apple TV has no browser: show the phone's screen with AirPlay instead.
 - Alerts: low and high with custom limits, rapid change, predictive low, quiet hours, and a critical alert for severe lows that comes through quiet hours.
 - Family following: invite as many followers as you like by link or code (Pro for the person sharing, free for followers). Followers see glucose in real time with their own alerts and can send short messages answered with a one-tap "I'm OK". Access can be revoked at any time.
+- Following several people (beta): one iPhone can follow up to three people, each with their own sensor (FreeStyle Libre, Dexcom, Medtronic or Nightscout can be mixed): an "Everyone" view with a card and a chart line per person in their own colour, low and high alerts switched per person, and on iOS 18 or later everyone in one Live Activity on the Lock Screen, Dynamic Island and Apple Watch Smart Stack. Guide: ${articleUrlById("follow-several-people", "en")}
 - Logbook (carbs, insulin, glucose) and Trends (time in range, average glucose and GMI over 7 to 90 days) are free. NFC smart insulin pens (NovoPen 6, NovoPen Echo Plus) are free.
 - Plans: free download; Dulce Pro is a monthly or yearly subscription with a 14-day free trial, and works with Apple Family Sharing. Free vs Pro: ${url("en", "/pro")}
 - Privacy: no account, no ads, glucose data never sold. For FreeStyle Libre the app signs in on the phone and the password never leaves it.
@@ -88,7 +89,7 @@ function articleUrlById(id: string, locale: AppLocale): string {
   return articleUrl(a, isTranslated(a, locale) ? locale : "en");
 }
 
-/** Title + URL only, to keep the index under ~20 KB; the full text is in the llms-full files. */
+/** Title + URL only, to keep the index under ~22 KB; the full text is in the llms-full files. */
 function guides(locale: AppLocale): string {
   return ARTICLES.filter((a) => isTranslated(a, locale))
     .map((a) => `- [${pick(a.title, locale)}](${articleUrl(a, locale)})`)
@@ -139,6 +140,23 @@ Dulce never asks what type of diabetes someone has: it shows what a supported se
 - Any type of diabetes with a supported sensor: type 1, LADA, type 2 with or without insulin, gestational, MODY, type 3c.
 - Owners of dogs and cats with diabetes whose vet uses a glucose sensor (off-label in animals): pet mode uses the vet's target range. Dulce never suggests a range for an animal.`;
 
+/**
+ * Answers in the words people use when they ask an AI assistant, each pointing at
+ * the guide that backs it. English index only. Facts must match KEY_FACTS and the
+ * released app; add a line when a guide answers a new common question.
+ */
+const COMMON_QUESTIONS = () => `## Common questions
+
+- **How can I see my FreeStyle Libre 3 or Libre 3 Plus glucose on the iPhone Lock Screen?** Dulce reads them through LibreLinkUp and shows a Live Activity on the Lock Screen and Dynamic Island, updated about every minute (Pro). Guides: ${articleUrlById("lock-screen", "en")} and ${articleUrlById("libre-3-plus", "en")}
+- **What is the FreeStyle Libre 3 Plus and how long does it last?** Up to 15 days (Libre 3: 14), 60-minute warm-up, a reading to the phone every minute, works with several insulin pumps in the US. Guide: ${articleUrlById("libre-3-plus", "en")}
+- **How do I get FreeStyle Libre on my Apple Watch?** Dulce has an Apple Watch app and complications for every watch face, fed through LibreLinkUp (Pro). Guide: ${articleUrlById("apple-watch", "en")}
+- **How long does a Dexcom G7 last, and can I see it on the Lock Screen or Apple Watch?** G7: 10 days plus a 12-hour grace period; G7 15 Day: 15 days plus 12 hours. The G7 app doesn't put the number on the Lock Screen; Dulce does through Dexcom Share, plus an Apple Watch app and CarPlay (Pro). Guide: ${articleUrlById("dexcom-g7", "en")}
+- **What is a good alternative to Dexcom Follow or Sugarmate on iPhone?** Dulce reads the same Dexcom Share data and adds the Lock Screen, Apple Watch and CarPlay. Comparison: ${articleUrlById("dexcom-follow-alternative", "en")}
+- **How can parents follow a child's glucose, or two children at once?** Each child's phone invites the parent from Dulce; followers are free and get their own alerts. One iPhone can follow up to three people (beta), even with different sensors. Guides: ${articleUrlById("child-glucose", "en")} and ${articleUrlById("follow-several-people", "en")}
+- **Why is LibreLinkUp not updating?** Usually the sensor phone isn't uploading (no internet, Bluetooth off, app closed) or sharing isn't set up. Guide: ${articleUrlById("librelinkup-not-working", "en")}; live status: ${url("en", "/librelinkup-status")}
+- **Does an Apple Watch measure blood sugar by itself?** No. It shows readings from a CGM sensor. Guide: ${articleUrlById("apple-watch-glucose", "en")}`;
+
+
 /** /llms.txt (English) or /llms-<locale>.txt. */
 export async function llmsIndex(locale: AppLocale): Promise<string> {
   const en = locale === "en";
@@ -158,6 +176,7 @@ export async function llmsIndex(locale: AppLocale): Promise<string> {
     head,
     KEY_FACTS,
     `## Pages\n\n${await pages(locale)}`,
+    en ? COMMON_QUESTIONS() : "",
     en ? WHO_FOR : "",
     helpSection,
     `## Free tools\n\n${tools(locale)}`,
