@@ -208,6 +208,10 @@ export function PrivacyFr() {
         Tu peux aussi fixer des heures de partage pour un abonné (jours de la semaine, une plage horaire et, si tu veux, un dernier jour). Ce planning est enregistré sur le relais avec le lien de cet abonné ; en dehors de ces heures, cet abonné ne reçoit de ta part ni mesures, ni historique, ni alertes. Tu peux le modifier ou le supprimer à tout moment.
       </p>
 
+      <p>
+        Si tu l&apos;autorises pour un abonné (désactivé par défaut), cet abonné peut t&apos;ajouter une courte note ou des glucides. Une telle note n&apos;est gardée sur le relais que jusqu&apos;à ce que ton téléphone l&apos;ait récupérée, et au maximum 7 jours ; elle ne porte jamais le nom de l&apos;abonné. Les petits personnages amis que tu choisis pour toi et pour chaque abonné sont gardés sur le relais avec le lien, et si tu partages ta série de jours avec tes abonnés, le relais garde sa longueur ; les deux sont montrés à tes abonnés.
+      </p>
+
       <h3>2.5 Achats</h3>
       <p>
         Les abonnements sont traités par <strong>Apple</strong>. Nous ne voyons jamais ton nom,

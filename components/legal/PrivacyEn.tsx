@@ -217,6 +217,10 @@ export function PrivacyEn() {
         You can also set sharing hours for a follower (days of the week, a time window and, if you like, a last day). This schedule is stored on the relay with that follower&apos;s link; outside those hours that follower receives no readings, history or alerts from you. You can change or remove it at any time.
       </p>
 
+      <p>
+        If you allow it for a follower (off by default), that follower can add a short note or carbs for you. Such a note is kept on the relay only until your phone has picked it up, and for at most 7 days; it never carries the follower&apos;s name. The small friend characters you pick for yourself and for each follower are stored on the relay with the follow link, and if you share your day streak with your followers the relay keeps its count; both are shown to your followers.
+      </p>
+
       <h3>2.5 Purchases</h3>
       <p>
         Subscriptions are processed by <strong>Apple</strong>. We never see your name, card

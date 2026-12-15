@@ -203,6 +203,10 @@ export function PrivacyDe() {
         Du kannst für eine Person, die dir folgt, auch Freigabezeiten festlegen (Wochentage, ein Zeitfenster und auf Wunsch einen letzten Tag). Dieser Zeitplan wird mit der Verknüpfung dieser Person auf dem Relay gespeichert; außerhalb dieser Zeiten erhält sie keine Messwerte, keinen Verlauf und keine Alarme von dir. Du kannst ihn jederzeit ändern oder entfernen.
       </p>
 
+      <p>
+        Wenn du es für eine Person, die dir folgt, erlaubst (standardmäßig aus), kann sie dir eine kurze Notiz oder Kohlenhydrate hinzufügen. Eine solche Notiz bleibt nur auf dem Relay, bis dein Telefon sie abgeholt hat, und höchstens 7 Tage; sie enthält nie den Namen dieser Person. Die kleinen Freund-Figuren, die du für dich und für jeden Follower wählst, werden mit der Verknüpfung auf dem Relay gespeichert, und wenn du deine Tagesserie mit deinen Followern teilst, speichert das Relay ihre Länge; beides sehen deine Follower.
+      </p>
+
       <h3>2.5 Käufe</h3>
       <p>
         Abonnements werden von <strong>Apple</strong> abgewickelt. Deinen Namen, deine Karte

@@ -204,6 +204,10 @@ export function PrivacyIt() {
         Puoi anche impostare degli orari di condivisione per un follower (giorni della settimana, una fascia oraria e, se vuoi, un ultimo giorno). Questa pianificazione è conservata sul relay insieme al collegamento di quel follower; fuori da quegli orari il follower non riceve da te misurazioni, cronologia né avvisi. Puoi modificarla o rimuoverla in qualsiasi momento.
       </p>
 
+      <p>
+        Se lo consenti per un follower (disattivato per impostazione predefinita), quel follower può aggiungerti una breve nota o dei carboidrati. Una nota così resta sul relay solo finché il tuo telefono non l&apos;ha ricevuta, e al massimo 7 giorni; non contiene mai il nome del follower. I piccoli personaggi amici che scegli per te e per ogni follower sono conservati sul relay con il collegamento, e se condividi la tua serie di giorni con i tuoi follower il relay ne conserva la lunghezza; entrambi sono mostrati ai tuoi follower.
+      </p>
+
       <h3>2.5 Acquisti</h3>
       <p>
         Gli abbonamenti sono gestiti da <strong>Apple</strong>. Non vediamo mai il tuo nome, la

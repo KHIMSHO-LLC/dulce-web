@@ -225,6 +225,10 @@ export function PrivacyEs() {
         También puedes fijar un horario de uso compartido para un seguidor (días de la semana, una franja horaria y, si quieres, un último día). Este horario se guarda en el relay junto con el vínculo de ese seguidor; fuera de ese horario, ese seguidor no recibe de ti lecturas, historial ni alertas. Puedes cambiarlo o quitarlo en cualquier momento.
       </p>
 
+      <p>
+        Si lo permites para un seguidor (desactivado por defecto), ese seguidor puede añadirte una nota corta o carbohidratos. Esa nota se guarda en el relay solo hasta que tu teléfono la recoge, y como máximo 7 días; nunca lleva el nombre del seguidor. Los pequeños personajes amigos que eliges para ti y para cada seguidor se guardan en el relay con el vínculo, y si compartes tu racha de días con tus seguidores, el relay guarda su número; ambos se muestran a tus seguidores.
+      </p>
+
       <h3>2.5 Compras</h3>
       <p>
         Las suscripciones las procesa <strong>Apple</strong>. Nunca vemos tu nombre, tarjeta
