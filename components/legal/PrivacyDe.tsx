@@ -90,10 +90,10 @@ export function PrivacyDe() {
       </ul>
 
       <p>
-        Auf dem iPhone liest Dulce, wenn du in den Apple-Health-Einstellungen von Dulce Workouts einschaltest, auch deine Workouts (Art, Start- und Endzeit), um sie in deiner Kurve und deinem Logbuch zu zeigen. Wie die übrigen Health-Daten bleiben sie auf deinem Telefon (die letzten 90 Tage) und werden weder an das Dulce-Relay noch an uns gesendet; die einzige Ausnahme sind die optionalen KI-Texte, deren Angaben die Art und Dauer eines Workouts enthalten können (Abschnitt 2.11).
+        Dulce kann auch deine Workouts lesen (Art, Start- und Endzeit): auf dem iPhone, wenn du in den Apple-Health-Einstellungen von Dulce Workouts einschaltest, und auf Android, wenn du in Health Connect den Zugriff auf Training erlaubst. Dulce liest sie nur (es schreibt nie Workouts) und zeigt sie in deiner Kurve, in deinem Logbuch und in einem Hinweis, wenn ein Workout endet. Wie die übrigen Health-Daten bleiben sie auf deinem Telefon (die letzten 90 Tage) und werden weder an das Dulce-Relay noch an uns gesendet; die einzige Ausnahme sind die optionalen KI-Texte, deren Angaben die Art und Dauer eines Workouts enthalten können (Abschnitt 2.11).
       </p>
 
-      <h3>2.2.2 Werbemessung (iOS)</h3>
+      <h3>2.2.2 Werbemessung</h3>
       <p>
         Um zu messen, ob Dulces eigene Anzeigen zu Installationen und Abonnements führen, nutzt
         die iOS-App Apples SKAdNetwork, Apples datenschutzfreundliche Werbezuordnung. Die App
@@ -101,10 +101,10 @@ export function PrivacyDe() {
         gestartet, Monats-, Jahres- oder Lifetime-Abonnement). Apple sendet dem Werbenetzwerk
         aggregierte, verzögerte Berichte, die dich nicht identifizieren. Dabei werden weder eine
         Werbe-ID noch eine Tracking-Abfrage verwendet, und sie enthalten keine Glukose- oder
-        Gesundheitsdaten.
+        Gesundheitsdaten. SKAdNetwork wird nur auf dem iPhone verwendet.
       </p>
       <p>
-        Davon getrennt kann Dulce Installations- und Kaufereignisse mit Meta teilen (Meta
+        Davon getrennt kann Dulce auf dem iPhone und auf Android Installations- und Kaufereignisse mit Meta teilen (Meta
         Platforms Ireland Ltd. für Nutzer in Europa). Das ist standardmäßig <strong>aus</strong>:
         Es beginnt nur, wenn du in den Einstellungen „Installations- und Kaufereignisse mit Meta
         teilen“ einschaltest, und du kannst es dort jederzeit wieder ausschalten. Solange du es
@@ -118,7 +118,7 @@ export function PrivacyDe() {
         Namen oder deine E-Mail-Adresse.
       </p>
       <p>
-        Dulce zeigt Apples Tracking-Abfrage nicht an und erhebt die Werbe-ID (IDFA) nicht. Du
+        Dulce zeigt Apples Tracking-Abfrage nicht an und erhebt keine Werbe-ID (weder die IDFA auf dem iPhone noch die Werbe-ID auf Android). Du
         wirst nicht über Apps und Websites anderer Unternehmen hinweg verfolgt. Rechtsgrundlage
         für die Weitergabe an Meta ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die du
         jederzeit widerrufen kannst, indem du den Schalter ausschaltest.

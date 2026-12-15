@@ -93,10 +93,10 @@ export function PrivacyFr() {
       </ul>
 
       <p>
-        Sur iPhone, si tu actives Séances de sport dans les réglages Apple Santé de Dulce, Dulce lit aussi tes séances (type, heure de début et de fin) pour les afficher sur ta courbe et dans ton journal. Comme les autres données Santé, elles restent sur ton téléphone (les 90 derniers jours) et ne sont envoyées ni au relais de Dulce ni à nous ; la seule exception concerne les textes IA facultatifs, dont les éléments peuvent inclure le type et la durée d&apos;une séance (section 2.11).
+        Dulce peut aussi lire tes séances de sport (type, heure de début et de fin) : sur iPhone si tu actives Séances de sport dans les réglages Apple Santé de Dulce, et sur Android si tu autorises l&apos;exercice dans Health Connect. Dulce ne fait que les lire (il n&apos;écrit jamais de séances) et les affiche sur ta courbe, dans ton journal et dans une note à la fin d&apos;une séance. Comme les autres données Santé, elles restent sur ton téléphone (les 90 derniers jours) et ne sont envoyées ni au relais de Dulce ni à nous ; la seule exception concerne les textes IA facultatifs, dont les éléments peuvent inclure le type et la durée d&apos;une séance (section 2.11).
       </p>
 
-      <h3>2.2.2 Mesure publicitaire (iOS)</h3>
+      <h3>2.2.2 Mesure publicitaire</h3>
       <p>
         Pour mesurer si les publicités de Dulce mènent à des installations et à des abonnements,
         l&apos;app iOS utilise SKAdNetwork d&apos;Apple, son système d&apos;attribution
@@ -104,10 +104,10 @@ export function PrivacyFr() {
         appareil une valeur de conversion approximative (installée, essai démarré, abonnement
         mensuel, annuel ou à vie). Apple envoie au réseau publicitaire des rapports agrégés et
         différés qui ne t&apos;identifient pas. Aucun identifiant publicitaire ni demande de
-        suivi n&apos;est utilisé, et ils ne contiennent aucune donnée de glycémie ou de santé.
+        suivi n&apos;est utilisé, et ils ne contiennent aucune donnée de glycémie ou de santé. SKAdNetwork n&apos;est utilisé que sur iPhone.
       </p>
       <p>
-        Séparément, Dulce peut partager avec Meta (Meta Platforms Ireland Ltd. pour les
+        Séparément, sur iPhone et Android, Dulce peut partager avec Meta (Meta Platforms Ireland Ltd. pour les
         utilisateurs en Europe) des événements d&apos;installation et d&apos;achat. C&apos;est
         <strong>désactivé</strong> par défaut : cela ne démarre que si tu actives « Partager les
         événements d&apos;installation et d&apos;achat avec Meta » dans Réglages, et tu peux le
@@ -123,7 +123,7 @@ export function PrivacyFr() {
       </p>
       <p>
         Dulce n&apos;affiche pas la demande de suivi d&apos;Apple et ne collecte pas
-        l&apos;identifiant publicitaire (IDFA). Tu n&apos;es pas suivi sur les apps et sites
+        l&apos;identifiant publicitaire (ni l&apos;IDFA sur iPhone, ni l&apos;identifiant publicitaire sur Android). Tu n&apos;es pas suivi sur les apps et sites
         d&apos;autres entreprises. La base juridique du partage avec Meta est ton consentement
         (art. 6, par. 1, point a) du RGPD), que tu peux retirer à tout moment en désactivant
         l&apos;interrupteur.
