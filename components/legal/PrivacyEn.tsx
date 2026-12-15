@@ -88,7 +88,7 @@ export function PrivacyEn() {
       <h3>2.2.1 Apple Health and Health Connect</h3>
       <p>
         If you turn it on in Settings, Dulce reads blood glucose and carbohydrate records (on
-        iPhone also insulin) from Apple Health or, on Android, from Health Connect. You choose
+        iPhone also insulin) and, if you allow them, workouts (exercise on Android) from Apple Health or, on Android, from Health Connect. You choose
         each type, and you can turn access off at any time in Dulce&apos;s settings or in the
         system&apos;s health settings. On Android, Dulce only reads: it never writes to Health Connect. On iPhone, from version 1.0.7, if you turn on glucose in Dulce and allow it, Dulce also saves your sensor glucose readings to Apple Health, at most one every 5 minutes. You can stop this in Dulce’s settings or in the Health app. Readings saved there stay in Apple Health, under Apple’s terms, and other apps you allow can read them.
       </p>
@@ -110,20 +110,20 @@ export function PrivacyEn() {
       </p>
 
       <p>
-        On iPhone, if you turn on Workouts in Dulce&apos;s Apple Health settings, Dulce also reads your workouts (type, start and end time) to show them on your chart and in your logbook. Like the other Health data, they stay on your phone (the last 90 days) and are not sent to the Dulce relay or to us; the only exception is the optional AI texts, whose facts can include the type and length of a workout (section 2.11).
+        Dulce can also read your workouts (type, start and end time): on iPhone if you turn on Workouts in Dulce&apos;s Apple Health settings, and on Android if you allow Exercise in Health Connect. Dulce only reads them (it never writes workouts) and shows them on your chart, in your logbook and in a note when a workout ends. Like the other Health data, they stay on your phone (the last 90 days) and are not sent to the Dulce relay or to us; the only exception is the optional AI texts, whose facts can include the type and length of a workout (section 2.11).
       </p>
 
-      <h3>2.2.2 Ad measurement (iOS)</h3>
+      <h3>2.2.2 Ad measurement</h3>
       <p>
         To measure whether Dulce&apos;s own ads lead to installs and subscriptions, the iOS app
         uses Apple&apos;s SKAdNetwork, Apple&apos;s privacy-preserving ad attribution. The app
         only updates a coarse conversion value on your device (installed, trial started, monthly,
         yearly or lifetime subscription). Apple sends aggregated, delayed reports to the ad
         network; they do not identify you. This uses no advertising identifier and no tracking
-        prompt, and it contains no glucose or health data.
+        prompt, and it contains no glucose or health data. SKAdNetwork is used on iPhone only.
       </p>
       <p>
-        Separately, Dulce can share install and purchase events with Meta (Meta Platforms
+        Separately, on iPhone and Android, Dulce can share install and purchase events with Meta (Meta Platforms
         Ireland Ltd. for users in Europe). This is <strong>off</strong> by default: it only
         starts if you turn on “Share install and purchase events with Meta” in Settings, and you
         can turn it off again there at any time. Until you turn it on, the Meta SDK is not
@@ -136,7 +136,7 @@ export function PrivacyEn() {
       </p>
       <p>
         Dulce does not show Apple&apos;s tracking prompt and does not collect the advertising
-        identifier (IDFA). You are not tracked across other companies&apos; apps and websites.
+        identifier (IDFA on iPhone, advertising ID on Android). You are not tracked across other companies&apos; apps and websites.
         The legal basis for sharing with Meta is your consent (Art. 6(1)(a) GDPR), which you can
         withdraw at any time by turning the switch off.
       </p>

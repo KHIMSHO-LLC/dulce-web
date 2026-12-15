@@ -91,7 +91,7 @@ export function PrivacyEs() {
       <h3>2.2.1 Apple Salud y Health Connect</h3>
       <p>
         Si lo activas en Ajustes, Dulce lee registros de glucosa en sangre y de carbohidratos
-        (en iPhone también de insulina) de Apple Salud o, en Android, de Health Connect. Tú
+        (en iPhone también de insulina) y, si lo permites, entrenamientos (ejercicio en Android) de Apple Salud o, en Android, de Health Connect. Tú
         eliges cada tipo y puedes retirar el acceso cuando quieras en los ajustes de Dulce o en
         los ajustes de salud del sistema. En Android, Dulce solo lee: nunca escribe en Health Connect. En iPhone, desde la versión 1.0.7, si activas la glucosa en Dulce y das permiso, Dulce también guarda las lecturas de tu sensor en Apple Salud, como máximo una cada 5 minutos. Puedes detenerlo en los ajustes de Dulce o en la app Salud. Las lecturas guardadas permanecen en Apple Salud, según las condiciones de Apple, y otras apps a las que des permiso pueden leerlas.
       </p>
@@ -113,10 +113,10 @@ export function PrivacyEs() {
       </p>
 
       <p>
-        En iPhone, si activas Entrenamientos en los ajustes de Apple Salud de Dulce, Dulce también lee tus entrenamientos (tipo, hora de inicio y de fin) para mostrarlos en tu gráfico y en tu diario. Como el resto de datos de Salud, se quedan en tu teléfono (los últimos 90 días) y no se envían al relay de Dulce ni a nosotros; la única excepción son los textos de IA opcionales, cuyos datos pueden incluir el tipo y la duración de un entrenamiento (apartado 2.11).
+        Dulce también puede leer tus entrenamientos (tipo, hora de inicio y de fin): en iPhone si activas Entrenamientos en los ajustes de Apple Salud de Dulce, y en Android si permites Ejercicio en Health Connect. Dulce solo los lee (nunca escribe entrenamientos) y los muestra en tu gráfico, en tu diario y en una nota cuando termina un entrenamiento. Como el resto de datos de Salud, se quedan en tu teléfono (los últimos 90 días) y no se envían al relay de Dulce ni a nosotros; la única excepción son los textos de IA opcionales, cuyos datos pueden incluir el tipo y la duración de un entrenamiento (apartado 2.11).
       </p>
 
-      <h3>2.2.2 Medición de anuncios (iOS)</h3>
+      <h3>2.2.2 Medición de anuncios</h3>
       <p>
         Para medir si los anuncios propios de Dulce llevan a instalaciones y suscripciones, la
         app de iOS usa SKAdNetwork de Apple, su sistema de atribución publicitaria que protege la
@@ -124,10 +124,10 @@ export function PrivacyEs() {
         (instalada, prueba iniciada, suscripción mensual, anual o de por vida). Apple envía a la
         red publicitaria informes agregados y con retraso que no te identifican. No se usa
         ningún identificador publicitario ni aviso de seguimiento, y no incluye datos de glucosa
-        ni de salud.
+        ni de salud. SKAdNetwork solo se usa en iPhone.
       </p>
       <p>
-        Aparte, Dulce puede compartir con Meta (Meta Platforms Ireland Ltd. para usuarios en
+        Aparte, en iPhone y Android, Dulce puede compartir con Meta (Meta Platforms Ireland Ltd. para usuarios en
         Europa) eventos de instalación y de compra. Está <strong>desactivado</strong> por
         defecto: solo empieza si activas «Compartir eventos de instalación y compra con Meta» en
         Ajustes, y puedes desactivarlo de nuevo allí cuando quieras. Mientras no lo actives, el
@@ -141,7 +141,7 @@ export function PrivacyEs() {
       </p>
       <p>
         Dulce no muestra el aviso de seguimiento de Apple y no recopila el identificador
-        publicitario (IDFA). No se te sigue por apps ni sitios web de otras empresas. La base
+        publicitario (ni el IDFA en iPhone ni el ID de publicidad en Android). No se te sigue por apps ni sitios web de otras empresas. La base
         jurídica para compartir con Meta es tu consentimiento (art. 6.1.a RGPD), que puedes
         retirar cuando quieras desactivando el interruptor.
       </p>
