@@ -59,7 +59,7 @@ const TEXT = {
     share: "Tu parte",
     since: (d: string) => `Código activo desde el ${d}.`,
     howItWorks:
-      "Las cifras se actualizan cuando App Store o Google Play confirman un cambio en la suscripción. Si alguien empieza con la prueba gratis de 14 días, aparece como suscrito unas dos semanas después. Los reembolsos se descuentan. Las descargas no se cuentan: una persona cuenta desde que introduce tu código, y no cuenta quien ya pagaba Dulce antes de introducirlo.",
+      "Las cifras se actualizan cuando App Store o Google Play confirman un cambio en la suscripción. Si alguien empieza con una prueba gratis, aparece como suscrito cuando termina la prueba. Los reembolsos se descuentan. Las descargas no se cuentan: una persona cuenta desde que introduce tu código, y solo si es su primera suscripción a Dulce (no cuenta quien ya tuvo antes una prueba o una suscripción). Los importes se muestran en euros; si cobras en otra moneda, se convierten al cambio del día del pago.",
   },
   en: {
     title: "Your Dulce code",
@@ -104,7 +104,7 @@ const TEXT = {
     share: "Your share",
     since: (d: string) => `Code active since ${d}.`,
     howItWorks:
-      "Numbers update when the App Store or Google Play confirms a subscription change. If someone starts with the 14-day free trial, they show as subscribed about two weeks later. Refunds are taken off. Downloads aren't counted: a person counts from the moment they enter your code, and someone who was already paying for Dulce before entering it doesn't count.",
+      "Numbers update when the App Store or Google Play confirms a subscription change. If someone starts with a free trial, they show as subscribed when the trial ends. Refunds are taken off. Downloads aren't counted: a person counts from the moment they enter your code, and only if it's their first Dulce subscription (someone who had a Dulce trial or subscription before doesn't count). Amounts are shown in euros; if you're paid in another currency, they're converted at the rate on the payment day.",
   },
 } as const;
 
