@@ -228,6 +228,26 @@ export function PrivacyFr() {
         toujours à Apple ou Google.
       </p>
 
+      <p>
+        <strong>Codes d&apos;invitation (app iPhone).</strong> Dans Réglages › Invite tes amis,
+        tu peux créer un code d&apos;invitation personnel et le partager. Notre serveur (le
+        relais) conserve le code, l&apos;installation de l&apos;app à laquelle il appartient
+        (l&apos;identifiant d&apos;installation aléatoire, jamais un nom ni un e-mail) et des
+        compteurs : combien de personnes ont utilisé le code, combien ont commencé un abonnement
+        annuel et combien de mois gratuits ont été offerts. Tu ne vois que ces compteurs, jamais
+        qui sont tes amis. Quand quelqu&apos;un utilise un code, le relais enregistre que son
+        installation l&apos;a utilisé (un code par installation, comme pour les codes
+        partenaires) et le code est ajouté à son dossier d&apos;achat chez RevenueCat comme
+        parrain, afin de pouvoir offrir le mois gratuit et compter ta récompense. Ton mois
+        gratuit est donné sous forme de temps Pro via RevenueCat ou, si tu paies déjà via
+        l&apos;App Store, en demandant à Apple de repousser ta prochaine date de renouvellement
+        (API serveur de l&apos;App Store d&apos;Apple ; nous n&apos;envoyons à Apple que
+        l&apos;identifiant de transaction de l&apos;abonnement et le nombre de jours). Tu peux
+        recevoir une notification quand un mois gratuit arrive. « Supprimer le compte » dans
+        l&apos;app désactive ton code et supprime le lien entre le code et ton installation. Base
+        juridique : exécution du service que tu as demandé (contrat).
+      </p>
+
       <h3>2.6 Historique de courbe enregistré (Dulce Pro)</h3>
       <p>
         <strong>De quoi il s&apos;agit.</strong> Si tu as Dulce Pro et que tu l&apos;acceptes dans

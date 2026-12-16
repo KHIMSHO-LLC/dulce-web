@@ -235,6 +235,24 @@ export function PrivacyEn() {
         makes the decision.
       </p>
 
+      <p>
+        <strong>Invite codes (iPhone app).</strong> In Settings › Invite friends you can make a
+        personal invite code and share it. Our server (the relay) stores the code, the app
+        installation it belongs to (the random installation identifier, never a name or email)
+        and counts: how many people used the code, how many started a yearly subscription and
+        how many free months were given. You only ever see these counts, never who your friends
+        are. When someone uses a code, the relay records that their installation used it (one
+        code per installation, as with partner codes) and the code is added to their purchase
+        record at RevenueCat as the referrer, so the free month can be given and your reward
+        counted. Your free month is given as Pro time through RevenueCat or, if you already pay
+        through the App Store, by asking Apple to move your next renewal date later
+        (Apple&apos;s App Store Server API; we send Apple only the subscription&apos;s
+        transaction identifier and the number of days). You may get a notification when a free
+        month arrives. &quot;Delete account&quot; in the app switches your code off and removes
+        the link between the code and your installation. Legal basis: performing the service you
+        asked for (contract).
+      </p>
+
       <h3>2.6 Saved chart history (Dulce Pro)</h3>
       <p>
         <strong>What it is.</strong> If you have Dulce Pro and you accept it in the app, our relay
