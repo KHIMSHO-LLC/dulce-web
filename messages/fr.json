@@ -1386,5 +1386,22 @@
       "subject": "Programme partenaire Dulce",
       "body": "Bonjour l'équipe Dulce,\n\nJe voudrais rejoindre le programme partenaire.\n\nQui je suis :\nOù je partagerais Dulce (liens) :\nÀ peu près combien de personnes je touche :\nPays et langue :\n"
     }
+  },
+  "friendInvite": {
+    "eyebrow": "Invitation d'un ami",
+    "headline": "Un ami t'a invité sur Dulce",
+    "body": "Dulce affiche les valeurs de glycémie de ton capteur sur ton téléphone, ton écran de verrouillage et ta montre. Démarre Dulce Pro en abonnement annuel avec ce code et ton premier mois est offert.",
+    "codeLabel": "Le code de ton ami",
+    "openApp": "Ouvrir dans Dulce",
+    "getApp": "Télécharger Dulce sur l'App Store",
+    "getAppAndroid": "Télécharger Dulce sur Google Play",
+    "steps": {
+      "title": "Comment ça marche",
+      "one": "Installe Dulce depuis l'App Store ou Google Play et connecte ton capteur.",
+      "two": "Ouvre Dulce Pro et touche « Tu as un code ? ».",
+      "three": "Saisis le code ci-dessus, puis choisis l'abonnement annuel."
+    },
+    "terms": "Pour les personnes qui démarrent leur premier abonnement Dulce. Le mois offert remplace l'essai gratuit habituel ; tu peux annuler à tout moment avant la fin dans les réglages de l'App Store ou de Google Play.",
+    "noCode": "Aucun code trouvé dans ce lien. Demande à ton ami de le partager à nouveau."
   }
 }
