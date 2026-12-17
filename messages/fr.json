@@ -197,6 +197,16 @@
         "link": "Obtenir l’extension Chrome",
         "alt": "La fenêtre de l’extension Dulce dans Chrome avec la glycémie, la flèche de tendance et un graphique",
         "new": "Nouveau"
+      },
+      "androidAuto": {
+        "title": "Ta glycémie en voiture",
+        "body": "Avec Android Auto, l'écran de ta voiture affiche ta glycémie, la flèche de tendance, une courbe de 3 heures et les chiffres du jour.",
+        "pro": "Avec Dulce Pro, sur téléphone Android.",
+        "alt": "Dulce sur l'écran d'une voiture : glycémie 112 mg/dL avec une flèche montante, courbe de 3 heures, temps dans la cible, moyenne du jour, hypos et hypers",
+        "card": "Une petite carte pour les hypos et les hypers, sans son. Désactivée tant que tu ne l'actives pas.",
+        "cardAlt": "Carte Dulce en voiture : 62 mg/dL avec une flèche descendante, Bas",
+        "widget": "Un widget aussi, pour le jour où Google ajoutera les widgets à Android Auto.",
+        "widgetAlt": "Widget Dulce pour la voiture : 112 avec une flèche montante, il y a 1 min"
       }
     },
     "video": {
@@ -299,7 +309,7 @@
     "help": "Aide",
     "legal": "Mentions légales",
     "disclaimer": "Dulce n'est pas un dispositif médical. Il ne remplace ni les alarmes de ton capteur ni l'avis de ton équipe soignante. Les écrans de cette page montrent des données d'exemple.",
-    "trademarks": "FreeStyle Libre et LibreLinkUp sont des marques d'Abbott. Apple Watch et Apple Santé sont des marques d'Apple Inc. Garmin et Connect IQ sont des marques de Garmin Ltd. ou de ses filiales. Google Play, le logo Google Play et Wear OS sont des marques de Google LLC. Dulce est une app indépendante.",
+    "trademarks": "FreeStyle Libre et LibreLinkUp sont des marques d'Abbott. Apple Watch et Apple Santé sont des marques d'Apple Inc. Garmin et Connect IQ sont des marques de Garmin Ltd. ou de ses filiales. Android Auto, Google Play, le logo Google Play et Wear OS sont des marques de Google LLC. Dulce est une app indépendante.",
     "copyright": "© {year} Dulce",
     "top": "Retour en haut",
     "wordmark": "dulce",

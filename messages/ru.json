@@ -197,6 +197,16 @@
         "link": "Установить расширение для Chrome",
         "alt": "Окно расширения Dulce в Chrome: глюкоза, стрелка тренда и график",
         "new": "Новое"
+      },
+      "androidAuto": {
+        "title": "Глюкоза в машине",
+        "body": "С Android Auto экран машины показывает глюкозу, стрелку тренда, график за 3 часа и показатели за сегодня.",
+        "pro": "С Dulce Pro, на телефонах с Android.",
+        "alt": "Dulce на экране машины: глюкоза 112 mg/dL со стрелкой вверх, график за 3 часа, время в диапазоне, среднее за сегодня, низкие и высокие",
+        "card": "Небольшая карточка при низком и высоком уровне, без звука. Выключена, пока вы её не включите.",
+        "cardAlt": "Карточка Dulce в машине: 62 mg/dL со стрелкой вниз, низкий",
+        "widget": "И виджет, когда Google добавит виджеты в Android Auto.",
+        "widgetAlt": "Виджет Dulce для машины: 112 со стрелкой вверх, 1 мин назад"
       }
     },
     "video": {
@@ -299,7 +309,7 @@
     "help": "Помощь",
     "legal": "Правовая информация",
     "disclaimer": "Dulce не является медицинским изделием. Приложение не заменяет сигналы сенсора или мнение вашей лечащей команды. На экранах этой страницы — примерные данные.",
-    "trademarks": "FreeStyle Libre и LibreLinkUp — товарные знаки Abbott. Apple Watch и Apple Здоровье — товарные знаки Apple Inc. Garmin и Connect IQ являются товарными знаками Garmin Ltd. или её дочерних компаний. Google Play, логотип Google Play и Wear OS — товарные знаки Google LLC. Dulce — независимое приложение.",
+    "trademarks": "FreeStyle Libre и LibreLinkUp — товарные знаки Abbott. Apple Watch и Apple Здоровье — товарные знаки Apple Inc. Garmin и Connect IQ являются товарными знаками Garmin Ltd. или её дочерних компаний. Android Auto, Google Play, логотип Google Play и Wear OS — товарные знаки Google LLC. Dulce — независимое приложение.",
     "copyright": "© {year} Dulce",
     "top": "Наверх",
     "wordmark": "dulce",

@@ -197,6 +197,16 @@
         "link": "Scarica l’estensione per Chrome",
         "alt": "La finestra dell’estensione Dulce in Chrome con glicemia, freccia di tendenza e grafico",
         "new": "Novità"
+      },
+      "androidAuto": {
+        "title": "La tua glicemia in auto",
+        "body": "Con Android Auto, lo schermo dell'auto mostra la glicemia, la freccia di tendenza, un grafico di 3 ore e i numeri di oggi.",
+        "pro": "Con Dulce Pro, su telefoni Android.",
+        "alt": "Dulce sullo schermo di un'auto: glicemia 112 mg/dL con freccia in salita, grafico di 3 ore, tempo nel range, media di oggi, basse e alte",
+        "card": "Una piccola scheda per valori bassi e alti, senza suono. Spenta finché non la attivi.",
+        "cardAlt": "Scheda di Dulce in auto: 62 mg/dL con freccia in discesa, Basso",
+        "widget": "Anche un widget, per quando Google porterà i widget su Android Auto.",
+        "widgetAlt": "Widget di Dulce per l'auto: 112 con freccia in salita, 1 min fa"
       }
     },
     "video": {
@@ -299,7 +309,7 @@
     "help": "Aiuto",
     "legal": "Note legali",
     "disclaimer": "Dulce non è un dispositivo medico. Non sostituisce gli allarmi del tuo sensore né il giudizio del tuo team diabetologico. Le schermate di questa pagina mostrano dati di esempio.",
-    "trademarks": "FreeStyle Libre e LibreLinkUp sono marchi di Abbott. Apple Watch e Salute sono marchi di Apple Inc. Garmin e Connect IQ sono marchi di Garmin Ltd. o delle sue consociate. Google Play, il logo Google Play e Wear OS sono marchi di Google LLC. Dulce è un'app indipendente.",
+    "trademarks": "FreeStyle Libre e LibreLinkUp sono marchi di Abbott. Apple Watch e Salute sono marchi di Apple Inc. Garmin e Connect IQ sono marchi di Garmin Ltd. o delle sue consociate. Android Auto, Google Play, il logo Google Play e Wear OS sono marchi di Google LLC. Dulce è un'app indipendente.",
     "copyright": "© {year} Dulce",
     "top": "Torna su",
     "wordmark": "dulce",
