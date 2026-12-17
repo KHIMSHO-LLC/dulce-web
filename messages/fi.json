@@ -197,6 +197,12 @@
         "link": "Hae Chrome-laajennus",
         "alt": "Dulce-laajennuksen ikkuna Chromessa: glukoosi, trendinuoli ja kaavio",
         "new": "Uusi"
+      },
+      "androidAuto": {
+        "title": "Glukoosisi autossa",
+        "body": "Android Autolla auton näyttö näyttää glukoosisi, trendinuolen, 3 tunnin käyrän ja päivän luvut.",
+        "pro": "Dulce Prolla, Android-puhelimissa.",
+        "alt": "Dulce auton näytöllä: glukoosi 112 mg/dL ja nouseva nuoli, 3 tunnin käyrä, aika tavoitealueella, päivän keskiarvo, matalat ja korkeat"
       }
     },
     "video": {
@@ -299,7 +305,7 @@
     "help": "Ohjeet",
     "legal": "Juridiset tiedot",
     "disclaimer": "Dulce ei ole lääkinnällinen laite. Se ei korvaa sensorisi hälytyksiä tai hoitotiimisi arviota. Tämän sivun näkymissä on esimerkkitietoja.",
-    "trademarks": "FreeStyle Libre ja LibreLinkUp ovat Abbottin tavaramerkkejä. Apple Watch ja Apple Terveys ovat Apple Inc:n tavaramerkkejä. Garmin ja Connect IQ ovat Garmin Ltd:n tai sen tytäryhtiöiden tavaramerkkejä. Google Play, Google Play -logo ja Wear OS ovat Google LLC:n tavaramerkkejä. Dulce on itsenäinen sovellus.",
+    "trademarks": "FreeStyle Libre ja LibreLinkUp ovat Abbottin tavaramerkkejä. Apple Watch ja Apple Terveys ovat Apple Inc:n tavaramerkkejä. Garmin ja Connect IQ ovat Garmin Ltd:n tai sen tytäryhtiöiden tavaramerkkejä. Android Auto, Google Play, Google Play -logo ja Wear OS ovat Google LLC:n tavaramerkkejä. Dulce on itsenäinen sovellus.",
     "copyright": "© {year} Dulce",
     "top": "Takaisin ylös",
     "wordmark": "dulce",

@@ -8,20 +8,23 @@ import { Reveal } from "@/components/motion/Reveal";
 import { Split } from "@/components/motion/Split";
 import { DeviceFrame } from "@/components/screens/DeviceFrame";
 import { screenLocale } from "@/components/screens/strings";
+import { carShot } from "@/lib/android-auto";
 import { CHROME_SHOTS } from "@/lib/chrome";
 import { GARMIN_SHOTS } from "@/lib/garmin";
 import { SECTION } from "@/lib/site";
 import { NudgeDemo } from "./NudgeDemo";
 
 /**
- * Seven things that did not get a chapter, each in its own tile and material:
+ * Eight things that did not get a chapter, each in its own tile and material:
  * family (interactive), widgets (device), time in range (data), sensors
  * (setup path), privacy (a promise), Garmin watches (a real watch screen),
- * Chrome on a computer (the real extension popup, marked New).
+ * Chrome on a computer (the real extension popup, marked New), the car (the
+ * real Android Auto screen).
  */
 export async function MoreBento() {
   const locale = screenLocale(await getLocale());
   const t = await getTranslations("home.more");
+  const car = carShot(locale);
 
   const tir = [
     { key: "low", pct: 4, color: "bg-low", text: "text-low-text" },
@@ -34,7 +37,7 @@ export async function MoreBento() {
       <Reveal className="container-page">
         <Split id="more-title" text={t("title")} className="type-display text-[clamp(2.5rem,6vw,6rem)] text-ink" />
 
-        <div className="mt-10 grid gap-4 md:mt-14 md:grid-cols-6 md:grid-rows-[auto_auto_auto_auto]">
+        <div className="mt-10 grid gap-4 md:mt-14 md:grid-cols-6 md:grid-rows-[auto_auto_auto_auto_auto]">
           {/* Family: the interactive tile, with the followers screen rising from the bottom edge */}
           <div data-fade className="md:col-span-4 md:row-span-2">
           <TiltCard as="article" max={4} className="h-full overflow-hidden rounded-[28px] border border-white/8">
@@ -205,6 +208,34 @@ export async function MoreBento() {
                   height={CHROME_SHOTS.reading.height}
                   sizes="200px"
                   className="h-auto w-full rounded-[14px] shadow-[0_18px_40px_rgba(0,0,0,0.45)]"
+                />
+              </div>
+            </div>
+          </TiltCard>
+          </div>
+
+          {/* Car: the real Android Auto screen in a plain display, no car maker's frame */}
+          <div data-fade className="md:col-span-6">
+          <TiltCard
+            as="article"
+            max={2}
+            className="h-full overflow-hidden rounded-[28px] border border-white/8 bg-[radial-gradient(70%_120%_at_100%_100%,rgba(52,194,104,0.2),rgba(52,194,104,0)_65%),linear-gradient(160deg,#131715,#0c0e0d)]"
+          >
+            <div className="relative grid items-center gap-8 p-7 md:p-10 lg:grid-cols-[minmax(0,0.75fr)_minmax(0,1.25fr)] lg:gap-12">
+              <div>
+                <h3 className="type-display text-[clamp(1.9rem,3.4vw,3.2rem)] text-ink">{t("androidAuto.title")}</h3>
+                <p className="mt-4 max-w-[46ch] text-body leading-relaxed text-soft">{t("androidAuto.body")}</p>
+                <p className="mt-3 text-label font-semibold text-ember-hi">{t("androidAuto.pro")}</p>
+                <p className="mt-4 text-caption text-mute">{t("tir.sample")}</p>
+              </div>
+              <div className="rounded-[18px] border border-white/12 bg-black p-1.5 shadow-[0_24px_60px_rgba(0,0,0,0.5)] transition-transform duration-700 ease-[var(--ease-out-expo)] group-data-[hover]/tilt:-translate-y-2 md:rounded-[26px] md:p-2.5">
+                <Image
+                  src={car.src}
+                  alt={t("androidAuto.alt")}
+                  width={car.width}
+                  height={car.height}
+                  sizes="(min-width: 1024px) 680px, 100vw"
+                  className="h-auto w-full rounded-[12px] md:rounded-[18px]"
                 />
               </div>
             </div>

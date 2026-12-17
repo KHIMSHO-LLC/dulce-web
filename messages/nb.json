@@ -197,6 +197,12 @@
         "link": "Hent Chrome-utvidelsen",
         "alt": "Vinduet til Dulce-utvidelsen i Chrome med glukose, trendpil og graf",
         "new": "Nytt"
+      },
+      "androidAuto": {
+        "title": "Glukosen din i bilen",
+        "body": "Med Android Auto viser bilskjermen glukosen din, trendpilen, en graf over 3 timer og dagens tall.",
+        "pro": "Med Dulce Pro, på Android-telefoner.",
+        "alt": "Dulce på en bilskjerm: glukose 112 mg/dL med stigende pil, graf over 3 timer, tid i målområdet, dagens snitt, lave og høye"
       }
     },
     "video": {
@@ -299,7 +305,7 @@
     "help": "Hjelp",
     "legal": "Juridisk",
     "disclaimer": "Dulce er ikke medisinsk utstyr. Den erstatter ikke sensorens alarmer eller vurderingen til behandlerne dine. Skjermene på denne siden viser eksempeldata.",
-    "trademarks": "FreeStyle Libre og LibreLinkUp er varemerker for Abbott. Apple Watch og Apple Helse er varemerker for Apple Inc. Garmin og Connect IQ er varemerker som tilhører Garmin Ltd. eller datterselskaper. Google Play, Google Play-logoen og Wear OS er varemerker for Google LLC. Dulce er en uavhengig app.",
+    "trademarks": "FreeStyle Libre og LibreLinkUp er varemerker for Abbott. Apple Watch og Apple Helse er varemerker for Apple Inc. Garmin og Connect IQ er varemerker som tilhører Garmin Ltd. eller datterselskaper. Android Auto, Google Play, Google Play-logoen og Wear OS er varemerker for Google LLC. Dulce er en uavhengig app.",
     "copyright": "© {year} Dulce",
     "top": "Til toppen",
     "wordmark": "dulce",

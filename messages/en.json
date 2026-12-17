@@ -197,6 +197,12 @@
         "link": "Get the Chrome extension",
         "alt": "The Dulce extension's window in Chrome with glucose, trend arrow and chart",
         "new": "New"
+      },
+      "androidAuto": {
+        "title": "Your glucose in the car",
+        "body": "With Android Auto, your car's screen shows your glucose, the trend arrow, a 3-hour chart and today's numbers.",
+        "pro": "With Dulce Pro, on Android phones.",
+        "alt": "Dulce on a car screen: glucose 112 mg/dL with a rising arrow, a 3-hour chart, time in range, today's average, lows and highs"
       }
     },
     "video": {
@@ -299,7 +305,7 @@
     "help": "Help",
     "legal": "Legal",
     "disclaimer": "Dulce is not a medical device. It doesn't replace your sensor's alarms or your care team's judgment. Screens on this page show sample data.",
-    "trademarks": "FreeStyle Libre and LibreLinkUp are trademarks of Abbott. Apple Watch and Apple Health are trademarks of Apple Inc. Garmin and Connect IQ are trademarks of Garmin Ltd. or its subsidiaries. Google Play, the Google Play logo and Wear OS are trademarks of Google LLC. Dulce is an independent app.",
+    "trademarks": "FreeStyle Libre and LibreLinkUp are trademarks of Abbott. Apple Watch and Apple Health are trademarks of Apple Inc. Garmin and Connect IQ are trademarks of Garmin Ltd. or its subsidiaries. Android Auto, Google Play, the Google Play logo and Wear OS are trademarks of Google LLC. Dulce is an independent app.",
     "copyright": "© {year} Dulce: Glucose Tracker",
     "top": "Back to top",
     "wordmark": "dulce",
