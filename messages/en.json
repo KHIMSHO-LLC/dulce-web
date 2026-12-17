@@ -202,7 +202,11 @@
         "title": "Your glucose in the car",
         "body": "With Android Auto, your car's screen shows your glucose, the trend arrow, a 3-hour chart and today's numbers.",
         "pro": "With Dulce Pro, on Android phones.",
-        "alt": "Dulce on a car screen: glucose 112 mg/dL with a rising arrow, a 3-hour chart, time in range, today's average, lows and highs"
+        "alt": "Dulce on a car screen: glucose 112 mg/dL with a rising arrow, a 3-hour chart, time in range, today's average, lows and highs",
+        "card": "A small card for lows and highs, with no sound. Off until you turn it on.",
+        "cardAlt": "Dulce's car card: 62 mg/dL with a falling arrow, Low",
+        "widget": "A widget too, for when Google brings widgets to Android Auto.",
+        "widgetAlt": "Dulce's car widget: 112 with a rising arrow, 1 min ago"
       }
     },
     "video": {

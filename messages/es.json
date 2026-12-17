@@ -202,7 +202,11 @@
         "title": "Tu glucosa en el coche",
         "body": "Con Android Auto, la pantalla del coche muestra tu glucosa, la flecha de tendencia, una gráfica de 3 horas y los datos de hoy.",
         "pro": "Con Dulce Pro, en móviles Android.",
-        "alt": "Dulce en la pantalla de un coche: glucosa 112 mg/dL con flecha hacia arriba, gráfica de 3 horas, tiempo en rango, media de hoy, bajas y altas"
+        "alt": "Dulce en la pantalla de un coche: glucosa 112 mg/dL con flecha hacia arriba, gráfica de 3 horas, tiempo en rango, media de hoy, bajas y altas",
+        "card": "Una tarjeta pequeña para bajas y altas, sin sonido. Desactivada hasta que tú la actives.",
+        "cardAlt": "Tarjeta de Dulce en el coche: 62 mg/dL con flecha hacia abajo, Bajo",
+        "widget": "También un widget, para cuando Google lleve los widgets a Android Auto.",
+        "widgetAlt": "Widget de Dulce para el coche: 112 con flecha hacia arriba, hace 1 min"
       }
     },
     "video": {

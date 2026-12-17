@@ -8,7 +8,7 @@ import { Reveal } from "@/components/motion/Reveal";
 import { Split } from "@/components/motion/Split";
 import { DeviceFrame } from "@/components/screens/DeviceFrame";
 import { screenLocale } from "@/components/screens/strings";
-import { carShot } from "@/lib/android-auto";
+import { carShots } from "@/lib/android-auto";
 import { CHROME_SHOTS } from "@/lib/chrome";
 import { GARMIN_SHOTS } from "@/lib/garmin";
 import { SECTION } from "@/lib/site";
@@ -24,7 +24,7 @@ import { NudgeDemo } from "./NudgeDemo";
 export async function MoreBento() {
   const locale = screenLocale(await getLocale());
   const t = await getTranslations("home.more");
-  const car = carShot(locale);
+  const car = carShots(locale);
 
   const tir = [
     { key: "low", pct: 4, color: "bg-low", text: "text-low-text" },
@@ -228,15 +228,42 @@ export async function MoreBento() {
                 <p className="mt-3 text-label font-semibold text-ember-hi">{t("androidAuto.pro")}</p>
                 <p className="mt-4 text-caption text-mute">{t("tir.sample")}</p>
               </div>
-              <div className="rounded-[18px] border border-white/12 bg-black p-1.5 shadow-[0_24px_60px_rgba(0,0,0,0.5)] transition-transform duration-700 ease-[var(--ease-out-expo)] group-data-[hover]/tilt:-translate-y-2 md:rounded-[26px] md:p-2.5">
-                <Image
-                  src={car.src}
-                  alt={t("androidAuto.alt")}
-                  width={car.width}
-                  height={car.height}
-                  sizes="(min-width: 1024px) 680px, 100vw"
-                  className="h-auto w-full rounded-[12px] md:rounded-[18px]"
-                />
+              <div className="transition-transform duration-700 ease-[var(--ease-out-expo)] group-data-[hover]/tilt:-translate-y-2">
+                <div className="rounded-[18px] border border-white/12 bg-black p-1.5 shadow-[0_24px_60px_rgba(0,0,0,0.5)] md:rounded-[26px] md:p-2.5">
+                  <Image
+                    src={car.screen.src}
+                    alt={t("androidAuto.alt")}
+                    width={car.screen.width}
+                    height={car.screen.height}
+                    sizes="(min-width: 1024px) 680px, 100vw"
+                    className="h-auto w-full rounded-[12px] md:rounded-[18px]"
+                  />
+                </div>
+                {/* Widths in the pictures' proportions, so both are the same height */}
+                <div className="mt-5 flex flex-col gap-6 sm:flex-row sm:gap-4">
+                  <figure className="sm:flex-[3.885_1_0%]">
+                    <Image
+                      src={car.card.src}
+                      alt={t("androidAuto.cardAlt")}
+                      width={car.card.width}
+                      height={car.card.height}
+                      sizes="(min-width: 1024px) 460px, 100vw"
+                      className="h-auto w-full rounded-[14px] ring-1 ring-white/12"
+                    />
+                    <figcaption className="mt-3 max-w-[40ch] text-caption text-soft">{t("androidAuto.card")}</figcaption>
+                  </figure>
+                  <figure className="sm:flex-[1.8_1_0%]">
+                    <Image
+                      src={car.widget.src}
+                      alt={t("androidAuto.widgetAlt")}
+                      width={car.widget.width}
+                      height={car.widget.height}
+                      sizes="240px"
+                      className="h-auto w-3/5 rounded-[18px] ring-1 ring-white/12 sm:w-full"
+                    />
+                    <figcaption className="mt-3 max-w-[40ch] text-caption text-soft">{t("androidAuto.widget")}</figcaption>
+                  </figure>
+                </div>
               </div>
             </div>
           </TiltCard>

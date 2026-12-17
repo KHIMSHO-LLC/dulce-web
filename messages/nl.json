@@ -202,7 +202,11 @@
         "title": "Je glucose in de auto",
         "body": "Met Android Auto toont het autoscherm je glucose, de trendpijl, een grafiek van 3 uur en de cijfers van vandaag.",
         "pro": "Met Dulce Pro, op Android-telefoons.",
-        "alt": "Dulce op een autoscherm: glucose 112 mg/dL met een stijgende pijl, een grafiek van 3 uur, tijd binnen bereik, gemiddelde van vandaag, lage en hoge waarden"
+        "alt": "Dulce op een autoscherm: glucose 112 mg/dL met een stijgende pijl, een grafiek van 3 uur, tijd binnen bereik, gemiddelde van vandaag, lage en hoge waarden",
+        "card": "Een kleine kaart bij lage en hoge waarden, zonder geluid. Uit tot jij hem aanzet.",
+        "cardAlt": "Dulce-kaart in de auto: 62 mg/dL met een dalende pijl, laag",
+        "widget": "Ook een widget, voor wanneer Google widgets naar Android Auto brengt.",
+        "widgetAlt": "Dulce-widget voor de auto: 112 met een stijgende pijl, 1 min geleden"
       }
     },
     "video": {

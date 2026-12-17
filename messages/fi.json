@@ -202,7 +202,11 @@
         "title": "Glukoosisi autossa",
         "body": "Android Autolla auton näyttö näyttää glukoosisi, trendinuolen, 3 tunnin käyrän ja päivän luvut.",
         "pro": "Dulce Prolla, Android-puhelimissa.",
-        "alt": "Dulce auton näytöllä: glukoosi 112 mg/dL ja nouseva nuoli, 3 tunnin käyrä, aika tavoitealueella, päivän keskiarvo, matalat ja korkeat"
+        "alt": "Dulce auton näytöllä: glukoosi 112 mg/dL ja nouseva nuoli, 3 tunnin käyrä, aika tavoitealueella, päivän keskiarvo, matalat ja korkeat",
+        "card": "Pieni kortti matalista ja korkeista arvoista, ilman ääntä. Pois päältä, kunnes otat sen käyttöön.",
+        "cardAlt": "Dulcen kortti autossa: 62 mg/dL ja laskeva nuoli, matala",
+        "widget": "Myös widget, sitten kun Google tuo widgetit Android Autoon.",
+        "widgetAlt": "Dulcen widget autoon: 112 ja nouseva nuoli, 1 min sitten"
       }
     },
     "video": {

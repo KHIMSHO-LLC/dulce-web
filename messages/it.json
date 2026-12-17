@@ -202,7 +202,11 @@
         "title": "La tua glicemia in auto",
         "body": "Con Android Auto, lo schermo dell'auto mostra la glicemia, la freccia di tendenza, un grafico di 3 ore e i numeri di oggi.",
         "pro": "Con Dulce Pro, su telefoni Android.",
-        "alt": "Dulce sullo schermo di un'auto: glicemia 112 mg/dL con freccia in salita, grafico di 3 ore, tempo nel range, media di oggi, basse e alte"
+        "alt": "Dulce sullo schermo di un'auto: glicemia 112 mg/dL con freccia in salita, grafico di 3 ore, tempo nel range, media di oggi, basse e alte",
+        "card": "Una piccola scheda per valori bassi e alti, senza suono. Spenta finché non la attivi.",
+        "cardAlt": "Scheda di Dulce in auto: 62 mg/dL con freccia in discesa, Basso",
+        "widget": "Anche un widget, per quando Google porterà i widget su Android Auto.",
+        "widgetAlt": "Widget di Dulce per l'auto: 112 con freccia in salita, 1 min fa"
       }
     },
     "video": {

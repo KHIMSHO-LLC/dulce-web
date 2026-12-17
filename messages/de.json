@@ -202,7 +202,11 @@
         "title": "Deine Glukose im Auto",
         "body": "Mit Android Auto zeigt der Bildschirm im Auto deine Glukose, den Trendpfeil, ein 3-Stunden-Diagramm und die Zahlen von heute.",
         "pro": "Mit Dulce Pro, auf Android-Handys.",
-        "alt": "Dulce auf einem Autobildschirm: Glukose 112 mg/dL mit steigendem Pfeil, 3-Stunden-Diagramm, Zeit im Zielbereich, Durchschnitt heute, Tiefs und Hochs"
+        "alt": "Dulce auf einem Autobildschirm: Glukose 112 mg/dL mit steigendem Pfeil, 3-Stunden-Diagramm, Zeit im Zielbereich, Durchschnitt heute, Tiefs und Hochs",
+        "card": "Eine kleine Karte bei niedrigen und hohen Werten, ohne Ton. Aus, bis du sie einschaltest.",
+        "cardAlt": "Dulce-Karte im Auto: 62 mg/dL mit fallendem Pfeil, Niedrig",
+        "widget": "Auch ein Widget, für die Zeit, wenn Google Widgets zu Android Auto bringt.",
+        "widgetAlt": "Dulce-Widget fürs Auto: 112 mit steigendem Pfeil, vor 1 Min."
       }
     },
     "video": {
