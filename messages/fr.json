@@ -200,8 +200,9 @@
       },
       "androidAuto": {
         "title": "Ta glycémie en voiture",
-        "body": "Avec Android Auto, l'écran de ta voiture affiche ta glycémie, la flèche de tendance, une courbe de 3 heures et les chiffres du jour.",
+        "body": "Avec Android Auto™, l'écran de ta voiture affiche ta glycémie, la flèche de tendance, une courbe de 3 heures et les chiffres du jour.",
         "pro": "Avec Dulce Pro, sur téléphone Android.",
+        "requirements": "Nécessite un téléphone Android compatible et un forfait de données actif compatible.",
         "alt": "Dulce sur l'écran d'une voiture : glycémie 112 mg/dL avec une flèche montante, courbe de 3 heures, temps dans la cible, moyenne du jour, hypos et hypers",
         "card": "Une petite carte pour les hypos et les hypers, sans son. Désactivée tant que tu ne l'actives pas.",
         "cardAlt": "Carte Dulce en voiture : 62 mg/dL avec une flèche descendante, Bas",

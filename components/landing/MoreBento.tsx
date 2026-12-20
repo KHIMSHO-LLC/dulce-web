@@ -226,6 +226,7 @@ export async function MoreBento() {
                 <h3 className="type-display text-[clamp(1.9rem,3.4vw,3.2rem)] text-ink">{t("androidAuto.title")}</h3>
                 <p className="mt-4 max-w-[46ch] text-body leading-relaxed text-soft">{t("androidAuto.body")}</p>
                 <p className="mt-3 text-label font-semibold text-ember-hi">{t("androidAuto.pro")}</p>
+                <p className="mt-2 max-w-[46ch] text-caption text-soft">{t("androidAuto.requirements")}</p>
                 <p className="mt-4 text-caption text-mute">{t("tir.sample")}</p>
               </div>
               <div className="transition-transform duration-700 ease-[var(--ease-out-expo)] group-data-[hover]/tilt:-translate-y-2">

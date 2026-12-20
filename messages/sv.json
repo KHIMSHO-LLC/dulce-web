@@ -200,8 +200,9 @@
       },
       "androidAuto": {
         "title": "Din glukos i bilen",
-        "body": "Med Android Auto visar bilens skärm din glukos, trendpilen, en graf över 3 timmar och dagens siffror.",
+        "body": "Med Android Auto™ visar bilens skärm din glukos, trendpilen, en graf över 3 timmar och dagens siffror.",
         "pro": "Med Dulce Pro, på Android-telefoner.",
+        "requirements": "Kräver en kompatibel Android-telefon och ett kompatibelt aktivt dataabonnemang.",
         "alt": "Dulce på en bilskärm: glukos 112 mg/dL med stigande pil, graf över 3 timmar, tid inom målområdet, dagens snitt, låga och höga",
         "card": "Ett litet kort vid låga och höga värden, utan ljud. Av tills du slår på det.",
         "cardAlt": "Dulces kort i bilen: 62 mg/dL med fallande pil, lågt",
