@@ -1,11 +1,20 @@
 # Pings IndexNow with every sitemap URL once Vercel reports a successful
-# production deployment (Vercel's GitHub integration posts deployment statuses).
+# production deployment. Vercel stopped posting GitHub deployment events on
+# 2026-11-05 but still sets the "Vercel" commit status, so that is the trigger.
+# Previews set the same status on commits that are not on main: skipped.
+# Can also be started by hand (Actions > IndexNow > Run workflow).
 name: IndexNow
 on:
-  deployment_status:
+  status:
+  workflow_dispatch:
+permissions:
+  contents: read
 jobs:
   ping:
-    if: github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production'
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.context == 'Vercel' && github.event.state == 'success' &&
+      contains(github.event.branches.*.name, 'main'))
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
