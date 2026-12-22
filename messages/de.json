@@ -197,6 +197,17 @@
         "link": "Zur Chrome-Erweiterung",
         "alt": "Das Fenster der Dulce-Erweiterung in Chrome mit Glukosewert, Trendpfeil und Verlauf",
         "new": "Neu"
+      },
+      "androidAuto": {
+        "title": "Deine Glukose im Auto",
+        "body": "Mit Android Auto™ zeigt der Bildschirm im Auto deine Glukose, den Trendpfeil, ein 3-Stunden-Diagramm und die Zahlen von heute.",
+        "pro": "Mit Dulce Pro, auf Android-Handys.",
+        "requirements": "Kompatibles Android-Smartphone und kompatibler aktiver Datentarif erforderlich.",
+        "alt": "Dulce auf einem Autobildschirm: Glukose 112 mg/dL mit steigendem Pfeil, 3-Stunden-Diagramm, Zeit im Zielbereich, Durchschnitt heute, Tiefs und Hochs",
+        "card": "Eine kleine Karte bei niedrigen und hohen Werten, ohne Ton. Aus, bis du sie einschaltest.",
+        "cardAlt": "Dulce-Karte im Auto: 62 mg/dL mit fallendem Pfeil, Niedrig",
+        "widget": "Auch ein Widget, für die Zeit, wenn Google Widgets zu Android Auto bringt.",
+        "widgetAlt": "Dulce-Widget fürs Auto: 112 mit steigendem Pfeil, vor 1 Min."
       }
     },
     "video": {
@@ -299,7 +310,7 @@
     "help": "Hilfe",
     "legal": "Rechtliches",
     "disclaimer": "Dulce ist kein Medizinprodukt. Es ersetzt weder die Alarme deines Sensors noch die Einschätzung deines Behandlungsteams. Die Bildschirme auf dieser Seite zeigen Beispieldaten.",
-    "trademarks": "FreeStyle Libre und LibreLinkUp sind Marken von Abbott. Apple Watch und Apple Health sind Marken von Apple Inc. Garmin und Connect IQ sind Marken von Garmin Ltd. oder ihren Tochtergesellschaften. Google Play, das Google Play-Logo und Wear OS sind Marken von Google LLC. Dulce ist eine unabhängige App.",
+    "trademarks": "FreeStyle Libre und LibreLinkUp sind Marken von Abbott. Apple Watch und Apple Health sind Marken von Apple Inc. Garmin und Connect IQ sind Marken von Garmin Ltd. oder ihren Tochtergesellschaften. Android Auto, Google Play, das Google Play-Logo und Wear OS sind Marken von Google LLC. Dulce ist eine unabhängige App.",
     "copyright": "© {year} Dulce",
     "top": "Nach oben",
     "wordmark": "dulce",
