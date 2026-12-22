@@ -71,6 +71,19 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+  // Copies made after the build by scripts/static-pages.mts (see lib/staticPages.ts), so
+  // they are static files and not ISR reads. They don't exist under `next dev`.
+  async rewrites() {
+    if (process.env.NODE_ENV !== "production") return [];
+    return {
+      beforeFiles: [
+        { source: "/og/:file(.+\\.png)", destination: "/_pages/og/:file" },
+        { source: "/:file(llms.*\\.txt)", destination: "/_pages/:file" },
+      ],
+      afterFiles: [],
+      fallback: [],
+    };
+  },
   async redirects() {
     const sections = retired.map((r) => ({ ...r, permanent: true }));
     const articles = ARTICLE_REDIRECTS.map(({ source, destination }) => ({
