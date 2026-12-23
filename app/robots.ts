@@ -32,7 +32,8 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: "*", allow: "/", disallow: DISALLOW },
       { userAgent: AI_CRAWLERS, allow: "/", disallow: DISALLOW },
     ],
-    sitemap: "https://dulceglucosa.com/sitemap.xml",
+    // sitemap-moved.xml is temporary: old addresses Google still has to recrawl after the 2026-11-03 move.
+    sitemap: ["https://dulceglucosa.com/sitemap.xml", "https://dulceglucosa.com/sitemap-moved.xml"],
     host: "https://dulceglucosa.com",
   };
 }
