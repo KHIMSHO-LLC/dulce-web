@@ -14,13 +14,15 @@ Everything lives in Dulce under **Settings → Alerts**. During setup Dulce asks
 | --- | --- | --- |
 | Low glucose alert | Warns you when glucose drops below your threshold (55 to 400 mg/dL) | 70 mg/dL |
 | High glucose alert | Warns you when glucose rises above your threshold (80 to 500 mg/dL) | 180 mg/dL |
-| Critical low alerts | An alert on a severe low (55 mg/dL or less) that ignores quiet hours, snoozes and silent mode | On |
+| Very high alert | One more alert when a high reaches a second level you set, with its own sound and reminder | Off |
+| Critical low alerts | An alert on a severe low (55 mg/dL or less) that comes through quiet hours, silent mode and snooze, unless you choose to silence severe lows for one snooze | On |
 | Rapid change | Warns you when glucose rises or falls very fast | On |
 | Predictive low | Warns you when you're heading for a low | Off |
+| No data alert | One alert when no new reading has arrived for a while | On, after 20 minutes |
 
-### Critical low: the one Dulce never holds back
+### Critical low: the one that gets through
 
-It's the only alert that comes through Dulce's quiet hours and snoozes, and the only one that rings with your iPhone on silent or in Do Not Disturb. It always uses the **Alarm** sound and repeats every 5 minutes while you stay below. You can turn it off, but Dulce asks you to confirm: it's the alert that matters most at night.
+It comes through Dulce's quiet hours in every mode and through a normal snooze. By default it's also the only one that rings with your iPhone on silent or in Do Not Disturb. The one exception is yours to make: the **Also silence severe lows** switch in a snooze, which counts for that snooze only. It always uses the **Alarm** sound and repeats every 5 minutes while you stay below, until you tap **I'm treating it**, which quiets it for 30 minutes. You can turn it off, but Dulce asks you to confirm: it's the alert that matters most at night.
 
 ### Hearing alerts at night
 
@@ -28,9 +30,10 @@ The critical low alert is an iOS **critical alert**: it plays a sound even when 
 
 Why lows at night are so easy to sleep through, and what helps prevent them, is in our guide to <ArticleLink to="night-lows">nocturnal hypoglycemia</ArticleLink>.
 
-The other alerts (low, high, rapid change and predictive low) are regular iPhone notifications, so your iPhone decides whether they make a sound. With the ring/silent switch on silent, or a Focus such as Sleep that doesn't allow Dulce, they arrive without sound. To hear a low above 55 at night:
+The other alerts start out as regular iPhone notifications, so your iPhone decides whether they make a sound. With the ring/silent switch on silent, or a Focus such as Sleep that doesn't allow Dulce, they arrive without sound. To hear a low above 55 at night:
 
-- Keep silent mode off and the ringer volume up.
+- Turn on **Low glucose** under **Ring on silent and in Focus** in Dulce's Settings → Alerts. It needs the same iOS permission for critical alerts. High glucose has a switch there too, and so do Very high, Rapid change and No data while those alerts are on. Predictive low doesn't. Quiet hours and snooze in Dulce still hold these alerts.
+- Or keep silent mode off and the ringer volume up.
 - If you use the Sleep Focus or Do Not Disturb, add Dulce to its allowed apps (Settings → Focus).
 - Keep your sensor app's own alarms on too.
 
@@ -40,10 +43,11 @@ It looks at how fast your glucose has been falling over the last few minutes and
 
 ## Keep alerts from wearing you out
 
-- **Quiet hours.** Pick a window (say 11 p.m. to 7 a.m.) when non-critical alerts are muted. Critical lows still come through. It's off by default, so nobody loses a night-time high alert without deciding to.
-- **Alert frequency.** How often the same alert can repeat while you stay out of range. Every 15 minutes by default. Severe lows always repeat every 5.
-- **Snooze alerts.** If you know you'll run high for a while (after a meal, say), pause alerts for some minutes or hours. Severe lows still come through. You can also snooze straight from the notification.
-- **Sounds.** Choose one sound for low glucose and another for high: Default, Soft, Chime, Pulse, Alarm or Silent. Two different sounds tell you what's going on without looking at your phone.
+- **Quiet hours.** Pick the hours (say 11 p.m. to 7 a.m.), the days and what happens to non-critical alerts. **Hold alerts** keeps them silent and sends one alert at the end if you're still low or high. **Deliver silently** lets them arrive without sound or banner. **Pause alerts** sends nothing, not even afterwards. Critical lows still come through in every mode. Quiet hours are off by default, so nobody loses a night-time high alert without deciding to.
+- **Alert frequency.** How often the same alert can repeat. Every 15 minutes by default. Severe lows always repeat every 5. A low or high that lasts follows the reminders below.
+- **While a low or high lasts.** Each low or high is one notification that updates itself. **Remind me while still low** and **Remind me while still high** ring again at the interval you pick while you stay clearly out of range and aren't heading back. Dulce can also alert you again if a low keeps dropping or a high keeps rising.
+- **Snooze alerts.** If you know you'll run high for a while (after a meal, say), pause alerts for 30 minutes up to 12 hours. Severe lows still come through unless you turn on **Also silence severe lows** for that snooze. Dulce then asks you to confirm, and the people who follow you still get their alerts. You can also snooze straight from the notification.
+- **Sounds.** Choose one sound for low glucose and another for high. Very high and No data have their own too. The list has Default, Soft, Chime, Ring, Pulse, Beacon, Alarm, Siren and Silent, classic versions of some of them, and **Your sound** for an audio file of your own (up to 30 seconds). Different sounds tell you what's going on without looking at your phone.
 
 <AppCta title="Set up your alerts in Dulce" />
 

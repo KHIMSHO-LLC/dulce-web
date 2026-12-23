@@ -1,45 +1,66 @@
-Apple Health is where your iPhone gathers health data from different apps and devices: steps, sleep, weight and, if you have diabetes, glucose, insulin and carbs too. The usual question is how your FreeStyle Libre fits in and what Dulce does with that data.
+**Short answer: yes, your FreeStyle Libre readings can go into Apple Health.** Dulce reads your Libre 2, Libre 2 Plus, Libre 3 or Libre 3 Plus through LibreLinkUp and saves your sensor glucose to Apple Health every 5 minutes. It can also read your insulin, carbs and workouts from Health and show them next to your glucose. On iPhone this is free.
 
-## What diabetes data Apple Health stores
+## How to get Libre 3 readings into Apple Health
 
-Apple Health has categories for **blood glucose**, **insulin delivery** and **carbohydrates**. Each app writes what it wants, and you decide which apps may read and write each one. To see who writes your glucose, open the Health app, search for "Blood Glucose" and open **Data Sources & Access**.
+This is the path your glucose takes:
 
-Which apps write there depends on your sensor, your country and each app's version, so that screen is the most reliable place to check.
+1. Your sensor sends its readings to the Libre app on the phone.
+2. That app uploads them to Abbott, which shares them through **LibreLinkUp**.
+3. Dulce signs in to LibreLinkUp and gets the readings.
+4. With **Glucose** turned on, Dulce saves them to Apple Health, one every 5 minutes.
 
-## What Dulce does with Apple Health
+It works the same for Libre 2, 2 Plus, 3 and <ArticleLink to="libre-3-plus">Libre 3 Plus</ArticleLink>. The Libre sends about one reading a minute, but Dulce saves one every 5 minutes so Health doesn't fill up with nearly identical entries.
 
-Dulce **reads** three things, and you choose which:
-
-- **Glucose**: for example, readings from a Bluetooth meter that saves its data to Health.
-- **Insulin**: for example, from a smart pen or another app where you log it.
-- **Carbs**: for example, from a nutrition app.
-
-That data appears in the <ArticleLink to="logbook">Logbook</ArticleLink> and in <ArticleLink to="trends">Trends</ArticleLink> next to your sensor readings, marked "from Apple Health". So what used to be spread across several apps sits in one place.
-
-Dulce also **saves one thing**: your sensor glucose, every 5 minutes, so your readings sit in Apple Health too. Insulin and carbs are only read, never written.
+Other sensors connected to Dulce work the same way, for example <ArticleLink to="dexcom">Dexcom</ArticleLink>, <ArticleLink to="medtronic-carelink">Medtronic</ArticleLink>, <ArticleLink to="eversense">Eversense</ArticleLink> or your own <ArticleLink to="nightscout">Nightscout</ArticleLink> site. Dulce saves whatever sensor glucose it receives.
 
 ## How to turn it on
 
 <Steps>
-<Step title="Open the Apple Health settings in Dulce">
-In Dulce, go to **Settings** and find the **Apple Health** section. You can also start from the "See your Apple Health data in Dulce" card in the Trends tab.
+<Step title="Open Apple Health in Dulce's settings">
+In Dulce, go to **Settings** and open **Apple Health**. You can also start from the "See your Apple Health data in Dulce" card in the Trends tab.
 </Step>
-<Step title="Choose what to read">
-Turn on Glucose, Insulin or Carbs. Turning on Glucose also saves your sensor readings to Apple Health. It's a Dulce Pro feature, with a 14-day free trial.
+<Step title="Choose what to share">
+Tap **Turn on all**, or turn on only what you want. **Glucose** saves your sensor glucose to Health. **Insulin**, **Carbs** and **Workouts** are read from it.
 </Step>
 <Step title="Grant permission in iOS">
-iOS shows its Health permission screen. Tick the categories you want to share with Dulce, including glucose under "Allow Dulce to write" if you want your readings saved, and tap **Allow**.
+iOS shows its Health permission screen. Turn on the categories you want and tap **Allow**. For your readings to be saved, leave Blood Glucose on under "Allow Dulce to write".
 </Step>
 </Steps>
 
-In Settings you'll see when Dulce last read each category.
+To check it, open the Health app, search for "Blood Glucose" and look for Dulce under **Data Sources & Access**. That screen also shows whether other apps write your glucose there.
 
-<AppCta title="Bring your sensor and Apple Health together in Dulce" />
+<AppCta title="Save your sensor glucose to Apple Health with Dulce" />
+
+## What Dulce reads from Apple Health
+
+You choose each one separately:
+
+- **Insulin**: for example, from another app where you log it. It shows in your <ArticleLink to="logbook">Logbook</ArticleLink>, marked "from Apple Health".
+- **Carbs**: for example, from a nutrition app. They show in the Logbook too.
+- **Workouts**: they appear as shaded bands on your glucose chart and as rows in the Logbook. Open one to see your glucose at the start and end, the lowest and highest reading, and your time in range during it.
+
+Dulce only reads these three. It never writes insulin, carbs or workouts to Health.
+
+With Workouts on, you can also get a note **when a workout ends**, with your glucose during it. It comes when the workout reaches Dulce, so a workout that syncs more than 30 minutes late gets no note. You can turn it off on the same screen.
+
+## What Dulce doesn't do
+
+- **It doesn't show glucose from other apps.** If a Bluetooth meter saves its values to Health, they stay in Health. The glucose in Dulce comes from your connected sensor.
+- **It doesn't add your old history.** Saving starts when you turn it on, and past weeks aren't filled in.
+- **It doesn't replace the connection to your sensor.** Without LibreLinkUp or another source, Dulce has nothing to save.
+
+## If your glucose doesn't show in Health
+
+- **"Saving to Apple Health is off"** appears in Dulce: open Health, tap your picture, then Apps, then Dulce, and turn on Blood Glucose under "Allow Dulce to write".
+- **You reinstalled Dulce**: iOS forgets the permission. Go back to Settings, then Apple Health, and tap **Allow access to Apple Health**.
+- **Dulce has no new readings either**: the problem comes earlier. See <ArticleLink to="librelinkup-not-working">what to do when LibreLinkUp isn't working</ArticleLink>.
 
 ## How to revoke permission
 
-You can revoke it any time from your iPhone: in the Health app, tap your profile picture, open **Apps** (or **Apps and Services**), choose Dulce and turn off what you don't want to share. You can also turn each category off in Dulce's settings.
+You can do it any time on your iPhone: in the Health app, tap your profile picture, open **Apps**, choose Dulce and turn off what you don't want to share. You can also turn each category off in Dulce's settings.
 
 ## Privacy
 
-Data Dulce reads from Apple Health is used to show it to you in the app. Dulce writes only your sensor glucose to Apple Health, and only if you turn Glucose on. Dulce has no ads and doesn't sell data. The details are in our privacy policy.
+What Dulce reads from Apple Health is used to show it to you in the app. Dulce writes only your sensor glucose, and only if you turn Glucose on. Dulce has no ads and doesn't sell data. The details are in our privacy policy.
+
+Dulce is not a medical device. Confirm any reading in your sensor's app before you make a treatment decision.

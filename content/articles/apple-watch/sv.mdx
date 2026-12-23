@@ -15,10 +15,10 @@ Dulce ansluter till ditt LibreLinkUp-konto, hämtar varje nytt mätvärde och sk
 Ladda ner Dulce på din iPhone och logga in med e-post och lösenord för **LibreLinkUp** (inte dem för LibreLink).
 </Step>
 <Step title="Slå på Apple Watch i Dulce">
-Öppna **Inställningar** i Dulce och slå på **Apple Watch**. Funktionen ingår i Dulce Pro, som du kan prova gratis i 14 dagar.
+Gå till **Inställningar > Låsskärm och klocka** i Dulce, tryck på kugghjulet uppe till höger (**Alternativ**) och slå på **Apple Watch**. Funktionen ingår i Dulce Pro, som du kan prova gratis i 14 dagar.
 </Step>
 <Step title="Kontrollera att appen finns på klockan">
-Öppna appen **Watch** på din iPhone, scrolla ner till **Tillgängliga appar** och tryck på **Installera** bredvid Dulce om den inte installerades av sig själv.
+Öppna appen **Watch** på din iPhone, scrolla ner till **Tillgängliga appar** och tryck på **Installera** bredvid Dulce om den inte installerades av sig själv. Klockappen kräver watchOS 10 eller senare.
 </Step>
 <Step title="Lägg till komplikationen">
 Håll fingret på urtavlan, tryck på **Redigera**, svep till komplikationerna, välj en plats och välj **Dulce**.
@@ -37,17 +37,19 @@ Trycker du på komplikationen öppnas Dulce-appen på klockan: det stora värdet
 
 ## Hur fungerar larm på klockan?
 
-Larmen kommer från din iPhone. När du har klockan på dig och iPhonen är låst skickar iOS notisen till klockan, som knackar dig på handleden. Använder du iPhonen ringer det där. Du får ett larm på rätt ställe, inte två. Allt du kan ställa in finns i <ArticleLink to="alerts">guiden om larm</ArticleLink> (på engelska).
+Larmen kommer från din iPhone. När du har klockan på dig och iPhonen är låst skickar iOS notisen till klockan, som knackar dig på handleden. Använder du iPhonen ringer det där. Du får ett larm på rätt ställe, inte två. Allt du kan ställa in finns i <ArticleLink to="alerts">guiden om larm</ArticleLink>.
 
 ## Varför värdena på klockan ibland fryser
 
 watchOS begränsar hur många gånger per dag en app får uppdatera sin komplikation, för att spara batteri. Appar som är beroende av att iPhonen ”skickar” varje mätvärde till klockan gör slut på den kvoten på några timmar, och sedan slutar urtavlan att ändras.
 
-Dulce förlitar sig inte bara på det: Dulces server skickar det senaste mätvärdet direkt till klockan varje minut, även när iPhonen är låst, och klockan sparar det så fort det kommer fram. Ser du ändå ett värde som inte ändras, kontrollera att:
+Dulce förlitar sig inte bara på det: Dulces server skickar det senaste mätvärdet direkt till klockan, även när iPhonen är låst, och klockan sparar det så fort det kommer fram. Ser du ändå ett värde som inte ändras, kontrollera att:
 
 - **Sensortelefonen har internet.** Kan Libre-appen inte ladda upp mätvärden får varken LibreLinkUp eller Dulce något nytt. <ArticleLink to="librelinkup-not-working">Guiden om när LibreLinkUp inte visar data</ArticleLink> går igenom alla orsaker.
 - **Klockan är ansluten** till din iPhone via Bluetooth eller till wifi.
 - **Strömsparläget på klockan är av**, eftersom det stänger av uppdateringar i bakgrunden.
+
+Har inget nytt mätvärde kommit på ungefär 20 minuter visar klockan inte längre den gamla siffran. I Dulce-appen på klockan står det då **Ingen data sedan 14:05**, med den riktiga tiden.
 
 <Callout type="warning">
 Titta alltid på tiden för senaste mätvärdet innan du fattar ett beslut. Är du osäker, kontrollera i sensorns app eller med ett blodprov i fingret.

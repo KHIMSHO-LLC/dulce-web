@@ -1,0 +1,84 @@
+Den som har FreeStyle Libre eller Dexcom och en Android-telefon undrar ofta samma sak: hur ser jag min glukos utan att öppna en app? På Android finns tre ställen som fungerar bra: en widget på hemskärmen, en avisering på låsskärmen och, på nyare telefoner, ett litet chip bredvid klockan. Dulce klarar alla tre med dina mätvärden från Libre, Dexcom, Medtronic eller Nightscout. Här ser du hur du ställer in dem och vad som är gratis.
+
+## Det korta svaret
+
+- **Widget på hemskärmen**: lägg till Dulces widget **Glukos** eller **Glukosdiagram**. Widgetarna är gratis.
+- **Låsskärmen**: slå på Dulces **live-notis**. Den visar värdet, trendpilen och senaste uppdateringen på låsskärmen och i aviseringspanelen. Ingår i Dulce Pro.
+- **Bredvid klockan**: på telefoner med Android 16 som stöder det visar **statusfältschippet** ditt värde i statusfältet på alla skärmar. Det är en del av live-notisen.
+
+Allt fungerar med FreeStyle Libre 2, 3 och 3 Plus via LibreLinkUp, Dexcom G6, G7 och ONE+ via Dexcom Share, Medtronic CareLink och Nightscout.
+
+## Widgetar på hemskärmen
+
+Dulce har två widgetar:
+
+- **Glukos**: ditt senaste värde i färgen för sitt område, med trendpil och hur länge sedan mätvärdet kom. 2×2 från början. Dra ut den till 4×2 för den mellanstora versionen.
+- **Glukosdiagram**: de senaste 12 timmarna som en kurva över ditt målområde, med det aktuella värdet under. 4×2 från början.
+
+Båda har en uppdateringsknapp. När ett mätvärde blir gammalt säger widgeten det med en varning, i stället för att visa ett gammalt värde som om det var aktuellt.
+
+<Steps>
+<Step title="Öppna inställningarna i Dulce">
+Gå till **Inställningar › Avisering och klocka** i Dulce.
+</Step>
+<Step title="Lägg till widgeten">
+Tryck på **Lägg till widget på hemskärmen** eller **Lägg till diagramwidget** och bekräfta. Den dyker upp på hemskärmen.
+</Step>
+</Steps>
+
+Du kan också hålla fingret på en tom yta på hemskärmen, trycka på **Widgetar** och leta upp Dulce.
+
+<Figure src="/guides/android/home-screen-widgets.webp" alt="En Android-hemskärm med Dulces två widgetar: 7,2 mmol/L med nedåtpil, för 3 min sedan, 73 % inom målområdet, och diagramwidgeten med de senaste 12 timmarna" caption="Widgetarna Glukos och Glukosdiagram på hemskärmen (emulator, exempeldata)." width={1080} height={2424} />
+
+**Så hålls widgetarna aktuella:** när live-notisen är på uppdateras de i bakgrunden med varje nytt mätvärde. När den är av uppdateras de medan Dulce är öppen eller när du trycker på widgetens uppdateringsknapp.
+
+## Din glukos på låsskärmen
+
+<Figure src="/guides/android/lock-screen-notification.webp" alt="En Android-låsskärm med Dulces live-notis: 8,8 mmol/L, stabil pil, senaste uppdatering 19:20" caption="Live-notisen på låsskärmen (emulator, exempeldata)." width={1080} height={2424} />
+
+**Live-notisen** är en tyst avisering som ligger kvar och visar ditt senaste mätvärde, pilen och tiden för senaste uppdateringen. Den finns på låsskärmen och högst upp i aviseringspanelen, och uppdateras med varje nytt mätvärde även när Dulce är stängd.
+
+Så slår du på den: **Inställningar › Avisering och klocka › Live-notis**. Hur den ser ut väljer du i inställningarna för notisens design.
+
+Ser du den inte på låsskärmen kan Android ha minimerat den. Dulce säger till när det händer, och **Notisinställningar** på samma skärm tar dig till systemets alternativ där du kan ändra tillbaka.
+
+## Statusfältschippet
+
+<Figure src="/guides/android/status-bar-chip.webp" alt="En Android-hemskärm med Dulces statusfältschip bredvid klockan som visar en smiley, 8,8 och en stabil pil" caption="Statusfältschippet bredvid klockan (emulator, exempeldata)." width={1080} height={2424} />
+
+På telefoner med **Android 16** som stöder Live Updates kan Dulce också visa ett **statusfältschip**: värdet och pilen bredvid klockan, på alla skärmar. Slå på eller av det med **Statusfältschip** under **Inställningar › Avisering och klocka**.
+
+Det finns inte på Samsung-telefoner. One UI visar bara Live Updates från appar som Samsung tillåter, så på en Galaxy-telefon använder Dulce enbart live-notisen.
+
+## Ruta i Snabbinställningar
+
+Dulce har också en gratis **ruta i Snabbinställningar**: svep nedåt från skärmens överkant och se din glukos bland dina andra rutor. Lägg till den med **Lägg till ruta i Snabbinställningar** på samma inställningsskärm.
+
+<AppCta title="Hämta Dulce" />
+
+## Vad som är gratis och vad som är Pro
+
+| Funktion | Gratis | Dulce Pro |
+| --- | --- | --- |
+| Widgetar på hemskärmen | Ja | Ja |
+| Ruta i Snabbinställningar | Ja | Ja |
+| Live-notis på låsskärmen | | Ja |
+| Statusfältschip (Android 16) | | Ja |
+| Widgetar som uppdateras i bakgrunden | | Ja |
+| Klockapp för Wear OS | | Ja |
+
+Dulce Pro har 14 dagars gratis provperiod. Se <PageLink to="/pro">vad som ingår i Dulce Pro</PageLink>.
+
+## Hur färskt värdet är
+
+FreeStyle Libre via LibreLinkUp ger ungefär ett mätvärde i minuten. Dexcom Share och CareLink ger ett ungefär var 5:e minut. Överallt ser du hur gammalt mätvärdet är.
+
+## På klockan också
+
+Samma mätvärde kan visas på handleden: se <ArticleLink to="wear-os-glucose">glukos på Galaxy Watch eller Pixel Watch</ArticleLink>. Larm för lågt och högt vid dina egna gränser kommer från Dulce-appen som aviseringar, separat från widgeten. <ArticleLink to="alerts">Guiden om larm</ArticleLink> förklarar dem.
+
+Kan Dulce inte ansluta till LibreLinkUp, se <ArticleLink to="librelinkup-not-working">LibreLinkUp fungerar inte</ArticleLink>.
+
+<Callout type="warning">
+Dulce visar mätvärden som din sensor redan har gjort. Det är inte en medicinteknisk produkt och ersätter inte sensorns app eller larm. Innan du agerar på ett värde ska du bekräfta det med sensorn och följa planen från ditt vårdteam.
+</Callout>

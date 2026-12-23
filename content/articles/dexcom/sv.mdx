@@ -26,7 +26,7 @@ Dexcom delar ett nytt mätvärde **var 5:e minut**, så så ofta uppdateras Dulc
 Ladda ner Dulce från App Store. På ”Vilken sensor använder du?” trycker du på **Dexcom**.
 </Step>
 <Step title="Logga in med ditt Dexcom-konto">
-Använd användarnamnet och lösenordet från Dexcom-appen, inte följarens. Under ”Var du skapade ditt Dexcom-konto” väljer du USA, Japan eller Utanför USA. Lösenordet sparas krypterat på din iPhone.
+Använd användarnamnet och lösenordet från Dexcom-appen, inte följarens. Under ”Var du skapade ditt Dexcom-konto” väljer du USA, Japan eller Utanför USA. Ditt lösenord sparas krypterat på din telefon. För att du ska förbli inloggad sparar Dulce också en krypterad kopia på sin server och använder den bara hos Dexcom. Du kan stänga av det under Inställningar › Sensor.
 </Step>
 <Step title="Lägg glukosen där du tittar">
 Lägg till widgetarna från hemskärmen och slå på Live-aktiviteten och Apple Watch-appen med Dulce Pro. Se <ArticleLink to="lock-screen">guiden om låsskärmen</ArticleLink> och <ArticleLink to="apple-watch">guiden om Apple Watch</ArticleLink>.
@@ -41,8 +41,8 @@ Lägg till widgetarna från hemskärmen och slå på Live-aktiviteten och Apple 
 - **CarPlay** (Pro, iOS 26): kortet från Live-aktiviteten visas på CarPlay Dashboard i bilen så länge Live-aktiviteten är igång. Mer i guiden <ArticleLink to="carplay">glukos i CarPlay</ArticleLink> (på engelska).
 - **Widgetar** (gratis) för hemskärmen, låsskärmen och StandBy.
 - **Apple Watch** (Pro): en app och komplikationer för alla urtavlor.
-- **Larm**: lågt, högt, snabb förändring och ett eget larm för mycket låga värden. Se <ArticleLink to="alerts">guiden om glukoslarm</ArticleLink> (på engelska).
-- **Familj** (Pro): bjud in så många du vill att följa dig på sin egen iPhone, med egna larm. Se <ArticleLink to="family-sharing">guiden om familjedelning</ArticleLink> (på engelska).
+- **Larm**: lågt, högt, snabb förändring och ett eget larm för mycket låga värden. Se <ArticleLink to="alerts">guiden om glukoslarm</ArticleLink>.
+- **Familj** (Pro): bjud in så många du vill att följa dig på sin egen iPhone, med egna larm. Se <ArticleLink to="family-sharing">guiden om familjedelning</ArticleLink>.
 - **Loggbok och Trender** (gratis): kolhydrater, insulin och anteckningar i diagrammet, plus tid inom målområdet, genomsnittlig glukos och GMI.
 
 ## En Dexcom-widget för din iPhone
@@ -59,7 +59,7 @@ iOS bestämmer när widgetar uppdateras, så en widget kan ligga några minuter 
 
 Med Dulce Pro visas din Dexcom-glukos i Dulce-appen på klockan och i komplikationer i alla fyra watchOS-formerna: rektangulär (värde, pil och diagram), rund, hörn och rad.
 
-- **Vilka klockor**: alla Apple Watch med watchOS 11 eller senare som är parkopplade med din iPhone, även Apple Watch SE (2:a generationen och senare) och Ultra. Du behöver ingen modell med mobilnät.
+- **Vilka klockor**: alla Apple Watch med watchOS 10 eller senare som är parkopplade med din iPhone, även alla Apple Watch SE och Ultra. Du behöver ingen modell med mobilnät.
 - **När iPhonen inte är i närheten**: Dulces server skickar varje nytt värde direkt till klockan, så komplikationen fortsätter att uppdateras via wifi eller mobilnät. Värdena kommer ändå från telefonen med Dexcom-appen: är den telefonen avstängd eller offline finns inget nytt att visa.
 - **Larm** kommer från iPhonen och når handleden när iPhonen är låst.
 
@@ -75,7 +75,7 @@ Går du från FreeStyle Libre till Dexcom (eller tillbaka) behöver du inget nyt
 
 ## Om det inte ansluter
 
-- **”Vi kunde inte logga in dig”**: kontrollera användarnamn, lösenord och kontots region. Fel region ser exakt ut som fel lösenord.
+- **”Vi kunde inte logga in dig”**: kontrollera användarnamnet och lösenordet från Dexcom-appen. Osäker på regionen? Dulce kontrollerar även de andra regionerna när du loggar in.
 - **”Inloggad, men inga mätvärden än”**: Share är avstängt i Dexcom-appen, eller så har ingen följare bjudits in än. Slå på Share, bjud in en följare och försök igen.
 - **”Kontot är låst tills vidare”**: för många försök. Dexcom låser upp kontot efter en stund, eller så återställer du lösenordet i Dexcom-appen.
 - **Widgeten eller klockan visar ett gammalt värde**: titta på tiden för senaste mätvärdet. Ligger Dexcom-appen också efter laddar sensortelefonen inte upp (internet, Bluetooth, strömsparläge). Ligger bara Dulce efter, öppna Dulce en gång och tryck på uppdatera.

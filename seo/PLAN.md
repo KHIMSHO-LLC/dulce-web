@@ -8,6 +8,28 @@ App Store copy is in `seo/archive/aso.md`.
 
 **If Giorgi asks "what do I have to do?", answer from the "For Giorgi" list at the bottom, open items first.**
 
+## Update 2026-12-23 (local branch `seo/recrawl-moved-urls`, NOT pushed, not live)
+
+Ground truth now = app 1.0.19 (App Store 2026-12-16), Android on Google Play. Changes vs the list below: Apple Health
+on iPhone is free, Dulce WRITES glucose to Health and reads insulin, carbs and workouts (it no longer reads other apps'
+glucose); settings path is Settings › Lock Screen and watch (no "Live Activity style" row), family row is "Family
+sharing"; watch app = watchOS 10+; other alerts can ring on silent, Very high alert, snooze up to 12 h; sources also
+Medtrum, Eversense, LinX, twiist (CareSens Air is Beta: not on the site); Amazfit app; TV page.
+
+Done in this pass (Search Console 2026-11-24..12-21 as the keyword source):
+- 8 new guides (es/en/de/fr/it): dexcom-not-working, eversense, medtrum, amazfit-glucose, glucose-on-tv,
+  standby-night-glucose, libre-2-plus, glucose-report-for-doctor, each with its own cover and links from related guides.
+- alerts, family-sharing, child-glucose, android-glucose-widget, wear-os-glucose in nl, sv, nb, fi; apple-watch,
+  lock-screen, widgets, alerts, family-sharing in ru.
+- 30 titles / descriptions rewritten to the queries the pages rank 4-20 for.
+- Older guides corrected to 1.0.19 (alerts, night-lows, child-glucose, family-sharing, apple-health,
+  glucose-apps-compared, lock-screen, widgets, apple-watch, carplay, dexcom and others).
+- Sensors page, home FAQ, /llms*.txt: new sources, Amazfit, TV.
+- `/en/blog/valores-normales-glucosa-tabla` redirects in one step; `public/sitemap-moved.xml` (temporary).
+Open: cover `apple-health.webp` still shows "Read from Health: Glucose" (wrong now); home JSON-LD `FEATURES` in
+`app/[locale]/page.tsx` lacks the new sources; no native-speaker check of nl/sv/nb/fi/ru; `npm run check:jsonld` and
+`check:crawl` not run (need a running server); `scripts/covers/render.mjs` FRAME_SRC points at the old folder.
+
 ## Goal
 
 Paying Dulce Pro subscribers, internationally. The funnel: search / AI answer → dulceglucosa.com → App Store →

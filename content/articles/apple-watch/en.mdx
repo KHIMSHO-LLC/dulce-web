@@ -15,10 +15,10 @@ Dulce connects to your LibreLinkUp account, picks up every new reading and sends
 Download Dulce on your iPhone and sign in with your **LibreLinkUp** email and password (not your LibreLink ones).
 </Step>
 <Step title="Turn on Apple Watch in Dulce">
-Open **Settings** in Dulce and turn on **Apple Watch**. It's a Dulce Pro feature, which you can try free for 14 days.
+In Dulce, go to **Settings → Lock Screen and watch**, tap the gear at the top right (**Options**) and turn on **Apple Watch**. It's a Dulce Pro feature, which you can try free for 14 days.
 </Step>
 <Step title="Check the app is on your watch">
-On your iPhone, open the **Watch** app, scroll to **Available Apps** and tap **Install** next to Dulce if it didn't install by itself.
+On your iPhone, open the **Watch** app, scroll to **Available Apps** and tap **Install** next to Dulce if it didn't install by itself. The watch app needs watchOS 10 or later.
 </Step>
 <Step title="Add the complication">
 Touch and hold your watch face, tap **Edit**, swipe to the complications, pick a slot and choose **Dulce**.
@@ -45,11 +45,13 @@ Alerts come from your iPhone. When you're wearing your Apple Watch and your iPho
 
 watchOS limits how many times a day an app can refresh its complication, to save battery. Apps that rely on the iPhone "pushing" every reading to the watch use up that budget within a few hours, and the face stops changing.
 
-Dulce doesn't rely on that alone: its server sends the latest reading straight to the watch every minute, even when your iPhone is locked, and the watch stores it as soon as it arrives. If you still see a number that doesn't change, check:
+Dulce doesn't rely on that alone: its server sends the latest reading straight to the watch, even when your iPhone is locked, and the watch stores it as soon as it arrives. If you still see a number that doesn't change, check:
 
 - **The sensor phone has internet.** If the Libre app can't upload readings, neither LibreLinkUp nor Dulce receives anything new. The <ArticleLink to="librelinkup-not-working">LibreLinkUp no-data guide</ArticleLink> covers every cause.
 - **The watch is connected** to your iPhone over Bluetooth or to Wi-Fi.
 - **Low Power Mode on the watch is off**, because it cuts background updates.
+
+When no new reading has arrived for about 20 minutes, the watch stops showing the old number and the Dulce watch app says **No data since 14:05**, with the real time.
 
 <Callout type="warning">
 Always check the time of the last reading before making a decision. If in doubt, confirm with your sensor's app or a fingerstick.

@@ -1,0 +1,84 @@
+Folk med FreeStyle Libre eller Dexcom og Android-telefon spør om det samme: hvordan ser jeg glukosen uten å åpne en app? På Android er det tre steder som fungerer godt: en widget på startskjermen, et varsel på låseskjermen og, på nyere telefoner, en liten brikke ved siden av klokken. Dulce gjør alle tre med målingene dine fra Libre, Dexcom, Medtronic eller Nightscout. Denne guiden viser hvordan du setter opp hver av dem og hva som er gratis.
+
+## Kort svar
+
+- **Widget på startskjermen**: legg til Dulces widget **Glukose** eller **Glukosegraf**. Widgetene er gratis.
+- **Låseskjermen**: slå på **Live-varsel** i Dulce. Det holder tallet, trendpilen og siste oppdatering på låseskjermen og i varselpanelet. Det er en del av Dulce Pro.
+- **Ved siden av klokken**: på telefoner med Android 16 som støtter det, viser **Brikke i statuslinjen** tallet ditt i statuslinjen på alle skjermer. Den er en del av live-varselet.
+
+Alt virker med FreeStyle Libre 2, 3 og 3 Plus via LibreLinkUp, Dexcom G6, G7 og ONE+ via Dexcom Share, Medtronic CareLink og Nightscout.
+
+## Widgeter på startskjermen
+
+Dulce har to glukose-widgeter:
+
+- **Glukose**: siste verdi i fargen for området sitt, med trendpil og hvor lenge siden målingen ble tatt. 2×2 som standard. Dra den ut til 4×2 for det middels store oppsettet.
+- **Glukosegraf**: de siste 12 timene som en kurve over målområdet ditt, med den nåværende målingen under. 4×2 som standard.
+
+Begge har en oppdateringsknapp. Når en måling blir gammel, sier widgeten fra med en advarsel i stedet for å vise en gammel verdi som om den var ny.
+
+<Steps>
+<Step title="Åpne innstillingene i Dulce">
+I Dulce går du til **Innstillinger › Varsel og klokke**.
+</Step>
+<Step title="Legg til widgeten">
+Trykk på **Legg til widget på Hjem-skjermen** eller **Legg til graf-widget**, og bekreft. Den dukker opp på startskjermen.
+</Step>
+</Steps>
+
+Du kan også holde fingeren på et tomt sted på startskjermen, trykke på **Widgeter** og finne Dulce.
+
+<Figure src="/guides/android/home-screen-widgets.webp" alt="En Android-startskjerm med Dulces to widgeter: 7,2 mmol/L med pil ned, for 3 min siden, 73 % i målområdet, og graf-widgeten med de siste 12 timene" caption="Widgetene Glukose og Glukosegraf på startskjermen (emulator, eksempeldata)." width={1080} height={2424} />
+
+**Slik holder widgetene seg oppdatert:** når live-varselet er på, oppdateres de i bakgrunnen med hver nye måling. Når det er av, oppdateres de mens Dulce er åpen eller når du trykker på oppdateringsknappen i widgeten.
+
+## Glukosen på låseskjermen
+
+<Figure src="/guides/android/lock-screen-notification.webp" alt="En Android-låseskjerm med live-varselet fra Dulce: 8,8 mmol/L, stabil pil, siste oppdatering 19:20" caption="Live-varselet på låseskjermen (emulator, eksempeldata)." width={1080} height={2424} />
+
+**Live-varselet** er et stille varsel som blir stående og viser siste måling, pilen og tidspunktet for siste oppdatering. Det ligger på låseskjermen og øverst i varselpanelet, og oppdateres med hver nye måling også når Dulce er lukket.
+
+Slik slår du det på: **Innstillinger › Varsel og klokke › Live-varsel**. Du kan velge hvordan det ser ut i innstillingene for varselets design.
+
+Ser du det ikke på låseskjermen, kan Android ha minimert det. Dulce sier fra når det skjer, og **Varselinnstillinger** på samme skjerm tar deg til systemvalgene der du kan endre det tilbake.
+
+## Brikken i statuslinjen
+
+<Figure src="/guides/android/status-bar-chip.webp" alt="En Android-startskjerm med Dulces brikke i statuslinjen ved siden av klokken: et smilefjes, 8,8 og en stabil pil" caption="Brikken i statuslinjen ved siden av klokken (emulator, eksempeldata)." width={1080} height={2424} />
+
+På telefoner med **Android 16** som støtter Live Updates, kan Dulce også vise en **brikke i statuslinjen**: tallet og pilen ved siden av klokken, på alle skjermer. Slå den på eller av med **Brikke i statuslinjen** under **Innstillinger › Varsel og klokke**.
+
+Den er ikke tilgjengelig på Samsung-telefoner. One UI viser bare Live Updates fra apper Samsung tillater, så på en Galaxy-telefon bruker Dulce bare live-varselet.
+
+## Flis i Hurtiginnstillinger
+
+Dulce har også en gratis **flis i Hurtiginnstillinger**: sveip ned fra toppen av skjermen for å se glukosen blant bryterne dine. Legg den til med **Legg til flis i Hurtiginnstillinger** på samme innstillingsskjerm.
+
+<AppCta title="Last ned Dulce" />
+
+## Hva som er gratis og hva som er Pro
+
+| Funksjon | Gratis | Dulce Pro |
+| --- | --- | --- |
+| Widgeter på startskjermen | Ja | Ja |
+| Flis i Hurtiginnstillinger | Ja | Ja |
+| Live-varsel på låseskjermen | | Ja |
+| Brikke i statuslinjen (Android 16) | | Ja |
+| Widgeter som oppdateres i bakgrunnen | | Ja |
+| Klokkeappen for Wear OS | | Ja |
+
+Dulce Pro har en gratis prøveperiode på 14 dager. Se <PageLink to="/pro">hva Dulce Pro inneholder</PageLink>.
+
+## Hvor ferskt tallet er
+
+FreeStyle Libre via LibreLinkUp gir omtrent én måling i minuttet, Dexcom Share og CareLink omtrent hvert 5. minutt. Overalt ser du hvor gammel målingen er.
+
+## På klokken også
+
+Den samme målingen kan vises på håndleddet: se <ArticleLink to="wear-os-glucose">glukose på Galaxy Watch eller Pixel Watch</ArticleLink>. Alarmer for lav og høy glukose ved dine egne grenser kommer som varsler fra Dulce-appen, uavhengig av widgeten. De er forklart i <ArticleLink to="alerts">guiden til glukosealarmer</ArticleLink>.
+
+Får ikke Dulce kontakt med LibreLinkUp, se <ArticleLink to="librelinkup-not-working">LibreLinkUp fungerer ikke</ArticleLink>.
+
+<Callout type="warning">
+Dulce viser målinger sensoren din allerede har tatt. Appen er ikke medisinsk utstyr og erstatter ikke appen eller alarmene til sensoren. Før du handler ut fra et tall, bekreft det med sensoren og følg planen du har med behandlerne dine.
+</Callout>

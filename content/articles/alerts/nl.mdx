@@ -1,0 +1,68 @@
+Een glucosealarm moet twee dingen tegelijk kunnen: je wekken als het er echt toe doet, en je met rust laten als dat niet zo is. Gaat het voor alles af, dan zet je het vroeg of laat stil, en dan heb je er niets meer aan. In deze gids vind je elk alarm van Dulce, de standaardinstelling en hoe je het zo afstelt dat het helpt zonder je uit te putten.
+
+<Callout type="warning">
+Dulce vervangt de alarmen van je sensor niet. Gebruik je een FreeStyle Libre 2 of Libre 3, laat dan de alarmen van de Libre-app aan staan. Heb je een Dexcom, laat dan die van de Dexcom-app aan. Dulce is een extra laag, niet de enige.
+</Callout>
+
+## Waar je ze instelt
+
+Alles staat in Dulce onder **Instellingen → Alarmen**. Bij het instellen vraagt Dulce of het je meldingen mag sturen. Heb je dat geweigerd, zet ze dan aan in de app Instellingen van je iPhone, onder Dulce → Meldingen.
+
+## De alarmen een voor een
+
+| Alarm in Dulce | Wat het doet | Standaard |
+| --- | --- | --- |
+| Alarm bij lage glucose | Waarschuwt je als je glucose onder je grens zakt (55 tot 400 mg/dL) | 70 mg/dL |
+| Alarm bij hoge glucose | Waarschuwt je als je glucose boven je grens stijgt (80 tot 500 mg/dL) | 180 mg/dL |
+| Alarm bij zeer hoog | Nog één alarm als een hoge waarde een tweede niveau bereikt dat je zelf instelt, met een eigen geluid en herinnering | Uit |
+| Alarmen bij kritiek laag | Een alarm bij een zeer lage waarde (55 mg/dL of lager) dat door stille uren, de stille modus en sluimeren heen komt, tenzij je ernstige lage waarden zelf voor één pauze stil zet | Aan |
+| Snelle verandering | Waarschuwt je als je glucose heel snel stijgt of daalt | Aan |
+| Voorspelde lage waarde | Waarschuwt je als je op weg bent naar een lage waarde | Uit |
+| Alarm bij geen gegevens | Eén alarm als er een tijd geen nieuwe meting komt | Aan, na 20 minuten |
+
+### Kritiek laag: het alarm dat doorkomt
+
+Dit alarm komt in elke modus door de stille uren van Dulce heen, en ook door een gewone sluimerpauze. Standaard is het ook het enige dat afgaat als je iPhone op stil staat of Niet storen aan is. De enige uitzondering bepaal je zelf: de schakelaar **Ook ernstige lage waarden stil** bij het sluimeren, die alleen voor die ene pauze geldt. Het gebruikt altijd het geluid **Alarm** en herhaalt elke 5 minuten zolang je zo laag blijft, tot je op **Ik behandel het** tikt. Dan is het 30 minuten stil. Je kunt het uitzetten, maar Dulce vraagt je dan om bevestiging: 's nachts is dit het alarm dat het meest telt.
+
+### Alarmen 's nachts horen
+
+Het alarm bij kritiek laag is een **kritieke melding** van iOS. Het maakt geluid, ook als je iPhone op stil staat, Niet storen aan is of een Focus zoals Slaap actief is. De eerste keer vraagt iOS of Dulce kritieke meldingen mag sturen. Heb je nee gezegd, zet dan **Kritieke meldingen** aan in de app Instellingen van je iPhone → Meldingen → Dulce. Wil je liever dat dit alarm de stille modus volgt, zet dan **Afgaan bij stil en Niet storen** uit in Dulce onder Instellingen → Alarmen.
+
+Waarom je zo makkelijk door een hypo in de nacht heen slaapt, en wat helpt om hem te voorkomen, lees je in onze gids over <ArticleLink to="night-lows">nachtelijke hypo's</ArticleLink>.
+
+De andere alarmen zijn standaard gewone iPhone-meldingen, dus je iPhone bepaalt of ze geluid maken. Staat je iPhone op stil, of is er een Focus zoals Slaap aan die Dulce niet doorlaat, dan komen ze zonder geluid binnen. Wil je 's nachts ook een lage waarde boven 55 horen:
+
+- Zet **Lage glucose** aan onder **Afgaan bij stil en in Focus** in Dulce bij Instellingen → Alarmen. Daarvoor is dezelfde iOS-toestemming voor kritieke meldingen nodig. Hoge glucose heeft daar ook een schakelaar, net als zeer hoog, snelle verandering en geen gegevens als die alarmen aan staan. Voorspelde lage waarde heeft er geen. Stille uren en sluimeren in Dulce houden deze alarmen toch tegen.
+- Of laat de stille modus uit en zet het belvolume hoog genoeg.
+- Gebruik je de Focus Slaap of Niet storen, voeg Dulce dan toe aan de toegestane apps (Instellingen → Focus).
+- Laat ook de eigen alarmen van je sensorapp aan staan.
+
+### Voorspelde lage waarde
+
+Dit alarm kijkt hoe snel je glucose de laatste minuten daalt en waarschuwt je als je in dat tempo binnenkort onder je grens komt. Om niet af te gaan op ruis van de sensor, waarschuwt het alleen als meerdere metingen achter elkaar dalen. Het vertelt je niet wat je moet doen, maar stelt voor om je sensor te controleren. Het staat standaard uit, en als je het aanzet, legt Dulce precies dat uit.
+
+## Voorkom dat je alarmmoe wordt
+
+- **Stille uren.** Kies het tijdvak (bijvoorbeeld van 23.00 tot 07.00 uur), de dagen en wat er met niet-kritieke alarmen gebeurt. **Meldingen vasthouden** houdt ze stil en stuurt na afloop één melding als je dan nog laag of hoog zit. **Stil afleveren** laat ze binnenkomen zonder geluid of banner. **Meldingen pauzeren** stuurt niets, ook niet achteraf. Kritiek lage waarden komen in elke modus door. Stille uren staan standaard uit, zodat niemand ongemerkt een alarm bij een hoge waarde in de nacht mist.
+- **Alarmfrequentie.** Hoe vaak hetzelfde alarm mag herhalen. Standaard elke 15 minuten. Zeer lage waarden herhalen altijd elke 5 minuten. Duurt een lage of hoge waarde langer, dan gelden de herinneringen in het volgende punt.
+- **Zolang een lage of hoge waarde duurt.** Elke lage of hoge waarde is één melding die zichzelf bijwerkt. **Herinner me zolang hij laag blijft** en **Herinner me zolang hij hoog blijft** gaan opnieuw af met de tussentijd die je kiest, zolang je duidelijk buiten je grenzen zit en de waarde niet herstelt. Dulce kan je ook opnieuw waarschuwen als een lage waarde blijft dalen of een hoge blijft stijgen.
+- **Sluimer alarmen.** Weet je dat je een tijdje hoog zit (bijvoorbeeld na een maaltijd), pauzeer de alarmen dan 30 minuten tot 12 uur. Zeer lage waarden komen nog steeds door, tenzij je voor die pauze **Ook ernstige lage waarden stil** aanzet. Dulce vraagt dan om bevestiging, en wie jou volgt krijgt de eigen alarmen gewoon. Sluimeren kan ook direct vanuit de melding.
+- **Geluiden.** Kies een geluid voor lage glucose en een ander voor hoge. Zeer hoog en geen gegevens hebben ook een eigen geluid. In de lijst staan Standaard, Zacht, Klokje, Bel, Puls, Baken, Alarm, Sirene en Stil, klassieke versies van een paar geluiden en **Jouw geluid** voor een eigen audiobestand (maximaal 30 seconden). Met verschillende geluiden weet je wat er aan de hand is zonder op je telefoon te kijken.
+
+<AppCta title="Stel je alarmen in Dulce in" />
+
+## Komen ze ook binnen als de app gesloten is?
+
+Ja. Dulce hoeft er niet voor open te staan: de server van Dulce controleert je metingen (uit LibreLinkUp of Dexcom Share) en stuurt je het alarm. Met Dulce Pro gebeurt dat elke minuut, met de gratis versie elke 5 minuten. Een Dexcom deelt elke 5 minuten een nieuwe meting, dus met een Dexcom volgen de alarmen dat ritme. Meer daarover in de <ArticleLink to="dexcom">Dexcom-gids</ArticleLink>.
+
+Draag je een Apple Watch, dan stuurt iOS het alarm naar je horloge als je iPhone vergrendeld is, en voel je een tik op je pols. Meer in de <ArticleLink to="apple-watch">Apple Watch-gids</ArticleLink>.
+
+## Alarmen voor je familie
+
+Je volgers kunnen hun eigen alarmen krijgen als je laag of hoog zit, met hun eigen stille uren. Zeer lage waarden bereiken hen altijd. Lees verder in de <ArticleLink to="family-sharing">gids over delen met familie</ArticleLink>.
+
+## Als een alarm niet binnenkomt
+
+1. Controleer of de schakelaar **Meldingen** in Dulce aan staat en of iOS meldingen van Dulce toestaat.
+2. Kijk naar de tijd van de laatste meting in Dulce. Is die oud, dan komen er geen gegevens aan bij LibreLinkUp: volg de <ArticleLink to="librelinkup-not-working">gids als LibreLinkUp geen gegevens toont</ArticleLink>. Met een Dexcom controleer je of Share nog aan staat in de Dexcom-app.
+3. Controleer of stille uren of sluimeren aan staan.

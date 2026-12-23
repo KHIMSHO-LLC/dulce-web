@@ -15,10 +15,10 @@ Dulce verbindet sich mit deinem LibreLinkUp-Konto, holt jeden neuen Wert ab und 
 Lade Dulce auf dein iPhone und melde dich mit E-Mail und Passwort von **LibreLinkUp** an (nicht mit denen von LibreLink).
 </Step>
 <Step title="Apple Watch in Dulce aktivieren">
-Öffne in Dulce die **Einstellungen** und aktiviere **Apple Watch**. Das ist eine Funktion von Dulce Pro, die du 14 Tage kostenlos testen kannst.
+Geh in Dulce zu **Einstellungen → Sperrbildschirm und Watch**, tippe oben rechts auf das Zahnrad (**Optionen**) und aktiviere **Apple Watch**. Das ist eine Funktion von Dulce Pro, die du 14 Tage kostenlos testen kannst.
 </Step>
 <Step title="Prüfen, ob die App auf der Uhr ist">
-Öffne auf dem iPhone die **Watch**-App, scrolle zu **Verfügbare Apps** und tippe neben Dulce auf **Installieren**, falls sie nicht automatisch installiert wurde.
+Öffne auf dem iPhone die **Watch**-App, scrolle zu **Verfügbare Apps** und tippe neben Dulce auf **Installieren**, falls sie nicht automatisch installiert wurde. Die App auf der Uhr braucht watchOS 10 oder neuer.
 </Step>
 <Step title="Komplikation hinzufügen">
 Halte das Zifferblatt gedrückt, tippe auf **Bearbeiten**, wische zu den Komplikationen, wähle einen Platz und dann **Dulce**.
@@ -45,11 +45,13 @@ Die Alarme kommen vom iPhone. Trägst du die Apple Watch und ist das iPhone gesp
 
 watchOS begrenzt, wie oft am Tag eine App ihre Komplikation aktualisieren darf, um Akku zu sparen. Apps, die darauf angewiesen sind, dass das iPhone jeden Wert an die Uhr „schiebt“, verbrauchen dieses Kontingent in wenigen Stunden, danach bleibt das Zifferblatt stehen.
 
-Dulce verlässt sich nicht nur darauf: Sein Server schickt den letzten Wert jede Minute direkt an die Uhr, auch wenn das iPhone gesperrt ist, und die Uhr speichert ihn, sobald er ankommt. Siehst du trotzdem einen Wert, der sich nicht ändert, prüfe:
+Dulce verlässt sich nicht nur darauf: Sein Server schickt den letzten Wert direkt an die Uhr, auch wenn das iPhone gesperrt ist, und die Uhr speichert ihn, sobald er ankommt. Siehst du trotzdem einen Wert, der sich nicht ändert, prüfe:
 
 - **Hat das Handy mit dem Sensor Internet?** Kann die Libre-App keine Werte hochladen, bekommen weder LibreLinkUp noch Dulce etwas Neues. Der <ArticleLink to="librelinkup-not-working">Ratgeber zu LibreLinkUp ohne Daten</ArticleLink> geht alle Ursachen durch.
 - **Ist die Uhr verbunden**, per Bluetooth mit dem iPhone oder mit einem WLAN?
 - **Ist der Stromsparmodus der Uhr aus?** Er schränkt Hintergrund-Updates ein.
+
+Kommt etwa 20 Minuten lang kein neuer Wert an, zeigt die Uhr die alte Zahl nicht mehr. In der Dulce-App auf der Uhr steht dann **Keine Daten seit 14:05**, mit der echten Uhrzeit.
 
 <Callout type="warning">
 Schau vor jeder Entscheidung auf die Uhrzeit des letzten Werts. Im Zweifel prüfe mit der App deines Sensors oder mit einer blutigen Messung.

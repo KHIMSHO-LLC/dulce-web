@@ -1,0 +1,94 @@
+**Short answer: yes, your Medtrum glucose can show on the iPhone Lock Screen, in widgets and on your Apple Watch with Dulce.** Dulce reads the TouchCare Nano readings from EasyView, Medtrum's online service, with a follower account. If you also use a Medtrum pump, the last bolus and the active insulin the pump reports can appear in the app too. You need the Medtrum app running as usual and one extra account.
+
+<Callout>
+Dulce is an independent app, not affiliated with or endorsed by Medtrum. It cannot control your pump, it never suggests a dose, and it is not a medical device. Keep your Medtrum app running with its alarms on.
+</Callout>
+
+<Figure src="/guides/widgets-everywhere.jpg" alt="Dulce widgets: Dynamic Island, Lock Screen, small and medium Home Screen widgets with a chart, and Apple Watch complications" caption="Everywhere Dulce can show your glucose." />
+
+## How Dulce gets your Medtrum readings
+
+The path is short: sensor, Medtrum app, EasyView, Dulce. The Medtrum app on the wearer's phone uploads the readings. Dulce then signs in to EasyView as a follower and reads them there. It never talks to the sensor or the pump directly.
+
+Medtrum says its transmitter sends a glucose reading **every 2 minutes**. Dulce works with that rhythm. Because each reading has to be uploaded first, Dulce can be a little behind the number in your Medtrum app.
+
+## What you need
+
+- A Medtrum TouchCare Nano sensor, with the Medtrum app running and online on the wearer's phone.
+- A **follower account**. The wearer's own account doesn't work in Dulce.
+- Dulce on your phone. The Live Activity and the widgets need iOS 18 or later.
+
+You can be the wearer and the follower at once. If you only want your own number on your own Lock Screen, invite yourself with a second email address.
+
+## Connect Medtrum in Dulce
+
+<Steps>
+<Step title="Invite a follower in the Medtrum app">
+On the phone of the person wearing the sensor, open the Medtrum app and invite a follower by email.
+</Step>
+<Step title="Create the follower account">
+Accept the invitation and create the follower account (EasyFollow) with that same email.
+</Step>
+<Step title="Pick Medtrum in Dulce">
+Install Dulce. On "Which sensor do you use?", tap **Medtrum**. Already using Dulce with another sensor? Go to Settings › Sensor › **Connect a different sensor**. Your history stays.
+</Step>
+<Step title="Sign in with the follower account">
+Enter the follower account email and password. Under **EasyView server**, choose **Europe** or **France**, then tap **Connect**.
+</Step>
+<Step title="Choose the person">
+If the account follows several people, Dulce asks "Whose readings?". Pick the one to show.
+</Step>
+</Steps>
+
+Dulce's server keeps an encrypted copy of the follower password, so it can read EasyView for you while Dulce is closed. Connecting another sensor deletes it.
+
+<AppCta title="Put your Medtrum glucose on the Lock Screen" />
+
+## Where you see your glucose
+
+- **Lock Screen and Dynamic Island** (Pro): a Live Activity with your number, trend arrow and recent hours. Dulce's server keeps it updated with the app closed. See the <ArticleLink to="lock-screen">Lock Screen guide</ArticleLink>.
+- **Apple Watch** (Pro): a watch app and complications for your watch face. See the <ArticleLink to="apple-watch">Apple Watch guide</ArticleLink>.
+- **Widgets** (free): Home Screen, Lock Screen and StandBy. See the <ArticleLink to="widgets">widgets guide</ArticleLink>.
+- **CarPlay** (Pro, iOS 26): the Live Activity card on the car's dashboard. See <ArticleLink to="carplay">glucose on CarPlay</ArticleLink>.
+- **Alerts**: at your own low and high limits. See the <ArticleLink to="alerts">alerts guide</ArticleLink>.
+
+Connecting Medtrum is free. Dulce Pro has a 14-day free trial. On Android, Dulce has a <ArticleLink to="android-glucose-widget">home screen widget</ArticleLink> and a <ArticleLink to="wear-os-glucose">Wear OS app</ArticleLink>.
+
+## Last bolus and active insulin from the pump
+
+With a Medtrum pump, EasyView can also carry pump data. Dulce shows two things from it:
+
+- **Boluses**, marked on the Home chart and listed in the Logbook as "From pump".
+- **Active insulin**, as a small label next to the trend. It is the pump's own number. Dulce doesn't calculate it, and marks it as an old report when it is no longer recent.
+
+This is for looking only. Check the pump or the Medtrum app before any decision about insulin, and follow the plan you agreed with your care team.
+
+## EasyFollow or Dulce?
+
+Medtrum's own apps may already be enough. According to Medtrum, EasySense, EasyTouch and EasyFollow all have an Apple Watch widget. EasyFollow also shows followers pump status and sends them alarms, with no limit on the number of followers. If that covers you, you don't need another app.
+
+Dulce makes sense if you want your number on the Lock Screen all the time, widgets, a logbook next to your chart, or one app for a family with different sensors.
+
+For family, the wearer invites people from Dulce with a link. They install Dulce for free and don't need a Medtrum account. Inviting people is a Pro feature for the wearer. The steps are in <ArticleLink to="family-sharing">family sharing</ArticleLink>.
+
+## Limits to know
+
+- **The connection can change.** Medtrum can change EasyView at any time. If it does, Dulce may stop getting readings until it is updated.
+- **No upload, no reading.** If the wearer's phone is off, offline or away from the sensor, Dulce has nothing new.
+- **Widgets can lag.** For Medtrum they can't fetch readings on their own, and iOS decides when they refresh. The Live Activity follows readings more closely.
+- **Look at the time of the reading.** If a number doesn't match how you feel, confirm with the Medtrum app or a fingerstick.
+
+## If it doesn't connect
+
+- **"Sign-in didn't work"**: check the email, the password and the server. Try the other server if you aren't sure which one you use.
+- **"This is the wearer's own account"**: you signed in with the wrong account. Use the follower account.
+- **"Nobody to follow yet"**: accept the wearer's invitation first, then try again.
+- **"No recent readings"**: EasyView has nothing from the last 24 hours. Check that the wearer's Medtrum app is sending readings.
+- **"No connection"**: Dulce couldn't reach EasyView. Check your internet and try again.
+
+Using another sensor? See <ArticleLink to="medtronic-carelink">Medtronic CareLink</ArticleLink>, <ArticleLink to="dexcom">Dexcom</ArticleLink> or <ArticleLink to="nightscout">Nightscout</ArticleLink> with Dulce.
+
+## Sources
+
+- Medtrum. *FAQ* (a reading every 2 minutes, data sharing through EasyView). [medtrum.com](https://www.medtrum.com/supports/question)
+- Medtrum. *Medtrum Apps* (EasySense, EasyTouch, EasyFollow, EasyView, Apple Watch widgets). [medtrum.com](https://www.medtrum.com/supports/application)

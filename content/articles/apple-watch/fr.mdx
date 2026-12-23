@@ -1,4 +1,4 @@
-Si tu portes un FreeStyle Libre 2 ou Libre 3 et une Apple Watch, tu as forcément envie de lever le poignet et de voir ton chiffre. En pratique, c'est plus compliqué que ça devrait l'être : l'app d'Abbott qui lit le capteur gère très peu la montre, et LibreLinkUp, l'app des abonnés, se contente surtout de transférer des notifications. Ce guide explique d'où viennent les données, comment les afficher sur ton cadran avec Dulce et pourquoi les valeurs de la montre se « figent » parfois. La montre seule ne mesure pas la glycémie : voir <ArticleLink to="apple-watch-glucose">l'Apple Watch peut-elle mesurer la glycémie ?</ArticleLink>.
+Tu cherches LibreLink sur Apple Watch, pour lever le poignet et voir ton chiffre ? L'app d'Abbott qui lit le capteur FreeStyle Libre 2 ou Libre 3 gère très peu la montre, et LibreLinkUp, l'app des abonnés, se contente surtout de transférer des notifications. Pour afficher ta glycémie sur Apple Watch, il te faut une app qui lit ton compte LibreLinkUp, comme Dulce. Ce guide explique d'où viennent les données, comment les mettre sur ton cadran et pourquoi les valeurs de la montre se « figent » parfois. La montre seule ne mesure pas la glycémie : voir <ArticleLink to="apple-watch-glucose">l'Apple Watch peut-elle mesurer la glycémie ?</ArticleLink>.
 
 <Figure src="/guides/apple-watch-1.jpg" alt="Complication rectangulaire de Dulce sur Apple Watch affichant 91 mg/dL, une flèche de tendance et une courbe" caption="La complication rectangulaire de Dulce : valeur, tendance et les dernières heures." width={422} height={514} />
 
@@ -15,10 +15,10 @@ Dulce se connecte à ton compte LibreLinkUp, récupère chaque nouvelle mesure e
 Télécharge Dulce sur ton iPhone et connecte-toi avec l'e-mail et le mot de passe de **LibreLinkUp** (pas ceux de LibreLink).
 </Step>
 <Step title="Active Apple Watch dans Dulce">
-Ouvre les **Réglages** de Dulce et active **Apple Watch**. C'est une fonction de Dulce Pro, que tu peux essayer gratuitement pendant 14 jours.
+Dans Dulce, va dans **Réglages → Écran verrouillé et montre**, touche la roue dentée en haut à droite (**Options**) et active **Apple Watch**. C'est une fonction de Dulce Pro, que tu peux essayer gratuitement pendant 14 jours.
 </Step>
 <Step title="Vérifie que l'app est sur ta montre">
-Sur ton iPhone, ouvre l'app **Watch**, descends jusqu'à **Apps disponibles** et touche **Installer** à côté de Dulce si elle ne s'est pas installée toute seule.
+Sur ton iPhone, ouvre l'app **Watch**, descends jusqu'à **Apps disponibles** et touche **Installer** à côté de Dulce si elle ne s'est pas installée toute seule. L'app de la montre demande watchOS 10 ou plus récent.
 </Step>
 <Step title="Ajoute la complication">
 Maintiens le doigt sur ton cadran, touche **Modifier**, fais glisser jusqu'aux complications, choisis un emplacement et sélectionne **Dulce**.
@@ -45,11 +45,13 @@ Les alertes viennent de ton iPhone. Quand tu portes ton Apple Watch et que ton i
 
 watchOS limite le nombre de fois par jour où une app peut actualiser sa complication, pour économiser la batterie. Les apps qui comptent sur l'iPhone pour « pousser » chaque mesure vers la montre épuisent ce quota en quelques heures, et le cadran ne bouge plus.
 
-Dulce ne dépend pas uniquement de cela : son serveur envoie la dernière mesure directement à la montre chaque minute, même quand ton iPhone est verrouillé, et la montre l'enregistre dès qu'elle arrive. Si tu vois quand même un chiffre qui ne change pas, vérifie :
+Dulce ne dépend pas uniquement de cela : son serveur envoie la dernière mesure directement à la montre, même quand ton iPhone est verrouillé, et la montre l'enregistre dès qu'elle arrive. Si tu vois quand même un chiffre qui ne change pas, vérifie :
 
 - **Que le téléphone du capteur a Internet.** Si l'app Libre ne peut pas envoyer les mesures, ni LibreLinkUp ni Dulce ne reçoivent rien de nouveau. Le <ArticleLink to="librelinkup-not-working">guide LibreLinkUp sans données</ArticleLink> passe en revue toutes les causes.
 - **Que la montre est connectée** à ton iPhone en Bluetooth ou au Wi-Fi.
 - **Que le mode Économie d'énergie de la montre est désactivé**, car il coupe les mises à jour en arrière-plan.
+
+Quand aucune nouvelle mesure n'arrive pendant environ 20 minutes, la montre n'affiche plus l'ancien chiffre et l'app Dulce indique **Aucune donnée depuis 14:05**, avec l'heure réelle.
 
 <Callout type="warning">
 Regarde toujours l'heure de la dernière mesure avant de prendre une décision. En cas de doute, confirme avec l'app de ton capteur ou une glycémie capillaire.

@@ -26,7 +26,7 @@ Sur le téléphone relié au capteur, ouvre l'app Dexcom, va dans Connexions, pu
 Télécharge Dulce sur l'App Store. À « Quel capteur utilises-tu ? », touche **Dexcom**.
 </Step>
 <Step title="Connecte-toi avec ton compte Dexcom">
-Utilise l'identifiant et le mot de passe de l'app Dexcom, pas ceux de l'abonné. À « Où tu as créé ton compte Dexcom », choisis États-Unis, Japon ou Hors des États-Unis. Ton mot de passe reste chiffré sur ton iPhone et ne part que chez Dexcom.
+Utilise l'identifiant et le mot de passe de l'app Dexcom, pas ceux de l'abonné. À « Où tu as créé ton compte Dexcom », choisis États-Unis, Japon ou Hors des États-Unis. Ton mot de passe est stocké chiffré sur ton téléphone. Pour que tu restes connecté, Dulce en garde aussi une copie chiffrée sur son serveur et ne l'utilise qu'avec Dexcom. Tu peux désactiver cela dans Réglages › Capteur.
 </Step>
 <Step title="Mets-la là où tu regardes">
 Ajoute les widgets depuis l'écran d'accueil et, avec Dulce Pro, active l'Activité en direct et l'app Apple Watch. Voir le <ArticleLink to="lock-screen">guide de l'écran verrouillé</ArticleLink> et le <ArticleLink to="apple-watch">guide Apple Watch</ArticleLink>.
@@ -53,13 +53,13 @@ Les widgets de Dulce fonctionnent avec un Dexcom comme avec un FreeStyle Libre, 
 - **Écran verrouillé** : rectangulaire, circulaire ou en ligne au-dessus de l'heure.
 - **StandBy** : le petit widget, en grand sur ta table de nuit pendant que l'iPhone charge.
 
-C'est iOS qui décide quand les widgets se rafraîchissent, donc un widget peut avoir quelques minutes de retard. Il indique toujours l'âge de la mesure et a un bouton pour actualiser. Pour une valeur sur l'écran verrouillé qui suit chaque mesure Dexcom, utilise l'Activité en direct (Pro). Pas à pas : le <ArticleLink to="widgets">guide des widgets</ArticleLink>.
+C'est iOS qui décide quand les widgets se rafraîchissent, donc un widget peut avoir quelques minutes de retard. Il indique toujours l'âge de la mesure et a un bouton pour actualiser. Pour une valeur sur l'écran verrouillé qui suit chaque mesure Dexcom, utilise l'Activité en direct (Pro). Pas à pas : le <ArticleLink to="widgets">guide des widgets</ArticleLink>. Pour la table de nuit, lis <ArticleLink to="standby-night-glucose">comment voir ta glycémie la nuit en StandBy</ArticleLink>.
 
 ## Dexcom sur l'Apple Watch
 
 Avec Dulce Pro, ta glycémie Dexcom s'affiche dans l'app Dulce sur la montre et dans des complications aux quatre formats de watchOS : rectangulaire (valeur, flèche et courbe), circulaire, coin et en ligne.
 
-- **Quelles montres** : toute Apple Watch sous watchOS 11 ou plus récent jumelée à ton iPhone, y compris l'Apple Watch SE (2e génération et suivantes) et l'Ultra. Pas besoin de modèle cellulaire.
+- **Quelles montres** : toute Apple Watch sous watchOS 10 ou plus récent jumelée à ton iPhone, y compris toutes les Apple Watch SE et Ultra. Pas besoin de modèle cellulaire.
 - **Quand ton iPhone n'est pas à côté** : le serveur de Dulce envoie chaque nouvelle mesure directement à la montre, donc la complication continue de se mettre à jour en Wi-Fi ou en cellulaire. Les mesures viennent toujours du téléphone qui fait tourner l'app Dexcom : s'il est éteint ou hors ligne, il n'y a rien de nouveau à afficher.
 - **Les alertes** viennent de ton iPhone et arrivent à ton poignet quand l'iPhone est verrouillé.
 
@@ -75,13 +75,15 @@ Si tu passes d'un FreeStyle Libre à un Dexcom (ou l'inverse), pas besoin d'un n
 
 ## Si la connexion ne marche pas
 
-- **« Connexion impossible »** : vérifie l'identifiant, le mot de passe et la région du compte. Une mauvaise région ressemble exactement à un mauvais mot de passe.
+- **« Connexion impossible »** : vérifie l'identifiant et le mot de passe de l'app Dexcom. Pas sûr de la région ? Dulce vérifie aussi les autres régions lors de la connexion.
 - **« Connecté, mais pas encore de mesures »** : le partage est désactivé dans l'app Dexcom, ou aucun abonné n'a encore été invité. Active-le, invite un abonné et réessaie.
 - **« Compte bloqué pour l'instant »** : trop de tentatives. Dexcom débloque le compte au bout d'un moment, sinon réinitialise ton mot de passe dans l'app Dexcom.
 - **Le widget ou la montre affiche une vieille valeur** : regarde l'heure de la dernière mesure. Si l'app Dexcom est en retard elle aussi, le téléphone du capteur n'envoie rien (internet, Bluetooth, mode économie d'énergie). Si seul Dulce est en retard, ouvre Dulce une fois et touche actualiser.
 
+Tes abonnés ne voient rien dans Dexcom Follow ? Passe en revue les causes dans <ArticleLink to="dexcom-not-working">Dexcom Follow ne fonctionne pas</ArticleLink>.
+
 Tu viens d'une autre app ? Vois la comparaison avec <ArticleLink to="dexcom-follow-alternative">Dexcom Follow et Sugarmate</ArticleLink>, ou la <ArticleLink to="glucose-apps-compared">comparaison des apps de glycémie</ArticleLink> complète.
 
-Tu utilises un capteur Medtronic ou ton propre site Nightscout ? Voir <ArticleLink to="medtronic-carelink">Medtronic CareLink avec Dulce</ArticleLink> et <ArticleLink to="nightscout">Nightscout avec Dulce</ArticleLink>.
+Tu utilises un capteur Medtronic ou ton propre site Nightscout ? Voir <ArticleLink to="medtronic-carelink">Medtronic CareLink avec Dulce</ArticleLink> et <ArticleLink to="nightscout">Nightscout avec Dulce</ArticleLink>. Tu portes un Eversense ? Voir <ArticleLink to="eversense">Eversense 365 avec Dulce</ArticleLink>.
 
 Tu portes un G7 ou le G7 15 Day ? Durée, partage et options Apple Watch sont dans le <ArticleLink to="dexcom-g7">guide du Dexcom G7</ArticleLink>.

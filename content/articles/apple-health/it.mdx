@@ -1,43 +1,66 @@
-Salute di Apple è il posto in cui l'iPhone raccoglie i dati sanitari di app e dispositivi diversi: passi, sonno, peso e, se hai il diabete, anche glicemia, insulina e carboidrati. La domanda tipica è dove si inserisce il tuo FreeStyle Libre e cosa fa Dulce con quei dati.
+**In breve: sì, le letture del tuo FreeStyle Libre possono finire in Apple Salute.** Dulce legge il tuo Libre 2, Libre 2 Plus, Libre 3 o Libre 3 Plus tramite LibreLinkUp e salva la glicemia del sensore in Apple Salute ogni 5 minuti. Può anche leggere da lì insulina, carboidrati e allenamenti e mostrarli accanto alla tua glicemia. Su iPhone è gratis.
 
-## Quali dati sul diabete conserva Salute
+## Come portare le letture del Libre 3 in Apple Salute
 
-L'app Salute ha categorie per **glicemia**, **somministrazione di insulina** e **carboidrati**. Ogni app scrive ciò che vuole e tu decidi quali app possono leggere e scrivere ciascuna categoria. Per vedere chi scrive la tua glicemia, apri l'app Salute, cerca «Glicemia» e apri **Sorgenti dati e accesso**.
+Questo è il percorso della tua glicemia:
 
-Quali app ci scrivono dipende dal sensore, dal paese e dalla versione di ciascuna app, quindi quella schermata è il posto più affidabile per controllare.
+1. Il sensore invia le letture all'app Libre sul telefono.
+2. Quell'app le carica su Abbott, che le condivide tramite **LibreLinkUp**.
+3. Dulce accede a LibreLinkUp e riceve le letture.
+4. Con **Glicemia** attiva, Dulce le salva in Apple Salute, una ogni 5 minuti.
 
-## Cosa fa Dulce con Salute di Apple
+Funziona allo stesso modo con Libre 2, 2 Plus, 3 e <ArticleLink to="libre-3-plus">Libre 3 Plus</ArticleLink>. Il Libre dà circa una lettura al minuto, ma Dulce ne salva una ogni 5 minuti per non riempire Salute di valori quasi uguali.
 
-Dulce **legge** tre cose, e sei tu a scegliere quali:
-
-- **Glicemia**: per esempio le letture di un glucometro Bluetooth che salva i dati in Salute.
-- **Insulina**: per esempio da una penna smart o da un'altra app in cui la registri.
-- **Carboidrati**: per esempio da un'app per l'alimentazione.
-
-Questi dati compaiono nel <ArticleLink to="logbook">Diario</ArticleLink> e in <ArticleLink to="trends">Andamento</ArticleLink> accanto alle letture del sensore, con l'indicazione «da Apple Health». Così ciò che prima era sparso tra più app sta in un unico posto.
+Con gli altri sensori che colleghi a Dulce succede lo stesso, per esempio <ArticleLink to="dexcom">Dexcom</ArticleLink>, <ArticleLink to="medtronic-carelink">Medtronic</ArticleLink>, <ArticleLink to="eversense">Eversense</ArticleLink> o il tuo sito <ArticleLink to="nightscout">Nightscout</ArticleLink>. Dulce salva la glicemia del sensore che riceve.
 
 ## Come attivarlo
 
 <Steps>
-<Step title="Apri le impostazioni di Salute in Dulce">
-In Dulce vai su **Impostazioni** e trova la sezione **Apple Health**. Puoi anche partire dalla scheda «Vedi i tuoi dati di Apple Health in Dulce» in Andamento.
+<Step title="Apri Apple Salute nelle impostazioni di Dulce">
+In Dulce vai su **Impostazioni** e apri **Apple Salute**. Puoi anche partire dalla scheda «Vedi i tuoi dati di Apple Salute in Dulce» in Andamento.
 </Step>
-<Step title="Scegli cosa leggere">
-Attiva Glicemia, Insulina o Carboidrati. Attivando Glicemia, Dulce salva anche le letture del tuo sensore in Salute. È una funzione di Dulce Pro, con prova gratuita di 14 giorni.
+<Step title="Scegli cosa condividere">
+Tocca **Attiva tutto** oppure attiva solo ciò che vuoi. **Glicemia** salva la glicemia del sensore in Salute. **Insulina**, **Carboidrati** e **Allenamenti** vengono letti da lì.
 </Step>
 <Step title="Concedi il permesso in iOS">
-iOS mostra la sua schermata dei permessi di Salute. Seleziona le categorie che vuoi condividere con Dulce e tocca **Consenti**.
+iOS mostra la sua schermata dei permessi di Salute. Attiva le categorie che vuoi e tocca **Consenti**. Per salvare le letture, lascia attiva la glicemia in «Consenti a Dulce di scrivere».
 </Step>
 </Steps>
 
-In Impostazioni vedi quando Dulce ha letto ogni categoria l'ultima volta.
+Per controllare, apri l'app Salute, cerca «Glicemia» e guarda se Dulce compare in **Sorgenti dati e accesso**. Lì vedi anche se altre app scrivono la tua glicemia.
 
-<AppCta title="Unisci sensore e Salute di Apple in Dulce" />
+<AppCta title="Salva la glicemia del sensore in Apple Salute con Dulce" />
+
+## Cosa legge Dulce da Apple Salute
+
+Scegli ogni voce separatamente:
+
+- **Insulina**: per esempio da un'altra app in cui la registri. Compare nel tuo <ArticleLink to="logbook">Diario</ArticleLink> con l'indicazione «da Apple Salute».
+- **Carboidrati**: per esempio da un'app per l'alimentazione. Anche questi compaiono nel Diario.
+- **Allenamenti**: compaiono come fasce ombreggiate sul grafico della glicemia e come righe nel Diario. Aprine uno per vedere la glicemia all'inizio e alla fine, la più bassa, la più alta e il tempo nel range durante l'attività.
+
+Dulce si limita a leggere queste tre voci. Non scrive mai insulina, carboidrati o allenamenti in Salute.
+
+Con Allenamenti attivo puoi anche ricevere una notifica **alla fine di un allenamento**, con la tua glicemia durante l'attività. Arriva quando l'allenamento raggiunge Dulce. Se si sincronizza con più di 30 minuti di ritardo, non c'è nessuna notifica. Puoi disattivarla nella stessa schermata.
+
+## Cosa non fa Dulce
+
+- **Non mostra la glicemia di altre app.** Se un glucometro Bluetooth salva i suoi valori in Salute, restano in Salute. La glicemia che vedi in Dulce arriva dal sensore collegato.
+- **Non aggiunge il tuo storico.** Il salvataggio comincia quando lo attivi e le settimane passate non vengono riempite.
+- **Non sostituisce il collegamento al sensore.** Senza LibreLinkUp o un'altra fonte, Dulce non ha nulla da salvare.
+
+## Se la glicemia non compare in Salute
+
+- **Dulce mostra «Il salvataggio in Salute è disattivato»**: apri Salute, tocca la tua foto, poi App e Dulce, e attiva la glicemia in «Consenti a Dulce di scrivere».
+- **Hai reinstallato Dulce**: iOS dimentica il permesso. Torna in Impostazioni, apri Apple Salute e tocca **Consenti l'accesso a Apple Salute**.
+- **Nemmeno Dulce ha letture nuove**: il problema è a monte. Leggi <ArticleLink to="librelinkup-not-working">cosa fare se LibreLinkUp non funziona</ArticleLink>.
 
 ## Come revocare il permesso
 
-Puoi revocarlo in qualsiasi momento dall'iPhone: nell'app Salute tocca la tua foto profilo, apri **App** (o **App e servizi**), scegli Dulce e disattiva ciò che non vuoi più condividere. Puoi anche disattivare ogni categoria nelle impostazioni di Dulce.
+Puoi farlo in qualsiasi momento dall'iPhone: nell'app Salute tocca la tua foto profilo, apri **App**, scegli Dulce e disattiva ciò che non vuoi più condividere. Puoi anche disattivare ogni categoria nelle impostazioni di Dulce.
 
 ## Privacy
 
-I dati che Dulce legge da Salute servono a mostrarteli nell'app. Dulce scrive in Salute solo la glicemia del tuo sensore, e solo se attivi Glicemia. Dulce non ha pubblicità e non vende dati. I dettagli sono nella nostra informativa sulla privacy.
+Ciò che Dulce legge da Apple Salute serve a mostrartelo nell'app. Dulce scrive solo la glicemia del sensore, e solo se attivi Glicemia. Dulce non ha pubblicità e non vende dati. I dettagli sono nella nostra informativa sulla privacy.
+
+Dulce non è un dispositivo medico. Conferma ogni lettura nell'app del tuo sensore prima di prendere decisioni sulla terapia.

@@ -14,13 +14,15 @@ Tout se trouve dans Dulce, dans **Réglages → Alertes**. Au moment de la confi
 | --- | --- | --- |
 | Alerte glycémie basse | Te prévient quand la glycémie passe sous ton seuil (55 à 400 mg/dL) | 70 mg/dL |
 | Alerte glycémie haute | Te prévient quand la glycémie dépasse ton seuil (80 à 500 mg/dL) | 180 mg/dL |
-| Alertes d'hypo critique | Une alerte en cas d'hypo sévère (55 mg/dL ou moins) qui ignore les heures calmes, les pauses et le mode silencieux | Activée |
+| Alerte de glycémie très haute | Une alerte de plus quand une hausse atteint un second niveau que tu choisis, avec son propre son et son propre rappel | Désactivée |
+| Alertes d'hypo critique | Une alerte en cas d'hypo sévère (55 mg/dL ou moins) qui passe outre les heures calmes, le mode silencieux et les pauses, sauf si tu choisis de couper aussi les hypos sévères pour une pause | Activée |
 | Variation rapide | Te prévient quand la glycémie monte ou baisse très vite | Activée |
 | Hypo prédictive | Te prévient quand tu te diriges vers une hypo | Désactivée |
+| Alerte absence de données | Une alerte quand aucune nouvelle mesure n'arrive pendant un moment | Activée, au bout de 20 minutes |
 
-### Hypo critique : celle que Dulce ne retient jamais
+### Hypo critique : celle qui passe
 
-C'est la seule alerte qui passe outre les heures calmes et les pauses de Dulce, et la seule qui sonne iPhone en silencieux ou en Ne pas déranger. Elle utilise toujours le son **Alarme** et se répète toutes les 5 minutes tant que tu restes en dessous. Tu peux la désactiver, mais Dulce te demande de confirmer : c'est l'alerte qui compte le plus la nuit.
+Elle passe outre les heures calmes de Dulce, quel que soit le mode, et outre une pause normale. Par défaut, c'est aussi la seule alerte qui sonne iPhone en silencieux ou en Ne pas déranger. La seule exception, c'est toi qui la choisis : l'interrupteur **Couper aussi les hypos sévères** quand tu suspends les alertes, qui ne vaut que pour cette pause. Elle utilise toujours le son **Alarme** et se répète toutes les 5 minutes tant que tu restes en dessous, jusqu'à ce que tu touches **Je me resucre**, qui la fait taire 30 minutes. Tu peux la désactiver, mais Dulce te demande de confirmer : c'est l'alerte qui compte le plus la nuit.
 
 ### Entendre les alertes la nuit
 
@@ -28,9 +30,10 @@ L'alerte d'hypo critique est une **alerte critique** d'iOS : elle sonne même si
 
 Pourquoi une hypo la nuit passe si facilement inaperçue quand on dort, et ce qui aide à l'éviter : tout est dans notre guide sur l'<ArticleLink to="night-lows">hypoglycémie nocturne</ArticleLink>.
 
-Les autres alertes (hypo, hyper, variation rapide et hypo prédictive) sont des notifications iPhone normales : c'est ton iPhone qui décide si elles sonnent. Avec le bouton sonnerie/silence en silencieux, ou un mode de concentration comme Sommeil qui n'autorise pas Dulce, elles arrivent sans son. Pour entendre la nuit une hypo au-dessus de 55 :
+Les autres alertes sont au départ des notifications iPhone normales : c'est ton iPhone qui décide si elles sonnent. Avec le bouton sonnerie/silence en silencieux, ou un mode de concentration comme Sommeil qui n'autorise pas Dulce, elles arrivent sans son. Pour entendre la nuit une hypo au-dessus de 55 :
 
-- Laisse le mode silencieux désactivé et le volume de la sonnerie élevé.
+- Active **Glycémie basse** sous **Sonner en silencieux et en Concentration**, dans Réglages → Alertes de Dulce. Il faut la même autorisation iOS pour les alertes critiques. Glycémie haute y a aussi son interrupteur, tout comme la glycémie très haute, la variation rapide et l'absence de données si ces alertes sont activées. L'hypo prédictive n'en a pas. Les heures calmes et la suspension dans Dulce retiennent quand même ces alertes.
+- Ou laisse le mode silencieux désactivé et le volume de la sonnerie élevé.
 - Si tu utilises Sommeil ou Ne pas déranger, ajoute Dulce aux apps autorisées (Réglages → Concentration).
 - Garde aussi les alarmes de l'app de ton capteur activées.
 
@@ -40,10 +43,11 @@ Elle regarde à quelle vitesse ta glycémie a baissé ces dernières minutes et 
 
 ## Pour que les alertes ne t'épuisent pas
 
-- **Heures calmes.** Choisis une plage (par exemple de 23 h à 7 h) pendant laquelle les alertes non critiques sont coupées. Les hypos critiques arrivent toujours. C'est désactivé par défaut, pour que personne ne perde une alerte d'hyper nocturne sans l'avoir décidé.
-- **Fréquence des alertes.** À quelle fréquence la même alerte peut se répéter tant que tu restes hors de la cible. Toutes les 15 minutes par défaut. Les hypos sévères se répètent toujours toutes les 5 minutes.
-- **Suspendre les alertes.** Si tu sais que tu vas rester haut un moment (après un repas, par exemple), mets les alertes en pause quelques minutes ou quelques heures. Les hypos sévères passent quand même. Tu peux aussi suspendre directement depuis la notification.
-- **Sons.** Choisis un son pour la glycémie basse et un autre pour la haute : Par défaut, Doux, Carillon, Pulsation, Alarme ou Silencieux. Deux sons différents te disent ce qui se passe sans regarder ton téléphone.
+- **Heures calmes.** Choisis la plage (par exemple de 23 h à 7 h), les jours et ce que deviennent les alertes non critiques. **Retenir les alertes** les garde en silence et t'envoie une alerte à la fin si tu es encore bas ou haut. **Livrer en silence** les fait arriver sans son ni bannière. **Mettre en pause** n'envoie rien, même après. Les hypos critiques arrivent toujours, quel que soit le mode. Les heures calmes sont désactivées par défaut, pour que personne ne perde une alerte d'hyper nocturne sans l'avoir décidé.
+- **Fréquence des alertes.** À quelle fréquence la même alerte peut se répéter. Toutes les 15 minutes par défaut. Les hypos sévères se répètent toujours toutes les 5 minutes. Une baisse ou une hausse qui dure suit les rappels du point suivant.
+- **Tant qu'une baisse ou une hausse dure.** Chaque baisse ou hausse est une seule notification qui se met à jour. **Me rappeler tant que c'est bas** et **Me rappeler tant que c'est haut** sonnent à nouveau à l'intervalle choisi tant que tu restes nettement hors de tes limites et que ça ne remonte ou ne redescend pas. Dulce peut aussi t'alerter encore si une baisse continue ou si une hausse continue.
+- **Suspendre les alertes.** Si tu sais que tu vas rester haut un moment (après un repas, par exemple), mets les alertes en pause de 30 minutes à 12 heures. Les hypos sévères passent quand même, sauf si tu actives **Couper aussi les hypos sévères** pour cette pause. Dulce te demande alors de confirmer, et les personnes qui te suivent reçoivent quand même leurs alertes. Tu peux aussi suspendre directement depuis la notification.
+- **Sons.** Choisis un son pour la glycémie basse et un autre pour la haute. La très haute et l'absence de données ont aussi le leur. La liste propose Par défaut, Doux, Carillon, Sonnerie, Pulsation, Balise, Alarme, Sirène et Silencieux, des versions classiques de certains sons et **Ton son** pour un fichier audio à toi (30 secondes maximum). Des sons différents te disent ce qui se passe sans regarder ton téléphone.
 
 <AppCta title="Règle tes alertes dans Dulce" />
 

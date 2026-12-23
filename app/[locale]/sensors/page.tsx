@@ -26,12 +26,12 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/sensors"
 type Faq = { q: string; a: string };
 
 // Last change to the `sensors` copy in any language. Bump with the copy.
-const DATE_MODIFIED = "2026-11-10";
+const DATE_MODIFIED = "2026-12-23";
 
 /**
  * Every sensor Dulce reads, how it connects and the set-up steps, taken from the
  * app's onboarding screens (dulce-app `src/app/onboarding/*`, `sensorPicker`, `dexcom.help`,
- * `carelink`, `nightscout`). Only what the released app does. `/setup` stays the
+ * `carelink`, `medtrum`, `eversense`, `linx`, `twiist`, `nightscout`). Only what the released app does. `/setup` stays the
  * LibreLinkUp page the app deep-links to; the Libre section links there.
  */
 export default async function SensorsPage({ params }: PageProps<"/[locale]/sensors">) {
@@ -184,24 +184,27 @@ export default async function SensorsPage({ params }: PageProps<"/[locale]/senso
                   </Link>
                 </p>
               ) : null}
-              <p data-fade className="mt-4">
-                {(() => {
-                  const target = SENSOR_TROUBLESHOOT[item.id];
-                  const cls = "inline-flex items-center gap-2 text-body text-ink underline decoration-ember/60 underline-offset-4";
-                  const arrow = <ArrowRight className="h-4 w-4 text-ember" aria-hidden />;
-                  return target.kind === "article" ? (
-                    <a href={guideHref(target.id, loc)} className={cls}>
-                      {t("troubleshoot")}
-                      {arrow}
-                    </a>
-                  ) : (
-                    <Link href={{ pathname: "/help/[slug]", params: { slug: target.id }, hash: target.anchor }} className={cls}>
-                      {t("troubleshoot")}
-                      {arrow}
-                    </Link>
-                  );
-                })()}
-              </p>
+              {(() => {
+                const target = SENSOR_TROUBLESHOOT[item.id];
+                if (!target) return null;
+                const cls = "inline-flex items-center gap-2 text-body text-ink underline decoration-ember/60 underline-offset-4";
+                const arrow = <ArrowRight className="h-4 w-4 text-ember" aria-hidden />;
+                return (
+                  <p data-fade className="mt-4">
+                    {target.kind === "article" ? (
+                      <a href={guideHref(target.id, loc)} className={cls}>
+                        {t("troubleshoot")}
+                        {arrow}
+                      </a>
+                    ) : (
+                      <Link href={{ pathname: "/help/[slug]", params: { slug: target.id }, hash: target.anchor }} className={cls}>
+                        {t("troubleshoot")}
+                        {arrow}
+                      </Link>
+                    )}
+                  </p>
+                );
+              })()}
             </section>
           </Reveal>
         ))}

@@ -14,23 +14,26 @@ Alles liegt in Dulce unter **Einstellungen → Benachrichtigungen**. Bei der Ein
 | --- | --- | --- |
 | Niedrig-Warnung | Warnt, wenn der Zucker unter deine Grenze fällt (55 bis 400 mg/dL) | 70 mg/dL |
 | Hoch-Warnung | Warnt, wenn der Zucker über deine Grenze steigt (80 bis 500 mg/dL) | 180 mg/dL |
-| Kritische Warnung | Warnung bei schwerer Unterzuckerung (55 mg/dL oder weniger), die Ruhezeiten, Pausen und Stummmodus ignoriert | An |
+| Alarm bei sehr hoch | Ein weiterer Alarm, wenn ein Hoch eine zweite Grenze erreicht, die du festlegst, mit eigenem Ton und eigener Erinnerung | Aus |
+| Kritische Warnung | Warnung bei schwerer Unterzuckerung (55 mg/dL oder weniger), die durch Ruhezeiten, Stummmodus und Pausen kommt, außer du schaltest schwere Unterzuckerungen für eine Pause selbst stumm | An |
 | Schnelle Änderung | Warnt, wenn der Zucker sehr schnell steigt oder fällt | An |
 | Vorausschauend niedrig | Warnt, wenn ein Tief bevorsteht | Aus |
+| Alarm bei fehlenden Daten | Ein Alarm, wenn eine Weile kein neuer Wert kommt | An, nach 20 Minuten |
 
-### Kritische Warnung: die, die Dulce nie zurückhält
+### Kritische Warnung: die, die durchkommt
 
-Sie ist die einzige Warnung, die Dulces Ruhezeiten und Pausen durchbricht, und die einzige, die klingelt, wenn dein iPhone stumm ist oder auf „Nicht stören“ steht. Sie nutzt immer den Ton **Alarm** und wiederholt sich alle 5 Minuten, solange du darunter bleibst. Du kannst sie ausschalten, aber Dulce fragt nach: Nachts ist sie die wichtigste Warnung.
+Sie kommt in jedem Modus durch die Ruhezeiten von Dulce und auch durch eine normale Pause. Standardmäßig ist sie außerdem die einzige Warnung, die klingelt, wenn dein iPhone stumm ist oder auf „Nicht stören“ steht. Die einzige Ausnahme bestimmst du selbst: den Schalter **Auch schwere Unterzuckerungen stumm** beim Stummschalten, der nur für diese eine Pause gilt. Sie nutzt immer den Ton **Alarm** und wiederholt sich alle 5 Minuten, solange du darunter bleibst, bis du auf **Ich behandle es** tippst. Dann ist sie 30 Minuten still. Du kannst sie ausschalten, aber Dulce fragt nach: Nachts ist sie die wichtigste Warnung.
 
 ### Warnungen nachts hören
 
-Die kritische Warnung ist ein **kritischer Hinweis** von iOS: Sie macht einen Ton, auch wenn dein iPhone stumm ist, auf „Nicht stören“ steht oder ein Fokus wie Schlafen aktiv ist. Beim ersten Mal fragt iOS, ob Dulce kritische Hinweise senden darf. Hast du abgelehnt, schalte **Kritische Hinweise** in der Einstellungen-App des iPhone → Mitteilungen → Dulce ein. Soll sie lieber dem Stummschalter folgen, schalte in Dulce unter Einstellungen → Warnungen **Auch stumm und bei „Bitte nicht stören“ klingeln** aus.
+Die kritische Warnung ist ein **kritischer Hinweis** von iOS: Sie macht einen Ton, auch wenn dein iPhone stumm ist, auf „Nicht stören“ steht oder ein Fokus wie Schlafen aktiv ist. Beim ersten Mal fragt iOS, ob Dulce kritische Hinweise senden darf. Hast du abgelehnt, schalte **Kritische Hinweise** in der Einstellungen-App des iPhone → Mitteilungen → Dulce ein. Soll sie lieber dem Stummschalter folgen, schalte in Dulce unter Einstellungen → Benachrichtigungen **Auch stumm und bei „Bitte nicht stören“ klingeln** aus.
 
 Warum man ein Tief in der Nacht so leicht verschläft und was hilft, es zu vermeiden, erklärt unser Ratgeber zur <ArticleLink to="night-lows">nächtlichen Unterzuckerung</ArticleLink>.
 
-Die anderen Warnungen (niedrig, hoch, schnelle Änderung und vorausschauend niedrig) sind normale iPhone-Mitteilungen, also entscheidet dein iPhone, ob sie einen Ton machen. Ist der Klingel-/Stummschalter auf stumm oder ein Fokus wie Schlafen aktiv, der Dulce nicht erlaubt, kommen sie ohne Ton an. Damit du nachts ein Tief über 55 hörst:
+Die anderen Warnungen sind zunächst normale iPhone-Mitteilungen, also entscheidet dein iPhone, ob sie einen Ton machen. Ist der Klingel-/Stummschalter auf stumm oder ein Fokus wie Schlafen aktiv, der Dulce nicht erlaubt, kommen sie ohne Ton an. Damit du nachts ein Tief über 55 hörst:
 
-- Lass den Stummmodus aus und die Klingellautstärke hoch.
+- Schalte in Dulce unter Einstellungen → Benachrichtigungen im Abschnitt **Auch stumm und im Fokus klingeln** den Schalter **Niedrige Glukose** ein. Dafür braucht Dulce dieselbe iOS-Erlaubnis für kritische Hinweise. Hohe Glukose hat dort ebenfalls einen Schalter, genauso sehr hohe Werte, schnelle Änderung und fehlende Daten, wenn diese Alarme an sind. Vorausschauend niedrig hat keinen. Ruhezeiten und Stummschalten in Dulce halten diese Warnungen trotzdem zurück.
+- Oder lass den Stummmodus aus und die Klingellautstärke hoch.
 - Nutzt du Schlafen oder Nicht stören, füge Dulce zu den erlaubten Apps hinzu (Einstellungen → Fokus).
 - Lass auch die Alarme der App deines Sensors eingeschaltet.
 
@@ -40,10 +43,11 @@ Sie schaut, wie schnell dein Zucker in den letzten Minuten gefallen ist, und war
 
 ## Damit dich die Alarme nicht zermürben
 
-- **Ruhezeiten.** Wähle ein Zeitfenster (etwa 23 bis 7 Uhr), in dem nicht kritische Warnungen stumm sind. Die kritische Warnung kommt weiter durch. Standardmäßig ist das aus, damit niemand ohne eigene Entscheidung eine nächtliche Hoch-Warnung verpasst.
-- **Häufigkeit.** Wie oft sich dieselbe Warnung wiederholen darf, solange du außerhalb des Bereichs bist. Standard: alle 15 Minuten. Schwere Unterzuckerungen wiederholen sich immer alle 5.
-- **Stummschalten.** Weißt du, dass du eine Weile hoch sein wirst (etwa nach dem Essen), pausierst du die Warnungen für ein paar Minuten oder Stunden. Schwere Unterzuckerungen kommen weiter durch. Du kannst auch direkt aus der Benachrichtigung stummschalten.
-- **Töne.** Wähle einen Ton für niedrig und einen für hoch: Standard, Sanft, Glockenspiel, Puls, Alarm oder Lautlos. Zwei verschiedene Töne sagen dir, was los ist, ohne aufs Handy zu schauen.
+- **Ruhezeiten.** Wähle das Zeitfenster (etwa 23 bis 7 Uhr), die Tage und was mit nicht kritischen Warnungen passiert. **Alarme zurückhalten** lässt sie still und schickt am Ende einen Alarm, wenn du noch niedrig oder hoch bist. **Lautlos zustellen** lässt sie ohne Ton und Banner ankommen. **Alarme pausieren** schickt nichts, auch nicht danach. Die kritische Warnung kommt in jedem Modus durch. Standardmäßig sind die Ruhezeiten aus, damit niemand ohne eigene Entscheidung eine nächtliche Hoch-Warnung verpasst.
+- **Häufigkeit.** Wie oft sich dieselbe Warnung wiederholen darf. Standard: alle 15 Minuten. Schwere Unterzuckerungen wiederholen sich immer alle 5. Hält ein Tief oder Hoch an, gelten die Erinnerungen im nächsten Punkt.
+- **Solange ein Tief oder Hoch anhält.** Jedes Tief oder Hoch ist eine einzige Mitteilung, die sich selbst aktualisiert. **Erinnern, solange er niedrig bleibt** und **Erinnern, solange er hoch bleibt** klingeln im gewählten Abstand erneut, solange du deutlich außerhalb bist und der Wert nicht zurückkommt. Dulce kann dich auch noch einmal warnen, wenn ein Tief weiter fällt oder ein Hoch weiter steigt.
+- **Stummschalten.** Weißt du, dass du eine Weile hoch sein wirst (etwa nach dem Essen), pausierst du die Warnungen für 30 Minuten bis 12 Stunden. Schwere Unterzuckerungen kommen weiter durch, außer du schaltest für diese Pause **Auch schwere Unterzuckerungen stumm** ein. Dulce fragt dann nach, und wer dir folgt, bekommt seine Warnungen trotzdem. Du kannst auch direkt aus der Benachrichtigung stummschalten.
+- **Töne.** Wähle einen Ton für niedrig und einen für hoch. Sehr hoch und fehlende Daten haben ebenfalls einen eigenen. Zur Wahl stehen Standard, Sanft, Glockenspiel, Klingeln, Puls, Signal, Alarm, Sirene und Lautlos, klassische Versionen einiger Töne und **Dein Ton** für eine eigene Audiodatei (bis 30 Sekunden). Verschiedene Töne sagen dir, was los ist, ohne aufs Handy zu schauen.
 
 <AppCta title="Richte deine Alarme in Dulce ein" />
 

@@ -6,6 +6,7 @@ Tarkistamme glukoosin kymmeniä kertoja päivässä. Jos jokainen tarkistus tark
 
 - **Glukoosisi ja trendinuoli** isoina.
 - **Viimeisimmän lukeman aika**, joten näet heti, onko luku tuore.
+- **Ei tietoja klo 14:05 jälkeen** (oikealla kellonajalla) luvun tilalla, kun uutta lukemaa ei ole tullut noin 20 minuuttiin.
 - Valitsemasi tyylin mukaan **viime tuntien käyrä** tai **aika tavoitealueella**.
 
 iPhoneissa, joissa on **Dynamic Island** (iPhone 14 Pro ja uudemmat), luku näkyy myös ylhäällä kameran vieressä, kun käytät muita sovelluksia. Paina saareketta pitkään, niin näet laajennetun näkymän.
@@ -17,7 +18,7 @@ iPhoneissa, joissa on **Dynamic Island** (iPhone 14 Pro ja uudemmat), luku näky
 Jos et ole vielä tehnyt sitä, seuraa <PageLink to="/setup">LibreLinkUpin käyttöönotto-ohjetta</PageLink>. Dulce tarvitsee LibreLinkUp-tilisi, ei LibreLink-tiliäsi.
 </Step>
 <Step title="Ota Live Activity käyttöön">
-Siirry Dulcessa kohtaan **Asetukset** ja ota käyttöön **Live Activity ja Dynamic Island**. Se kuuluu Dulce Prohon: kun otat sen käyttöön, voit aloittaa 14 päivän ilmaisen kokeilun.
+Siirry Dulcessa kohtaan **Asetukset > Lukitusnäyttö ja kello**, napauta oikean yläkulman ratasta (**Asetukset**) ja ota käyttöön **Live Activity ja Dynamic Island**. Se kuuluu Dulce Prohon: kun otat sen käyttöön, voit aloittaa 14 päivän ilmaisen kokeilun.
 </Step>
 <Step title="Salli Live Activityt iOS:ssä">
 Avaa iPhonen **Asetukset**-appi, sitten **Dulce**, ja tarkista, että **Reaaliaikaiset toiminnot** on sallittu. Ota samalla käyttöön myös **Tiheämmät päivitykset**.
@@ -32,18 +33,17 @@ Jos tarvitset tätä eniten työpäivän aikana, katso <ArticleLink to="diabetes
 
 ## Valitse tyyli
 
-Kohdassa **Asetukset > Live Activityn tyyli** voit vaihtaa ulkoasua koskematta mihinkään muuhun:
+Kohdassa **Asetukset > Lukitusnäyttö ja kello** voit vaihtaa ulkoasua koskematta mihinkään muuhun. Ylhäällä on kolme välilehteä: **Lukitusnäyttö**, **Dynamic Island** ja **Kello ja CarPlay**. Lukitusnäytön mallit on jaettu ryhmiin:
 
-- **Esillä**: Horisontti
-- **Kaavio**: Vuorovesi, Meridiaani, Majakka
-- **Yksinkertainen**: Huippu, Pikkukivi
-- **Lisää**: Nauha, Pop
-- **Juhlava**: Kukinta, Huurre, Kurpitsa
-- **Premium**: lisää tyylejä
+- **Tunnusmallit**: Espresso, Posliini, Aurora, Monoliitti, Kaari, Matka, Pulssi, Viimeiset 5 lukemaa, Käyrä + viimeiset 5
+- **Klassiset käyrät**: Horisontti, Vuorovesi, Meridiaani, Majakka
+- **Vain luku**: Huippu, Pikkukivi
+- **Lisää tyylejä**: Nauha, Pop
+- **Kausittaiset**: Kukinta, Huurre, Kurpitsa, Joulu
 
-<Figure src="/guides/live-activity-styles.jpg" alt="Dulcen Live Activityn tyyli -näkymä, jossa on esikatselu ja valittavat tyylit" caption="Live Activityn tyylin valinta esikatselun kanssa." />
+<Figure src="/guides/live-activity-styles.jpg" alt="Dulcen Live Activityn tyyli -näkymä, jossa on esikatselu ja valittavat tyylit" caption="Live Activityn mallien valinta sovelluksen aiemmassa versiossa." />
 
-Kaavio-tyylit auttavat, kun haluat nähdä, mihin suuntaan olet menossa. Huippu ja Pikkukivi sopivat, kun haluat nähdä vain luvun.
+**Viimeiset 5 lukemaa** näyttää uusimmat arvosi numeroina viiden minuutin välein, kunkin kellonajan kanssa. **Käyrä + viimeiset 5** lisää käyrän niiden yläpuolelle. Klassiset käyrät (Vuorovesi, Meridiaani, Majakka) auttavat, kun haluat nähdä, mihin suuntaan olet menossa. Huippu ja Pikkukivi sopivat, kun haluat nähdä vain luvun.
 
 ## Kuinka usein se päivittyy
 
@@ -55,7 +55,7 @@ Kyllä, samalla tavalla kuin Libre 2:n, 2 Plussan ja 3:n kanssa. Dulce ei koskaa
 
 - **Mikä sovellus lukee 3 Plussaa.** iPhonessa se on Abbottin oma sovellus: FreeStyle Libre 3 tai joissain maissa uudempi **Libre**-sovellus, jota Abbott tarjoaa yhtenä sovelluksena kaikille Libre-sensoreille. Molemmat jakavat LibreView'n ja LibreLinkUpin kautta. Ota jakaminen käyttöön siellä ja kirjaudu sitten Dulceen sillä LibreLinkUp-tilillä (<PageLink to="/setup">käyttöönotto-ohjeessa</PageLink> on kaikki vaiheet).
 - **Yhteensopivat puhelimet.** Sensoria lukevan puhelimen pitää olla Abbottin maakohtaisella yhteensopivuuslistalla, jonka löydät oman maasi FreeStyle Libre -sivustolta. Abbott päivittää listaa uusien iPhonejen ja iOS-versioiden myötä, joten tarkista se ennen isoa iOS-päivitystä. Dulcella on oma, erillinen vaatimuksensa: se toimii iOS 17:ssä, mutta Live Activity ja widgetit tarvitsevat iOS 18:n tai uudemman.
-- **Sama iPhone tai toinen.** Koska Dulce lukee LibreLinkUpista eikä sensorista, se voi olla iPhonessa, joka lukee 3 Plussaasi, tai jonkun toisen puhelimessa, esimerkiksi vanhemman. Katso <ArticleLink to="family-sharing">glukoosin jakaminen perheen kanssa</ArticleLink> (englanniksi).
+- **Sama iPhone tai toinen.** Koska Dulce lukee LibreLinkUpista eikä sensorista, se voi olla iPhonessa, joka lukee 3 Plussaasi, tai jonkun toisen puhelimessa, esimerkiksi vanhemman. Katso <ArticleLink to="family-sharing">glukoosin jakaminen perheen kanssa</ArticleLink>.
 
 Abbottin mukaan 3 Plus kestää **15 päivää** (päivän enemmän kuin Libre 3) ja lähettää lukeman **joka minuutti**. Se sopii hyvin yhteen Live Activityn kanssa, jota Dulce Pro päivittää joka minuutti. Tarkan vaihtopäivän ja -kellonajan saat <PageLink to="/tools/sensor-end-date">sensorin päättymispäivän laskurilla</PageLink>.
 
@@ -71,7 +71,7 @@ Live Activity on apu nopeaan vilkaisuun. Katso aina lukeman aika ja varmista sen
 
 ## Entä widgetit?
 
-Jos et halua Live Activityä tai sinulla ei ole Prota, voit lisätä glukoosiwidgetin lukitusnäytölle, kotinäytölle tai StandBy-näkymään. Kerromme siitä <ArticleLink to="widgets">Libre-widget iPhoneen -oppaassa</ArticleLink>. Ranteeseen saat sen <ArticleLink to="apple-watch">Apple Watch -oppaan</ArticleLink> avulla. Autossa sama Live Activity voi näkyä CarPlayn kojelaudalla: katso <ArticleLink to="carplay">glukoosi CarPlayssa</ArticleLink> (englanniksi).
+Jos et halua Live Activityä tai sinulla ei ole Prota, voit lisätä glukoosiwidgetin lukitusnäytölle, kotinäytölle tai StandBy-näkymään. Kerromme siitä <ArticleLink to="widgets">Libre-widget iPhoneen -oppaassa</ArticleLink>. Ranteeseen saat sen <ArticleLink to="apple-watch">Apple Watch -oppaan</ArticleLink> avulla. Autossa sama Live Activity voi näkyä CarPlayn kojelaudalla: katso <ArticleLink to="carplay">glukoosi CarPlayssa</ArticleLink> (englanniksi). Yöpöydällä sama Live Activity voi täyttää koko näytön: katso <ArticleLink to="standby-night-glucose">StandBy-opas</ArticleLink> (englanniksi).
 
 Tuletko toisesta sovelluksesta, kuten Sweet Dreamsista tai Gluroosta? Vertailemme niitä ja näytämme, miten vaihdat minuutissa, oppaassa <ArticleLink to="glucose-apps-compared">Libre-glukoosisovellukset iPhonelle vertailussa</ArticleLink>.
 

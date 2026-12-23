@@ -19,4 +19,6 @@ export const ARTICLE_REDIRECTS: Array<{ source: string; destination: string }> =
   { source: "/de/guides/camaps-fx", destination: "/de/blog/camaps-fx-glukose-in-dulce" },
   { source: "/fr/guides/camaps-fx", destination: "/fr/blog/camaps-fx-glycemie-dans-dulce" },
   { source: "/it/guides/camaps-fx", destination: "/it/blog/camaps-fx-glicemia-in-dulce" },
+  // Google indexed the Spanish table under /en; without this it took two redirects (/en → / → /es).
+  { source: "/en/blog/valores-normales-glucosa-tabla", destination: "/es/blog/valores-normales-glucosa-tabla" },
 ];

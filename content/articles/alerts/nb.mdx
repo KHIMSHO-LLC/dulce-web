@@ -1,0 +1,68 @@
+En glukosealarm må klare to ting på én gang: vekke deg når det virkelig gjelder, og la deg være i fred når det ikke gjør det. Går den for alt mulig, ender du med å slå den av, og da er den til ingen nytte. Denne guiden går gjennom alle alarmene i Dulce, standardverdiene og hvordan du stiller dem inn så de hjelper uten å slite deg ut.
+
+<Callout type="warning">
+Dulce erstatter ikke alarmene i sensoren din. Bruker du FreeStyle Libre 2 eller Libre 3, la alarmene i Libre-appen stå på. Bruker du Dexcom, la alarmene i Dexcom-appen stå på. Dulce er et ekstra lag, ikke det eneste.
+</Callout>
+
+## Hvor du stiller dem inn
+
+Alt ligger i Dulce under **Innstillinger → Alarmer**. Under oppsettet spør Dulce om å få sende deg varsler. Sa du nei, slår du det på i Innstillinger-appen på iPhonen under Dulce → Varslinger.
+
+## Alarmene, én for én
+
+| Alarm i Dulce | Hva den gjør | Standard |
+| --- | --- | --- |
+| Alarm ved lav glukose | Varsler når glukosen faller under grensen din (55 til 400 mg/dL) | 70 mg/dL (3,9 mmol/L) |
+| Alarm ved høy glukose | Varsler når glukosen stiger over grensen din (80 til 500 mg/dL) | 180 mg/dL (10,0 mmol/L) |
+| Alarm ved svært høy | Én alarm til når en høy verdi når et andre nivå du velger, med egen lyd og egen påminnelse | Av |
+| Alarmer ved kritisk lav | Alarm ved en alvorlig lav verdi (55 mg/dL eller 3,1 mmol/L og lavere) som går gjennom stilletimer, lydløs og slumring, med mindre du selv velger å dempe alvorlig lave verdier for én pause | På |
+| Rask endring | Varsler når glukosen stiger eller faller svært raskt | På |
+| Forventet lav | Varsler når du er på vei mot en lav verdi | Av |
+| Alarm ved manglende data | Én alarm når det ikke kommer en ny måling på en stund | På, etter 20 minutter |
+
+### Kritisk lav: alarmen som slipper gjennom
+
+Den går gjennom stilletimene i Dulce i alle moduser, og gjennom en vanlig slumring. Som standard er den også den eneste som ringer når iPhonen står på lydløs eller i Ikke forstyrr. Det eneste unntaket bestemmer du selv: bryteren **Demp også alvorlig lave** når du slumrer, som bare gjelder for den ene pausen. Den bruker alltid lyden **Alarm** og gjentas hvert 5. minutt så lenge du er så lav, til du trykker på **Jeg behandler det**. Da er den stille i 30 minutter. Du kan slå den av, men Dulce ber deg bekrefte først: det er alarmen som betyr mest om natten.
+
+### Slik hører du alarmene om natten
+
+Alarmen ved kritisk lav er et **kritisk varsel** i iOS: den lager lyd selv om iPhonen står på lydløs, i Ikke forstyrr eller i et fokus som Søvn. Første gang spør iOS om Dulce får sende kritiske varsler. Sa du nei, slår du på **Kritiske varsler** i Innstillinger-appen på iPhonen → Varslinger → Dulce. Vil du heller at den skal følge lydløsbryteren, slår du av **Ring ved lydløs og Ikke forstyrr** i Dulce under Innstillinger → Alarmer.
+
+Hvorfor det er så lett å sove gjennom en føling, og hva som hjelper mot det, kan du lese i guiden om <ArticleLink to="night-lows">føling om natten</ArticleLink>.
+
+De andre alarmene er i utgangspunktet vanlige iPhone-varsler, så iPhonen bestemmer om de lager lyd. Står den på lydløs, eller i et fokus som Søvn der Dulce ikke er tillatt, kommer de uten lyd. Vil du høre en lav verdi over 55 om natten:
+
+- Slå på **Lav glukose** under **Ring ved lydløs og i Fokus** i Dulce, i Innstillinger → Alarmer. Det krever den samme tillatelsen til kritiske varsler i iOS. Høy glukose har også en bryter der, og det samme har svært høy, rask endring og manglende data når de alarmene er på. Forventet lav har ingen. Stilletimer og slumring i Dulce holder likevel disse alarmene tilbake.
+- Eller la lydløs være av og ringevolumet høyt.
+- Bruker du fokuset Søvn eller Ikke forstyrr, legger du Dulce til blant appene som er tillatt (Innstillinger → Fokus).
+- La alarmene i appen til sensoren stå på også.
+
+### Forventet lav
+
+Den ser på hvor raskt glukosen har falt de siste minuttene, og varsler deg hvis du i samme tempo snart krysser grensen din. For å unngå alarm på grunn av støy fra sensoren varsler den bare når flere målinger på rad er fallende. Den sier ikke hva du skal gjøre: den foreslår at du sjekker sensoren. Den er av som standard, og når du slår den på, forklarer Dulce akkurat dette.
+
+## Slik unngår du å bli lei av alarmene
+
+- **Stilletimer.** Velg tidsrommet (for eksempel 23 til 7), dagene og hva som skjer med alarmer som ikke er kritiske. **Hold tilbake varsler** holder dem stille og sender ett varsel etterpå hvis du fortsatt er lav eller høy. **Lever lydløst** lar dem komme uten lyd og banner. **Sett varsler på pause** sender ingenting, heller ikke etterpå. Kritisk lav kommer gjennom i alle moduser. Stilletimer er av som standard, så ingen går glipp av en høy verdi om natten uten å ha valgt det selv.
+- **Alarmfrekvens.** Hvor ofte samme alarm kan gjentas. Hvert 15. minutt som standard. Alvorlig lave verdier gjentas alltid hvert 5. minutt. En lav eller høy verdi som varer, følger påminnelsene i neste punkt.
+- **Mens en lav eller høy varer.** Hver lav eller høy verdi er ett varsel som oppdaterer seg selv. **Minn meg på det mens den er lav** og **Minn meg på det mens den er høy** ringer igjen med intervallet du velger, så lenge du er tydelig utenfor grensen og verdien ikke er på vei tilbake. Dulce kan også varsle deg igjen hvis en lav verdi fortsetter å falle eller en høy fortsetter å stige.
+- **Slumre alarmer.** Vet du at du kommer til å ligge høyt en stund, for eksempel etter et måltid, kan du sette alarmene på pause i 30 minutter opptil 12 timer. Alvorlig lave verdier kommer fortsatt gjennom, med mindre du slår på **Demp også alvorlig lave** for den ene pausen. Da ber Dulce deg bekrefte, og de som følger deg, får fortsatt alarmene sine. Du kan også slumre rett fra varselet.
+- **Lyder.** Velg én lyd for lav glukose og en annen for høy. Svært høy og manglende data har også hver sin. Listen har Standard, Myk, Klokke, Ringing, Puls, Fyr, Alarm, Sirene og Lydløs, klassiske versjoner av noen av dem og **Din lyd** for en egen lydfil (opptil 30 sekunder). Med ulike lyder vet du hva som skjer uten å se på telefonen.
+
+<AppCta title="Still inn alarmene dine i Dulce" />
+
+## Kommer de når appen er lukket?
+
+Ja. Dulce trenger ikke å være åpen: Dulces server sjekker målingene dine (fra LibreLinkUp eller Dexcom Share) og sender deg alarmen. Med Dulce Pro skjer det hvert minutt, med gratisversjonen hvert 5. minutt. En Dexcom deler en ny måling hvert 5. minutt, så med Dexcom følger alarmene den rytmen. Se <ArticleLink to="dexcom">guiden til Dexcom</ArticleLink>.
+
+Har du Apple Watch, sender iOS alarmen til klokken når iPhonen er låst, og du kjenner et lite trykk på håndleddet. Mer i <ArticleLink to="apple-watch">guiden til Apple Watch</ArticleLink>.
+
+## Alarmer til familien
+
+Følgerne dine kan få egne alarmer når du blir lav eller høy, med egne stilletimer, og svært lave målinger når alltid frem til dem. Se <ArticleLink to="family-sharing">guiden til familiedeling</ArticleLink>.
+
+## Hvis en alarm ikke kommer
+
+1. Sjekk at bryteren **Varsler** er på i Dulce, og at iOS tillater varsler fra Dulce.
+2. Se på tidspunktet for siste måling i Dulce. Er den gammel, er problemet at det ikke kommer data til LibreLinkUp: følg <ArticleLink to="librelinkup-not-working">guiden når LibreLinkUp ikke viser data</ArticleLink>. Med Dexcom sjekker du at Share fortsatt er på i Dexcom-appen.
+3. Sjekk om stilletimer eller slumring er på.

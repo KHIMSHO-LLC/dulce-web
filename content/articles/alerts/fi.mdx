@@ -1,0 +1,68 @@
+Glukoosihälytyksellä on kaksi tehtävää: herättää sinut, kun tilanne on tosi, ja jättää sinut rauhaan, kun ei ole. Jos se soi kaikesta, mykistät sen lopulta, eikä siitä ole enää mitään hyötyä. Tässä oppaassa käydään läpi Dulcen hälytykset, niiden oletusarvot ja se, miten säädät ne niin, että niistä on apua eikä riesaa.
+
+<Callout type="warning">
+Dulce ei korvaa sensorisi hälytyksiä. Jos käytät FreeStyle Libre 2:ta tai Libre 3:a, pidä Libre-sovelluksen hälytykset päällä. Dexcomin kanssa pidä päällä Dexcom-sovelluksen hälytykset. Dulce on lisäkerros, ei ainoa turvasi.
+</Callout>
+
+## Mistä hälytykset säädetään
+
+Kaikki löytyy Dulcesta kohdasta **Asetukset → Hälytykset**. Käyttöönoton aikana Dulce pyytää lupaa lähettää ilmoituksia. Jos et antanut lupaa, voit sallia ilmoitukset iPhonen Asetukset-apissa kohdassa Dulce → Ilmoitukset.
+
+## Hälytykset yksi kerrallaan
+
+| Hälytys Dulcessa | Mitä se tekee | Oletus |
+| --- | --- | --- |
+| Matalan glukoosin hälytys | Varoittaa, kun glukoosi laskee alle rajasi (55-400 mg/dL) | 70 mg/dL (3,9 mmol/l) |
+| Korkean glukoosin hälytys | Varoittaa, kun glukoosi nousee yli rajasi (80-500 mg/dL) | 180 mg/dL (10,0 mmol/l) |
+| Hyvin korkean hälytys | Yksi hälytys lisää, kun korkea arvo yltää toiselle, itse valitsemallesi tasolle. Sillä on oma ääni ja oma muistutus | Pois |
+| Kriittisen matalan hälytykset | Hälyttää vaikeasta matalasta (55 mg/dL eli 3,1 mmol/l tai alle) myös hiljaisina tunteina, äänettömällä ja torkun aikana, ellet itse hiljennä vakavia matalia yhden torkun ajaksi | Päällä |
+| Nopea muutos | Varoittaa, kun glukoosi nousee tai laskee hyvin nopeasti | Päällä |
+| Ennakoiva matala | Varoittaa, kun olet menossa kohti matalaa | Pois |
+| Ei dataa -hälytys | Yksi hälytys, kun uutta lukemaa ei tule vähään aikaan | Päällä, 20 minuutin kuluttua |
+
+### Kriittinen matala: hälytys, joka tulee läpi
+
+Tämä hälytys läpäisee Dulcen hiljaiset tunnit joka tilassa ja myös tavallisen torkun. Se on oletuksena myös ainoa, joka soi, kun iPhonesi on äänettömällä tai Älä häiritse -tilassa. Ainoan poikkeuksen päätät itse: torkun kytkin **Hiljennä myös vakavat matalat** koskee vain sitä yhtä torkkua. Hälytys käyttää aina **Hälytys**-ääntä ja toistuu 5 minuutin välein niin kauan kuin pysyt rajan alla, kunnes napautat **Hoidan sitä**. Silloin se on hiljaa 30 minuuttia. Voit poistaa hälytyksen käytöstä, mutta Dulce pyytää siihen vahvistuksen, koska yöllä juuri tämä hälytys on tärkein.
+
+### Näin kuulet hälytykset yöllä
+
+Kriittisen matalan hälytys on iOS:n **kriittinen hälytys**. Se soi, vaikka iPhone olisi äänettömällä, Älä häiritse -tilassa tai keskittymistilassa, kuten Nukkuminen. Ensimmäisellä kerralla iOS kysyy, saako Dulce lähettää kriittisiä hälytyksiä. Jos vastasit kieltävästi, ota **Kriittiset hälytykset** käyttöön iPhonen Asetukset-apissa → Ilmoitukset → Dulce. Jos haluat mieluummin, että hälytys noudattaa äänetöntä tilaa, poista Dulcessa käytöstä **Soi äänettömällä ja Älä häiritse -tilassa** kohdassa Asetukset → Hälytykset.
+
+Miksi yön matalat on niin helppo nukkua yli ja mikä auttaa ehkäisemään niitä? Siitä kerrotaan oppaassa <ArticleLink to="night-lows">yöllinen hypoglykemia</ArticleLink>.
+
+Muut hälytykset ovat oletuksena tavallisia iPhonen ilmoituksia, joten iPhone päättää, kuuluuko niistä ääni. Jos puhelin on äänettömällä tai päällä on keskittymistila, joka ei salli Dulcea, ne tulevat ilman ääntä. Näin kuulet yöllä myös yli 55 mg/dL:n (3,1 mmol/l) matalan:
+
+- Ota **Matala glukoosi** käyttöön Dulcen kohdassa Asetukset → Hälytykset, otsikon **Soi äänettömällä ja Keskittymisessä** alla. Se vaatii saman iOS:n luvan kriittisiin hälytyksiin. Myös korkealla glukoosilla on siellä oma kytkin, samoin hyvin korkealla, nopealla muutoksella ja Ei dataa -hälytyksellä, kun ne ovat käytössä. Ennakoivalla matalalla sitä ei ole. Dulcen hiljaiset tunnit ja torkku pidättävät nämä hälytykset silti.
+- Tai pidä äänetön tila pois päältä ja soittoäänen voimakkuus riittävän kovalla.
+- Jos käytät Nukkuminen-keskittymistilaa tai Älä häiritse -tilaa, lisää Dulce sallittuihin appeihin (Asetukset → Keskittyminen).
+- Pidä myös sensorisi oman sovelluksen hälytykset päällä.
+
+### Ennakoiva matala
+
+Tämä hälytys seuraa, kuinka nopeasti glukoosisi on laskenut viime minuuttien aikana. Se varoittaa, jos alittaisit samalla tahdilla rajasi pian. Jotta se ei laukeaisi sensorin kohinasta, se varoittaa vain, kun useampi lukema peräkkäin laskee. Se ei kerro, mitä sinun pitäisi tehdä, vaan ehdottaa sensorin tarkistamista. Hälytys on oletuksena pois päältä, ja Dulce kertoo saman, kun otat sen käyttöön.
+
+## Näin hälytykset eivät uuvuta sinua
+
+- **Hiljaiset tunnit.** Valitse aika (esimerkiksi klo 23:sta klo 7:ään), päivät ja se, mitä muille kuin kriittisille hälytyksille tapahtuu. **Pidätä hälytykset** pitää ne hiljaa ja lähettää lopuksi yhden hälytyksen, jos olet yhä matalalla tai korkealla. **Toimita äänettömästi** tuo ne perille ilman ääntä ja banneria. **Keskeytä hälytykset** ei lähetä mitään, ei jälkikäteenkään. Kriittinen matala tulee läpi joka tilassa. Hiljaiset tunnit ovat oletuksena pois päältä, jotta kukaan ei menetä yöllistä korkean hälytystä vahingossa.
+- **Hälytysten tiheys.** Kuinka usein sama hälytys voi toistua. Oletus on 15 minuutin välein. Vaikeat matalat toistuvat aina 5 minuutin välein. Pitkään jatkuva matala tai korkea noudattaa seuraavan kohdan muistutuksia.
+- **Kun matala tai korkea jatkuu.** Jokainen matala tai korkea on yksi ilmoitus, joka päivittyy itsestään. **Muistuta, kun arvo pysyy matalana** ja **Muistuta, kun arvo pysyy korkeana** soivat uudelleen valitsemallasi välillä niin kauan kuin olet selvästi rajojen ulkopuolella eikä arvo ole palautumassa. Dulce voi myös hälyttää uudelleen, jos matala laskee yhä tai korkea nousee yhä.
+- **Torkuta hälytykset.** Jos tiedät olevasi hetken korkealla, vaikkapa aterian jälkeen, keskeytä hälytykset 30 minuutista 12 tuntiin. Vaikeat matalat hälyttävät silti, ellet ota sen torkun ajaksi käyttöön kytkintä **Hiljennä myös vakavat matalat**. Silloin Dulce pyytää vahvistuksen, ja seuraajasi saavat yhä omat hälytyksensä. Voit torkuttaa myös suoraan ilmoituksesta.
+- **Äänet.** Valitse matalalle glukoosille yksi ääni ja korkealle toinen. Myös hyvin korkealla ja Ei dataa -hälytyksellä on omansa. Luettelossa ovat Oletus, Pehmeä, Kilahdus, Soitto, Pulssi, Majakka, Hälytys, Sireeni ja Äänetön, joidenkin äänten klassiset versiot sekä **Oma ääni** omalle äänitiedostolle (enintään 30 sekuntia). Kun äänet eroavat toisistaan, tiedät tilanteen katsomatta puhelinta.
+
+<AppCta title="Aseta hälytykset Dulcessa" />
+
+## Tulevatko hälytykset, kun sovellus on suljettu?
+
+Kyllä. Dulcen ei tarvitse olla auki: Dulcen palvelin tarkistaa lukemasi (LibreLinkUpista tai Dexcom Sharesta) ja lähettää hälytyksen. Dulce Prolla tarkistus tehdään joka minuutti ja ilmaisversiossa 5 minuutin välein. Dexcom jakaa uuden lukeman 5 minuutin välein, joten sen kanssa hälytykset noudattavat samaa tahtia. Lisää <ArticleLink to="dexcom">Dexcom-oppaassa</ArticleLink>.
+
+Jos käytät Apple Watchia, iOS ohjaa hälytyksen kelloon, kun iPhone on lukittuna, ja tunnet sen ranteessasi. Lisää <ArticleLink to="apple-watch">Apple Watch -oppaassa</ArticleLink>.
+
+## Hälytykset perheellesi
+
+Seuraajasi voivat saada omat hälytyksensä, kun glukoosisi on matala tai korkea. Heillä on omat hiljaiset tuntinsa, ja hyvin matalat lukemat tavoittavat heidät aina. Katso <ArticleLink to="family-sharing">opas glukoosin jakamiseen perheelle</ArticleLink>.
+
+## Jos hälytys ei tule
+
+1. Tarkista, että Dulcen **Ilmoitukset**-kytkin on päällä ja että iOS sallii Dulcen ilmoitukset.
+2. Katso viimeisimmän lukeman aika Dulcessa. Jos lukema on vanha, tiedot eivät pääse LibreLinkUpiin. Seuraa silloin opasta <ArticleLink to="librelinkup-not-working">LibreLinkUp ei toimi</ArticleLink>. Dexcomin kanssa tarkista, että Share on yhä päällä Dexcom-sovelluksessa.
+3. Tarkista, ovatko hiljaiset tunnit tai torkku päällä.

@@ -1,0 +1,91 @@
+**Short answer: an Amazfit watch can't measure your blood sugar, but it can show it.** If you wear a glucose sensor (a CGM) such as a FreeStyle Libre or a Dexcom, the Dulce app for Zepp OS puts your latest reading, the trend arrow and a 3-hour chart on a round Amazfit watch. You install it from the store inside the Zepp app, then link it with a code. It needs Dulce Pro, which has a 14-day free trial.
+
+This guide covers which watches work, how to link yours step by step, and what the watch does not do.
+
+## Can an Amazfit measure blood sugar by itself?
+
+No. In February 2024 the FDA warned people not to use smartwatches or smart rings that claim to measure glucose without piercing the skin. It has not authorized any watch or ring that does this on its own. The same notice says that watch apps showing data from an authorized sensor that does pierce the skin are a different thing.
+
+Dulce is that second kind. The number on your Amazfit comes from your CGM. If you don't wear a sensor, there is no number to show. For the wider story, see <ArticleLink to="apple-watch-glucose">why no smartwatch measures glucose yet</ArticleLink>.
+
+<Callout type="warning">
+If a watch shows a "blood sugar" number and you don't wear a sensor, that number is not a glucose measurement. Don't use it for any decision about your diabetes.
+</Callout>
+
+## What you see on the watch
+
+- **The app page**: your number in the color of its zone, the trend arrow, the change since the last reading, how old the reading is, and a chart of the last 3 hours with your target range and your alert limits.
+- **The shortcut card**: a smaller version with the number, the arrow and a 2-hour chart. Tap it to open the app.
+- **Your unit**: mg/dL or mmol/L, the same as in Dulce on your phone.
+- **Old readings turn gray**: after 15 minutes the number loses its color, so it can't pass for a fresh one.
+
+The texts on the watch are in English.
+
+## What you need
+
+- **A round Amazfit watch with Zepp OS 3 or later**. Examples are the Balance, GTR 4, Falcon, T-Rex Ultra and the round Cheetah. Square models, such as the Bip and GTS lines, are not supported. Older round watches that stayed on an earlier Zepp OS, such as the GTR 3, are not supported either.
+- **The Zepp app** on your phone, paired with the watch.
+- **Dulce connected to your sensor** through LibreLinkUp, Dexcom Share, Medtronic CareLink or Nightscout. The <PageLink to="/sensors">sensors page</PageLink> has the steps for each one. Readings that only come from Apple Health or Health Connect can't reach the watch.
+- **Dulce Pro**, or following someone who has it. See <PageLink to="/pro">what Dulce Pro includes</PageLink>. The watch app itself is a free download.
+
+## How to link your Amazfit
+
+<Steps>
+<Step title="Install Dulce from the Zepp store">
+On your phone, open the Zepp app, go to its app store, search for Dulce and install it on your watch.
+</Step>
+<Step title="Open Dulce on the watch">
+Open Dulce from the watch's app list. It isn't linked yet, so it shows a **6-character code**.
+</Step>
+<Step title="Open the watch screen in Dulce on your phone">
+Go to **Settings › Garmin or Amazfit watch**. Amazfit and Garmin share this screen. The watch, and older versions of Dulce, call it **Garmin watch**. It's the right place even though your watch is an Amazfit.
+</Step>
+<Step title="Type the code">
+Enter it under **Code on your watch** and tap **Link watch**. Only link a watch you're holding.
+</Step>
+<Step title="Look at the watch">
+The code is replaced by your glucose within a few seconds. The watch now appears under **Linked watches**, where you can unlink it at any time.
+</Step>
+</Steps>
+
+<AppCta title="See your glucose on your Amazfit" />
+
+## Libre, Dexcom and other sensors
+
+The watch shows whatever Dulce reads. It makes no difference to the watch which sensor you wear.
+
+- **FreeStyle Libre 2 and 3**, including the Plus versions, arrive through LibreLinkUp, about one reading a minute.
+- **Dexcom G6, G7 and ONE+** arrive through Dexcom Share, one reading every 5 minutes. The <ArticleLink to="dexcom">Dexcom guide</ArticleLink> explains how to turn Share on.
+- **Medtronic** arrives through CareLink, and **Nightscout** from your own site.
+
+## Where the number comes from
+
+Your watch doesn't talk to the sensor. The reading goes from your sensor's app to its maker's cloud, and Dulce picks it up there. The Zepp app on your phone then asks Dulce's server for it and passes it to the watch. So your phone must be connected to the watch and have internet.
+
+The app and the card refresh while they're on the screen. When you open them, you may see the last saved reading for a moment before the new one arrives. The age next to the number tells you which one you're looking at.
+
+## If the watch doesn't show your glucose
+
+1. **"No connection to the phone"**: check that Bluetooth is on and that the Zepp app is running and connected to the watch. On Android, Zepp's **Run in the Background** setting helps keep it alive.
+2. **"The watch needs Dulce Pro"**: start the trial in Dulce. If you follow someone, check that their Pro is still active.
+3. **"Open Dulce on your phone and sign in"**: Dulce has lost its connection to your sensor account. Sign in again.
+4. **The number is gray**: look at Dulce on your phone. If the reading is old there too, the delay is at the sensor or its cloud. Our <ArticleLink to="librelinkup-not-working">LibreLinkUp checklist</ArticleLink> can help.
+5. **The code isn't accepted**: codes expire. Open Dulce on the watch again to get a new one.
+6. **You can't find Dulce in the Zepp store**: check that your watch is round and has Zepp OS 3 or later.
+
+## Limits worth knowing
+
+- **No alarms from the watch app.** It only shows readings. Dulce's alerts arrive on your phone as notifications, and Zepp can pass phone notifications to the watch if you turn on **App Alerts**. Don't rely on that path for lows. See <ArticleLink to="alerts">how glucose alerts work</ArticleLink>.
+- **No watch face from Dulce.** On Amazfit there is an app and a card. For Garmin there is also a <ArticleLink to="garmin-watch-face">watch face</ArticleLink>.
+- **No person menu.** If your phone only follows someone, the watch shows that person. If you follow several people, you can't switch between them on an Amazfit, as you can in the <ArticleLink to="garmin-watch">Garmin watch app</ArticleLink>.
+- **It needs your phone.** If you leave the phone at home, the reading simply gets older.
+
+<Callout type="warning">
+Dulce is not a medical device and doesn't replace your sensor app or its alarms. Don't make treatment decisions from the watch. If a number surprises you or doesn't match how you feel, confirm with your sensor or a fingerstick and follow the plan you agreed with your care team.
+</Callout>
+
+## Sources
+
+- U.S. Food and Drug Administration. *Do Not Use Smartwatches or Smart Rings to Measure Blood Glucose Levels: FDA Safety Communication*. 21 February 2024. [fda.gov](https://www.fda.gov/medical-devices/safety-communications/do-not-use-smartwatches-or-smart-rings-measure-blood-glucose-levels-fda-safety-communication)
+- Zepp Health. *Zepp OS device list* (screen shape and Zepp OS version of each Amazfit model). [docs.zepp.com](https://docs.zepp.com/docs/reference/related-resources/device-list/)
+- Amazfit Support. *What should I do if I cannot receive notifications?* (App Alerts and running in the background, GTR 4). [support.amazfit.com](https://support.amazfit.com/en/amazfit_gtr_4/docs/IghndNiE3oaJoTxQslUc9g4Unnd)

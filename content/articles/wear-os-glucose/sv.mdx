@@ -1,0 +1,80 @@
+”Kan jag se min Libre 3 på min Galaxy Watch?” är en av de vanligaste frågorna från den som har FreeStyle Libre och en Android-telefon. Abbotts klockapp för Libre fungerar än så länge bara med Apple Watch, så på Wear OS brukar svaret bli en lösning som sätts ihop av flera appar. Dulce har en egen app för Wear OS: din glukos i en app, en ruta och en komplikation på urtavlan, som hålls uppdaterad av Dulce på telefonen. Här får du veta vilka klockor som fungerar, hur du ställer in det och vad du kan räkna med.
+
+## Det korta svaret
+
+- **FreeStyle Libre 2, 3 och 3 Plus**: Abbotts klockapp för Libre stöder just nu bara Apple Watch, inte Android-klockor. Med Dulce visas dina Libre-värden från LibreLinkUp på en Galaxy Watch, en Pixel Watch eller en annan klocka med Wear OS.
+- **Dexcom**: Dexcoms egen Android-app stöder klockor med Wear OS (kontrollera din modell på Dexcoms sida om kompatibilitet). Dulce är ett alternativ, praktiskt om du följer någon via Dexcom Share eller vill ha samma app för Libre och Dexcom i familjen.
+- **Medtronic CareLink och Nightscout**: Dulce läser båda och visar dem på klockan på samma sätt.
+
+## Vilka klockor som fungerar
+
+Dulces klockapp kräver **Wear OS 3 eller senare**. Det omfattar:
+
+- **Samsung Galaxy Watch 4 och alla senare Galaxy Watch** (även Classic och Ultra).
+- **Google Pixel Watch**, alla modeller.
+- Andra klockor med Wear OS 3 eller senare, till exempel nyare modeller från TicWatch och OnePlus.
+
+Den fungerar inte på äldre Samsung-klockor med Tizen (Galaxy Watch 3, Galaxy Watch Active 2 och tidigare) eller på klockor med egna system som inte är Wear OS.
+
+Klockan måste vara parkopplad med en **Android-telefon**. Klockor med Wear OS går inte att parkoppla med iPhone. Har du iPhone, se <ArticleLink to="apple-watch">glukos på Apple Watch</ArticleLink> eller <ArticleLink to="garmin-watch">på en Garmin-klocka</ArticleLink> (på engelska).
+
+## Det här syns på klockan
+
+<Figure src="/guides/wear-os/app-glance.webp" alt="Dulce på en Wear OS-klocka: glukos 4,6 mmol/L som sjunker långsamt, just nu, med ett diagram över 3 timmar" caption="Dulces klockapp med ett diagram över 3 timmar (Wear OS-emulator, exempeldata)." width={454} height={454} narrow />
+
+- **Klockappen**: ditt värde i färgen för sitt område, trendpilen, hur gammalt mätvärdet är och ett diagram över de senaste 3, 12 eller 24 timmarna.
+- **Ruta**: svep från urtavlan och se din glukos utan att öppna appen.
+- **Komplikation**: på urtavlor som tar emot komplikationer från andra appar får värdet en plats på urtavlan.
+- **På urtavlan**: så länge mätvärdet är aktuellt visas Dulce som en pågående aktivitet, och på urtavlor som stöder det även med värdet. När mätvärdet blir gammalt försvinner det, i stället för att visas som om det var aktuellt.
+
+## Så ställer du in det
+
+<Steps>
+<Step title="Anslut Dulce på telefonen">
+Installera Dulce från Google Play på din Android-telefon och anslut sensorn via LibreLinkUp, Dexcom Share, Medtronic CareLink eller Nightscout. Stegen finns på <PageLink to="/sensors">sidan om sensorer</PageLink>.
+</Step>
+<Step title="Installera Dulce på klockan">
+Det enklaste är från telefonen: öppna Dulce, gå till **Inställningar › Avisering och klocka** och tryck på **Installera på klockan**. Google Play öppnas på klockan med Dulce framme, och där trycker du på **Installera**. Knappen visas när klockan är ansluten och inte har Dulce än.
+
+Andra sätt:
+
+- **På en dator:** öppna [Dulce på Google Play](https://play.google.com/store/apps/details?id=com.dulceglucosa.app), klicka på den lilla pilen bredvid **Installera** och välj din klocka.
+- **På klockan:** öppna Play Butik och sök efter Dulce.
+
+Klockappen hör till samma sida på Google Play som telefonappen, så det finns ingen egen länk för klockan, och Google Play på telefonen erbjuder inte alltid klockan. Du behöver inte logga in på klockan.
+</Step>
+<Step title="Slå på klockan i Dulce">
+Öppna Dulce på telefonen, gå till **Inställningar › Avisering och klocka** och slå på **Wear OS-klocka**.
+</Step>
+<Step title="Lägg till rutan eller komplikationen">
+Lägg till Dulces ruta från klockans lista med rutor, eller håll fingret på urtavlan, tryck på **Anpassa** och välj Dulce för en komplikationsplats.
+</Step>
+</Steps>
+
+<AppCta title="Hämta Dulce" />
+
+## Det här behöver du
+
+- **Dulce Pro**, som har 14 dagars gratis provperiod. Appen för Wear OS ingår i Dulce Pro. Se <PageLink to="/pro">vad som ingår i Dulce Pro</PageLink>.
+- **En klocka med Wear OS 3 eller senare** som är parkopplad med din Android-telefon.
+- **Sensorn ansluten i Dulce** via LibreLinkUp, Dexcom Share, CareLink eller Nightscout.
+
+## Hur färskt värdet är
+
+Klockan får varje nytt mätvärde från Dulce på telefonen. FreeStyle Libre via LibreLinkUp ger ungefär ett mätvärde i minuten. Dexcom Share och CareLink ger ett ungefär var 5:e minut. Appen visar alltid hur gammalt mätvärdet är, och diagrammet markerar luckor i stället för att dra en linje där data saknas.
+
+Visar klockan ett gammalt värde kontrollerar du att den är ansluten till telefonen och att Dulce på telefonen har ett aktuellt mätvärde.
+
+## Larm
+
+Dulces larm för lågt och högt är aviseringar på telefonen, vid de gränser du har ställt in. Visar klockan telefonens aviseringar syns de på handleden också. Ha kvar larmen i sensorns egen app: Dulce ersätter dem inte.
+
+## Vanliga frågor om Libre och Galaxy Watch
+
+**Ansluter Libre 3 direkt till klockan?** Nej. Sensorn pratar med Libre-appen på telefonen, som delar mätvärdena till LibreLinkUp. Dulce läser dem därifrån och skickar dem till klockan.
+
+**Behöver jag LibreLinkUp?** Ja, för Libre. Du bjuder in ett LibreLinkUp-konto från din Libre-app (det kan vara ett eget andra konto), och Dulce loggar in med det. <ArticleLink to="librelinkup-not-working">Felsökningsguiden för LibreLinkUp</ArticleLink> går igenom de vanligaste problemen.
+
+<Callout type="warning">
+Dulce visar mätvärden som din sensor redan har gjort. Det är inte en medicinteknisk produkt och ersätter inte sensorns app eller larm. Innan du agerar på ett värde ska du bekräfta det med sensorn och följa planen från ditt vårdteam.
+</Callout>

@@ -14,13 +14,15 @@ Tutto si trova in Dulce, in **Impostazioni → Avvisi**. Durante la configurazio
 | --- | --- | --- |
 | Avviso glicemia bassa | Ti avvisa quando la glicemia scende sotto la tua soglia (da 55 a 400 mg/dL) | 70 mg/dL |
 | Avviso glicemia alta | Ti avvisa quando la glicemia supera la tua soglia (da 80 a 500 mg/dL) | 180 mg/dL |
-| Avvisi di ipo critica | Un avviso in caso di ipo grave (55 mg/dL o meno) che ignora le ore di silenzio, le pause e il silenzioso | Attivo |
+| Avviso di molto alta | Un altro avviso quando un'iper raggiunge un secondo livello scelto da te, con un suono e un promemoria propri | Disattivato |
+| Avvisi di ipo critica | Un avviso in caso di ipo grave (55 mg/dL o meno) che supera le ore di silenzio, il silenzioso e le pause, a meno che tu non scelga di silenziare anche le ipo gravi per una pausa | Attivo |
 | Variazione rapida | Ti avvisa quando la glicemia sale o scende molto in fretta | Attivo |
 | Ipo predittiva | Ti avvisa quando stai andando verso un'ipo | Disattivato |
+| Avviso dati assenti | Un avviso quando per un po' non arriva una nuova lettura | Attivo, dopo 20 minuti |
 
-### Ipo critica: quello che Dulce non trattiene mai
+### Ipo critica: quello che arriva
 
-È l'unico avviso che supera le ore di silenzio e le pause di Dulce, e l'unico che suona con l'iPhone in silenzioso o in Non disturbare. Usa sempre il suono **Allarme** e si ripete ogni 5 minuti finché resti sotto. Puoi disattivarlo, ma Dulce ti chiede di confermare: è l'avviso che conta di più di notte.
+Supera le ore di silenzio di Dulce in ogni modalità e anche una pausa normale. Di default è anche l'unico avviso che suona con l'iPhone in silenzioso o in Non disturbare. L'unica eccezione la decidi tu: l'interruttore **Silenzia anche le ipo gravi** quando posticipi gli avvisi, che vale solo per quella pausa. Usa sempre il suono **Allarme** e si ripete ogni 5 minuti finché resti sotto, fino a quando tocchi **Mi sto correggendo**, che lo mette a tacere per 30 minuti. Puoi disattivarlo, ma Dulce ti chiede di confermare: è l'avviso che conta di più di notte.
 
 ### Sentire gli avvisi di notte
 
@@ -28,9 +30,10 @@ L'avviso di ipo critica è un **avviso critico** di iOS: suona anche con l'iPhon
 
 Perché le ipo di notte passano così facilmente inosservate mentre dormi, e cosa aiuta a prevenirle, lo spieghiamo nella guida all'<ArticleLink to="night-lows">ipoglicemia notturna</ArticleLink>.
 
-Gli altri avvisi (ipo, iper, variazione rapida e ipo predittiva) sono normali notifiche dell'iPhone, quindi è l'iPhone a decidere se suonano. Con l'interruttore suoneria/silenzioso su silenzioso, o con una modalità Full immersion come Riposo che non consente Dulce, arrivano senza suono. Per sentire di notte un'ipo sopra 55:
+Gli altri avvisi all'inizio sono normali notifiche dell'iPhone, quindi è l'iPhone a decidere se suonano. Con l'interruttore suoneria/silenzioso su silenzioso, o con una modalità Full immersion come Riposo che non consente Dulce, arrivano senza suono. Per sentire di notte un'ipo sopra 55:
 
-- Tieni il silenzioso disattivato e il volume della suoneria alto.
+- Attiva **Glicemia bassa** in **Suona in silenzioso e in Full immersion**, in Impostazioni → Avvisi di Dulce. Serve lo stesso permesso di iOS per gli avvisi critici. Anche Glicemia alta ha lì il suo interruttore, e così la molto alta, la variazione rapida e i dati assenti se quegli avvisi sono attivi. L'ipo predittiva non ce l'ha. Le ore di silenzio e il posticipo in Dulce trattengono comunque questi avvisi.
+- Oppure tieni il silenzioso disattivato e il volume della suoneria alto.
 - Se usi Riposo o Non disturbare, aggiungi Dulce alle app consentite (Impostazioni → Full immersion).
 - Tieni attivi anche gli allarmi dell'app del tuo sensore.
 
@@ -40,10 +43,11 @@ Guarda quanto velocemente è scesa la glicemia negli ultimi minuti e ti avvisa s
 
 ## Perché gli avvisi non ti sfiniscano
 
-- **Ore di silenzio.** Scegli una fascia (ad esempio dalle 23 alle 7) in cui gli avvisi non critici sono silenziati. Le ipo critiche arrivano sempre. È disattivato di default, così nessuno perde un avviso di iper notturno senza averlo deciso.
-- **Frequenza avvisi.** Ogni quanto lo stesso avviso può ripetersi mentre resti fuori range. Ogni 15 minuti di default. Le ipo gravi si ripetono sempre ogni 5.
-- **Posticipa avvisi.** Se sai che resterai alto per un po' (dopo un pasto, per esempio), metti in pausa gli avvisi per qualche minuto o qualche ora. Le ipo gravi arrivano comunque. Puoi posticipare anche direttamente dalla notifica.
-- **Suoni.** Scegli un suono per la glicemia bassa e uno per quella alta: Predefinito, Delicato, Rintocco, Impulso, Allarme o Silenzioso. Due suoni diversi ti dicono cosa succede senza guardare il telefono.
+- **Ore di silenzio.** Scegli la fascia (ad esempio dalle 23 alle 7), i giorni e cosa succede agli avvisi non critici. **Trattieni gli avvisi** li tiene in silenzio e alla fine ti manda un avviso se sei ancora basso o alto. **Consegna in silenzio** li fa arrivare senza suono né banner. **Metti in pausa** non manda niente, nemmeno dopo. Le ipo critiche arrivano sempre, in ogni modalità. Le ore di silenzio sono disattivate di default, così nessuno perde un avviso di iper notturno senza averlo deciso.
+- **Frequenza avvisi.** Ogni quanto lo stesso avviso può ripetersi. Ogni 15 minuti di default. Le ipo gravi si ripetono sempre ogni 5. Una bassa o un'alta che dura segue i promemoria del punto successivo.
+- **Finché dura una bassa o un'alta.** Ogni bassa o alta è una sola notifica che si aggiorna da sé. **Ricordamelo finché resta bassa** e **Ricordamelo finché resta alta** suonano di nuovo all'intervallo che scegli, finché resti chiaramente fuori dai limiti e il valore non sta rientrando. Dulce può anche avvisarti di nuovo se una bassa continua a scendere o un'alta continua a salire.
+- **Posticipa avvisi.** Se sai che resterai alto per un po' (dopo un pasto, per esempio), metti in pausa gli avvisi da 30 minuti a 12 ore. Le ipo gravi arrivano comunque, a meno che tu non attivi **Silenzia anche le ipo gravi** per quella pausa. In quel caso Dulce ti chiede conferma, e chi ti segue riceve comunque i suoi avvisi. Puoi posticipare anche direttamente dalla notifica.
+- **Suoni.** Scegli un suono per la glicemia bassa e uno per quella alta. Anche la molto alta e i dati assenti hanno il loro. L'elenco comprende Predefinito, Delicato, Rintocco, Squillo, Impulso, Segnale, Allarme, Sirena e Silenzioso, le versioni classiche di alcuni e **Il tuo suono** per un tuo file audio (fino a 30 secondi). Suoni diversi ti dicono cosa succede senza guardare il telefono.
 
 <AppCta title="Imposta i tuoi avvisi in Dulce" />
 

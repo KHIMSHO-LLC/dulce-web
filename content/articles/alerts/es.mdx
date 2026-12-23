@@ -14,23 +14,26 @@ Todo está en Dulce, en **Ajustes → Alertas**. Durante la configuración inici
 | --- | --- | --- |
 | Alerta de hipoglucemia | Te avisa cuando la glucosa baja de tu umbral (entre 55 y 400 mg/dL) | 70 mg/dL |
 | Alerta de hiperglucemia | Te avisa cuando la glucosa sube de tu umbral (entre 80 y 500 mg/dL) | 180 mg/dL |
-| Alertas de baja crítica | Aviso ante una bajada grave (55 mg/dL o menos) que ignora las horas tranquilas, las pausas y el modo silencio | Activado |
+| Alerta de muy alta | Una alerta más cuando una subida llega a un segundo nivel que tú eliges, con su propio sonido y recordatorio | Desactivado |
+| Alertas de baja crítica | Aviso ante una bajada grave (55 mg/dL o menos) que atraviesa las horas tranquilas, el modo silencio y las pausas, salvo que decidas silenciar también las bajadas graves en una pausa | Activado |
 | Cambio rápido | Te avisa cuando la glucosa sube o baja muy deprisa | Activado |
 | Predicción de baja | Te avisa cuando vas camino de una bajada | Desactivado |
+| Alerta sin datos | Una alerta cuando no llega una lectura nueva durante un tiempo | Activado, a los 20 minutos |
 
-### Baja crítica: la que Dulce nunca retiene
+### Baja crítica: la que se abre paso
 
-Es el único aviso que atraviesa las horas tranquilas y las pausas de Dulce, y el único que suena con el iPhone en silencio o en No molestar. Siempre usa el sonido **Alarma** y se repite cada 5 minutos mientras sigas por debajo. Puedes desactivarlo, pero Dulce te pedirá confirmación: es el aviso que más importa de noche.
+Atraviesa las horas tranquilas de Dulce en cualquier modo y también una pausa normal. De serie es además el único aviso que suena con el iPhone en silencio o en No molestar. La única excepción la decides tú: el interruptor **Silenciar también las bajadas graves** al posponer los avisos, que solo vale para esa pausa. Siempre usa el sonido **Alarma** y se repite cada 5 minutos mientras sigas por debajo, hasta que toques **Ya lo estoy tratando**, que lo calla 30 minutos. Puedes desactivarlo, pero Dulce te pedirá confirmación: es el aviso que más importa de noche.
 
 ### Oír los avisos de noche
 
-El aviso de baja crítica es una **alerta crítica** de iOS: suena aunque el iPhone esté en silencio, en No molestar o en una Concentración como Dormir. La primera vez, iOS te pregunta si Dulce puede enviar alertas críticas. Si dijiste que no, activa **Alertas críticas** en la app Ajustes del iPhone → Notificaciones → Dulce. Si prefieres que siga el modo silencio, desactiva **Sonar en silencio y en No molestar** en Dulce, en Ajustes → Avisos.
+El aviso de baja crítica es una **alerta crítica** de iOS: suena aunque el iPhone esté en silencio, en No molestar o en una Concentración como Dormir. La primera vez, iOS te pregunta si Dulce puede enviar alertas críticas. Si dijiste que no, activa **Alertas críticas** en la app Ajustes del iPhone → Notificaciones → Dulce. Si prefieres que siga el modo silencio, desactiva **Sonar en silencio y en No molestar** en Dulce, en Ajustes → Alertas.
 
 Por qué es tan fácil no enterarse de una bajada mientras duermes, y qué ayuda a evitarla, lo explicamos en nuestra guía sobre la <ArticleLink to="night-lows">hipoglucemia nocturna</ArticleLink>.
 
-Los demás avisos (bajada, subida, cambio rápido y predicción de baja) son notificaciones normales del iPhone, así que es el iPhone el que decide si suenan. Con el interruptor en silencio, o con un modo de Concentración como Dormir que no permite Dulce, llegan sin sonido. Para oír de noche una bajada por encima de 55:
+Los demás avisos empiezan como notificaciones normales del iPhone, así que es el iPhone el que decide si suenan. Con el interruptor en silencio, o con un modo de Concentración como Dormir que no permite Dulce, llegan sin sonido. Para oír de noche una bajada por encima de 55:
 
-- Deja el modo silencio desactivado y el volumen del timbre alto.
+- Activa **Glucosa baja** en **Sonar en silencio y en concentración**, dentro de Ajustes → Alertas de Dulce. Necesita el mismo permiso de alertas críticas de iOS. Glucosa alta también tiene ahí su interruptor, y lo mismo la muy alta, el cambio rápido y la alerta sin datos si las tienes activadas. La predicción de baja no lo tiene. Las horas tranquilas y las pausas de Dulce siguen reteniendo estos avisos.
+- O deja el modo silencio desactivado y el volumen del timbre alto.
 - Si usas Dormir o No molestar, añade Dulce a sus apps permitidas (Ajustes → Concentración).
 - Mantén también activadas las alarmas de la app de tu sensor.
 
@@ -40,10 +43,11 @@ Mira el ritmo al que está bajando tu glucosa en los últimos minutos y te avisa
 
 ## Que no te agoten las alarmas
 
-- **Horas tranquilas.** Elige una franja (por ejemplo, de 23:00 a 7:00) en la que se silencian los avisos que no son críticos. La baja crítica sigue llegando. Viene desactivado, para que nadie se quede sin un aviso de hiperglucemia nocturna sin haberlo decidido.
-- **Frecuencia de avisos.** Cada cuánto puede repetirse el mismo aviso si sigues fuera de rango. Por defecto, cada 15 minutos. Las bajadas graves se repiten siempre cada 5.
-- **Posponer avisos.** Si sabes que vas a estar alto un rato (después de una comida, por ejemplo), pausa los avisos unos minutos u horas. Las bajadas graves siguen llegando. También puedes posponer directamente desde la notificación.
-- **Sonidos.** Elige un sonido para la glucosa baja y otro para la alta: Predeterminado, Suave, Campanilla, Pulso, Alarma o Silencio. Tener dos distintos te dice qué pasa sin mirar el móvil.
+- **Horas tranquilas.** Elige la franja (por ejemplo, de 23:00 a 7:00), los días y qué pasa con los avisos que no son críticos. **Retener alertas** los deja en silencio y, si al terminar sigues bajo o alto, te manda una alerta. **Entregar en silencio** hace que lleguen sin sonido ni banner. **Pausar alertas** no manda nada, tampoco después. La baja crítica sigue llegando en todos los modos. Vienen desactivadas, para que nadie se quede sin un aviso de hiperglucemia nocturna sin haberlo decidido.
+- **Frecuencia de avisos.** Cada cuánto puede repetirse el mismo aviso. Por defecto, cada 15 minutos. Las bajadas graves se repiten siempre cada 5. Una baja o una alta que se alarga sigue los recordatorios del punto siguiente.
+- **Mientras dure una baja o alta.** Cada baja o alta es una sola notificación que se va actualizando. **Recordarme mientras siga baja** y **Recordarme mientras siga alta** vuelven a sonar con el intervalo que elijas mientras sigas claramente fuera de rango y sin recuperarte. Dulce también puede avisarte de nuevo si una baja sigue bajando o una alta sigue subiendo.
+- **Posponer avisos.** Si sabes que vas a estar alto un rato (después de una comida, por ejemplo), pausa los avisos entre 30 minutos y 12 horas. Las bajadas graves siguen llegando, salvo que actives **Silenciar también las bajadas graves** para esa pausa. En ese caso Dulce te pide confirmación, y quienes te siguen reciben igualmente sus avisos. También puedes posponer directamente desde la notificación.
+- **Sonidos.** Elige un sonido para la glucosa baja y otro para la alta. La muy alta y la alerta sin datos también tienen el suyo. En la lista están Predeterminado, Suave, Campanilla, Timbre, Pulso, Baliza, Alarma, Sirena y Silencio, versiones clásicas de algunos y **Tu sonido**, para usar un archivo de audio tuyo (hasta 30 segundos). Tener sonidos distintos te dice qué pasa sin mirar el móvil.
 
 <AppCta title="Configura tus alarmas en Dulce" />
 

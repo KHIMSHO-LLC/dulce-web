@@ -15,10 +15,10 @@ Dulce maakt verbinding met je LibreLinkUp-account, haalt elke nieuwe meting op e
 Download Dulce op je iPhone en log in met het e-mailadres en wachtwoord van **LibreLinkUp** (niet die van LibreLink).
 </Step>
 <Step title="Zet Apple Watch aan in Dulce">
-Open **Instellingen** in Dulce en zet **Apple Watch** aan. Dat is een functie van Dulce Pro, die je 14 dagen gratis kunt proberen.
+Ga in Dulce naar **Instellingen > Toegangsscherm en horloge**, tik rechtsboven op het tandwiel (**Opties**) en zet **Apple Watch** aan. Dat is een functie van Dulce Pro, die je 14 dagen gratis kunt proberen.
 </Step>
 <Step title="Controleer of de app op je horloge staat">
-Open op je iPhone de **Watch**-app, scrol naar **Beschikbare apps** en tik op **Installeer** naast Dulce als de app niet vanzelf is geïnstalleerd.
+Open op je iPhone de **Watch**-app, scrol naar **Beschikbare apps** en tik op **Installeer** naast Dulce als de app niet vanzelf is geïnstalleerd. De horloge-app werkt vanaf watchOS 10.
 </Step>
 <Step title="Voeg de complicatie toe">
 Houd je wijzerplaat ingedrukt, tik op **Wijzig**, veeg naar de complicaties, kies een plek en kies **Dulce**.
@@ -37,17 +37,19 @@ Tik op de complicatie en de horloge-app van Dulce opent: het grote getal, de tre
 
 ## En alarmen op het horloge?
 
-Alarmen komen van je iPhone. Draag je je Apple Watch en is je iPhone vergrendeld, dan stuurt iOS de melding naar het horloge en voel je een tik op je pols. Gebruik je je iPhone, dan gaat het alarm daar af. Je krijgt één alarm op de juiste plek, niet twee. Alles wat je kunt instellen staat in de <ArticleLink to="alerts">gids over alarmen</ArticleLink> (in het Engels).
+Alarmen komen van je iPhone. Draag je je Apple Watch en is je iPhone vergrendeld, dan stuurt iOS de melding naar het horloge en voel je een tik op je pols. Gebruik je je iPhone, dan gaat het alarm daar af. Je krijgt één alarm op de juiste plek, niet twee. Alles wat je kunt instellen staat in de <ArticleLink to="alerts">gids over alarmen</ArticleLink>.
 
 ## Waarom metingen op het horloge soms bevriezen
 
 watchOS beperkt hoe vaak per dag een app zijn complicatie mag verversen, om de batterij te sparen. Apps die erop rekenen dat de iPhone elke meting naar het horloge "duwt", hebben dat budget binnen een paar uur op, en dan verandert de wijzerplaat niet meer.
 
-Dulce rekent daar niet alleen op: de server van Dulce stuurt elke minuut de laatste meting rechtstreeks naar het horloge, ook als je iPhone vergrendeld is, en het horloge bewaart die zodra hij binnenkomt. Zie je toch een getal dat niet verandert, controleer dan:
+Dulce rekent daar niet alleen op: de server van Dulce stuurt de laatste meting rechtstreeks naar het horloge, ook als je iPhone vergrendeld is, en het horloge bewaart die zodra hij binnenkomt. Zie je toch een getal dat niet verandert, controleer dan:
 
 - **De sensortelefoon heeft internet.** Kan de Libre-app geen metingen uploaden, dan krijgen LibreLinkUp en Dulce niets nieuws. De <ArticleLink to="librelinkup-not-working">gids als LibreLinkUp geen gegevens toont</ArticleLink> behandelt elke oorzaak.
 - **Het horloge heeft verbinding** met je iPhone via Bluetooth of met wifi.
 - **De energiebesparingsmodus op het horloge staat uit**, want die stopt updates op de achtergrond.
+
+Komt er zo'n 20 minuten geen nieuwe meting binnen, dan toont het horloge het oude getal niet meer. In de Dulce-app op je horloge staat dan **Geen gegevens sinds 14:05**, met de echte tijd.
 
 <Callout type="warning">
 Kijk altijd naar de tijd van de laatste meting voordat je een beslissing neemt. Twijfel je, controleer dan met de app van je sensor of een vingerprik.

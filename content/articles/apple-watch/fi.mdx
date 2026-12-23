@@ -15,10 +15,10 @@ Dulce yhdistää LibreLinkUp-tiliisi, hakee jokaisen uuden lukeman ja lähettä�
 Lataa Dulce iPhoneesi ja kirjaudu **LibreLinkUp**-sähköpostillasi ja -salasanallasi (ei LibreLink-tunnuksillasi).
 </Step>
 <Step title="Ota Apple Watch käyttöön Dulcessa">
-Avaa Dulcessa **Asetukset** ja ota **Apple Watch** käyttöön. Se kuuluu Dulce Prohon, jota voit kokeilla 14 päivää ilmaiseksi.
+Siirry Dulcessa kohtaan **Asetukset > Lukitusnäyttö ja kello**, napauta oikean yläkulman ratasta (**Asetukset**) ja ota **Apple Watch** käyttöön. Se kuuluu Dulce Prohon, jota voit kokeilla 14 päivää ilmaiseksi.
 </Step>
 <Step title="Tarkista, että sovellus on kellossa">
-Avaa iPhonessa **Watch**-appi, vieritä kohtaan **Saatavilla olevat apit** ja napauta Dulcen vieressä **Asenna**, jos se ei asentunut itsestään.
+Avaa iPhonessa **Watch**-appi, vieritä kohtaan **Saatavilla olevat apit** ja napauta Dulcen vieressä **Asenna**, jos se ei asentunut itsestään. Kellosovellus vaatii watchOS 10:n tai uudemman.
 </Step>
 <Step title="Lisää komplikaatio">
 Paina kellotaulua pitkään, napauta **Muokkaa**, pyyhkäise komplikaatioihin, valitse paikka ja valitse **Dulce**.
@@ -37,17 +37,19 @@ Komplikaatiota napauttamalla avautuu Dulcen kellosovellus: iso luku, trendinuoli
 
 ## Entä hälytykset kellossa?
 
-Hälytykset tulevat iPhonesta. Kun Apple Watch on ranteessa ja iPhone lukittuna, iOS ohjaa ilmoituksen kelloon, ja se napauttaa rannettasi. Jos käytät iPhonea, hälytys soi siinä. Saat yhden hälytyksen oikeaan paikkaan, et kahta. Kaikki asetukset löytyvät <ArticleLink to="alerts">hälytysten oppaasta</ArticleLink> (englanniksi).
+Hälytykset tulevat iPhonesta. Kun Apple Watch on ranteessa ja iPhone lukittuna, iOS ohjaa ilmoituksen kelloon, ja se napauttaa rannettasi. Jos käytät iPhonea, hälytys soi siinä. Saat yhden hälytyksen oikeaan paikkaan, et kahta. Kaikki asetukset löytyvät <ArticleLink to="alerts">hälytysten oppaasta</ArticleLink>.
 
 ## Miksi kellon lukema joskus jäätyy
 
 watchOS rajoittaa akun säästämiseksi, kuinka monta kertaa päivässä sovellus saa päivittää komplikaatiotaan. Sovellukset, jotka nojaavat siihen, että iPhone ”työntää” jokaisen lukeman kelloon, kuluttavat tämän kiintiön muutamassa tunnissa, ja kellotaulu lakkaa muuttumasta.
 
-Dulce ei nojaa pelkästään siihen: sen palvelin lähettää viimeisimmän lukeman suoraan kelloon joka minuutti, myös kun iPhone on lukittuna, ja kello tallentaa sen heti kun se saapuu. Jos näet silti luvun, joka ei muutu, tarkista:
+Dulce ei nojaa pelkästään siihen: sen palvelin lähettää viimeisimmän lukeman suoraan kelloon, myös kun iPhone on lukittuna, ja kello tallentaa sen heti kun se saapuu. Jos näet silti luvun, joka ei muutu, tarkista:
 
 - **Sensoripuhelimella on internet.** Jos Libre-sovellus ei pysty lataamaan lukemia, LibreLinkUp eikä Dulce saa mitään uutta. <ArticleLink to="librelinkup-not-working">Opas, kun LibreLinkUp ei näytä tietoja</ArticleLink> käy läpi kaikki syyt.
 - **Kello on yhteydessä** iPhoneen Bluetoothilla tai Wi-Fiin.
 - **Kellon virransäästötila on pois päältä**, koska se katkaisee taustapäivitykset.
+
+Jos uutta lukemaa ei tule noin 20 minuuttiin, kello ei enää näytä vanhaa lukua. Dulcen kellosovelluksessa lukee silloin **Ei tietoja klo 14:05 jälkeen**, oikealla kellonajalla.
 
 <Callout type="warning">
 Tarkista aina viimeisimmän lukeman aika ennen kuin teet päätöksiä. Jos olet epävarma, varmista sensorisi sovelluksesta tai sormenpäämittauksella.

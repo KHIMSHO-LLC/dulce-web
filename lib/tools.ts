@@ -155,8 +155,8 @@ type ToolCopy = { title: string; description: string };
 export const TOOL_COPY: Record<ToolPath, Record<AppLocale, ToolCopy>> = {
   "/tools/glucose-converter": {
     es: {
-      title: "Conversor de mg/dL a mmol/L: fórmula y tabla de glucosa",
-      description: "Para pasar de mg/dL a mmol/L, divide entre 18; de mmol/L a mg/dL, multiplica por 18. Conversor al instante y tabla de glucosa de 40 a 400 mg/dL y de 2 a 25 mmol/L.",
+      title: "Cambio de mg/dL a mmol/L y al revés: conversor y tabla",
+      description: "Cambia de mg/dL a mmol/L dividiendo entre 18, y de mmol/L a mg/dL multiplicando por 18. Ejemplo: 180 mg/dL son 10 mmol/L. Conversor y tabla de glucosa.",
     },
     en: {
       title: "mg/dL to mmol/L converter, formula and blood sugar chart",
@@ -175,8 +175,8 @@ export const TOOL_COPY: Record<ToolPath, Record<AppLocale, ToolCopy>> = {
       description: "Da mg/dL a mmol/L dividi per 18; da mmol/L a mg/dL moltiplica per 18. Convertitore immediato e tabella da 40 a 400 mg/dL e da 2 a 25 mmol/L, con i target.",
     },
     fi: {
-      title: "mg/dL mmol/l-muunnin: kaava ja verensokeritaulukko",
-      description: "Muunna mg/dL mmol/l-arvoksi jakamalla 18:lla ja mmol/l mg/dL-arvoksi kertomalla 18:lla. Pikamuunnin ja taulukko 40–400 mg/dL ja 2–25 mmol/l.",
+      title: "Verensokerin muuntotaulukko: mg/dL ja mmol/l",
+      description: "Verensokerin muuntotaulukko mg/dL ja mmol/l: jaa 18:lla tai kerro 18:lla. Esimerkiksi 180 mg/dL on 10 mmol/l. Pikamuunnin ja koko taulukko.",
     },
     nl: {
       title: "mg/dL naar mmol/L omrekenen: formule en bloedsuikertabel",
@@ -191,8 +191,8 @@ export const TOOL_COPY: Record<ToolPath, Record<AppLocale, ToolCopy>> = {
       description: "Från mg/dL till mmol/L delar du med 18, från mmol/L till mg/dL multiplicerar du med 18. Direkt omvandlare och tabell från 40 till 400 mg/dL och 2 till 25 mmol/L.",
     },
     ru: {
-      title: "Перевод мг/дл в ммоль/л: формула и таблица глюкозы",
-      description: "Чтобы перевести мг/дл в ммоль/л, разделите на 18; ммоль/л в мг/дл, умножьте на 18. Мгновенный конвертер и таблица от 40 до 400 мг/дл и от 2 до 25 ммоль/л.",
+      title: "Перевод мг/дл в ммоль/л: таблица сахара и конвертер",
+      description: "Как перевести mg/dl в ммоль/л: разделите на 18. Например, 180 мг/дл это 10 ммоль/л. Конвертер и таблица перевода сахара крови в обе стороны.",
     },
   },
   "/tools/a1c-calculator": {
@@ -217,7 +217,7 @@ export const TOOL_COPY: Record<ToolPath, Record<AppLocale, ToolCopy>> = {
       description: "Glicemia media stimata (mg/dL) = 28,7 × HbA1c − 46,7. Converti la HbA1c in glicemia media e mmol/mol, calcola il GMI dal sensore, tabella dal 4% al 14%.",
     },
     fi: {
-      title: "HbA1c-muuntotaulukko ja laskuri: keskiglukoosi ja GMI",
+      title: "HbA1c-laskuri ja muuntotaulukko: keskiverensokeri",
       description: "Arvioitu keskiglukoosi (mg/dL) = 28,7 × HbA1c − 46,7. Muunna HbA1c keskiglukoosiksi ja mmol/mol-arvoksi, laske GMI sensorista, taulukko 4–14 %.",
     },
     nl: {
@@ -225,7 +225,7 @@ export const TOOL_COPY: Record<ToolPath, Record<AppLocale, ToolCopy>> = {
       description: "Geschatte gemiddelde glucose (mg/dL) = 28,7 × HbA1c − 46,7. Reken HbA1c om naar gemiddelde glucose en mmol/mol, bereken de GMI, tabel van 4 tot 14%.",
     },
     nb: {
-      title: "HbA1c-omregningstabell og kalkulator: snittglukose og GMI",
+      title: "HbA1c-kalkulator: gjennomsnittlig blodsukker og tabell",
       description: "Anslått gjennomsnittlig glukose (mg/dL) = 28,7 × HbA1c − 46,7. Regn om HbA1c til snittglukose og mmol/mol, finn GMI fra sensoren, tabell fra 4 til 14 %.",
     },
     sv: {
@@ -347,16 +347,16 @@ export const TOOL_COPY: Record<ToolPath, Record<AppLocale, ToolCopy>> = {
       description: "GMI (%) = 3,31 + 0,02392 × keskiglukoosi mg/dL (Bergenstal 2018). Laske GMI sensorisi keskiarvosta, yksikössä mmol/l tai mg/dL, ja katso koko taulukko.",
     },
     nl: {
-      title: "GMI berekenen: glucosemanagementindicator uit je sensor",
-      description: "GMI (%) = 3,31 + 0,02392 × gemiddelde glucose in mg/dL (Bergenstal 2018). Bereken je GMI uit het gemiddelde van je sensor, in mmol/L of mg/dL, met tabel.",
+      title: "GMI-waarde: wat is GMI? Berekenen met tabel",
+      description: "Wat is GMI bij diabetes? Een waarde uit de gemiddelde glucose van je sensor, niet de HbA1c uit het lab. Bereken je GMI-waarde en bekijk de tabel.",
     },
     nb: {
       title: "GMI-kalkulator: glukosestyringsindikator fra sensoren",
       description: "GMI (%) = 3,31 + 0,02392 × gjennomsnittlig glukose i mg/dL (Bergenstal 2018). Regn ut GMI fra sensorens snitt, i mmol/L eller mg/dL, med full tabell.",
     },
     sv: {
-      title: "GMI-kalkylator: glukoskontrollindikator från sensorn",
-      description: "GMI (%) = 3,31 + 0,02392 × medelglukos i mg/dL (Bergenstal 2018). Räkna ut GMI från sensorns medelvärde, i mmol/L eller mg/dL, med en fullständig tabell.",
+      title: "GMI-värde: vad är GMI? Kalkylator och tabell",
+      description: "Vad är GMI vid diabetes? Ett värde räknat från sensorns medelglukos, inte HbA1c från labbet. Räkna ut ditt GMI-värde och jämför i tabellen.",
     },
     ru: {
       title: "Калькулятор GMI: индикатор управления глюкозой",
@@ -474,7 +474,7 @@ export const TOOLS: readonly Tool[] = [
     path: "/tools/glucose-converter",
     name: "glucose-converter",
     dateModified: "2026-10-30",
-    guides: ["blood-sugar-levels", "alerts", "night-lows", "child-glucose", "family-sharing", "dexcom", "medtronic-carelink", "nightscout", "dexcom-follow-alternative", "glucose-apps-compared", "xdrip-iphone", "camaps-fx", "diabetes-at-school", "older-adults-cgm", "pet-glucose", "follow-several-people", "dexcom-g7"],
+    guides: ["blood-sugar-levels", "alerts", "night-lows", "child-glucose", "family-sharing", "dexcom", "medtronic-carelink", "nightscout", "dexcom-follow-alternative", "glucose-apps-compared", "xdrip-iphone", "camaps-fx", "diabetes-at-school", "older-adults-cgm", "pet-glucose", "follow-several-people", "dexcom-g7", "eversense", "medtrum"],
   },
   {
     path: "/tools/a1c-calculator",
@@ -486,19 +486,19 @@ export const TOOLS: readonly Tool[] = [
     path: "/tools/sensor-end-date",
     name: "sensor-end-date",
     dateModified: "2026-10-23",
-    guides: ["librelinkup-not-working", "libre-signal-loss", "apple-watch", "apple-watch-glucose", "lock-screen", "widgets", "diabetes-at-work", "carplay", "garmin-watch", "garmin-watch-face", "glucose-on-computer", "wear-os-glucose", "android-glucose-widget", "libre-3-plus"],
+    guides: ["librelinkup-not-working", "libre-signal-loss", "apple-watch", "apple-watch-glucose", "lock-screen", "widgets", "diabetes-at-work", "carplay", "garmin-watch", "garmin-watch-face", "glucose-on-computer", "wear-os-glucose", "android-glucose-widget", "libre-3-plus", "amazfit-glucose", "standby-night-glucose", "libre-2-plus", "dexcom-not-working", "glucose-on-tv"],
   },
   {
     path: "/tools/time-in-range-calculator",
     name: "time-in-range-calculator",
     dateModified: "2026-11-07",
-    guides: ["time-in-range", "trends", "blood-sugar-levels", "hba1c", "night-lows", "type-2-cgm", "newly-diagnosed", "garmin-workouts"],
+    guides: ["time-in-range", "trends", "blood-sugar-levels", "hba1c", "night-lows", "type-2-cgm", "newly-diagnosed", "garmin-workouts", "glucose-report-for-doctor"],
   },
   {
     path: "/tools/gmi-calculator",
     name: "gmi-calculator",
     dateModified: "2026-11-07",
-    guides: ["hba1c", "trends", "time-in-range", "libreview", "type-2-cgm", "lada-diabetes"],
+    guides: ["hba1c", "trends", "time-in-range", "libreview", "type-2-cgm", "lada-diabetes", "glucose-report-for-doctor"],
   },
   {
     // Not a calculator: a glossary (content/tools/cgm-glossary, `<Term>` blocks, DefinedTermSet JSON-LD).

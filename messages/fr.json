@@ -177,7 +177,7 @@
       },
       "sensors": {
         "title": "FreeStyle Libre, Dexcom, Medtronic et Nightscout",
-        "body": "Connecte LibreLinkUp, Dexcom Share, Medtronic CareLink ou ton propre site Nightscout.",
+        "body": "Connecte LibreLinkUp, Dexcom Share, Medtronic CareLink ou ton propre site Nightscout. Medtrum, Eversense, LinX et twiist fonctionnent aussi.",
         "link": "Comment le configurer"
       },
       "privacy": {
@@ -246,12 +246,16 @@
           "a": "Le téléchargement est gratuit et inclut l'essentiel. Les fonctions Pro (Apple Watch, partage en famille et plus) ont un essai gratuit de 14 jours."
         },
         {
-          "q": "Dulce fonctionne-t-il avec les montres Garmin ?",
-          "a": "Oui. Dulce propose une app montre, un cadran et un champ de données pour le sport sur les montres Garmin avec Connect IQ 3.1 ou plus récent, associés avec un code dans Réglages › Montre Garmin. Cela fait partie de Dulce Pro et demande ton téléphone à proximité."
+          "q": "Dulce fonctionne-t-il avec les montres Garmin ou Amazfit ?",
+          "a": "Oui. Dulce propose une app montre, un cadran et un champ de données pour le sport sur les montres Garmin avec Connect IQ 3.1 ou plus récent, et une app pour les montres Amazfit rondes avec Zepp OS 3 ou plus récent. Tu associes la montre avec un code dans Réglages › Montre Garmin ou Amazfit. Cela fait partie de Dulce Pro et demande ton téléphone à proximité."
+        },
+        {
+          "q": "Puis-je voir ma glycémie sur la télé ou l'ordinateur ?",
+          "a": "Oui, avec Dulce Pro. Ouvre dulceglucosa.com/tv dans le navigateur de la télé et associe-la avec un code depuis l'app Dulce de ton téléphone. Sur Mac ou PC, l'extension Chrome affiche ta glycémie dans la barre du navigateur."
         },
         {
           "q": "Quels capteurs sont compatibles ?",
-          "a": "FreeStyle Libre 2 et Libre 3 via LibreLinkUp, Dexcom G6, G7 et ONE+ via Dexcom Share, Medtronic Simplera, Guardian, Instinct et MiniMed 780G via CareLink, et tout capteur qui envoie ses données sur ton propre site Nightscout."
+          "a": "FreeStyle Libre 2 et Libre 3 via LibreLinkUp, Dexcom G6, G7 et ONE+ via Dexcom Share, Medtronic Simplera, Guardian, Instinct et MiniMed 780G via CareLink, et tout capteur qui envoie ses données sur ton propre site Nightscout. Connexions plus récentes : Medtrum TouchCare Nano, Eversense 365 et E3, LinX et twiist, chacune avec un compte à part, abonné ou second compte."
         },
         {
           "q": "Pourquoi mon identifiant LibreLink ne fonctionne-t-il pas ?",
@@ -611,8 +615,8 @@
       },
       {
         "id": "garmin",
-        "title": "Montres Garmin",
-        "body": "Ta glycémie sur une montre Garmin : app montre, aperçu, cadran et un champ de données pour le sport."
+        "title": "Montres Garmin et Amazfit",
+        "body": "Ta glycémie sur une montre Garmin : app montre, aperçu, cadran et un champ de données pour le sport. Sur les montres Amazfit rondes, une app avec ta valeur et une courbe."
       },
       {
         "id": "carPlay",
@@ -821,7 +825,7 @@
       },
       {
         "q": "De quoi ai-je besoin pour commencer ?",
-        "a": "Un iPhone sous iOS 17 ou plus récent ou un téléphone Android sous Android 9 ou plus récent, et un capteur pris en charge, partagé par son propre service : FreeStyle Libre, Dexcom, Medtronic ou ton site Nightscout. Les abonnés n'ont besoin que d'un téléphone et de l'app gratuite."
+        "a": "Un iPhone sous iOS 17 ou plus récent ou un téléphone Android sous Android 9 ou plus récent, et un capteur pris en charge, partagé par son propre service : FreeStyle Libre, Dexcom, Medtronic, Medtrum, Eversense, LinX, twiist ou ton site Nightscout. Les abonnés n'ont besoin que d'un téléphone et de l'app gratuite."
       },
       {
         "q": "Ça marche sans téléphone près du capteur ?",
@@ -855,7 +859,7 @@
   "sensors": {
     "nav": "Capteurs",
     "title": "Capteurs pour Dulce : Libre, Dexcom, Medtronic et Nightscout",
-    "description": "Quels capteurs marchent avec Dulce, comment chacun se connecte et la fréquence des valeurs : FreeStyle Libre, Dexcom, Medtronic CareLink et Nightscout.",
+    "description": "Quels capteurs marchent avec Dulce, comment ils se connectent et la fréquence des valeurs : Libre, Dexcom, Medtronic, Medtrum, Eversense et Nightscout.",
     "headline": "Compatible avec ton capteur.",
     "lead": "Dulce ne parle pas au capteur. Il lit les mesures que l'app de ton capteur partage déjà : ton capteur, son app et ses alarmes continuent de fonctionner exactement comme avant. Trouve le tien et suis les étapes.",
     "strip": {
@@ -952,6 +956,102 @@
         "note": "La connexion passe par CareLink, que Medtronic peut modifier à tout moment."
       },
       {
+        "id": "medtrum",
+        "name": "Medtrum",
+        "models": "TouchCare Nano",
+        "via": "EasyView, avec un compte abonné",
+        "need": "Un compte abonné Medtrum (EasyFollow), pas celui de la personne qui porte le capteur",
+        "cadence": "Environ toutes les 2 minutes",
+        "intro": "Dulce lit les mesures dans EasyView, le service en ligne de Medtrum, avec un compte abonné. Avec une pompe Medtrum, le dernier bolus et l'insuline active indiqués par la pompe peuvent aussi apparaître dans Dulce.",
+        "steps": [
+          {
+            "title": "Invite un abonné",
+            "body": "Dans l'app Medtrum de la personne qui porte le capteur, invite un abonné par e-mail. Ça peut être une deuxième adresse à toi."
+          },
+          {
+            "title": "Crée le compte abonné",
+            "body": "Accepte l'invitation et crée le compte abonné (EasyFollow) avec cet e-mail."
+          },
+          {
+            "title": "Connecte-toi à Dulce",
+            "body": "Dans Dulce, choisis Medtrum et le serveur EasyView (Europe ou France), puis connecte-toi avec le compte abonné. Le compte de la personne qui porte le capteur ne fonctionne pas."
+          }
+        ],
+        "note": "La connexion passe par EasyView, que Medtrum peut modifier à tout moment. Le serveur de Dulce garde une copie chiffrée du mot de passe abonné pour lire EasyView quand Dulce est fermé."
+      },
+      {
+        "id": "eversense",
+        "name": "Eversense",
+        "models": "Eversense 365 et E3",
+        "via": "Eversense NOW, avec un compte abonné",
+        "need": "Un compte Eversense NOW avec une deuxième adresse e-mail, invitée dans My Circle",
+        "cadence": "Toutes les 5 minutes",
+        "intro": "Dulce lit les mesures dans Eversense NOW, l'app d'Eversense pour la famille et les proches. Tu te connectes avec un compte abonné, pas avec le compte Eversense de la personne qui porte le capteur.",
+        "steps": [
+          {
+            "title": "Invite une deuxième adresse",
+            "body": "Dans l'app Eversense de la personne qui porte le capteur, va dans Menu › Share My Data › My Circle et invite une deuxième adresse e-mail, différente de la sienne."
+          },
+          {
+            "title": "Crée le compte Eversense NOW",
+            "body": "Avec cet e-mail, installe Eversense NOW, accepte l'invitation et crée le compte."
+          },
+          {
+            "title": "Connecte-toi à Dulce",
+            "body": "Dans Dulce, choisis Eversense, indique où le compte a été créé (États-Unis ou Hors États-Unis) et connecte-toi avec le compte Eversense NOW."
+          }
+        ],
+        "note": "La connexion passe par Eversense NOW, que Senseonics peut modifier à tout moment. Le serveur de Dulce garde une copie chiffrée du mot de passe Eversense NOW pour lire Eversense quand Dulce est fermé."
+      },
+      {
+        "id": "linx",
+        "name": "LinX",
+        "models": "LinX (AiDEX X)",
+        "via": "Le cloud LinX, avec un second compte LinX",
+        "need": "Un second compte LinX, réservé à Dulce",
+        "cadence": "Aussi souvent que l'app LinX envoie des mesures",
+        "intro": "Dulce lit les mesures via un second compte LinX avec lequel la personne qui porte le capteur partage. N'utilise pas son propre compte : LinX n'autorise qu'une connexion par compte. Son app LinX serait déconnectée et le capteur n'enverrait plus de mesures.",
+        "steps": [
+          {
+            "title": "Crée un second compte LinX",
+            "body": "Crée-le uniquement pour Dulce, avec une autre adresse e-mail. Ne l'utilise nulle part ailleurs."
+          },
+          {
+            "title": "Partage avec ce compte",
+            "body": "Dans l'app LinX de la personne qui porte le capteur, partage les mesures avec le second compte (Share / Follow)."
+          },
+          {
+            "title": "Connecte-toi à Dulce",
+            "body": "Dans Dulce, choisis LinX et connecte-toi avec le second compte."
+          }
+        ],
+        "note": "La connexion passe par le cloud LinX, que Microtech peut modifier à tout moment. Le serveur de Dulce garde l'accès LinX chiffré pour lire LinX quand Dulce est fermé."
+      },
+      {
+        "id": "twiist",
+        "name": "twiist",
+        "models": "Système twiist",
+        "via": "twiist insiight, avec un compte abonné",
+        "need": "Un compte abonné twiist, pas ton propre compte twiist",
+        "cadence": "Aussi souvent que l'app twiist envoie des mesures",
+        "intro": "Dulce lit les mesures de twiist avec un compte abonné, celui qu'utilise l'app twiist insiight.",
+        "steps": [
+          {
+            "title": "Invite un abonné",
+            "body": "Connecte-toi sur mytwiistportal.com, va dans la gestion des abonnés et invite une deuxième adresse e-mail à toi comme abonné."
+          },
+          {
+            "title": "Accepte l'invitation",
+            "body": "Accepte-la depuis cette adresse et choisis un mot de passe. Ça se fait dans l'app twiist insiight."
+          },
+          {
+            "title": "Connecte-toi à Dulce",
+            "body": "Dans Dulce, choisis twiist et connecte-toi avec l'e-mail d'abonné et son mot de passe."
+          }
+        ],
+        "note": "La connexion passe par le service abonnés de twiist, qui peut changer à tout moment. Le serveur de Dulce garde une copie chiffrée du mot de passe abonné pour lire twiist quand Dulce est fermé."
+      },
+      {
         "id": "nightscout",
         "name": "Nightscout",
         "models": "Ton propre site Nightscout, avec n'importe quel uploader",
@@ -986,7 +1086,7 @@
       },
       {
         "q": "Dulce est-il fait par Abbott, Dexcom ou Medtronic ?",
-        "a": "Non. Dulce est une app indépendante, sans lien avec Abbott, Dexcom ou Medtronic et non approuvée par eux. Les noms de produits servent seulement à expliquer comment se connecter."
+        "a": "Non. Dulce est une app indépendante, sans lien avec Abbott, Dexcom, Medtronic ou un autre fabricant de capteurs et non approuvée par eux. Les noms de produits servent seulement à expliquer comment se connecter."
       },
       {
         "q": "Faut-il Dulce Pro pour connecter mon capteur ?",
@@ -998,7 +1098,7 @@
       "subtitle": "Dulce est gratuit sur l'App Store pour iPhone et Apple Watch, et sur Google Play pour Android et Wear OS."
     },
     "fromSetup": "Tu utilises Dexcom, Medtronic ou Nightscout ? Voir tous les capteurs compatibles avec Dulce",
-    "disclaimer": "FreeStyle Libre, LibreLink et LibreLinkUp sont des marques d'Abbott. Dexcom, G6, G7 et ONE+ sont des marques de Dexcom, Inc. Medtronic, CareLink, Simplera, Guardian et MiniMed sont des marques de Medtronic. Dulce est indépendant et sans lien avec eux. Dulce n'est pas un dispositif médical et ne remplace pas les alarmes de ton capteur.",
+    "disclaimer": "FreeStyle Libre, LibreLink et LibreLinkUp sont des marques d'Abbott. Dexcom, G6, G7 et ONE+ sont des marques de Dexcom, Inc. Medtronic, CareLink, Simplera, Guardian et MiniMed sont des marques de Medtronic. Medtrum, Eversense, LinX, twiist et les autres noms de produits appartiennent à leurs propriétaires. Dulce est indépendant et sans lien avec eux. Dulce n'est pas un dispositif médical et ne remplace pas les alarmes de ton capteur.",
     "troubleshoot": "Si la connexion échoue : dépannage"
   },
   "preferredSource": {

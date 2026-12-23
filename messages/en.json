@@ -177,7 +177,7 @@
       },
       "sensors": {
         "title": "FreeStyle Libre, Dexcom, Medtronic and Nightscout",
-        "body": "Connect LibreLinkUp, Dexcom Share, Medtronic CareLink or your own Nightscout site.",
+        "body": "Connect LibreLinkUp, Dexcom Share, Medtronic CareLink or your own Nightscout site. Medtrum, Eversense, LinX and twiist work too.",
         "link": "How to set it up"
       },
       "privacy": {
@@ -246,12 +246,16 @@
           "a": "It's free to download and includes the essentials. Pro features (Apple Watch, family sharing and more) come with a 14-day free trial."
         },
         {
-          "q": "Does Dulce work with Garmin watches?",
-          "a": "Yes. Dulce has a watch app, a watch face and a workout data field for Garmin watches with Connect IQ 3.1 or later, linked with a code in Settings › Garmin watch. It's part of Dulce Pro and needs your phone nearby."
+          "q": "Does Dulce work with Garmin or Amazfit watches?",
+          "a": "Yes. Dulce has a watch app, a watch face and a workout data field for Garmin watches with Connect IQ 3.1 or later, and an app for round Amazfit watches with Zepp OS 3 or later. You link either one with a code in Settings › Garmin or Amazfit watch. It's part of Dulce Pro and needs your phone nearby."
+        },
+        {
+          "q": "Can I see my glucose on a TV or a computer?",
+          "a": "Yes, with Dulce Pro. Open dulceglucosa.com/tv in your TV's browser and link it with a code from the Dulce app on your phone. On a Mac or PC, the Chrome extension shows your glucose on the browser toolbar."
         },
         {
           "q": "Which sensors work with it?",
-          "a": "FreeStyle Libre 2 and Libre 3 through LibreLinkUp, Dexcom G6, G7 and ONE+ through Dexcom Share, Medtronic Simplera, Guardian, Instinct and MiniMed 780G through CareLink, and any sensor that uploads to your own Nightscout site."
+          "a": "FreeStyle Libre 2 and Libre 3 through LibreLinkUp, Dexcom G6, G7 and ONE+ through Dexcom Share, Medtronic Simplera, Guardian, Instinct and MiniMed 780G through CareLink, and any sensor that uploads to your own Nightscout site. Newer connections: Medtrum TouchCare Nano, Eversense 365 and E3, LinX and twiist, each with a separate follower or second account."
         },
         {
           "q": "Why doesn't my LibreLink login work?",
@@ -611,8 +615,8 @@
       },
       {
         "id": "garmin",
-        "title": "Garmin watches",
-        "body": "Your glucose on a Garmin watch: watch app, glance, watch face and a data field for workouts."
+        "title": "Garmin and Amazfit watches",
+        "body": "Your glucose on a Garmin watch: watch app, glance, watch face and a data field for workouts. On round Amazfit watches, an app with your number and a chart."
       },
       {
         "id": "carPlay",
@@ -821,7 +825,7 @@
       },
       {
         "q": "What do I need to start?",
-        "a": "An iPhone on iOS 17 or later or an Android phone on Android 9 or later, and a supported sensor shared through its own service: FreeStyle Libre, Dexcom, Medtronic or your own Nightscout site. Followers only need a phone and the free app."
+        "a": "An iPhone on iOS 17 or later or an Android phone on Android 9 or later, and a supported sensor shared through its own service: FreeStyle Libre, Dexcom, Medtronic, Medtrum, Eversense, LinX, twiist or your own Nightscout site. Followers only need a phone and the free app."
       },
       {
         "q": "Does it work without a phone near the sensor?",
@@ -855,7 +859,7 @@
   "sensors": {
     "nav": "Sensors",
     "title": "Sensors for Dulce: Libre, Dexcom, Medtronic and Nightscout",
-    "description": "Which CGM sensors work with Dulce, how each one connects and how often a reading arrives: FreeStyle Libre, Dexcom, Medtronic CareLink and Nightscout.",
+    "description": "Which CGM sensors work with Dulce, how each one connects and how often readings arrive: Libre, Dexcom, Medtronic, Medtrum, Eversense and Nightscout.",
     "headline": "Works with your sensor.",
     "lead": "Dulce doesn't talk to the sensor itself. It reads the readings your sensor's own app already shares, so your sensor, its app and its alarms keep working exactly as before. Find yours below and follow the steps.",
     "strip": {
@@ -952,6 +956,102 @@
         "note": "The connection uses CareLink, which Medtronic can change at any time."
       },
       {
+        "id": "medtrum",
+        "name": "Medtrum",
+        "models": "TouchCare Nano",
+        "via": "EasyView, with a follower account",
+        "need": "A Medtrum follower account (EasyFollow), not the wearer's own",
+        "cadence": "About every 2 minutes",
+        "intro": "Dulce reads the readings from EasyView, Medtrum's online service, with a follower account. With a Medtrum pump, the last bolus and the active insulin it reports can show in Dulce too.",
+        "steps": [
+          {
+            "title": "Invite a follower",
+            "body": "In the Medtrum app of the person wearing the sensor, invite a follower by email. It can be a second email address of your own."
+          },
+          {
+            "title": "Create the follower account",
+            "body": "Accept the invitation and create the follower account (EasyFollow) with that email."
+          },
+          {
+            "title": "Sign in to Dulce",
+            "body": "In Dulce, choose Medtrum, pick the EasyView server (Europe or France) and sign in with the follower account. The wearer's own account doesn't work."
+          }
+        ],
+        "note": "The connection uses EasyView, which Medtrum can change at any time. Dulce's server keeps an encrypted copy of the follower password so it can read EasyView while Dulce is closed."
+      },
+      {
+        "id": "eversense",
+        "name": "Eversense",
+        "models": "Eversense 365 and E3",
+        "via": "Eversense NOW, with a follower account",
+        "need": "An Eversense NOW account with a second email, invited to My Circle",
+        "cadence": "Every 5 minutes",
+        "intro": "Dulce reads the readings from Eversense NOW, the app Eversense offers for family and friends. You sign in with a follower account, not with the wearer's own Eversense account.",
+        "steps": [
+          {
+            "title": "Invite a second email",
+            "body": "In the Eversense app of the person wearing the sensor, go to Menu › Share My Data › My Circle and invite a second email address, not the wearer's own."
+          },
+          {
+            "title": "Create the Eversense NOW account",
+            "body": "With that email, install Eversense NOW, accept the invitation and create the account."
+          },
+          {
+            "title": "Sign in to Dulce",
+            "body": "In Dulce, choose Eversense, pick where the account was created (United States or Outside the US) and sign in with the Eversense NOW account."
+          }
+        ],
+        "note": "The connection uses Eversense NOW, which Senseonics can change at any time. Dulce's server keeps an encrypted copy of the Eversense NOW password so it can read Eversense while Dulce is closed."
+      },
+      {
+        "id": "linx",
+        "name": "LinX",
+        "models": "LinX (AiDEX X)",
+        "via": "The LinX cloud, with a second LinX account",
+        "need": "A second LinX account, used only for Dulce",
+        "cadence": "As often as the LinX app uploads readings",
+        "intro": "Dulce reads the readings through a second LinX account that the wearer shares with. Don't use the wearer's own account: LinX allows one sign-in per account, so their LinX app would be logged out and the sensor would stop uploading.",
+        "steps": [
+          {
+            "title": "Make a second LinX account",
+            "body": "Create it only for Dulce, with another email. Don't use it anywhere else."
+          },
+          {
+            "title": "Share with that account",
+            "body": "In the wearer's LinX app, share the readings with the second account (Share / Follow)."
+          },
+          {
+            "title": "Sign in to Dulce",
+            "body": "In Dulce, choose LinX and sign in with the second account."
+          }
+        ],
+        "note": "The connection uses the LinX cloud, which Microtech can change at any time. Dulce's server keeps the LinX sign-in encrypted so it can read LinX while Dulce is closed."
+      },
+      {
+        "id": "twiist",
+        "name": "twiist",
+        "models": "twiist system",
+        "via": "twiist insiight, with a follower account",
+        "need": "A twiist follower account, not your own twiist login",
+        "cadence": "As often as the twiist app uploads readings",
+        "intro": "Dulce reads the readings from twiist with a follower account, the kind the twiist insiight app uses.",
+        "steps": [
+          {
+            "title": "Invite a follower",
+            "body": "Sign in at mytwiistportal.com, go to Manage followers and invite a second email address of yours as a follower."
+          },
+          {
+            "title": "Accept the invitation",
+            "body": "Accept it from that email and set a password. The twiist insiight app does this."
+          },
+          {
+            "title": "Sign in to Dulce",
+            "body": "In Dulce, choose twiist and sign in with the follower email and password."
+          }
+        ],
+        "note": "The connection uses the twiist follower service, which can change at any time. Dulce's server keeps an encrypted copy of the follower password so it can read twiist while Dulce is closed."
+      },
+      {
         "id": "nightscout",
         "name": "Nightscout",
         "models": "Your own Nightscout site, from any uploader",
@@ -986,7 +1086,7 @@
       },
       {
         "q": "Is Dulce made by Abbott, Dexcom or Medtronic?",
-        "a": "No. Dulce is an independent app, not affiliated with or endorsed by Abbott, Dexcom or Medtronic. Product names are used only to explain how to connect."
+        "a": "No. Dulce is an independent app, not affiliated with or endorsed by Abbott, Dexcom, Medtronic or any other sensor maker. Product names are used only to explain how to connect."
       },
       {
         "q": "Do I need Dulce Pro to connect?",
@@ -997,7 +1097,7 @@
       "title": "Found your sensor?",
       "subtitle": "Dulce is free on the App Store for iPhone and Apple Watch, and on Google Play for Android and Wear OS."
     },
-    "disclaimer": "FreeStyle Libre, LibreLink and LibreLinkUp are trademarks of Abbott. Dexcom, G6, G7 and ONE+ are trademarks of Dexcom, Inc. Medtronic, CareLink, Simplera, Guardian and MiniMed are trademarks of Medtronic. Dulce is independent and not affiliated with them. Dulce is not a medical device and does not replace your sensor's alarms.",
+    "disclaimer": "FreeStyle Libre, LibreLink and LibreLinkUp are trademarks of Abbott. Dexcom, G6, G7 and ONE+ are trademarks of Dexcom, Inc. Medtronic, CareLink, Simplera, Guardian and MiniMed are trademarks of Medtronic. Medtrum, Eversense, LinX, twiist and the other product names belong to their owners. Dulce is independent and not affiliated with them. Dulce is not a medical device and does not replace your sensor's alarms.",
     "fromSetup": "Using Dexcom, Medtronic or Nightscout? See every sensor Dulce works with",
     "troubleshoot": "If it doesn't connect: troubleshooting"
   },

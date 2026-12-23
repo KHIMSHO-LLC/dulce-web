@@ -1,0 +1,113 @@
+**En bref :** Dexcom Follow n'affiche que ce qu'envoie le téléphone de la personne qui porte le capteur. Si les abonnés ne voient aucune donnée, vérifie quatre choses dans cet ordre : la [page d'état](https://status.dexcom.com/) de Dexcom, la connexion internet du téléphone relié au capteur, l'app Dexcom qui doit rester ouverte sur ce téléphone, puis Share, qui doit être activé avec l'abonné toujours dans la liste. Si l'invitation n'est jamais arrivée, vérifie l'adresse e-mail et renvoie-la.
+
+<Callout type="warning">
+L'absence de données dans Follow ne dit rien de la glycémie de la personne. Si tu t'inquiètes, appelle-la. Pendant une panne, Dexcom conseille d'utiliser un lecteur de glycémie pour les décisions de traitement jusqu'au retour à la normale.
+</Callout>
+
+## Comment une mesure arrive dans Dexcom Follow
+
+Le trajet est simple : capteur → app Dexcom sur le téléphone de la personne qui le porte → serveurs de Dexcom → Dexcom Follow. Une nouvelle mesure arrive toutes les 5 minutes. Si une étape casse, l'écran de l'abonné se fige.
+
+Commence donc par une question : **l'app Dexcom du téléphone relié au capteur affiche-t-elle une valeur récente ?**
+
+- **Oui, mais pas Follow.** Le problème vient de l'envoi, de Share ou du téléphone de l'abonné. Continue ta lecture.
+- **Non.** Le problème est entre le capteur et le téléphone. Suis d'abord le message de l'app Dexcom, car il n'y a rien à partager tant que les mesures ne sont pas revenues.
+
+## 1. Regarde si Dexcom est en panne
+
+Ouvre [status.dexcom.com](https://status.dexcom.com/). La page affiche séparément l'app Follow, les apps G6, G7 et ONE+ et la création de comptes. Pendant une interruption connue, Dexcom indique la mettre à jour toutes les 2 heures jusqu'à la résolution. Dans ce cas, il n'y a rien à réparer sur vos téléphones. Ne supprime donc ni app ni abonné.
+
+## 2. Vérifie le téléphone relié au capteur
+
+C'est lui qui fait tout le travail, et la solution est souvent là.
+
+- **Internet.** Les abonnés ne reçoivent des données que si ce téléphone a du réseau mobile ou du Wi-Fi. Ouvre n'importe quel site pour tester.
+- **Le Wi-Fi de l'école ou du travail.** Dexcom prévient que ces réseaux ont souvent un pare-feu qui bloque la connexion. Essaie avec les données mobiles. Si ça marche, demande au service informatique d'autoriser l'app Dexcom. D'autres conseils sont dans <ArticleLink to="diabetes-at-school">le diabète à l'école</ArticleLink>.
+- **L'app Dexcom a été fermée.** Selon Dexcom, elle est faite pour tourner en permanence. Si quelqu'un l'a fermée d'un glissement, rouvre-la.
+- **Mode économie d'énergie et actualisation en arrière-plan.** Dans ses réglages iPhone pour l'app G6, Dexcom explique que le mode économie d'énergie, ou l'actualisation en arrière-plan désactivée, peut retarder ce que reçoivent les abonnés.
+- **Le téléphone est resté à la maison.** Un G7 peut envoyer ses mesures directement à une Apple Watch, mais le partage a besoin du téléphone. Selon Dexcom, il doit être à moins de 10 mètres du G7.
+
+## 3. Vérifie que Share est activé
+
+<Steps>
+<Step title="Ouvre l'app Dexcom sur le téléphone relié au capteur">
+L'app Follow ne permet pas d'activer le partage.
+</Step>
+<Step title="Va dans Connexions, puis Share">
+C'est le chemin dans l'app G7. Dans l'app G6, touche l'icône Share sur l'écran d'accueil.
+</Step>
+<Step title="Active le partage et regarde les abonnés">
+La personne qui ne voit rien doit être dans la liste. Dexcom autorise jusqu'à 10 abonnés.
+</Step>
+</Steps>
+
+## 4. Ce que veut dire l'état dans Dexcom Follow
+
+Follow affiche un état pour chaque personne. Avec l'un de ces quatre, Dexcom précise que l'abonné ne reçoit pas non plus de notifications. Les mots peuvent changer un peu selon ta version :
+
+| État dans Follow | Où regarder en premier |
+| --- | --- |
+| Aucune donnée | L'app Dexcom du téléphone relié au capteur : y a-t-il une mesure récente ? |
+| Déconnecté | La connexion internet de ce téléphone |
+| Pas de partage | Share dans l'app Dexcom |
+| Supprimé par le partageur | La personne a arrêté de partager avec toi et doit te réinviter |
+
+Après une suppression, il y a un piège : l'abonné doit d'abord valider l'ancien état dans l'app Follow. Avant cela, aucune nouvelle invitation ne peut partir.
+
+## 5. L'invitation Dexcom Share n'arrive pas
+
+- **Vérifie l'adresse** lettre par lettre. L'invitation arrive par e-mail, pas par SMS.
+- **Regarde dans les spams** et dans toutes les boîtes mail de l'abonné.
+- **Ouvre-la sur le bon téléphone.** L'e-mail doit être ouvert sur le téléphone qui va suivre, avec Dexcom Follow installé.
+- **Connecte-toi avec la même adresse.** La nouvelle app Follow ne retrouve les liens existants que si tu utilises l'adresse qui a été invitée.
+- **Nouveau téléphone ?** Dexcom demande d'installer Follow, de te faire retirer des abonnés, puis de te faire réinviter.
+- **Toujours rien ?** Retire l'abonné dans l'app Dexcom et envoie une nouvelle invitation.
+
+## 6. Pays différents ou ancienne app Follow
+
+Dexcom garde les comptes sur des serveurs différents selon la région. Sa nouvelle app Follow a ajouté la synchronisation entre régions, pour qu'une famille répartie sur deux pays puisse se connecter. Les anciennes versions ne sont plus mises à jour. Si vous vivez dans des pays différents, ou si vos comptes y ont été créés, installe d'abord la version actuelle de Dexcom Follow depuis l'App Store ou Google Play.
+
+## 7. Les données arrivent, mais Follow reste muet
+
+Vérifie que les notifications de Follow sont activées dans les réglages du téléphone. Regarde ensuite le délai de chaque notification dans l'app : avec un délai, tu n'es prévenu que si la valeur haute ou basse dure plus longtemps. Le rôle du son et des modes de concentration est expliqué dans le <ArticleLink to="alerts">guide des alertes de glycémie</ArticleLink>.
+
+## Ce que Dulce peut faire
+
+Dulce lit les mêmes données Dexcom Share. **Il ne peut pas réparer une panne de Share.** Si le téléphone relié au capteur n'envoie rien ou si les serveurs de Dexcom sont en panne, Dulce ne reçoit rien de nouveau non plus. La différence, c'est que tu le vois clairement :
+
+- **L'âge de la mesure est toujours visible.** Quand elle est trop ancienne, Dulce masque la valeur et affiche « Aucune donnée depuis » avec l'heure.
+- **Dulce te dit quoi vérifier.** Avec Dexcom, le message est : « Vérifie que l'app Dexcom est ouverte sur ton téléphone et que Share est activé. »
+- **Il y a une Alerte absence de données** dans les réglages d'alertes, quand aucune nouvelle mesure n'arrive pendant un moment.
+- **La valeur est là où tu regardes.** Widgets gratuits, et avec Dulce Pro l'<ArticleLink to="lock-screen">écran verrouillé</ArticleLink> et l'<ArticleLink to="apple-watch">Apple Watch</ArticleLink>.
+
+<Figure src="/guides/lock-screen-alerts-watch.jpg" alt="Écran verrouillé d'iPhone avec l'Activité en direct de Dulce affichant 120 mg/dL et des alertes de glycémie en dessous" caption="L'Activité en direct de Dulce sur l'écran verrouillé, avec les alertes en dessous." />
+
+<AppCta title="Vois tes mesures Dexcom dans Dulce" />
+
+### Si Dulce ne se connecte pas à Dexcom
+
+- **« Connexion impossible »** : utilise l'identifiant et le mot de passe de l'app Dexcom de la personne qui porte le capteur, pas un compte Dexcom Follow.
+- **« Connecté, mais pas encore de mesures »** : active le partage et invite au moins un abonné. Ça peut être une deuxième adresse e-mail à toi.
+- **Région** : choisis où le compte a été créé : États-Unis, Japon ou Hors des États-Unis. Pas sûr ? Dulce vérifie aussi les autres régions lors de la connexion.
+- **Les mesures s'arrêtent après environ un jour** : Dexcom te déconnecte toutes les 24 heures. Active « Rester connecté » dans Réglages › Capteur.
+
+Toute la configuration est dans le <ArticleLink to="dexcom">guide Dexcom</ArticleLink>. Si tu compares les apps pour abonnés, vois les <ArticleLink to="dexcom-follow-alternative">alternatives à Dexcom Follow</ArticleLink> et le <ArticleLink to="family-sharing">partage en famille avec Dulce</ArticleLink>.
+
+<Callout>
+Dulce est une app indépendante, sans lien avec Dexcom et non approuvée par Dexcom. Ce n'est pas un dispositif médical. Garde les alarmes de l'app Dexcom activées et confirme les mesures avec ton capteur ou ton équipe soignante avant d'agir.
+</Callout>
+
+## Sources
+
+- Dexcom. *État du service*. [status.dexcom.com](https://status.dexcom.com/)
+- Dexcom. *Pourquoi ne reçois-je pas de notifications sur Dexcom Follow ?* [dexcom.com](https://www.dexcom.com/fr-ca/faqs/pourquoi-ne-recois-je-pas-de-notifications-concernant-la-glycemie)
+- Dexcom. *Comment configurer Share et inviter des suiveurs ?* [dexcom.com](https://www.dexcom.com/fr-FR/faqs/comment-configurer-share-et-inviter-des-suiveurs-followers)
+- Dexcom. *La dernière mise à jour de Dexcom Follow*. [dexcom.com](https://www.dexcom.com/fr-LU/faqs/what-do-i-need-to-know-about-the-latest-dexcom-follow-app-update)
+- Dexcom. *My system seems to be experiencing an outage* (en anglais). [dexcom.com](https://www.dexcom.com/en-us/faqs/system-experiencing-outage)
+- Dexcom. *I don't see my child's CGM values in Dexcom Follow* (en anglais). [dexcom.com](https://www.dexcom.com/en-us/faqs/cant-see-childs-cgm-values-in-dexcom-follow-app)
+- Dexcom. *Why am I not receiving notifications from Follow?* (en anglais). [dexcom.com](https://www.dexcom.com/en-us/faqs/why-am-i-not-receiving-glucose-notifications-from-the-dexcom-follow-app)
+- Dexcom. *How do I fix Removed follower?* (en anglais). [dexcom.com](https://www.dexcom.com/en-us/faqs/follow-app-displays-the-word-removed-and-cant-send-follower-invite)
+- Dexcom. *How do I share my Dexcom G7 glucose data?* (en anglais). [dexcom.com](https://www.dexcom.com/en-us/faqs/how-do-i-share-my-dexcom-g7-glucose-data-with-followers)
+- Dexcom. *Follow on a new smart device* (en anglais). [dexcom.com](https://www.dexcom.com/en-kw/faqs/how-do-i-follow-using-my-new-smart-device)
+- Dexcom. *Recommended G6 iPhone settings* (en anglais). [dexcom.com](https://www.dexcom.com/en-kw/faqs/what-are-recommended-g6-iphone-settings)
+- Dexcom. *Dexcom Follow*, distance du téléphone avec Apple Watch (en anglais). [dexcom.com](https://www.dexcom.com/en-ca/apps/dexcom-follow)

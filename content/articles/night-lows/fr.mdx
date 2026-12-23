@@ -55,13 +55,13 @@ Tout ce qui suit se trouve dans Dulce, dans **Réglages → Alertes**. Le tour c
 
 <Steps>
 <Step title="Garde les Alertes d'hypo critique activées">
-Elles se déclenchent à 55 mg/dL ou moins, toujours avec le son **Alarme**, et se répètent toutes les 5 minutes tant que tu restes aussi bas. Ni les heures calmes ni la suspension des alertes ne les arrêtent. Elles sont activées par défaut, et Dulce te demande de confirmer avant de les désactiver.
+Elles se déclenchent à 55 mg/dL ou moins, toujours avec le son **Alarme**, et se répètent toutes les 5 minutes tant que tu restes aussi bas. Les heures calmes ne les arrêtent pas, et la suspension des alertes non plus, sauf si tu actives **Couper aussi les hypos sévères** pour cette pause. La nuit, laisse cet interrupteur désactivé. Elles sont activées par défaut, et Dulce te demande de confirmer avant de les désactiver.
 </Step>
 <Step title="Vérifie que ton iPhone peut sonner">
-L'alerte d'hypo critique arrive comme alerte critique iOS, donc elle sonne même si ton iPhone est en silencieux ou en Ne pas déranger, à condition d'avoir autorisé les alertes critiques de Dulce (Réglages de l'iPhone → Notifications → Dulce). Les autres alertes de Dulce sont des notifications normales et suivent les réglages de son de ton téléphone : iPhone en mode silencieux, elles ne sonnent pas. La nuit, désactive le mode silencieux. Si tu utilises la Concentration Sommeil, ouvre l'app Réglages de l'iPhone → Concentration → Sommeil et ajoute Dulce aux apps autorisées à te notifier.
+L'alerte d'hypo critique arrive comme alerte critique iOS, donc elle sonne même si ton iPhone est en silencieux ou en Ne pas déranger, à condition d'avoir autorisé les alertes critiques de Dulce (Réglages de l'iPhone → Notifications → Dulce). Les autres alertes de Dulce sont au départ des notifications normales et suivent les réglages de son de ton téléphone : iPhone en mode silencieux, elles ne sonnent pas. Pour entendre aussi une hypo au-dessus de 55, active **Glycémie basse** sous **Sonner en silencieux et en Concentration**, dans Réglages → Alertes de Dulce. Ou désactive le mode silencieux la nuit et, si tu utilises la Concentration Sommeil, ouvre l'app Réglages de l'iPhone → Concentration → Sommeil et ajoute Dulce aux apps autorisées à te notifier.
 </Step>
 <Step title="Choisis ce que les heures calmes doivent couper">
-Les **Heures calmes** coupent toutes les alertes sauf l'hypo critique pendant la plage que tu choisis. Ça inclut l'**Alerte glycémie basse** (70 mg/dL par défaut, réglable de 55 à 400) et l'**Hypo prédictive**. Avec les heures calmes activées, la seule alerte que tu recevras la nuit concerne donc une valeur de 55 ou moins. Si tu préfères être prévenu plus tôt, laisse-les désactivées. Elles le sont par défaut.
+Les **Heures calmes** freinent toutes les alertes sauf l'hypo critique pendant la plage que tu choisis, même celles que tu as réglées pour sonner en silencieux. Tu décides si elles sont retenues, livrées en silence ou mises en pause. Ça inclut l'**Alerte glycémie basse** (70 mg/dL par défaut, réglable de 55 à 400) et l'**Hypo prédictive**. Avec les heures calmes activées, la seule alerte qui sonnera la nuit concerne donc une valeur de 55 ou moins. Si tu préfères être prévenu plus tôt, laisse-les désactivées. Elles le sont par défaut.
 </Step>
 <Step title="Pense à l'Hypo prédictive">
 Elle te prévient quand ta glycémie baisse de façon régulière sur plusieurs mesures et qu'à ce rythme elle passerait sous ton seuil bas dans environ 15 minutes. Elle te suggère seulement de regarder ton capteur, jamais un traitement. Elle est désactivée par défaut.
@@ -69,6 +69,8 @@ Elle te prévient quand ta glycémie baisse de façon régulière sur plusieurs 
 </Steps>
 
 Les alertes ne dépendent pas de l'app ouverte : le serveur de Dulce vérifie tes mesures LibreLinkUp chaque minute avec Dulce Pro et toutes les 5 minutes avec la version gratuite. Si tu dors avec ton Apple Watch, iOS envoie l'alerte à ton poignet quand l'iPhone est verrouillé. Et garde aussi les alarmes de l'app Libre elle-même : deux alarmes indépendantes valent mieux qu'une.
+
+Dulce peut aussi te prévenir quand les mesures s'arrêtent. L'**Alerte absence de données** est activée par défaut et arrive une seule fois, après 20 minutes sans nouvelle mesure. Elle suit les mêmes réglages de son et les mêmes heures calmes que les autres alertes.
 
 <AppCta title="Règle tes alertes de nuit dans Dulce" />
 

@@ -55,13 +55,13 @@ Everything below is under **Settings → Alerts** in Dulce. The full tour is in 
 
 <Steps>
 <Step title="Keep Critical low alerts on">
-It fires when glucose is 55 mg/dL or lower, always with the **Alarm** sound, and repeats every 5 minutes while you stay that low. Quiet hours and snooze don't stop it. It's on by default, and Dulce asks you to confirm before turning it off.
+It fires when glucose is 55 mg/dL or lower, always with the **Alarm** sound, and repeats every 5 minutes while you stay that low. Quiet hours don't stop it, and neither does a snooze unless you turn on **Also silence severe lows** for it, so leave that switch off at night. It's on by default, and Dulce asks you to confirm before turning it off.
 </Step>
 <Step title="Make sure your iPhone can make a sound">
-The critical low alert arrives as an iOS critical alert, so it rings even with your iPhone on silent or in Do Not Disturb, as long as you allowed critical alerts for Dulce (iPhone Settings → Notifications → Dulce). Dulce's other alerts are regular notifications and follow your phone's sound settings: with the iPhone on silent they won't ring. At night, keep silent mode off. If you use the Sleep Focus, open the iPhone Settings app → Focus → Sleep and add Dulce to the apps allowed to notify you.
+The critical low alert arrives as an iOS critical alert, so it rings even with your iPhone on silent or in Do Not Disturb, as long as you allowed critical alerts for Dulce (iPhone Settings → Notifications → Dulce). Dulce's other alerts start out as regular notifications and follow your phone's sound settings: with the iPhone on silent they won't ring. To hear a low above 55 too, turn on **Low glucose** under **Ring on silent and in Focus** in Dulce's Settings → Alerts. Or keep silent mode off at night, and if you use the Sleep Focus, open the iPhone Settings app → Focus → Sleep and add Dulce to the apps allowed to notify you.
 </Step>
 <Step title="Decide what quiet hours should mute">
-**Quiet hours** mute every alert except Critical low during the window you choose. That includes the **Low glucose alert** (70 mg/dL by default, adjustable from 55 to 400) and **Predictive low**. So with quiet hours on, the only alert you'll get overnight is for a reading of 55 or below. If you'd rather hear about a low earlier, leave quiet hours off. They are off by default.
+**Quiet hours** hold back every alert except Critical low during the window you choose, even the ones you set to ring on silent. You decide whether they are held, delivered silently or paused. That includes the **Low glucose alert** (70 mg/dL by default, adjustable from 55 to 400) and **Predictive low**. So with quiet hours on, the only alert that will ring overnight is for a reading of 55 or below. If you'd rather hear about a low earlier, leave quiet hours off. They are off by default.
 </Step>
 <Step title="Consider Predictive low">
 It warns you when your glucose has been falling steadily over several readings and, at that pace, would cross your low threshold within about 15 minutes. It only suggests checking your sensor, never a treatment. It's off by default.
@@ -69,6 +69,8 @@ It warns you when your glucose has been falling steadily over several readings a
 </Steps>
 
 Alerts don't depend on the app being open: Dulce's server checks your LibreLinkUp readings every minute with Dulce Pro and every 5 minutes with the free version. If you sleep with an Apple Watch, iOS sends the alert to your wrist when the iPhone is locked. And keep the Libre app's own alarms on as well: two independent alarms are better than one.
+
+Dulce can also tell you when readings stop. The **No data alert** is on by default and comes once, after 20 minutes without a new reading. It follows the same sound settings and quiet hours as the other alerts.
 
 <AppCta title="Set up your night alerts in Dulce" />
 

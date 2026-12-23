@@ -15,10 +15,10 @@ Dulce se conecta con tu cuenta de LibreLinkUp, recoge cada lectura nueva y la ma
 Descarga Dulce en el iPhone e inicia sesión con tu correo y contraseña de **LibreLinkUp** (no los de LibreLink).
 </Step>
 <Step title="Activa el Apple Watch en Dulce">
-Abre **Ajustes** en Dulce y activa **Apple Watch**. Es una función de Dulce Pro, que puedes probar gratis durante 14 días.
+En Dulce, ve a **Ajustes → Pantalla de bloqueo y reloj**, toca el engranaje de arriba a la derecha (**Opciones**) y activa **Apple Watch**. Es una función de Dulce Pro, que puedes probar gratis durante 14 días.
 </Step>
 <Step title="Comprueba que la app está en el reloj">
-En el iPhone, abre la app **Watch**, baja hasta **Apps disponibles** y toca **Instalar** junto a Dulce si no se ha instalado sola.
+En el iPhone, abre la app **Watch**, baja hasta **Apps disponibles** y toca **Instalar** junto a Dulce si no se ha instalado sola. La app del reloj necesita watchOS 10 o posterior.
 </Step>
 <Step title="Añade la complicación">
 Mantén pulsada la esfera, toca **Editar**, desliza hasta las complicaciones, elige un hueco y selecciona **Dulce**.
@@ -45,11 +45,13 @@ Las alarmas las envía el iPhone. Cuando llevas puesto el Apple Watch y el iPhon
 
 watchOS limita cuántas veces al día una app puede refrescar su complicación, para ahorrar batería. Las apps que dependen de que el iPhone «empuje» cada lectura al reloj se quedan sin ese cupo en pocas horas y la esfera deja de cambiar.
 
-Dulce no depende solo de eso: su servidor manda la última lectura directamente al reloj cada minuto, también con el iPhone bloqueado, y el reloj la guarda en cuanto llega. Aun así, si ves un valor que no cambia, revisa esto:
+Dulce no depende solo de eso: su servidor manda la última lectura directamente al reloj, también con el iPhone bloqueado, y el reloj la guarda en cuanto llega. Aun así, si ves un valor que no cambia, revisa esto:
 
 - **Que el iPhone del sensor tenga internet.** Si la app de Libre no puede subir lecturas, ni LibreLinkUp ni Dulce reciben nada nuevo. La <ArticleLink to="librelinkup-not-working">guía de LibreLinkUp sin datos</ArticleLink> repasa todas las causas.
 - **Que el reloj esté conectado** al iPhone por Bluetooth o a una red wifi.
 - **Que el Modo de bajo consumo del reloj esté desactivado**, porque reduce las actualizaciones en segundo plano.
+
+Cuando lleva unos 20 minutos sin llegar una lectura nueva, el reloj deja de mostrar el número viejo y la app de Dulce pone **Sin datos desde 14:05**, con la hora real.
 
 <Callout type="warning">
 Mira siempre la hora de la última lectura antes de tomar una decisión. Si dudas, confirma con la app de tu sensor o con un glucómetro.
