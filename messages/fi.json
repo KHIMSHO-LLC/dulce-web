@@ -1486,5 +1486,22 @@
       "subject": "Dulce-kumppanuusohjelma",
       "body": "Hei Dulce-tiimi,\n\nhaluaisin mukaan kumppanuusohjelmaan.\n\nKuka olen:\nMissä jakaisin Dulcea (linkit):\nSuunnilleen kuinka monta ihmistä tavoitan:\nMaa ja kieli:\n"
     }
+  },
+  "friendInvite": {
+    "eyebrow": "Kutsu ystävältä",
+    "headline": "Ystävä kutsui sinut Dulceen",
+    "body": "Dulce näyttää anturisi glukoosilukemat puhelimessa, lukitusnäytöllä ja kellossa. Aloita Dulce Pro -vuositilaus tällä koodilla, niin ensimmäinen kuukautesi on ilmainen.",
+    "codeLabel": "Ystäväsi koodi",
+    "openApp": "Avaa Dulcessa",
+    "getApp": "Lataa Dulce App Storesta",
+    "getAppAndroid": "Lataa Dulce Google Playsta",
+    "steps": {
+      "title": "Näin se toimii",
+      "one": "Asenna Dulce App Storesta tai Google Playsta ja yhdistä anturisi.",
+      "two": "Avaa Dulce Pro ja napauta ”Onko sinulla koodi?”.",
+      "three": "Syötä yllä oleva koodi ja valitse vuosisuunnitelma."
+    },
+    "terms": "Tarkoitettu ensimmäistä Dulce-tilaustaan aloittaville. Ilmainen kuukausi korvaa tavallisen ilmaisen kokeilujakson; voit perua milloin tahansa ennen sen päättymistä App Storen tai Google Playn asetuksista.",
+    "noCode": "Linkistä ei löytynyt koodia. Pyydä ystävääsi jakamaan se uudelleen."
   }
 }

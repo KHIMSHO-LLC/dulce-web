@@ -244,6 +244,24 @@ export function PrivacyEs() {
         de salud; la decisión la toma siempre Apple o Google.
       </p>
 
+      <p>
+        <strong>Códigos de invitación (app para iPhone).</strong> En Ajustes › Invita a tus amigos
+        puedes crear un código de invitación personal y compartirlo. Nuestro servidor (el relay)
+        guarda el código, la instalación de la app a la que pertenece (el identificador aleatorio
+        de instalación, nunca un nombre ni un correo) y unos contadores: cuántas personas usaron
+        el código, cuántas empezaron una suscripción anual y cuántos meses gratis se han dado.
+        Tú solo ves estos contadores, nunca quiénes son tus amigos. Cuando alguien usa un código,
+        el relay registra que su instalación lo usó (un código por instalación, como con los
+        códigos de socios) y el código se añade a su registro de compra en RevenueCat como
+        referente, para poder dar el mes gratis y contar tu recompensa. Tu mes gratis se da como
+        tiempo Pro a través de RevenueCat o, si ya pagas con App Store, pidiendo a Apple que
+        retrase tu próxima fecha de renovación (API de servidor de App Store de Apple; solo
+        enviamos a Apple el identificador de transacción de la suscripción y el número de días).
+        Puede que recibas una notificación cuando llegue un mes gratis. «Eliminar cuenta» en la
+        app desactiva tu código y borra el vínculo entre el código y tu instalación. Base
+        jurídica: ejecución del servicio que has pedido (contrato).
+      </p>
+
       <h3>2.6 Historial guardado de la gráfica (Dulce Pro)</h3>
       <p>
         <strong>Qué es.</strong> Si tienes Dulce Pro y lo aceptas en la app, nuestro relay guarda

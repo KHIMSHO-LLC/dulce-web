@@ -20,7 +20,7 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Previous version (valid until ${until})`,
     items: {
       privacy: [
-        "Added: notes or carbs a follower may add for you (only if you allow it for that follower) stay on the relay until your phone picks them up, at most 7 days; the friend characters you pick, and your day streak if you share it, are kept on the relay and shown to your followers (section 2.4).",
+        "Added: invite codes in the iPhone app (Settings › Invite friends): the relay stores your code, its counts and which installation used a code, and RevenueCat or Apple are used to give the free month (section 2.5).",
         "Added for Android: reading workouts from Health Connect, if you allow Exercise; like Apple Health workouts on iPhone, they stay on your phone, Dulce only reads them, and only the optional AI texts can include a workout’s type and length (section 2.2.1). Sharing install and purchase events with Meta now also applies to Android: off by default, the same switch in Settings, and no advertising ID (section 2.2.2).",
       ],
       terms: [
@@ -33,7 +33,7 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Versión anterior (vigente hasta el ${until})`,
     items: {
       privacy: [
-        "Añadido: las notas o carbohidratos que un seguidor puede añadirte (solo si lo permites para ese seguidor) se quedan en el relay hasta que tu teléfono los recoge, como máximo 7 días; los personajes amigos que eliges, y tu racha de días si la compartes, se guardan en el relay y se muestran a tus seguidores (apartado 2.4).",
+        "Añadido: códigos de invitación en la app para iPhone (Ajustes › Invita a tus amigos): el relay guarda tu código, sus contadores y qué instalación usó un código, y se usan RevenueCat o Apple para dar el mes gratis (apartado 2.5).",
         "Añadido en Android: lectura de entrenamientos de Health Connect, si permites Ejercicio; como los entrenamientos de Apple Salud en iPhone, se quedan en tu teléfono, Dulce solo los lee y solo los textos de IA opcionales pueden incluir el tipo y la duración de un entrenamiento (apartado 2.2.1). Compartir eventos de instalación y compra con Meta ahora también se aplica a Android: desactivado por defecto, el mismo interruptor en Ajustes y sin ID de publicidad (apartado 2.2.2).",
       ],
       terms: [
@@ -46,7 +46,7 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Vorherige Fassung (gültig bis ${until})`,
     items: {
       privacy: [
-        "Neu: Notizen oder Kohlenhydrate, die ein Follower dir hinzufügen kann (nur wenn du es für diese Person erlaubst), bleiben auf dem Relay, bis dein Telefon sie abholt, höchstens 7 Tage; die gewählten Freund-Figuren und, wenn du sie teilst, deine Tagesserie werden auf dem Relay gespeichert und deinen Followern gezeigt (Abschnitt 2.4).",
+        "Neu: Einladungscodes in der iPhone-App (Einstellungen › Freunde einladen): das Relay speichert deinen Code, seine Zähler und welche Installation einen Code genutzt hat; für den Gratismonat werden RevenueCat oder Apple genutzt (Abschnitt 2.5).",
         "Neu auf Android: Lesen von Workouts aus Health Connect, wenn du den Zugriff auf Training erlaubst; wie Apple-Health-Workouts auf dem iPhone bleiben sie auf deinem Telefon, Dulce liest sie nur, und nur die optionalen KI-Texte können Art und Dauer eines Workouts enthalten (Abschnitt 2.2.1). Das Teilen von Installations- und Kaufereignissen mit Meta gilt jetzt auch für Android: standardmäßig aus, derselbe Schalter in den Einstellungen und keine Werbe-ID (Abschnitt 2.2.2).",
       ],
       terms: [
@@ -59,7 +59,7 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Version précédente (en vigueur jusqu'au ${until})`,
     items: {
       privacy: [
-        "Ajout : les notes ou glucides qu’un abonné peut t’ajouter (seulement si tu l’autorises pour cet abonné) restent sur le relais jusqu’à ce que ton téléphone les récupère, au maximum 7 jours ; les personnages amis choisis, et ta série de jours si tu la partages, sont gardés sur le relais et montrés à tes abonnés (section 2.4).",
+        "Ajout : codes d’invitation dans l’app iPhone (Réglages › Invite tes amis) : le relais conserve ton code, ses compteurs et quelle installation a utilisé un code, et RevenueCat ou Apple servent à offrir le mois gratuit (section 2.5).",
         "Ajout sur Android : lecture des séances de sport depuis Health Connect, si tu autorises l’exercice ; comme les séances Apple Santé sur iPhone, elles restent sur ton téléphone, Dulce ne fait que les lire et seuls les textes IA facultatifs peuvent inclure le type et la durée d’une séance (section 2.2.1). Le partage des événements d’installation et d’achat avec Meta s’applique maintenant aussi à Android : désactivé par défaut, le même interrupteur dans Réglages et aucun identifiant publicitaire (section 2.2.2).",
       ],
       terms: [
@@ -72,7 +72,7 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Versione precedente (valida fino al ${until})`,
     items: {
       privacy: [
-        "Aggiunto: le note o i carboidrati che un follower può aggiungerti (solo se lo consenti per quel follower) restano sul relay finché il tuo telefono non li riceve, al massimo 7 giorni; i personaggi amici scelti, e la tua serie di giorni se la condividi, sono conservati sul relay e mostrati ai tuoi follower (sezione 2.4).",
+        "Aggiunto: codici invito nell’app per iPhone (Impostazioni › Invita gli amici): il relay conserva il tuo codice, i suoi contatori e quale installazione ha usato un codice, e per dare il mese gratis si usano RevenueCat o Apple (sezione 2.5).",
         "Aggiunto su Android: lettura degli allenamenti da Health Connect, se consenti l’accesso all’esercizio fisico; come gli allenamenti di Apple Salute su iPhone, restano sul tuo telefono, Dulce li legge soltanto e solo i testi IA facoltativi possono includere il tipo e la durata di un allenamento (sezione 2.2.1). La condivisione degli eventi di installazione e acquisto con Meta vale ora anche per Android: disattivata per impostazione predefinita, lo stesso interruttore in Impostazioni e nessun ID pubblicità (sezione 2.2.2).",
       ],
       terms: [

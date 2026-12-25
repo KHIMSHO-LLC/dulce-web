@@ -223,6 +223,25 @@ export function PrivacyIt() {
         dati di glicemia o di salute; la decisione spetta sempre ad Apple o Google.
       </p>
 
+      <p>
+        <strong>Codici invito (app per iPhone).</strong> In Impostazioni › Invita gli amici puoi
+        creare un codice invito personale e condividerlo. Il nostro server (il relay) conserva il
+        codice, l&apos;installazione dell&apos;app a cui appartiene (l&apos;identificativo
+        casuale di installazione, mai un nome o un&apos;email) e dei contatori: quante persone
+        hanno usato il codice, quante hanno iniziato un abbonamento annuale e quanti mesi gratis
+        sono stati dati. Tu vedi solo questi contatori, mai chi sono i tuoi amici. Quando
+        qualcuno usa un codice, il relay registra che la sua installazione lo ha usato (un codice
+        per installazione, come per i codici partner) e il codice viene aggiunto al suo record di
+        acquisto su RevenueCat come referente, così da poter dare il mese gratis e conteggiare la
+        tua ricompensa. Il tuo mese gratis viene dato come tempo Pro tramite RevenueCat oppure,
+        se già paghi tramite App Store, chiedendo ad Apple di spostare in avanti la tua prossima
+        data di rinnovo (API server dell&apos;App Store di Apple; inviamo ad Apple solo
+        l&apos;identificativo di transazione dell&apos;abbonamento e il numero di giorni). Potresti
+        ricevere una notifica quando arriva un mese gratis. «Elimina account» nell&apos;app
+        disattiva il tuo codice e rimuove il collegamento tra codice e installazione. Base
+        giuridica: esecuzione del servizio che hai richiesto (contratto).
+      </p>
+
       <h3>2.6 Cronologia del grafico salvata (Dulce Pro)</h3>
       <p>
         <strong>Che cos&apos;è.</strong> Se hai Dulce Pro e lo accetti nell&apos;app, il nostro

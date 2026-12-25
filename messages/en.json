@@ -1486,5 +1486,22 @@
       "subject": "Dulce partner program",
       "body": "Hi Dulce team,\n\nI'd like to join the partner program.\n\nWho I am:\nWhere I would share Dulce (links):\nAbout how many people I reach:\nCountry and language:\n"
     }
+  },
+  "friendInvite": {
+    "eyebrow": "Friend invite",
+    "headline": "A friend invited you to Dulce",
+    "body": "Dulce shows the glucose readings from your sensor on your phone, lock screen and watch. Start Dulce Pro yearly with this code and your first month is free.",
+    "codeLabel": "Your friend's code",
+    "openApp": "Open in Dulce",
+    "getApp": "Get Dulce on the App Store",
+    "getAppAndroid": "Get Dulce on Google Play",
+    "steps": {
+      "title": "How it works",
+      "one": "Install Dulce from the App Store or Google Play and connect your sensor.",
+      "two": "Open Dulce Pro and tap “Have a code?”.",
+      "three": "Enter the code above, then choose the yearly plan."
+    },
+    "terms": "For people starting their first Dulce subscription. The free month replaces the usual free trial; you can cancel any time before it ends in your App Store or Google Play settings.",
+    "noCode": "No code found in this link. Ask your friend to share it again."
   }
 }

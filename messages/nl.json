@@ -1486,5 +1486,22 @@
       "subject": "Dulce-partnerprogramma",
       "body": "Hallo Dulce-team,\n\nIk wil graag meedoen met het partnerprogramma.\n\nWie ik ben:\nWaar ik Dulce zou delen (links):\nOngeveer hoeveel mensen ik bereik:\nLand en taal:\n"
     }
+  },
+  "friendInvite": {
+    "eyebrow": "Uitnodiging van een vriend",
+    "headline": "Een vriend heeft je uitgenodigd voor Dulce",
+    "body": "Dulce toont de glucosewaarden van je sensor op je telefoon, vergrendelscherm en horloge. Start Dulce Pro jaarlijks met deze code en je eerste maand is gratis.",
+    "codeLabel": "De code van je vriend",
+    "openApp": "Openen in Dulce",
+    "getApp": "Dulce in de App Store",
+    "getAppAndroid": "Dulce op Google Play",
+    "steps": {
+      "title": "Zo werkt het",
+      "one": "Installeer Dulce uit de App Store of Google Play en koppel je sensor.",
+      "two": "Open Dulce Pro en tik op ‘Heb je een code?’.",
+      "three": "Vul de code hierboven in en kies dan het jaarabonnement."
+    },
+    "terms": "Voor mensen die hun eerste Dulce-abonnement starten. De gratis maand vervangt de gebruikelijke proefperiode; je kunt op elk moment voor het einde opzeggen in de instellingen van de App Store of Google Play.",
+    "noCode": "Geen code gevonden in deze link. Vraag je vriend om hem opnieuw te delen."
   }
 }

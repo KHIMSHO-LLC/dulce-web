@@ -55,7 +55,7 @@ for (const internal of Object.keys(routing.pathnames) as (keyof typeof routing.p
 
 function translatedPath(path: string, locale: AppLocale): string | null {
   const internal = STATIC_BY_EN.get(path);
-  const target = internal ? slugPath(internal, locale) : path.startsWith("/f/") ? path : null;
+  const target = internal ? slugPath(internal, locale) : path.startsWith("/f/") || path.startsWith("/i/") ? path : null;
   if (target === null) return null;
   return target === "/" ? `/${locale}` : `/${locale}${target}`;
 }
@@ -94,12 +94,12 @@ function browserLocale(request: NextRequest): AppLocale | null {
  * browser's language: only the visitor's own earlier choice in the language switcher
  * moves them (Googlebot never has that cookie). English pages show a small "view in
  * your language" hint instead (components/site/LanguageHint.tsx). Invite links
- * (/f/<code>, noindex) still follow the browser's language.
+ * (/f/<code>, /i/<code>, noindex) still follow the browser's language.
  */
 function preferredLocale(request: NextRequest, path: string): AppLocale | null {
   const chosen = chosenLocale(request);
   if (chosen) return chosen;
-  return path.startsWith("/f/") ? browserLocale(request) : null;
+  return path.startsWith("/f/") || path.startsWith("/i/") ? browserLocale(request) : null;
 }
 
 /**

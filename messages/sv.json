@@ -1486,5 +1486,22 @@
       "subject": "Dulce-partnerprogram",
       "body": "Hej Dulce-teamet,\n\njag vill gärna vara med i partnerprogrammet.\n\nVem jag är:\nVar jag skulle dela Dulce (länkar):\nUngefär hur många jag når:\nLand och språk:\n"
     }
+  },
+  "friendInvite": {
+    "eyebrow": "Inbjudan från en vän",
+    "headline": "En vän har bjudit in dig till Dulce",
+    "body": "Dulce visar glukosvärdena från din sensor på mobilen, låsskärmen och klockan. Starta Dulce Pro årsvis med den här koden så är din första månad gratis.",
+    "codeLabel": "Din väns kod",
+    "openApp": "Öppna i Dulce",
+    "getApp": "Hämta Dulce i App Store",
+    "getAppAndroid": "Hämta Dulce på Google Play",
+    "steps": {
+      "title": "Så fungerar det",
+      "one": "Installera Dulce från App Store eller Google Play och anslut din sensor.",
+      "two": "Öppna Dulce Pro och tryck på ”Har du en kod?”.",
+      "three": "Ange koden ovan och välj sedan årsplanen."
+    },
+    "terms": "För dig som startar din första Dulce-prenumeration. Gratismånaden ersätter den vanliga provperioden; du kan avsluta när som helst innan den tar slut, i inställningarna för App Store eller Google Play.",
+    "noCode": "Ingen kod hittades i den här länken. Be din vän att dela den igen."
   }
 }

@@ -21,6 +21,10 @@ const AASA = {
             "/": "/f/*",
             comment: "Dulce follower invite links — open the app on /f/<code>",
           },
+          {
+            "/": "/i/*",
+            comment: "Dulce friend invite links (personal promo codes) — open the app on /i/<code>",
+          },
         ],
       },
     ],

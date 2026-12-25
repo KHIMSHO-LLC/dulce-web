@@ -222,6 +222,25 @@ export function PrivacyDe() {
         Gesundheitsdaten geben wir nie weiter; die Entscheidung trifft immer Apple oder Google.
       </p>
 
+      <p>
+        <strong>Einladungscodes (iPhone-App).</strong> In Einstellungen › Freunde einladen kannst
+        du einen persönlichen Einladungscode erstellen und teilen. Unser Server (das Relay)
+        speichert den Code, die App-Installation, zu der er gehört (die zufällige
+        Installationskennung, nie ein Name oder eine E-Mail), und Zähler: wie viele Personen den
+        Code genutzt haben, wie viele ein Jahresabo gestartet haben und wie viele Gratismonate
+        vergeben wurden. Du siehst nur diese Zähler, nie, wer deine Freunde sind. Wenn jemand
+        einen Code nutzt, vermerkt das Relay, dass seine Installation ihn genutzt hat (ein Code
+        pro Installation, wie bei Partnercodes), und der Code wird im Kaufdatensatz bei
+        RevenueCat als Empfehler ergänzt, damit der Gratismonat vergeben und deine Belohnung
+        gezählt werden kann. Dein Gratismonat wird als Pro-Zeit über RevenueCat vergeben oder,
+        wenn du schon über den App Store zahlst, indem wir Apple bitten, dein nächstes
+        Verlängerungsdatum nach hinten zu schieben (App Store Server API von Apple; wir senden
+        Apple nur die Transaktionskennung des Abos und die Anzahl der Tage). Du bekommst
+        möglicherweise eine Benachrichtigung, wenn ein Gratismonat eintrifft. „Konto löschen“ in
+        der App schaltet deinen Code ab und entfernt die Verknüpfung zwischen Code und
+        Installation. Rechtsgrundlage: Erfüllung der von dir gewünschten Leistung (Vertrag).
+      </p>
+
       <h3>2.6 Gespeicherter Kurvenverlauf (Dulce Pro)</h3>
       <p>
         <strong>Was das ist.</strong> Wenn du Dulce Pro hast und es in der App akzeptierst,
