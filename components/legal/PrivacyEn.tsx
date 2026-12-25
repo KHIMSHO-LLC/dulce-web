@@ -190,6 +190,9 @@ export function PrivacyEn() {
         </li>
       </ul>
       <p>
+        <strong>Dexcom’s US service.</strong> Since 24 December 2026, if your Dexcom account is on Dexcom’s US service, the requests our relay makes to Dexcom pass through a forwarding server that we operate, hosted by DigitalOcean, LLC in New York, USA. These are the requests for your glucose readings, which carry your Dexcom session ID and bring back the readings, and, while “Keep me signed in” is on, signing in again with your account ID and password. The server only forwards the request and the answer; it does not store or log them. Other sensors and Dexcom accounts outside the US are not affected.
+      </p>
+      <p>
         You can stop this processing by using Delete account in Settings. Signing out of your
         sensor account in Dulce stops live updates and alerts; if you use saved chart history,
         whether Dulce keeps collecting your history while you are signed out is your choice (see
@@ -788,6 +791,9 @@ export function PrivacyEn() {
           2.7), as our processor.
         </li>
         <li>
+          <strong>DigitalOcean (DigitalOcean, LLC, United States)</strong> — hosts the forwarding server through which our relay reaches Dexcom’s US service (section 2.3), as our processor.
+        </li>
+        <li>
           <strong>Anthropic (Anthropic, PBC, United States)</strong> — AI service provider that
           estimates the carbohydrates in a meal photo when you use “Estimate carbs from a photo”
           (section 2.8), as our processor. It also writes the AI texts when you use them (section 2.11).
@@ -857,7 +863,7 @@ export function PrivacyEn() {
 
       <h2 id="transfers">8. International transfers</h2>
       <p>
-        Some providers and services we use (Cloudflare, Anthropic, RevenueCat, Resend, Vercel, Meta,
+        Some providers and services we use (Cloudflare, DigitalOcean, Anthropic, RevenueCat, Resend, Vercel, Meta,
         Apple and Google) may process data in the US or other countries. Where GDPR transfer safeguards
         are required, the applicable mechanism depends on the provider and service and may
         include an adequacy decision or the European Commission’s Standard Contractual Clauses

@@ -20,8 +20,8 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Previous version (valid until ${until})`,
     items: {
       privacy: [
+        "Added: since 24 December 2026, for Dexcom accounts on Dexcom’s US service, our relay’s requests to Dexcom pass through a forwarding server we operate at DigitalOcean in New York, which does not store or log them (sections 2.3, 7 and 8).",
         "Added: invite codes in the iPhone app (Settings › Invite friends): the relay stores your code, its counts and which installation used a code, and RevenueCat or Apple are used to give the free month (section 2.5).",
-        "Added for Android: reading workouts from Health Connect, if you allow Exercise; like Apple Health workouts on iPhone, they stay on your phone, Dulce only reads them, and only the optional AI texts can include a workout’s type and length (section 2.2.1). Sharing install and purchase events with Meta now also applies to Android: off by default, the same switch in Settings, and no advertising ID (section 2.2.2).",
       ],
       terms: [
         "Saved chart history now includes your logbook, and sharing shows followers only the shared entries (sections 2 and 8.1).",
@@ -33,8 +33,8 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Versión anterior (vigente hasta el ${until})`,
     items: {
       privacy: [
+        "Añadido: desde el 24 de diciembre de 2026, en las cuentas del servicio estadounidense de Dexcom, las peticiones de nuestro relay a Dexcom pasan por un servidor de reenvío que operamos en DigitalOcean, en Nueva York, que no las guarda ni las registra (apartados 2.3, 7 y 8).",
         "Añadido: códigos de invitación en la app para iPhone (Ajustes › Invita a tus amigos): el relay guarda tu código, sus contadores y qué instalación usó un código, y se usan RevenueCat o Apple para dar el mes gratis (apartado 2.5).",
-        "Añadido en Android: lectura de entrenamientos de Health Connect, si permites Ejercicio; como los entrenamientos de Apple Salud en iPhone, se quedan en tu teléfono, Dulce solo los lee y solo los textos de IA opcionales pueden incluir el tipo y la duración de un entrenamiento (apartado 2.2.1). Compartir eventos de instalación y compra con Meta ahora también se aplica a Android: desactivado por defecto, el mismo interruptor en Ajustes y sin ID de publicidad (apartado 2.2.2).",
       ],
       terms: [
         "El historial guardado incluye ahora tu diario, y al compartir los seguidores solo ven las entradas compartidas (apartados 2 y 8.1).",
@@ -46,8 +46,8 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Vorherige Fassung (gültig bis ${until})`,
     items: {
       privacy: [
+        "Neu: Seit dem 24. Dezember 2026 laufen bei Konten im US-Dienst von Dexcom die Anfragen unseres Relays an Dexcom über einen von uns betriebenen Weiterleitungsserver bei DigitalOcean in New York, der sie weder speichert noch protokolliert (Abschnitte 2.3, 7 und 8).",
         "Neu: Einladungscodes in der iPhone-App (Einstellungen › Freunde einladen): das Relay speichert deinen Code, seine Zähler und welche Installation einen Code genutzt hat; für den Gratismonat werden RevenueCat oder Apple genutzt (Abschnitt 2.5).",
-        "Neu auf Android: Lesen von Workouts aus Health Connect, wenn du den Zugriff auf Training erlaubst; wie Apple-Health-Workouts auf dem iPhone bleiben sie auf deinem Telefon, Dulce liest sie nur, und nur die optionalen KI-Texte können Art und Dauer eines Workouts enthalten (Abschnitt 2.2.1). Das Teilen von Installations- und Kaufereignissen mit Meta gilt jetzt auch für Android: standardmäßig aus, derselbe Schalter in den Einstellungen und keine Werbe-ID (Abschnitt 2.2.2).",
       ],
       terms: [
         "Der gespeicherte Kurvenverlauf umfasst jetzt dein Logbuch; beim Teilen sehen Follower nur die geteilten Einträge (Abschnitte 2 und 8.1).",
@@ -59,8 +59,8 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Version précédente (en vigueur jusqu'au ${until})`,
     items: {
       privacy: [
+        "Ajout : depuis le 24 décembre 2026, pour les comptes du service américain de Dexcom, les requêtes de notre relais vers Dexcom passent par un serveur de transfert que nous exploitons chez DigitalOcean à New York, qui ne les stocke pas et ne les journalise pas (sections 2.3, 7 et 8).",
         "Ajout : codes d’invitation dans l’app iPhone (Réglages › Invite tes amis) : le relais conserve ton code, ses compteurs et quelle installation a utilisé un code, et RevenueCat ou Apple servent à offrir le mois gratuit (section 2.5).",
-        "Ajout sur Android : lecture des séances de sport depuis Health Connect, si tu autorises l’exercice ; comme les séances Apple Santé sur iPhone, elles restent sur ton téléphone, Dulce ne fait que les lire et seuls les textes IA facultatifs peuvent inclure le type et la durée d’une séance (section 2.2.1). Le partage des événements d’installation et d’achat avec Meta s’applique maintenant aussi à Android : désactivé par défaut, le même interrupteur dans Réglages et aucun identifiant publicitaire (section 2.2.2).",
       ],
       terms: [
         "L’historique enregistré inclut maintenant ton journal ; en partageant, tes abonnés ne voient que les entrées partagées (sections 2 et 8.1).",
@@ -72,8 +72,8 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Versione precedente (valida fino al ${until})`,
     items: {
       privacy: [
+        "Aggiunto: dal 24 dicembre 2026, per gli account sul servizio statunitense di Dexcom, le richieste del nostro relay a Dexcom passano da un server di inoltro che gestiamo presso DigitalOcean a New York, che non le conserva né le registra (sezioni 2.3, 7 e 8).",
         "Aggiunto: codici invito nell’app per iPhone (Impostazioni › Invita gli amici): il relay conserva il tuo codice, i suoi contatori e quale installazione ha usato un codice, e per dare il mese gratis si usano RevenueCat o Apple (sezione 2.5).",
-        "Aggiunto su Android: lettura degli allenamenti da Health Connect, se consenti l’accesso all’esercizio fisico; come gli allenamenti di Apple Salute su iPhone, restano sul tuo telefono, Dulce li legge soltanto e solo i testi IA facoltativi possono includere il tipo e la durata di un allenamento (sezione 2.2.1). La condivisione degli eventi di installazione e acquisto con Meta vale ora anche per Android: disattivata per impostazione predefinita, lo stesso interruttore in Impostazioni e nessun ID pubblicità (sezione 2.2.2).",
       ],
       terms: [
         "La cronologia salvata include ora il tuo diario; condividendo, i follower vedono solo le voci condivise (sezioni 2 e 8.1).",

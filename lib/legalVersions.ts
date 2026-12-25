@@ -5,7 +5,7 @@
  * (the "What changed" box and the "Last updated" line use them, and the archived version's
  * "valid until" date is the day before). Spanish text prevails; the others are translations.
  */
-export const PRIVACY_UPDATED = "2026-12-16";
+export const PRIVACY_UPDATED = "2026-12-25";
 export const TERMS_UPDATED = "2026-11-24";
 
 export type LegalDoc = "privacy" | "terms";
