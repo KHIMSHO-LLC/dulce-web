@@ -8,6 +8,7 @@
 
 import { useState } from "react";
 import type { RefCode } from "./api";
+import { StoreSplitTable } from "./StoreSplit";
 import { SOCIALS, eur, flag, monthLabel, payoutLabel, pct, shortDay, socialUrl } from "./format";
 
 /** Actions that need confirmation get an inline confirm instead of window.confirm. */
@@ -162,6 +163,8 @@ export function PartnerCard({ code: c, rank, busy, onEdit, onTogglePause, onDele
         <Money label="Dulce keeps" value={c.earned?.amount != null ? eur((c.revenue?.netEur ?? 0) - c.earned.amount) : "—"} />
         <Money label="Deal" value={payoutLabel(c.payout)} />
       </div>
+
+      <StoreSplitTable c={c} />
 
       <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-caption text-muted">
         <span>

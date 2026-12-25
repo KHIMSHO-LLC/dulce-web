@@ -31,6 +31,7 @@ import { PartnerCard } from "../../PartnerCard";
 import { OfferCodeHelp } from "../../OfferCodeHelp";
 import { PartnerForm } from "../../PartnerForm";
 import { eur, pct } from "../../format";
+import { splitHint } from "../../StoreSplit";
 
 type SortKey = "paying" | "conversion" | "revenue" | "owed" | "newest";
 
@@ -234,11 +235,11 @@ export default function PartnersPage() {
 
       <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
         <Kpi label="Partners" value={String(codes.length)} hint={`${codes.filter((c) => c.status === "active").length} active`} />
-        <Kpi label="Entered a code" value={String(totals.claims)} />
-        <Kpi label="Started trial" value={String(totals.trials)} hint={pct(totals.trials, totals.claims)} />
-        <Kpi label="Paying" value={String(totals.paying)} hint={`${pct(totals.paying, totals.claims)} of codes entered`} />
-        <Kpi label="Dulce net from partners" value={eur(totals.net)} hint={`partners earned ${eur(totals.earned)}`} />
-        <Kpi label="Owed now" value={eur(totals.owed)} hint="all partners" />
+        <Kpi label="Entered a code" value={String(totals.claims)} hint={splitHint(codes, "claims")} />
+        <Kpi label="Started trial" value={String(totals.trials)} hint={[pct(totals.trials, totals.claims), splitHint(codes, "trials")].filter(Boolean).join(" · ")} />
+        <Kpi label="Paying" value={String(totals.paying)} hint={[`${pct(totals.paying, totals.claims)} of codes entered`, splitHint(codes, "paying")].filter(Boolean).join(" · ")} />
+        <Kpi label="Dulce net from partners" value={eur(totals.net)} hint={[`partners earned ${eur(totals.earned)}`, splitHint(codes, "netEur", true)].filter(Boolean).join(" · ")} />
+        <Kpi label="Owed now" value={eur(totals.owed)} hint={splitHint(codes, "owed", true) || "all partners"} />
       </div>
 
       {editing ? (

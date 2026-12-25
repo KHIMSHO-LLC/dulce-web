@@ -82,6 +82,8 @@ export interface RefCode {
   earned?: Owed;
   revenue?: RefRevenue;
   months?: RefMonth[];
+  /** Per store (iPhone / Android), every figure. */
+  byStore?: PartnerStoreStats[];
 }
 
 /** What /ref/partner returns: one code's numbers, as its partner sees them. */
@@ -102,15 +104,24 @@ export interface PartnerStats {
   byStore?: PartnerStoreStats[];
 }
 
+/** One store's numbers: iPhone (App Store) or Android (Google Play). Every
+ *  figure of the code is split; the rows add up to the totals. Fields marked
+ *  optional are absent from relays before the split (2026-12-21). */
 export interface PartnerStoreStats {
   store: "ios" | "android" | "other";
+  claims?: number;
   trials: number;
   paying: number;
+  retained?: number;
+  cancelled?: number;
   payments: number;
+  renewals?: number;
   refunds: number;
+  /** Money fields: revenue share only on the partner page, always for the admin. */
   grossEur?: number;
   netEur?: number;
   share: number;
+  owed?: number;
 }
 
 /** The partner's stats page; the code and token ride in the URL fragment so

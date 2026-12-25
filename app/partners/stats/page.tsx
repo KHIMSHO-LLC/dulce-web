@@ -11,7 +11,7 @@
  */
 
 import { useCallback, useEffect, useState } from "react";
-import { ApiError, UnauthorizedError, fetchPartnerStats, type PartnerStats } from "../api";
+import { ApiError, UnauthorizedError, fetchPartnerStats, type PartnerStats, type PartnerStoreStats } from "../api";
 
 type Lang = "es" | "en";
 
@@ -41,10 +41,8 @@ const TEXT = {
     revenueTitle: "Ingresos",
     gross: "Han pagado (con impuestos)",
     netTotal: "Dulce recibe (sin comisión de la tienda ni impuestos)",
-    storesTitle: "iPhone y Android",
+    total: "Total",
     store: { ios: "iPhone", android: "Android", other: "Otros" },
-    subscribers: "Suscritos",
-    trialsShort: "Pruebas",
     rule: "Tu acuerdo",
     perPaying: (a: string) => `${a} por cada persona que se suscribe`,
     perRetained: (a: string) => `${a} por cada persona que sigue suscrita el segundo mes`,
@@ -86,10 +84,8 @@ const TEXT = {
     revenueTitle: "Revenue",
     gross: "Paid by your people (incl. tax)",
     netTotal: "Dulce receives (after store fee and tax)",
-    storesTitle: "iPhone and Android",
+    total: "Total",
     store: { ios: "iPhone", android: "Android", other: "Other" },
-    subscribers: "Subscribed",
-    trialsShort: "Trials",
     rule: "Your deal",
     perPaying: (a: string) => `${a} for every person who subscribes`,
     perRetained: (a: string) => `${a} for every person still subscribed in their second month`,
@@ -125,6 +121,55 @@ function Stat({ label, value, strong }: { label: string; value: string; strong?:
         {value}
       </span>
     </div>
+  );
+}
+
+type StoreKey = Exclude<keyof PartnerStoreStats, "store">;
+
+/** One figure as iPhone | Android | Total. A store column reads "—" when the
+ *  relay did not send that figure per store (older relays). */
+function SplitRow({
+  label,
+  total,
+  field,
+  stores,
+  fmt,
+  strong,
+}: {
+  label: string;
+  total: number;
+  field: StoreKey;
+  stores: { ios?: PartnerStoreStats; android?: PartnerStoreStats; other?: PartnerStoreStats };
+  fmt: (n: number) => string;
+  strong?: boolean;
+}) {
+  const cell = (s?: PartnerStoreStats) => {
+    const v = s?.[field];
+    return typeof v === "number" ? fmt(v) : "—";
+  };
+  const num = `py-2.5 text-right tabular-nums ${strong ? "font-bold text-foreground" : "text-foreground"}`;
+  return (
+    <tr className="border-t border-border-subtle">
+      <td className="py-2.5 pr-2 text-muted">{label}</td>
+      <td className={num}>{cell(stores.ios)}</td>
+      <td className={num}>{cell(stores.android)}</td>
+      {stores.other ? <td className={num}>{cell(stores.other)}</td> : null}
+      <td className={`${num} font-semibold`}>{fmt(total)}</td>
+    </tr>
+  );
+}
+
+function SplitHead({ ios, android, other, total }: { ios: string; android: string; other?: string; total: string }) {
+  return (
+    <thead>
+      <tr className="text-caption text-muted">
+        <th className="py-1.5 font-semibold" />
+        <th className="py-1.5 text-right font-semibold">{ios}</th>
+        <th className="py-1.5 text-right font-semibold">{android}</th>
+        {other ? <th className="py-1.5 text-right font-semibold">{other}</th> : null}
+        <th className="py-1.5 text-right font-semibold">{total}</th>
+      </tr>
+    </thead>
   );
 }
 
@@ -181,6 +226,15 @@ export default function PartnerStatsPage() {
     else rule = t.percent(data.payout.amount);
   }
   const isPercent = data?.payout.type === "percent";
+  const stores = {
+    ios: data?.byStore?.find((x) => x.store === "ios"),
+    android: data?.byStore?.find((x) => x.store === "android"),
+    // A claim from a phone whose platform is not known yet: own column, so the
+    // columns always add up to the total.
+    other: data?.byStore?.find((x) => x.store === "other"),
+  };
+  const count = (n: number) => String(n);
+  const head = <SplitHead ios={t.store.ios} android={t.store.android} other={stores.other ? t.store.other : undefined} total={t.total} />;
   const paidAmount =
     data && data.earned.amount !== null && data.owed.amount !== null ? data.earned.amount - data.owed.amount : null;
 
@@ -222,61 +276,54 @@ export default function PartnerStatsPage() {
 
             <section className="mt-8 bg-card rounded-[var(--radius-card-lg)] border border-border-subtle p-6">
               <h2 className="text-label font-bold uppercase tracking-wider text-muted">{t.earningsTitle}</h2>
+              {isPercent ? (
+                <p className="py-3 text-label text-muted">{t.percentNote}</p>
+              ) : (
+                <table className="mt-2 w-full text-left text-label">
+                  {head}
+                  <tbody>
+                    <SplitRow label={t.owed} total={data.owed.amount ?? 0} field="owed" stores={stores} fmt={eur} strong />
+                    <SplitRow label={t.earned} total={data.earned.amount ?? 0} field="share" stores={stores} fmt={eur} />
+                  </tbody>
+                </table>
+              )}
               <div className="mt-2">
-                {isPercent ? (
-                  <p className="py-3 text-label text-muted">{t.percentNote}</p>
-                ) : (
-                  <>
-                    <Stat label={t.owed} value={eur(data.owed.amount ?? 0)} strong />
-                    <Stat label={t.earned} value={eur(data.earned.amount ?? 0)} />
-                    <Stat label={t.paid} value={eur(paidAmount ?? 0)} />
-                  </>
-                )}
+                {isPercent ? null : <Stat label={t.paid} value={eur(paidAmount ?? 0)} />}
                 <Stat label={t.lastPaid} value={data.paidThrough ? date(data.paidThrough) : t.never} />
               </div>
             </section>
 
             <section className="mt-4 bg-card rounded-[var(--radius-card-lg)] border border-border-subtle p-6">
               <h2 className="text-label font-bold uppercase tracking-wider text-muted">{t.funnelTitle}</h2>
-              <div className="mt-2">
-                <Stat label={t.claims} value={String(data.stats.claims)} />
-                <Stat label={t.trials} value={String(data.stats.trials)} />
-                <Stat label={t.paying} value={String(data.stats.paying)} strong />
-                <Stat label={t.retained} value={String(data.stats.retained)} />
-                <Stat label={t.cancelled} value={String(data.stats.cancelled)} />
-                {data.stats.renewals !== undefined ? (
-                  <Stat label={t.renewals} value={String(data.stats.renewals)} />
-                ) : null}
-                {data.stats.refunds !== undefined ? <Stat label={t.refunds} value={String(data.stats.refunds)} /> : null}
-              </div>
+              <table className="mt-2 w-full text-left text-label">
+                {head}
+                <tbody>
+                  <SplitRow label={t.claims} total={data.stats.claims} field="claims" stores={stores} fmt={count} />
+                  <SplitRow label={t.trials} total={data.stats.trials} field="trials" stores={stores} fmt={count} />
+                  <SplitRow label={t.paying} total={data.stats.paying} field="paying" stores={stores} fmt={count} strong />
+                  <SplitRow label={t.retained} total={data.stats.retained} field="retained" stores={stores} fmt={count} />
+                  <SplitRow label={t.cancelled} total={data.stats.cancelled} field="cancelled" stores={stores} fmt={count} />
+                  {data.stats.renewals !== undefined ? (
+                    <SplitRow label={t.renewals} total={data.stats.renewals} field="renewals" stores={stores} fmt={count} />
+                  ) : null}
+                  {data.stats.refunds !== undefined ? (
+                    <SplitRow label={t.refunds} total={data.stats.refunds} field="refunds" stores={stores} fmt={count} />
+                  ) : null}
+                </tbody>
+              </table>
             </section>
 
             {data.revenue ? (
               <section className="mt-4 bg-card rounded-[var(--radius-card-lg)] border border-border-subtle p-6">
                 <h2 className="text-label font-bold uppercase tracking-wider text-muted">{t.revenueTitle}</h2>
-                <div className="mt-2">
-                  <Stat label={t.gross} value={eur(data.revenue.grossEur)} />
-                  <Stat label={t.netTotal} value={eur(data.revenue.netEur)} />
-                  <Stat label={t.payments} value={String(data.revenue.payments)} />
-                </div>
-              </section>
-            ) : null}
-
-            {data.byStore && data.byStore.length ? (
-              <section className="mt-4 bg-card rounded-[var(--radius-card-lg)] border border-border-subtle p-6">
-                <h2 className="text-label font-bold uppercase tracking-wider text-muted">{t.storesTitle}</h2>
-                <div className="mt-2 grid gap-4 sm:grid-cols-2">
-                  {data.byStore.map((s) => (
-                    <div key={s.store}>
-                      <p className="pt-2 text-body font-bold text-foreground">{t.store[s.store]}</p>
-                      <Stat label={t.trialsShort} value={String(s.trials)} />
-                      <Stat label={t.subscribers} value={String(s.paying)} />
-                      <Stat label={t.payments} value={String(s.payments)} />
-                      {data.payout.type === "revshare" ? <Stat label={t.net} value={eur(s.netEur ?? 0)} /> : null}
-                      <Stat label={t.share} value={eur(s.share)} strong />
-                    </div>
-                  ))}
-                </div>
+                <table className="mt-2 w-full text-left text-label">
+                  {head}
+                  <tbody>
+                    <SplitRow label={t.gross} total={data.revenue.grossEur} field="grossEur" stores={stores} fmt={eur} />
+                    <SplitRow label={t.netTotal} total={data.revenue.netEur} field="netEur" stores={stores} fmt={eur} />
+                    <SplitRow label={t.payments} total={data.revenue.payments} field="payments" stores={stores} fmt={count} />
+                  </tbody>
+                </table>
               </section>
             ) : null}
 

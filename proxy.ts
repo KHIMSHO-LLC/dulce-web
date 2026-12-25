@@ -4,6 +4,7 @@ import { defaultLocale, locales, routing, type AppLocale } from "./i18n/routing"
 import { ARTICLES } from "./content/articles";
 import { LOCALE_COOKIE } from "./lib/localeCookie";
 import { REGION_COOKIE } from "./lib/consent";
+import { staticPageFile } from "./lib/staticPages";
 
 /**
  * Next.js 16 renamed `middleware.ts` to `proxy.ts`.
@@ -149,6 +150,26 @@ function redirect(request: NextRequest, pathname: string, status: 307 | 308): Ne
 }
 
 /**
+ * Page loads get the page's static file (lib/staticPages.ts: no ISR reads on Vercel).
+ * Next.js still answers in-site navigation (RSC fetches, sec-fetch-dest "empty"), form
+ * posts and everything not in that list. Next.js hides its own RSC headers from the proxy,
+ * so sec-fetch-dest decides; a browser that doesn't send it does a full page load instead.
+ */
+function serveStatic(request: NextRequest, response: NextResponse): void {
+  if (process.env.NODE_ENV !== "production") return;
+  if (request.method !== "GET" && request.method !== "HEAD") return;
+  if (request.headers.get("sec-fetch-dest") === "empty" || request.headers.has("rsc")) return;
+  if (response.headers.has("location")) return;
+  const rewritten = response.headers.get("x-middleware-rewrite");
+  const url = new URL(rewritten ?? request.url, request.url);
+  const file = staticPageFile(url.pathname);
+  if (!file) return;
+  url.pathname = file;
+  response.headers.delete("x-middleware-next");
+  response.headers.set("x-middleware-rewrite", url.toString());
+}
+
+/**
  * Also hands the visitor's country (Vercel's geo header) to the client in a
  * session cookie, so the analytics banner is only shown where the law asks for
  * consent (see `consentRequired` in lib/consent.ts).
@@ -171,6 +192,7 @@ export default function proxy(request: NextRequest) {
   }
 
   const response = intl(request);
+  serveStatic(request, response);
   const country = request.headers.get("x-vercel-ip-country") ?? "";
   if (request.cookies.get(REGION_COOKIE)?.value !== country) {
     response.cookies.set(REGION_COOKIE, country, { path: "/", sameSite: "lax" });
