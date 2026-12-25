@@ -1,0 +1,109 @@
+**Short answer:** yes, a Dexcom G7 can show on a Garmin watch, and there are two ways to do it. Dexcom has its own widget and data field in the Garmin Connect IQ Store for the G6 and G7. Dulce is an independent option that reads your G6, G7 or ONE+ through Dexcom Share and adds a watch app, a glance, a full watch face and a data field for watches and Edge computers.
+
+This guide compares the two, then shows how to set up Dulce step by step.
+
+<Callout>
+Dulce is an independent app, not affiliated with or endorsed by Dexcom or Garmin. The facts about Dexcom's own apps come from Dexcom's pages and the Connect IQ Store, as of December 2026.
+</Callout>
+
+## Does the Dexcom G7 work with Garmin officially?
+
+Yes. As of December 2026, Dexcom's UK page says that only the **Dexcom G6 and Dexcom G7** integrate with Garmin watches and bike computers. There are two separate downloads in the Connect IQ Store:
+
+- **Dexcom widget**: your glucose, the trend direction and a 3-hour history among the watch's glances. On some watches you can also add the number to a custom face you make with Garmin's Face It feature.
+- **Dexcom data field**: your glucose and trend direction on the screen during an activity.
+
+Edge bike computers only work with the data field. Your phone needs a data connection and has to be in Bluetooth range of both the sensor and the Garmin.
+
+Dexcom describes this on its pages for the United States, the United Kingdom and Germany. We didn't find one public list of every country. Before you count on it, look up your watch in the Connect IQ Store and check Dexcom's site for your country.
+
+## What does Dulce add on a Garmin?
+
+Dulce has three free downloads in the Connect IQ Store. Showing glucose in them is part of Dulce Pro.
+
+- **Watch app** with a glance and a complication. It has a large number, a graph of 1, 3, 6 or 12 hours, and time in range over the last 12 hours.
+- **Watch face** in two styles, with the time first or the glucose first. See the <ArticleLink to="garmin-watch-face">Garmin watch face guide</ArticleLink>.
+- **Data field** for workouts, on watches and Edge computers. See <ArticleLink to="garmin-workouts">glucose during workouts on Garmin</ArticleLink>.
+
+| | Dexcom's Garmin apps | Dulce on Garmin |
+| --- | --- | --- |
+| Dexcom sensors | G6 and G7 | G6, G7 and ONE+ |
+| On the watch | Widget with a 3-hour history | Watch app, glance and complication, graph up to 12 hours |
+| Watch face | Your number on a Face It face, on some watches | A ready-made Dulce face |
+| During workouts | Data field | Data field with a short graph when it is large |
+| Edge computers | Data field only | Data field only |
+| Glucose saved in the activity | Not mentioned in the store listing | Yes, can be turned off |
+| Someone you follow | Not mentioned in the store listing | Yes |
+| Extra app needed | Dexcom's app | Dexcom's app and Dulce, with Dulce Pro |
+
+## When are Dexcom's own apps the better choice?
+
+If you wear a G6 or G7 and just want your number and arrow on the watch or during a ride, start with Dexcom's apps. They come from the maker of your sensor and need no other glucose app.
+
+Dulce makes sense if you wear a ONE+, want a complete watch face, want the glucose line in Garmin Connect afterwards, or follow a child or partner. You can install both and keep the one you like.
+
+## How do you put a Dexcom on a Garmin with Dulce?
+
+You need **Dulce Pro** (14-day free trial), or to follow someone who has it. You also need Garmin Connect on your phone and a Garmin with **Connect IQ 3.1 or later**. The models are listed on the <PageLink to="/garmin">Dulce for Garmin page</PageLink>.
+
+<Steps>
+<Step title="Turn on Share in the Dexcom app">
+On the phone connected to the sensor, go to Connections, then Share. Turn it on and invite at least one follower. A second email address of your own is enough.
+</Step>
+<Step title="Connect Dexcom in Dulce">
+Install Dulce, choose **Dexcom** and sign in with the account you use in the Dexcom app. The <ArticleLink to="dexcom">Dexcom guide</ArticleLink> covers regions and sign-in problems.
+</Step>
+<Step title="Install Dulce on the Garmin">
+In the Connect IQ Store, find Dulce and install the watch app, the watch face or the data field. On an Edge, install the data field.
+</Step>
+<Step title="Get the code">
+Open Dulce on the watch. It shows a 6-character code and, on colour screens, a QR code. The data field shows its code once you start an activity that has it on a screen.
+</Step>
+<Step title="Link it on your phone">
+In Dulce, go to **Settings › Garmin or Amazfit watch**. Older versions call it Garmin watch. Type the code and tap **Link watch**. Your glucose shows on the Garmin within a few seconds.
+</Step>
+</Steps>
+
+Each download has its own code, so repeat the last two steps for each one. You can link up to 5. Screenshots are in <ArticleLink to="garmin-watch">how to see your glucose on a Garmin watch</ArticleLink>.
+
+<AppCta title="See your Dexcom on your Garmin" />
+
+## Can you see Dexcom glucose on a Garmin Edge?
+
+Yes, with a data field. Add the Dulce field to a data screen in the Edge's activity profile. At full size it shows the number, the arrow, the change, the age of the reading and a graph of the last hour.
+
+<Figure src="/guides/garmin/field-large-light-edge1050.webp" alt="Dulce data field on a Garmin Edge 1050: glucose 142 with an up arrow, +4 change, 2 minutes old and a short graph" caption="The Dulce data field at full size on an Edge 1050 (Garmin simulator, sample data)." width={560} height={848} bare />
+
+With **Save glucose in the activity** on, which is the default, the field also writes your glucose into the activity file. After you save the ride or run, Garmin Connect shows a glucose chart and your average for the session. Only activities with the field on one of their screens record it.
+
+## How often does the number update?
+
+A Dexcom gives a new reading **every 5 minutes**. Garmin lets the glance, complication, watch face and data field fetch data in the background every 5 minutes at most. The two rhythms don't line up exactly, so the number on your wrist can be a few minutes behind your phone.
+
+Opening the Dulce watch app makes it check about every minute, but a new value still only exists every 5 minutes. Every screen shows the reading's age, and an old reading turns grey.
+
+## What if the Garmin shows an old number?
+
+1. **Check the Dexcom app.** If it has no new reading, nothing else will.
+2. **Check Dulce on your phone.** If Dulce is behind the Dexcom app, look at Share and the internet connection. See <ArticleLink to="dexcom-not-working">Dexcom Follow not working</ArticleLink>.
+3. **Check Garmin Connect.** On iPhone, leave it open in the background and don't swipe it away.
+4. **Keep the phone close.** The Garmin gets its data through the phone.
+
+## What are the limits?
+
+- Dulce on the Garmin doesn't sound alerts. Dulce's alerts arrive on your phone, and Garmin can show phone notifications on the watch. Keep your Dexcom alarms on.
+- The Garmin doesn't work without the phone. This is not a direct link from the sensor to the watch.
+- Dulce needs the internet, because the readings come through Dexcom Share.
+
+<Callout type="warning">
+Neither Dexcom's Garmin apps nor Dulce are meant for treatment decisions. During exercise glucose can change quickly, and the number on the watch can be several minutes old. Confirm with your Dexcom app, receiver or a fingerstick, and follow the plan you agreed with your care team. Dulce is not a medical device.
+</Callout>
+
+## Sources
+
+- Dexcom. *Connect with Garmin and Dexcom* (G6 and G7 only, widget, data field, Face It, phone requirements). [dexcom.com](https://www.dexcom.com/en-gb/garmin)
+- Dexcom. *Dexcom glucose monitoring on Garmin watches* (United States). [dexcom.com](https://www.dexcom.com/en-us/partnerships/digital-health-apps/garmin)
+- Dexcom. *Dexcom G7 and Garmin* (Germany). [dexcom.com](https://www.dexcom.com/de-de/garmin)
+- Garmin. *Dexcom* widget and *Dexcom Data Field* in the Connect IQ Store. [Widget](https://apps.garmin.com/apps/027db46d-fbc8-4362-a65f-05fa6c0f113f), [data field](https://apps.garmin.com/apps/9040cc1d-13de-4d48-a859-6c2a0cedec3e)
+- Garmin. *Dexcom Connect IQ apps* (Edge computers only work with the data field). [garmin.com](https://www.garmin.com/en-US/newsroom/press-release/wearables-health/people-with-diabetes-can-now-view-dexcom-cgm-data-on-their-garmin-smartwatch-or-cycling-computer/)
+- Garmin Developers. *Toybox.Background* (background updates at most every 5 minutes). [developer.garmin.com](https://developer.garmin.com/connect-iq/api-docs/Toybox/Background.html)

@@ -1058,7 +1058,7 @@
         "via": "Het adres van je site, alleen lezen",
         "need": "Een https-adres, en een toegangstoken als je site niet open is",
         "cadence": "Zo vaak als je site metingen krijgt",
-        "intro": "Komen je metingen al op je eigen Nightscout-site binnen, dan kan Dulce ze daar lezen. Dulce leest alleen glucose: het schrijft nooit naar je site en negeert behandelingen.",
+        "intro": "Komen je metingen al op je eigen Nightscout-site binnen, dan kan Dulce ze daar lezen. Dulce leest alleen van je site en schrijft er nooit naartoe. Bolussen en koolhydraten die een loop-app daar uploadt, verschijnen op Home en in je logboek.",
         "steps": [
           {
             "title": "Maak een leestoken",

@@ -1058,7 +1058,7 @@
         "via": "Webbplatsens adress, endast läsning",
         "need": "En https-adress, och en åtkomsttoken om webbplatsen inte är öppen",
         "cadence": "Så ofta som din webbplats får mätvärden",
-        "intro": "Om dina mätvärden redan kommer till din egen Nightscout-webbplats kan Dulce läsa dem därifrån. Dulce läser bara glukos: den skriver aldrig till din webbplats och bortser från behandlingar.",
+        "intro": "Om dina mätvärden redan kommer till din egen Nightscout-webbplats kan Dulce läsa dem därifrån. Dulce läser bara från din webbplats och skriver aldrig till den. Bolusar och kolhydrater som en loop-app laddar upp dit visas på Hem och i din loggbok.",
         "steps": [
           {
             "title": "Skapa en läs-token",

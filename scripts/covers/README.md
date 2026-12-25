@@ -26,4 +26,4 @@ note the photo id in the commit message. Example: family-sharing = photo-1677161
 
 - `npm install` gives `puppeteer-core`; it drives the local Google Chrome (`CHROME_PATH` to override).
 - `frames/` (Apple device frames) is gitignored: Apple Design Resources can't be redistributed and this repo is
-  public. `render.mjs` copies them from `DULCE/app-store-assets/_source/screens/` on the owner's Mac.
+  public. `render.mjs` copies them from `DULCE/dulce-marketing/store/app-store-assets/_source/screens/` on the owner's Mac.

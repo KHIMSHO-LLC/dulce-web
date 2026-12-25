@@ -474,19 +474,19 @@ export const TOOLS: readonly Tool[] = [
     path: "/tools/glucose-converter",
     name: "glucose-converter",
     dateModified: "2026-10-30",
-    guides: ["blood-sugar-levels", "alerts", "night-lows", "child-glucose", "family-sharing", "dexcom", "medtronic-carelink", "nightscout", "dexcom-follow-alternative", "glucose-apps-compared", "xdrip-iphone", "camaps-fx", "diabetes-at-school", "older-adults-cgm", "pet-glucose", "follow-several-people", "dexcom-g7", "eversense", "medtrum"],
+    guides: ["blood-sugar-levels", "alerts", "night-lows", "child-glucose", "family-sharing", "dexcom", "medtronic-carelink", "nightscout", "dexcom-follow-alternative", "glucose-apps-compared", "xdrip-iphone", "camaps-fx", "diabetes-at-school", "older-adults-cgm", "pet-glucose", "follow-several-people", "dexcom-g7", "eversense", "medtrum", "gluroo-alternative", "sugarmate-alternative"],
   },
   {
     path: "/tools/a1c-calculator",
     name: "a1c-calculator",
     dateModified: "2026-10-30",
-    guides: ["hba1c", "blood-sugar-levels", "time-in-range", "trends", "logbook", "smart-insulin-pen", "apple-health", "libreview", "lada-diabetes", "type-2-cgm", "newly-diagnosed"],
+    guides: ["hba1c", "blood-sugar-levels", "time-in-range", "trends", "logbook", "smart-insulin-pen", "apple-health", "libreview", "lada-diabetes", "type-2-cgm", "newly-diagnosed", "gmi-vs-a1c"],
   },
   {
     path: "/tools/sensor-end-date",
     name: "sensor-end-date",
     dateModified: "2026-10-23",
-    guides: ["librelinkup-not-working", "libre-signal-loss", "apple-watch", "apple-watch-glucose", "lock-screen", "widgets", "diabetes-at-work", "carplay", "garmin-watch", "garmin-watch-face", "glucose-on-computer", "wear-os-glucose", "android-glucose-widget", "libre-3-plus", "amazfit-glucose", "standby-night-glucose", "libre-2-plus", "dexcom-not-working", "glucose-on-tv"],
+    guides: ["librelinkup-not-working", "libre-signal-loss", "apple-watch", "apple-watch-glucose", "lock-screen", "widgets", "diabetes-at-work", "carplay", "garmin-watch", "garmin-watch-face", "glucose-on-computer", "wear-os-glucose", "android-glucose-widget", "libre-3-plus", "amazfit-glucose", "standby-night-glucose", "libre-2-plus", "dexcom-not-working", "glucose-on-tv", "dexcom-garmin", "libre-garmin", "librelinkup-alternative"],
   },
   {
     path: "/tools/time-in-range-calculator",
@@ -498,7 +498,7 @@ export const TOOLS: readonly Tool[] = [
     path: "/tools/gmi-calculator",
     name: "gmi-calculator",
     dateModified: "2026-11-07",
-    guides: ["hba1c", "trends", "time-in-range", "libreview", "type-2-cgm", "lada-diabetes", "glucose-report-for-doctor"],
+    guides: ["gmi-vs-a1c", "hba1c", "trends", "time-in-range", "libreview", "type-2-cgm", "lada-diabetes", "glucose-report-for-doctor"],
   },
   {
     // Not a calculator: a glossary (content/tools/cgm-glossary, `<Term>` blocks, DefinedTermSet JSON-LD).

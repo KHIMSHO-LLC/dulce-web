@@ -1,0 +1,115 @@
+**The short answer:** GMI (glucose management indicator) is calculated from your sensor's average glucose, and A1C is a blood test. They use the same percent scale but often disagree: in the study that defined GMI, the two were 0.5 points or more apart in 28% of people. A gap is common, and it doesn't mean your sensor or your lab is wrong.
+
+<Callout type="warning">
+This is general information, not medical advice. Don't change your treatment because of a GMI or a single lab result. Your care team sets your targets and reads both numbers with you.
+</Callout>
+
+## What is GMI?
+
+GMI tells you which A1C you would usually expect in a large group of people with diabetes who have the same average sensor glucose as you. It is an estimate for a group, not a measurement of your blood.
+
+It used to be called "estimated A1C". In 2018 a group of diabetes experts gave it a new name after talks with the US FDA, because the old one suggested a closer match with the lab than there really is.
+
+| | GMI | A1C (HbA1c) |
+| --- | --- | --- |
+| Where it comes from | A formula applied to your sensor average | A blood sample |
+| What it reflects | Glucose under the skin, read every few minutes | Glucose attached to hemoglobin in red blood cells |
+| Period | The days you choose, ideally 14 or more | Mainly the last 2 to 3 months |
+| Shows lows and swings | No | No |
+
+If you want the A1C side in detail, with normal levels and fasting, read our guide to the <ArticleLink to="hba1c">HbA1c test</ArticleLink>.
+
+## What is the GMI formula?
+
+The formulas come from Bergenstal and colleagues in *Diabetes Care* (2018):
+
+- **GMI (%) = 3.31 + 0.02392 × average glucose in mg/dL**
+- **GMI (mmol/mol) = 12.71 + 4.70587 × average glucose in mmol/L**
+
+An example: with an average of 150 mg/dL, 0.02392 × 150 is 3.588. Add 3.31 and you get 6.898, so the GMI is 6.9%.
+
+The authors fitted this line to 528 people who had both sensor data and a lab A1C. All of that data came from Dexcom sensors. They expected a similar formula for other sensors, as long as the sensor doesn't read consistently high or low.
+
+## GMI chart: from average glucose to GMI
+
+Every value here is worked out with the formulas above.
+
+| Average glucose (mg/dL) | Average glucose (mmol/L) | GMI (%) | GMI (mmol/mol) |
+| --- | --- | --- | --- |
+| 100 | 5.6 | 5.7% | 39 |
+| 120 | 6.7 | 6.2% | 44 |
+| 130 | 7.2 | 6.4% | 47 |
+| 140 | 7.8 | 6.7% | 49 |
+| 150 | 8.3 | 6.9% | 52 |
+| 160 | 8.9 | 7.1% | 55 |
+| 170 | 9.4 | 7.4% | 57 |
+| 180 | 10.0 | 7.6% | 60 |
+| 190 | 10.6 | 7.9% | 62 |
+| 200 | 11.1 | 8.1% | 65 |
+| 220 | 12.2 | 8.6% | 70 |
+| 250 | 13.9 | 9.3% | 78 |
+| 300 | 16.7 | 10.5% | 91 |
+
+As a rule of thumb from the same paper, each 25 mg/dL more in your average adds about 0.6 points of GMI. For any other value, use our <PageLink to="/tools/gmi-calculator">GMI calculator</PageLink>, which accepts mg/dL and mmol/L.
+
+## Can you convert GMI to A1C?
+
+No, not for one person. GMI already uses the A1C scale, so there is nothing left to convert. What you can look up is how far apart the two were in the 2018 study:
+
+| Difference between GMI and lab A1C | Share of people |
+| --- | --- |
+| Less than 0.1 points | 19% |
+| 0.3 points or more | 51% |
+| 0.5 points or more | 28% |
+| 1 point or more | 3% |
+
+So a GMI of 7.0% next to a lab A1C of 7.4% is an ordinary result. To go from a lab A1C to average glucose, the <PageLink to="/tools/a1c-calculator">A1C and GMI calculator</PageLink> uses a different formula, from the ADAG study. That is why its estimate can be slightly different from your GMI.
+
+<AppCta />
+
+## Why is my GMI different from my A1C?
+
+The 2018 paper and the international consensus on time in range give these reasons:
+
+- **Your red blood cells are your own.** They live about 120 days on average, but the number varies between people. How easily glucose attaches to them varies too. Two people with the same average glucose can get different lab results.
+- **Some conditions change the lab result.** The papers name hemoglobin variants, anemia (including hemolytic anemia), iron deficiency and pregnancy.
+- **The two cover different periods.** An illness or a course of steroids can raise your recent average, so GMI comes out higher than A1C. A recent change in food, exercise or medication can do the opposite.
+
+## What does it mean if GMI is lower or higher than A1C?
+
+- **GMI lower than A1C:** your sensor average is lower than the lab result would predict.
+- **GMI higher than A1C:** your sensor average is higher than the lab result would predict.
+
+According to the authors, the gap tends to stay fairly stable for each person. That makes it useful. If your GMI is always lower than your A1C, tell your care team, because it helps them choose targets without adding lows.
+
+## How many days of sensor data does GMI need?
+
+The authors of the formula suggest **at least 10 days, and preferably 14 or more**. The international consensus recommends 14 days with the sensor active at least 70% of the time. A GMI from two or three days mostly describes those days.
+
+## GMI, A1C or time in range?
+
+They answer different questions. The consensus calls A1C the key marker for the risk of long-term complications. GMI gives you a similar view over a shorter window. Both are averages, so neither shows lows or swings.
+
+<ArticleLink to="time-in-range">Time in range</ArticleLink> fills that gap. In studies of adults with type 1 diabetes, 70% of the time between 70 and 180 mg/dL (3.9 to 10.0 mmol/L) matched an A1C of about 7%, and 50% matched about 8%. Those are group averages too.
+
+## Where can I see my GMI in Dulce?
+
+Open the **Trends** tab and choose 7, 14, 30 or 90 days. The **Est. A1C** card says **from GMI** because it uses the formula above. The same number is in **Glucose metrics** on Home as **Est. A1c**. The <ArticleLink to="trends">Trends guide</ArticleLink> explains the rest of the tab.
+
+Dulce only counts readings it has saved since you connected your sensor, so a long period needs time to fill. Dulce is not a medical device, and its GMI doesn't replace a lab test.
+
+## What should I bring to my appointment?
+
+- The GMI for the last 14 days or more, with the dates.
+- Your latest lab A1C and the day of the blood test.
+- Earlier pairs of both numbers, if you have them. They show whether the gap is stable.
+- Your time in range and time below range for the same days.
+- Anything that could explain a gap: a recent illness, steroids, a transfusion, anemia, pregnancy or a new medication.
+
+Our guide to <ArticleLink to="glucose-report-for-doctor">sharing glucose data with your doctor</ArticleLink> shows how to send the report before the visit.
+
+## Sources
+
+- Bergenstal R. M. et al. *Glucose Management Indicator (GMI): A New Term for Estimating A1C From Continuous Glucose Monitoring*. Diabetes Care 2018;41:2275-2280. [doi.org/10.2337/dc18-1581](https://doi.org/10.2337/dc18-1581)
+- Battelino T. et al. *Clinical Targets for Continuous Glucose Monitoring Data Interpretation: Recommendations From the International Consensus on Time in Range*. Diabetes Care 2019;42:1593-1603. [doi.org/10.2337/dci19-0028](https://doi.org/10.2337/dci19-0028)
+- National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). *The A1C Test & Diabetes*. [niddk.nih.gov](https://www.niddk.nih.gov/health-information/diagnostic-tests/a1c-test)

@@ -1058,7 +1058,7 @@
         "via": "Sivustosi osoite, vain luku",
         "need": "https-osoite ja käyttötunnus, jos sivustosi ei ole avoin",
         "cadence": "Niin usein kuin sivustosi saa lukemia",
-        "intro": "Jos lukemasi tulevat jo omalle Nightscout-sivustollesi, Dulce voi lukea ne sieltä. Dulce lukee vain glukoosin: se ei koskaan kirjoita sivustollesi ja ohittaa hoitomerkinnät.",
+        "intro": "Jos lukemasi tulevat jo omalle Nightscout-sivustollesi, Dulce voi lukea ne sieltä. Dulce vain lukee sivustoasi eikä koskaan kirjoita sinne. Loop-sovelluksen sinne lähettämät bolukset ja hiilihydraatit näkyvät Koti-näkymässä ja lokikirjassa.",
         "steps": [
           {
             "title": "Luo lukuoikeudellinen tunnus",

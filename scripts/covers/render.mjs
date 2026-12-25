@@ -17,14 +17,14 @@ if (!variants.length) {
 }
 
 // Apple device frames (Apple Design Resources) may not be redistributed, so they are not in this public repo.
-// They live in the private app-store-assets folder next to this repo.
-const FRAME_SRC = path.resolve(dir, "../../../app-store-assets/_source/screens");
+// They live in the private dulce-marketing folder next to this repo (store/app-store-assets).
+const FRAME_SRC = path.resolve(dir, "../../../dulce-marketing/store/app-store-assets/_source/screens");
 mkdirSync(path.join(dir, "frames"), { recursive: true });
 for (const f of ["bz-iphone.png", "bz-watch.png"]) {
   const dest = path.join(dir, "frames", f);
   if (existsSync(dest)) continue;
   if (!existsSync(path.join(FRAME_SRC, f))) {
-    console.error(`missing frames/${f}: copy it from DULCE/app-store-assets/_source/screens/`);
+    console.error(`missing frames/${f}: copy it from DULCE/dulce-marketing/store/app-store-assets/_source/screens/`);
     process.exit(1);
   }
   copyFileSync(path.join(FRAME_SRC, f), dest);

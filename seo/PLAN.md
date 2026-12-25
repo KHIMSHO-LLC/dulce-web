@@ -393,3 +393,16 @@ Done:
 - [x] 2026-10-29: factual/legal accuracy pass across Privacy, Terms, Cookies and Medical Disclaimer in es/en/de/fr/it;
       detailed fixes and unresolved product, retention and counsel follow-ups are in the growth audit. This is not
       a legal compliance sign-off.
+
+## Update 2026-12-25 (local only, branch `seo/recrawl-moved-urls`, not pushed)
+
+- [x] Six new guides in es/en/de/fr/it with covers: `sugarmate-alternative`, `gluroo-alternative`,
+      `librelinkup-alternative`, `dexcom-garmin`, `libre-garmin`, `gmi-vs-a1c`. Competitor facts come from each app's
+      own pages on 2026-12-25 (sources in each article; unverified points in the helpers' notes were worded as
+      "not described").
+- [x] `dexcom-follow-alternative` Sugarmate column corrected, `glucose-apps-compared` Gluroo languages softened,
+      critical-alert wording corrected in `dexcom-follow-alternative` and `librelinkup-not-working`.
+- [x] Home JSON-LD `featureList` lists all sources, Android, Amazfit, TV. Apple Health cover corrected.
+- [x] `check:content` 0 errors, build 780 static pages, `check:jsonld` and `check:crawl` pass on the local build.
+- Open: native-speaker read of everything new, X account in `SOCIAL` (none yet), DataForSEO keyword pull,
+  nl/sv/nb/fi/ru versions of the six new guides, weekly refresh run.

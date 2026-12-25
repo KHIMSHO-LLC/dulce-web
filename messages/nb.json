@@ -1058,7 +1058,7 @@
         "via": "Adressen til siden din, bare lesing",
         "need": "En https-adresse, og et tilgangstoken hvis siden ikke er åpen",
         "cadence": "Så ofte som siden din får målinger",
-        "intro": "Hvis målingene dine allerede kommer til din egen Nightscout-side, kan Dulce lese dem derfra. Dulce leser bare glukose: den skriver aldri til siden din og ser bort fra behandlinger.",
+        "intro": "Hvis målingene dine allerede kommer til din egen Nightscout-side, kan Dulce lese dem derfra. Dulce leser bare fra siden din og skriver aldri til den. Bolus og karbohydrater som en loop-app laster opp dit, vises på Hjem og i loggboken din.",
         "steps": [
           {
             "title": "Lag et lesetoken",

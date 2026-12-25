@@ -1,0 +1,108 @@
+**The short answer:** yes, you can see your FreeStyle Libre 2, 2 Plus, 3 or 3 Plus on a Garmin watch, but not with Abbott's own app. As of December 2026, Abbott's US site says its watch app is available only for Apple Watch. **Dulce** reads your Libre through a **LibreLinkUp** account and shows the number, the trend arrow and a graph on Garmin watches, and in a data field on Edge bike computers.
+
+<Callout>
+Dulce is an independent app, not affiliated with or endorsed by Abbott or Garmin. The facts about their products come from their own pages (see Sources).
+</Callout>
+
+## Is there an official FreeStyle Libre app for Garmin?
+
+We checked Abbott's pages in December 2026. The US page for the Libre app says the Libre app for Watch is "currently available only for Apple Watch". The Abbott pages we opened about the watch app don't mention Garmin, and we found no Garmin app made by Abbott. That can change, so look at the compatibility information on Abbott's site for your country.
+
+Dexcom is different. It publishes its own apps in Garmin's Connect IQ Store, and those are for Dexcom sensors only. For a Libre you need an app from another developer, and Dulce is one of them.
+
+## How does a Libre reading reach a Garmin watch?
+
+The watch doesn't connect to the sensor. The reading travels like this:
+
+1. Your sensor sends it to your Libre app over Bluetooth.
+2. The Libre app uploads it, and LibreLinkUp makes it available.
+3. Dulce reads it from LibreLinkUp, about once a minute.
+4. The watch gets it from Dulce through the Garmin Connect app on your phone.
+
+So there are two things to remember. Your phone has to be nearby, and it needs internet. Nothing changes on your sensor or in your Libre app, and the path is the same for the Libre 2, 2 Plus, 3 and 3 Plus.
+
+## What can you see on each Garmin?
+
+Dulce has three separate downloads in the Connect IQ Store: a watch app, a watch face and a data field.
+
+| Your Garmin | What you can use |
+| --- | --- |
+| fēnix, epix, Enduro, MARQ | Watch app, glance, watch face, data field |
+| Forerunner | Watch app, glance, watch face, data field |
+| Venu, vívoactive | Watch app, glance, watch face, data field |
+| Instinct | The same, in black and white on many models |
+| Edge bike computers | Data field |
+
+- **Watch app:** your number in its zone colour, the arrow, the change, how old the reading is, and graphs of 1, 3, 6 or 12 hours. A third page shows your time in range over the last 12 hours.
+- **Glance:** swipe from the watch face for the number, the arrow and a small graph.
+- **Watch face:** time first or glucose first. See the <ArticleLink to="garmin-watch-face">Garmin watch face guide</ArticleLink>.
+- **Data field:** your glucose next to pace or power during an activity. It can also save the glucose line into the activity in Garmin Connect. See <ArticleLink to="garmin-workouts">glucose during Garmin workouts</ArticleLink>.
+- **Complication:** on watches whose Garmin faces accept Connect IQ complications, your number in one of the slots.
+
+You need a model with Connect IQ 3.1 or later. The <PageLink to="/garmin">Dulce for Garmin page</PageLink> lists every family, and the Connect IQ Store tells you whether your exact model is supported before you install.
+
+<Figure src="/guides/garmin/app-now-venu3.webp" alt="Garmin Venu 3 with the Dulce watch app: glucose 120 in range, an up arrow, the change and a 3-hour graph" caption="The Dulce watch app on a Venu 3 (Garmin simulator, sample data)." width={560} height={791} bare />
+
+## How do you connect a Libre to a Garmin watch?
+
+<Steps>
+<Step title="Share your Libre with LibreLinkUp">
+In your Libre app, open the connected apps section, choose LibreLinkUp and invite an email you can reach. It can be a second email of your own. Accept the invite in LibreLinkUp. The <PageLink to="/setup">setup guide</PageLink> shows every screen.
+</Step>
+<Step title="Sign in to Dulce">
+Install Dulce on your phone, choose **FreeStyle Libre** and sign in with your **LibreLinkUp** account, not your Libre app account. Wait until you see a current reading.
+</Step>
+<Step title="Install Dulce on the Garmin">
+In the Connect IQ Store, search for Dulce and install the watch app, the watch face or the data field. Garmin Connect syncs it to the device.
+</Step>
+<Step title="Open it on the watch">
+It shows a **6-character code**. The watch app also shows a QR code on colour screens. For the data field, start an activity that has the field on screen.
+</Step>
+<Step title="Type the code in Dulce">
+On your phone, go to **Settings › Garmin or Amazfit watch**, enter the code and tap **Link watch**. Your glucose appears on the watch within a few seconds.
+</Step>
+</Steps>
+
+Each download has its own code, so repeat the last two steps for each one you install. You can link up to 5 watches. There are more pictures in the <ArticleLink to="garmin-watch">step-by-step Garmin guide</ArticleLink>.
+
+Showing glucose on a Garmin is part of **Dulce Pro**, which has a 14-day free trial. If you follow someone who has Dulce Pro, you can link your own Garmin without a subscription.
+
+<AppCta title="See your Libre on your Garmin" />
+
+## How often does the number update?
+
+A Libre can give a reading every minute, but Garmin decides how often an app may fetch it.
+
+- **Watch app open:** about every minute.
+- **Glance, complication, watch face and data field:** every 5 minutes, because that is the shortest interval Garmin allows in the background.
+
+Every screen shows the reading's age. An old reading turns grey, so it can't pass for a new one.
+
+## What if the watch shows an old reading?
+
+Follow the path from the sensor to the watch, in this order:
+
+1. **Libre app.** No current reading there? It's the sensor or Bluetooth. See <ArticleLink to="libre-signal-loss">Libre signal loss</ArticleLink>.
+2. **Dulce on the phone.** The Libre app is current but Dulce isn't? The upload is stuck. See <ArticleLink to="librelinkup-not-working">LibreLinkUp not working</ArticleLink>.
+3. **Garmin Connect.** Dulce is current but the watch isn't? Check that the watch is connected. On iPhone, keep Garmin Connect open in the background and don't swipe it away.
+4. **The code.** Codes expire. Open Dulce on the watch again to get a new one.
+
+## What doesn't it do?
+
+- **No alarms from the watch app.** Dulce's alerts arrive on your phone as notifications, and Garmin can show phone notifications on the watch.
+- **No use without the phone.** If you run without it, the watch gets no new readings.
+- **No sensors read only with the reader.** The Libre reader isn't connected to the internet, so those readings never reach LibreLinkUp.
+
+New to the sensor itself? Read the guides to the <ArticleLink to="libre-2-plus">Libre 2 Plus</ArticleLink> and the <ArticleLink to="libre-3-plus">Libre 3 Plus</ArticleLink>.
+
+<Callout type="warning">
+Don't make treatment decisions from the watch. Keep the alarms in your Libre app on, because they are your safety net. If a number surprises you or doesn't match how you feel, confirm with your sensor's app or a fingerstick and follow the plan you agreed with your care team. Dulce is not a medical device.
+</Callout>
+
+## Sources
+
+- Abbott US. *Libre app* (the Libre app for Watch is available only for Apple Watch, opened December 2026). [freestyle.abbott](https://www.freestyle.abbott/en-us/products/freestyle-libre-app.html)
+- Abbott US. *Libre app alarms on a smartwatch*. [freestyle.abbott](https://www.freestyle.abbott/en-us/support/faq/alarms/receiving-libre-app-alarms-on-a-smartwatch.html)
+- Abbott. *LibreLinkUp FAQ* (both sides need internet). [librelinkup.com](https://www.librelinkup.com/faqs)
+- Dexcom. *Garmin* (Dexcom's own Connect IQ apps). [dexcom.com](https://www.dexcom.com/en-us/partnerships/digital-health-apps/garmin)
+- Garmin Developers. *Toybox.Background* (at least 5 minutes between background updates). [developer.garmin.com](https://developer.garmin.com/connect-iq/api-docs/Toybox/Background.html)

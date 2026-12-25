@@ -66,8 +66,8 @@ const T={
    <div class="row"><div class="dot" style="background:#E8A23A"></div><div>Prediabetes</div><div class="v">100–125<small>mg/dL</small></div></div>
    <div class="row"><div class="dot" style="background:#E5484D"></div><div>Diabetes</div><div class="v">126+<small>mg/dL</small></div></div>
    <div class="ct" style="margin:30px 0 0;font-size:18px;letter-spacing:.06em;text-transform:none;color:rgba(255,255,255,.4)">Source: American Diabetes Association</div></div>`},
- health:{k:'Apple Health guide',h:'Libre and<br><span>Apple Health</span>',s:'What Dulce reads from Apple Health, and how to grant or revoke access.',
-   dev:ph('h2.png',1060,130,400,6,5)+`<div class="card" style="left:780px;top:600px;width:520px;padding:34px 36px;z-index:30;transform:rotate(-3deg)"><div class="ct" style="margin-bottom:18px">Read from Health</div><span class="chip"><span class="dot" style="background:#4CAF50"></span>Glucose</span><span class="chip"><span class="dot" style="background:#F2734E"></span>Insulin</span><span class="chip"><span class="dot" style="background:#E8A23A"></span>Carbs</span></div>`},
+ health:{k:'Apple Health guide',h:'Libre and<br><span>Apple Health</span>',s:'What Dulce writes to Apple Health, what it reads, and how to manage access.',
+   dev:ph('h2.png',1060,130,400,6,5)+`<div class="card" style="left:760px;top:550px;width:560px;padding:34px 36px 24px;z-index:30;transform:rotate(-3deg)"><div class="ct" style="margin-bottom:18px">Dulce writes</div><span class="chip"><span class="dot" style="background:#4CAF50"></span>Glucose</span><div class="ct" style="margin:16px 0 18px">Dulce reads</div><span class="chip"><span class="dot" style="background:#F2734E"></span>Insulin</span><span class="chip"><span class="dot" style="background:#E8A23A"></span>Carbs</span><span class="chip"><span class="dot" style="background:rgba(255,255,255,.6)"></span>Workouts</span></div>`},
  night:{k:'Night lows',h:'Why night lows<br>are easy to <span>miss</span>',s:'Signs you had one, compression lows, and how to set up alerts that wake you.',
    dev:`<div class="card" style="left:860px;top:230px;width:660px;padding:40px 40px 30px"><div class="ct" style="display:flex;justify-content:space-between"><span>Overnight</span><svg width="26" height="26" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="rgba(255,255,255,.55)"/></svg></div>
    <svg width="580" height="300" viewBox="0 0 580 300"><rect x="0" y="210" width="580" height="90" fill="rgba(229,72,77,.12)"/><line x1="0" y1="210" x2="580" y2="210" stroke="#E5484D" stroke-dasharray="8 8" stroke-width="2"/><text x="572" y="200" fill="#E5484D" font-family="U" font-weight="700" font-size="20" text-anchor="end">70</text>
@@ -117,7 +117,28 @@ const T={
    <div class="row"><div class="dot" style="background:#4CAF50"></div><div>Time in ranges<small>Next to the consensus goals</small></div></div>
    <div class="row"><div class="dot" style="background:#F2734E"></div><div>Average glucose and GMI<small>With variability</small></div></div>
    <div class="row"><div class="dot" style="background:#E8A23A"></div><div>Glucose profile (AGP)<small>Your days on one 24-hour chart</small></div></div>
-   <div class="row"><div class="dot" style="background:#F2734E"></div><div>Logbook<small>The insulin and carbs you logged</small></div></div></div>`}
+   <div class="row"><div class="dot" style="background:#F2734E"></div><div>Logbook<small>The insulin and carbs you logged</small></div></div></div>`},
+ dexcomgarmin:{k:'Garmin guide',h:'Dexcom on your<br><span>Garmin</span>',s:'Watch app, watch face and data field.',
+   dev:im('field-large-light-edge1050.webp',1280,110,270,7,5)+im('face-B-vivoactive5.webp',1160,420,330,6,10)+im('app-now-venu3.webp',790,200,430,-5,20)},
+ libregarmin:{k:'Garmin guide',h:'FreeStyle Libre<br>on your <span>Garmin</span>',s:'Libre 2, 2 Plus, 3 and 3 Plus readings on your Garmin, through Dulce.',
+   dev:im('field-large-fenix7.webp',1130,160,370,7,10)+im('face-A-vivoactive5.webp',790,190,430,-5,20)},
+ gluroo:{k:'Comparison',h:'Gluroo<br><span>alternative</span>',s:'Gluroo and Dulce side by side, so you can pick what fits you.',
+   dev:`<div class="card" style="left:890px;top:250px;width:610px;transform:rotate(-2deg)"><div class="ct">What to compare</div>
+   <div class="row"><div class="dot" style="background:#F2734E"></div><div>Lock Screen and watch<small>Where your number shows</small></div></div>
+   <div class="row"><div class="dot" style="background:#E8A23A"></div><div>Sensors supported<small>Which sensors and accounts work</small></div></div>
+   <div class="row"><div class="dot" style="background:#4CAF50"></div><div>Family following<small>Who else can see the readings</small></div></div></div>`},
+ sugarmate:{k:'Comparison',h:'Sugarmate<br><span>alternative</span>',s:'Sugarmate and Dulce side by side, so you can pick what fits you.',
+   dev:`<div class="card" style="left:890px;top:250px;width:610px;transform:rotate(2deg)"><div class="ct">What to compare</div>
+   <div class="row"><div class="dot" style="background:#F2734E"></div><div>Lock Screen and watch<small>Where your number shows</small></div></div>
+   <div class="row"><div class="dot" style="background:#E8A23A"></div><div>Sensors supported<small>Which sensors and accounts work</small></div></div>
+   <div class="row"><div class="dot" style="background:#4CAF50"></div><div>Family following<small>Who else can see the readings</small></div></div></div>`},
+ llualt:{k:'Comparison',h:'More than<br><span>LibreLinkUp</span>',s:'Your glucose on the Lock Screen and on Apple Watch.',
+   dev:wt('../../../public/guides/apple-watch-2.jpg',1060,40,500,6,20)+crop('assets/la-1019.jpg',1096,[5,5,1086,460,70],780,665,0.66,-3,30)},
+ gmi:{k:'Explained',h:'GMI vs<br><span>A1c</span>',s:'Two numbers that look alike and are measured in different ways.',
+   dev:`<div class="card" style="left:860px;top:240px;width:650px;transform:rotate(-2deg)"><div class="ct">GMI, from CGM data</div>
+   <div style="font-weight:800;font-size:44px;line-height:1.25;padding-bottom:8px">GMI = 3.31 + 0.02392<br>× mean glucose (mg/dL)</div>
+   <div class="row" style="margin-top:28px;border-top:1.5px solid rgba(255,255,255,.07)"><div class="dot" style="background:#F2734E"></div><div>GMI<small>From CGM data</small></div></div>
+   <div class="row"><div class="dot" style="background:#4CAF50"></div><div>A1c<small>Lab blood test</small></div></div></div>`}
 }[v];
 if(v==='night')document.getElementById('c').style.background='radial-gradient(900px 700px at 1180px 520px,rgba(90,110,200,.28),transparent 70%),linear-gradient(160deg,#141826 0%,#0b0d14 60%)';
 document.getElementById('c').innerHTML=`<div class="brand"><img src="assets/dulce-drop.png">Dulce</div><div class="kick">${T.k}</div><h1>${T.h}</h1><div class="sub">${T.s}</div>${line}<div class="url">dulceglucosa.com</div>${T.dev}`;
