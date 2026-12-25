@@ -175,6 +175,9 @@ export function PrivacyDe() {
         </li>
       </ul>
       <p>
+        <strong>US-Dienst von Dexcom.</strong> Seit dem 24. Dezember 2026 laufen, wenn dein Dexcom-Konto beim US-Dienst von Dexcom liegt, die Anfragen unseres Relays an Dexcom über einen von uns betriebenen Weiterleitungsserver, der bei DigitalOcean, LLC in New York (USA) gehostet wird. Das sind die Anfragen nach deinen Glukosewerten, die deine Dexcom-Sitzungs-ID mitschicken und die Werte zurückbringen, und, solange „Angemeldet bleiben“ an ist, die erneute Anmeldung mit deiner Konto-ID und deinem Passwort. Der Server leitet Anfrage und Antwort nur weiter; er speichert und protokolliert sie nicht. Andere Sensoren und Dexcom-Konten außerhalb der USA sind nicht betroffen.
+      </p>
+      <p>
         Du kannst diese Verarbeitung beenden, indem du in den Einstellungen „Konto löschen“
         nutzt. Wenn du dich in Dulce von deinem Sensorkonto abmeldest, enden Live-Updates und
         Warnungen; wenn du den gespeicherten Kurvenverlauf nutzt, entscheidest du selbst, ob
@@ -800,6 +803,9 @@ export function PrivacyDe() {
           (Abschnitt 2.6) sowie die optionale Kontakt-E-Mail (Abschnitt 2.7).
         </li>
         <li>
+          <strong>DigitalOcean (DigitalOcean, LLC, USA)</strong>: hostet als unser Auftragsverarbeiter den Weiterleitungsserver, über den unser Relay den US-Dienst von Dexcom erreicht (Abschnitt 2.3).
+        </li>
+        <li>
           <strong>Anthropic (Anthropic, PBC, USA)</strong>: Anbieter von KI-Diensten, der als unser
           Auftragsverarbeiter die Kohlenhydrate in einem Foto einer Mahlzeit schätzt, wenn du
           „Kohlenhydrate per Foto schätzen“ nutzt (Abschnitt 2.8). Er schreibt auch die KI-Texte, wenn du sie nutzt (Abschnitt 2.11).
@@ -866,7 +872,7 @@ export function PrivacyDe() {
 
       <h2 id="transfers">8. Internationale Übermittlungen</h2>
       <p>
-        Einige von uns genutzte Anbieter und Dienste (Cloudflare, Anthropic, RevenueCat, Resend,
+        Einige von uns genutzte Anbieter und Dienste (Cloudflare, DigitalOcean, Anthropic, RevenueCat, Resend,
         Vercel, Meta, Apple und Google) können Daten in den USA oder anderen Ländern verarbeiten. Wenn die
         DSGVO Schutzmaßnahmen für eine Übermittlung verlangt, hängt der geltende Mechanismus
         vom Anbieter und Dienst ab und kann einen Angemessenheitsbeschluss oder die

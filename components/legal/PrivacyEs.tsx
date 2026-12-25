@@ -197,6 +197,9 @@ export function PrivacyEs() {
         </li>
       </ul>
       <p>
+        <strong>Servicio de Dexcom en EE. UU.</strong> Desde el 24 de diciembre de 2026, si tu cuenta de Dexcom está en el servicio estadounidense de Dexcom, las peticiones que nuestro relay hace a Dexcom pasan por un servidor de reenvío que operamos nosotros, alojado en DigitalOcean, LLC, en Nueva York (EE. UU.). Son las peticiones de tus lecturas de glucosa, que llevan tu ID de sesión de Dexcom y traen de vuelta las lecturas, y, mientras «Mantener la sesión iniciada» está activado, el nuevo inicio de sesión con el identificador de tu cuenta y tu contraseña. El servidor solo reenvía la petición y la respuesta; no las guarda ni las registra en logs. No afecta a otros sensores ni a las cuentas de Dexcom de fuera de EE. UU.
+      </p>
+      <p>
         Puedes detener este tratamiento usando «Eliminar cuenta» en Ajustes. Cerrar sesión de tu
         cuenta del sensor en Dulce detiene las actualizaciones en tiempo real y las alertas; si
         usas el historial guardado de la gráfica, tú decides si Dulce sigue recogiendo tu
@@ -814,6 +817,9 @@ export function PrivacyEs() {
           contacto opcional (apartado 2.7), como encargado del tratamiento.
         </li>
         <li>
+          <strong>DigitalOcean (DigitalOcean, LLC, Estados Unidos)</strong> — aloja el servidor de reenvío por el que nuestro relay llega al servicio estadounidense de Dexcom (apartado 2.3), como encargado del tratamiento.
+        </li>
+        <li>
           <strong>Anthropic (Anthropic, PBC, Estados Unidos)</strong> — proveedor de servicios de
           inteligencia artificial que estima los carbohidratos de una foto de comida cuando usas
           «Estimar carbohidratos con una foto» (apartado 2.8), como encargado del tratamiento. También escribe los textos de IA cuando los usas (apartado 2.11).
@@ -884,7 +890,7 @@ export function PrivacyEs() {
 
       <h2 id="transfers">8. Transferencias internacionales</h2>
       <p>
-        Algunos proveedores y servicios que usamos (Cloudflare, Anthropic, RevenueCat, Resend,
+        Algunos proveedores y servicios que usamos (Cloudflare, DigitalOcean, Anthropic, RevenueCat, Resend,
         Vercel, Meta, Apple y Google) pueden tratar datos en EE. UU. u otros países. Cuando el RGPD exige
         garantías para una transferencia, el mecanismo aplicable depende del proveedor y del
         servicio, y puede incluir una decisión de adecuación o las Cláusulas Contractuales Tipo
