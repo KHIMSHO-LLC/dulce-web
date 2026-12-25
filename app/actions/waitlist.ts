@@ -8,13 +8,14 @@ import { checkRateLimit } from "@/lib/utils/ratelimit";
 import { hashIp } from "@/lib/utils/hash";
 import { getRequestIp } from "@/lib/utils/getRequestIp";
 import { locales } from "@/i18n/routing";
+import { verifyFormToken } from "@/lib/forms/token";
 
 const schema = z.object({
   email: z.string().email(),
   // Every site language: a locale missing here made the form refuse every
   // email from that language (fi, nl, nb, sv, ru until 2026-11-29).
   locale: z.enum(locales),
-  source: z.string().max(40).optional(),
+  source: z.string().max(40).regex(/^[\w:.-]+$/).optional(),
   consent: z.literal("on"),
 });
 
@@ -29,6 +30,18 @@ export async function joinWaitlist(
   _prev: WaitlistState,
   formData: FormData,
 ): Promise<WaitlistState> {
+  // Honeypot: hidden from people, so anything in it came from a bot. Pretend it worked, send nothing.
+  const honeypot = formData.get("website");
+  if (typeof honeypot === "string" && honeypot.trim() !== "") {
+    return { status: "success" };
+  }
+
+  // Signed token fetched by the browser on first interaction: refuses scripts that
+  // post straight to the action, too-fast and stale submits. Fails closed.
+  if (!verifyFormToken(formData.get("ft"))) {
+    return { status: "error", code: "generic" };
+  }
+
   const parsed = schema.safeParse({
     email: formData.get("email"),
     locale: formData.get("locale"),
