@@ -92,6 +92,9 @@ export function PrivacyDe() {
       <p>
         Dulce kann auch deine Workouts lesen (Art, Start- und Endzeit): auf dem iPhone, wenn du in den Apple-Health-Einstellungen von Dulce Workouts einschaltest, und auf Android, wenn du in Health Connect den Zugriff auf Training erlaubst. Dulce liest sie nur (es schreibt nie Workouts) und zeigt sie in deiner Kurve, in deinem Logbuch und in einem Hinweis, wenn ein Workout endet. Wie die übrigen Health-Daten bleiben sie auf deinem Telefon (die letzten 90 Tage) und werden weder an das Dulce-Relay noch an uns gesendet; die einzige Ausnahme sind die optionalen KI-Texte, deren Angaben die Art und Dauer eines Workouts enthalten können (Abschnitt 2.11).
       </p>
+      <p>
+        Auf dem iPhone liest Dulce, wenn du unter Einstellungen › Apple Health den Schalter Schlaf einschaltest (standardmäßig aus), deine Schlafzeiten aus Apple Health (Beginn, Ende und ob du geschlafen hast oder im Bett warst), um sie in deiner Glukosekurve und im Nachtrückblick zu zeigen. Dulce liest sie nur und schreibt nie Schlafdaten. Es hält sie nur im Arbeitsspeicher des Telefons, solange die App läuft, und speichert sie nicht. Sie bleiben auf deinem Telefon: Sie werden weder an unsere Server noch an den KI-Anbieter noch an Analysedienste gesendet.
+      </p>
 
       <h3>2.2.2 Werbemessung</h3>
       <p>
@@ -241,7 +244,15 @@ export function PrivacyDe() {
         Apple nur die Transaktionskennung des Abos und die Anzahl der Tage). Du bekommst
         möglicherweise eine Benachrichtigung, wenn ein Gratismonat eintrifft. „Konto löschen“ in
         der App schaltet deinen Code ab und entfernt die Verknüpfung zwischen Code und
-        Installation. Rechtsgrundlage: Erfüllung der von dir gewünschten Leistung (Vertrag).
+        Installation. Um Gratismonate auf 12 pro Person in 365 Tagen zu begrenzen, auch mit
+        einem neuen Code oder Telefon, speichert das Relay für jeden Gratismonat einen Eintrag:
+        kurze Hashes (aus den Originalen berechnete Codes) deiner Installationskennung und deiner
+        RevenueCat-IDs, zusammen mit dem Einladungscode und der Nummer, die der Store dem Abo
+        deines Freundes gibt. Diese Einträge werden spätestens etwa 400 Tage nach dem Schreiben
+        gelöscht; „Konto löschen“ löscht sie nicht früher. Damit sich niemand selbst einladen
+        kann, vergleicht das Relay die RevenueCat-IDs der zahlenden Person mit deinen und
+        speichert kurze Hashes der IDs der zahlenden Person beim Eintrag dieser Belohnung, der
+        kein automatisches Löschdatum hat. Rechtsgrundlage: Erfüllung der von dir gewünschten Leistung (Vertrag).
       </p>
 
       <h3>2.6 Gespeicherter Kurvenverlauf (Dulce Pro)</h3>
@@ -533,10 +544,14 @@ export function PrivacyDe() {
         Namen des Produkts und seine Nährwerte pro 100 g abzurufen. Die Anfrage enthält keine
         Glukosedaten, keine Konto- oder Gerätekennung und kein Foto, nur den Namen und die Version
         der App; wie bei jeder Anfrage über das Internet kann Open Food Facts die IP-Adresse deines
-        Telefons sehen, und für diese Anfrage gilt seine Datenschutzerklärung. Dulce speichert
-        nichts über den Scan auf seinen Servern: Das Ergebnis (Produktname und Kohlenhydrate für
+        Telefons sehen, und für diese Anfrage gilt seine Datenschutzerklärung. Wenn diese
+        Adresse nicht antwortet oder einen Fehler meldet, fragt dein Telefon auf dieselbe Weise eine
+        zweite Adresse von Open Food Facts (search.openfoodfacts.org). Dulce speichert nichts über den Scan auf seinen Servern: Das Ergebnis (Produktname und Kohlenhydrate für
         die Menge, die du eingibst) wird nur im Logbuch auf deinem Telefon gespeichert, wie jeder
-        andere Logbuch-Eintrag (Abschnitte 2.2 und 2.6).
+        andere Logbuch-Eintrag (Abschnitte 2.2 und 2.6). Dein Telefon merkt sich außerdem die gescannten
+        Produkte und die Kohlenhydrate, die du von einer Packung eingibst, für den nächsten Scan;
+        diese Liste wird weder an uns noch an Open Food Facts gesendet, und „Konto löschen“
+        entfernt sie.
       </p>
 
       <h3>2.9 Garmin-Uhren (optional)</h3>

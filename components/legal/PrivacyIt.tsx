@@ -92,6 +92,9 @@ export function PrivacyIt() {
       <p>
         Dulce può anche leggere i tuoi allenamenti (tipo, ora di inizio e di fine): su iPhone se attivi Allenamenti nelle impostazioni Apple Salute di Dulce, e su Android se consenti l&apos;accesso all&apos;esercizio fisico in Health Connect. Dulce li legge soltanto (non scrive mai allenamenti) e li mostra sul grafico, nel diario e in una nota quando un allenamento finisce. Come gli altri dati di Salute, restano sul tuo telefono (gli ultimi 90 giorni) e non vengono inviati al relay di Dulce né a noi; l&apos;unica eccezione sono i testi IA facoltativi, i cui dati possono includere il tipo e la durata di un allenamento (sezione 2.11).
       </p>
+      <p>
+        Su iPhone, se attivi Sonno in Impostazioni › Apple Salute (disattivato per impostazione predefinita), Dulce legge i tuoi orari di sonno da Apple Salute (inizio, fine e se dormivi o eri a letto) per mostrarli sul grafico della glicemia e nel riepilogo della notte. Dulce li legge soltanto e non scrive mai dati sul sonno. Li tiene solo nella memoria di lavoro del telefono mentre l&apos;app è in esecuzione e non li salva. Restano sul tuo telefono: non vengono inviati ai nostri server, né al fornitore di IA, né a servizi di analisi.
+      </p>
 
       <h3>2.2.2 Misurazione degli annunci</h3>
       <p>
@@ -241,7 +244,16 @@ export function PrivacyIt() {
         data di rinnovo (API server dell&apos;App Store di Apple; inviamo ad Apple solo
         l&apos;identificativo di transazione dell&apos;abbonamento e il numero di giorni). Potresti
         ricevere una notifica quando arriva un mese gratis. «Elimina account» nell&apos;app
-        disattiva il tuo codice e rimuove il collegamento tra codice e installazione. Base
+        disattiva il tuo codice e rimuove il collegamento tra codice e installazione. Per
+        limitare i mesi gratis a 12 per persona in 365 giorni, anche con un nuovo codice o
+        telefono, il relay conserva un record per ogni mese gratis: hash brevi (codici calcolati
+        dagli originali) del tuo identificativo di installazione e dei tuoi ID RevenueCat, insieme
+        al codice invito e al numero che lo store assegna all&apos;abbonamento del tuo amico.
+        Questi record vengono eliminati al massimo circa 400 giorni dopo essere stati scritti;
+        «Elimina account» non li elimina prima. Perché nessuno possa invitare sé stesso, il relay
+        confronta gli ID RevenueCat di chi ha pagato con i tuoi e conserva hash brevi degli ID di
+        chi ha pagato nel record di quella ricompensa, che non ha una data di eliminazione
+        automatica. Base
         giuridica: esecuzione del servizio che hai richiesto (contratto).
       </p>
 
@@ -533,9 +545,14 @@ export function PrivacyIt() {
         glicemia, nessun identificativo dell&apos;account o del dispositivo né alcuna foto, solo il
         nome e la versione dell&apos;app; come per qualsiasi richiesta su internet, Open Food Facts
         può vedere l&apos;indirizzo IP del tuo telefono, e a quella richiesta si applica la sua
-        informativa sulla privacy. Dulce non conserva nulla della scansione sui propri server: il
+        informativa sulla privacy. Se quell&apos;indirizzo non risponde o restituisce un errore, il
+        telefono interroga allo stesso modo un secondo indirizzo di Open Food Facts
+        (search.openfoodfacts.org). Dulce non conserva nulla della scansione sui propri server: il
         risultato (nome del prodotto e carboidrati per la quantità che inserisci) viene salvato solo
-        nel diario sul tuo telefono, come qualsiasi altra voce del diario (sezioni 2.2 e 2.6).
+        nel diario sul tuo telefono, come qualsiasi altra voce del diario (sezioni 2.2 e 2.6). Il telefono
+        ricorda anche i prodotti scansionati e i carboidrati che inserisci leggendoli da una
+        confezione, per la scansione successiva; questo elenco non viene inviato né a noi né a Open
+        Food Facts, e «Elimina account» lo cancella.
       </p>
 
       <h3>2.9 Orologi Garmin (facoltativo)</h3>

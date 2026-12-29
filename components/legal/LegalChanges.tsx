@@ -20,9 +20,9 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Previous version (valid until ${until})`,
     items: {
       privacy: [
-        "Added: since 24 December 2026, for Dexcom accounts on Dexcom’s US service, our relay’s requests to Dexcom pass through a forwarding server we operate at DigitalOcean in New York, which does not store or log them (sections 2.3, 7 and 8).",
-        "Added: invite codes in the iPhone app (Settings › Invite friends): the relay stores your code, its counts and which installation used a code, and RevenueCat or Apple are used to give the free month (section 2.5).",
-        "Added: with your separate agreement, AI texts can include the meal and the foods you picked from Dulce’s food list (section 2.11).",
+        "Added for iPhone: if you turn on Sleep, Dulce reads your sleep times from Apple Health to show them on your chart and in the night review; they stay on your phone (section 2.2.1).",
+        "Added: the barcode lookup can use a second Open Food Facts address, and your phone remembers scanned products and the carbs you type in from a pack (section 2.8).",
+        "Added: what the relay keeps to limit free months from invites to 12 per person in 365 days and to refuse self-invites (section 2.5).",
       ],
       terms: [
         "Saved chart history now includes your logbook, and sharing shows followers only the shared entries (sections 2 and 8.1).",
@@ -34,9 +34,9 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Versión anterior (vigente hasta el ${until})`,
     items: {
       privacy: [
-        "Añadido: desde el 24 de diciembre de 2026, en las cuentas del servicio estadounidense de Dexcom, las peticiones de nuestro relay a Dexcom pasan por un servidor de reenvío que operamos en DigitalOcean, en Nueva York, que no las guarda ni las registra (apartados 2.3, 7 y 8).",
-        "Añadido: códigos de invitación en la app para iPhone (Ajustes › Invita a tus amigos): el relay guarda tu código, sus contadores y qué instalación usó un código, y se usan RevenueCat o Apple para dar el mes gratis (apartado 2.5).",
-        "Añadido: con tu aceptación aparte, los textos de IA pueden incluir la comida y los alimentos que elegiste en la lista de alimentos de Dulce (apartado 2.11).",
+        "Añadido en iPhone: si activas Sueño, Dulce lee tus horas de sueño de Apple Salud para mostrarlas en tu gráfica y en el resumen de la noche; se quedan en tu teléfono (apartado 2.2.1).",
+        "Añadido: la consulta de códigos de barras puede usar una segunda dirección de Open Food Facts, y tu teléfono recuerda los productos escaneados y los carbohidratos que escribes a partir de un envase (apartado 2.8).",
+        "Añadido: qué guarda el relay para limitar los meses gratis por invitaciones a 12 por persona en 365 días y para rechazar que alguien se invite a sí mismo (apartado 2.5).",
       ],
       terms: [
         "El historial guardado incluye ahora tu diario, y al compartir los seguidores solo ven las entradas compartidas (apartados 2 y 8.1).",
@@ -48,9 +48,9 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Vorherige Fassung (gültig bis ${until})`,
     items: {
       privacy: [
-        "Neu: Seit dem 24. Dezember 2026 laufen bei Konten im US-Dienst von Dexcom die Anfragen unseres Relays an Dexcom über einen von uns betriebenen Weiterleitungsserver bei DigitalOcean in New York, der sie weder speichert noch protokolliert (Abschnitte 2.3, 7 und 8).",
-        "Neu: Einladungscodes in der iPhone-App (Einstellungen › Freunde einladen): das Relay speichert deinen Code, seine Zähler und welche Installation einen Code genutzt hat; für den Gratismonat werden RevenueCat oder Apple genutzt (Abschnitt 2.5).",
-        "Neu: Mit deiner gesonderten Zustimmung können KI-Texte die Mahlzeit und die aus der Lebensmittelliste von Dulce gewählten Lebensmittel enthalten (Abschnitt 2.11).",
+        "Neu auf dem iPhone: Wenn du Schlaf einschaltest, liest Dulce deine Schlafzeiten aus Apple Health, um sie in deiner Kurve und im Nachtrückblick zu zeigen; sie bleiben auf deinem Telefon (Abschnitt 2.2).",
+        "Neu: Die Barcode-Abfrage kann eine zweite Adresse von Open Food Facts nutzen, und dein Telefon merkt sich gescannte Produkte und die Kohlenhydrate, die du von einer Packung eingibst (Abschnitt 2.8).",
+        "Neu: was das Relay speichert, um Gratismonate aus Einladungen auf 12 pro Person in 365 Tagen zu begrenzen und Selbsteinladungen abzulehnen (Abschnitt 2.5).",
       ],
       terms: [
         "Der gespeicherte Kurvenverlauf umfasst jetzt dein Logbuch; beim Teilen sehen Follower nur die geteilten Einträge (Abschnitte 2 und 8.1).",
@@ -62,9 +62,9 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Version précédente (en vigueur jusqu'au ${until})`,
     items: {
       privacy: [
-        "Ajout : depuis le 24 décembre 2026, pour les comptes du service américain de Dexcom, les requêtes de notre relais vers Dexcom passent par un serveur de transfert que nous exploitons chez DigitalOcean à New York, qui ne les stocke pas et ne les journalise pas (sections 2.3, 7 et 8).",
-        "Ajout : codes d’invitation dans l’app iPhone (Réglages › Invite tes amis) : le relais conserve ton code, ses compteurs et quelle installation a utilisé un code, et RevenueCat ou Apple servent à offrir le mois gratuit (section 2.5).",
-        "Ajout : avec ton accord distinct, les textes IA peuvent inclure le repas et les aliments choisis dans la liste d’aliments de Dulce (section 2.11).",
+        "Ajout sur iPhone : si tu actives Sommeil, Dulce lit tes heures de sommeil dans Apple Santé pour les afficher sur ta courbe et dans le bilan de nuit ; elles restent sur ton téléphone (section 2.2).",
+        "Ajout : la recherche par code-barres peut utiliser une deuxième adresse d’Open Food Facts, et ton téléphone se souvient des produits scannés et des glucides que tu saisis d’après un emballage (section 2.8).",
+        "Ajout : ce que le relais conserve pour limiter les mois gratuits des invitations à 12 par personne sur 365 jours et refuser les auto-invitations (section 2.5).",
       ],
       terms: [
         "L’historique enregistré inclut maintenant ton journal ; en partageant, tes abonnés ne voient que les entrées partagées (sections 2 et 8.1).",
@@ -76,9 +76,9 @@ const COPY: Record<CoreLocale, Copy> = {
     previous: (until) => `Versione precedente (valida fino al ${until})`,
     items: {
       privacy: [
-        "Aggiunto: dal 24 dicembre 2026, per gli account sul servizio statunitense di Dexcom, le richieste del nostro relay a Dexcom passano da un server di inoltro che gestiamo presso DigitalOcean a New York, che non le conserva né le registra (sezioni 2.3, 7 e 8).",
-        "Aggiunto: codici invito nell’app per iPhone (Impostazioni › Invita gli amici): il relay conserva il tuo codice, i suoi contatori e quale installazione ha usato un codice, e per dare il mese gratis si usano RevenueCat o Apple (sezione 2.5).",
-        "Aggiunto: con il tuo consenso separato, i testi IA possono includere il pasto e gli alimenti scelti dall’elenco di alimenti di Dulce (sezione 2.11).",
+        "Aggiunto su iPhone: se attivi Sonno, Dulce legge i tuoi orari di sonno da Apple Salute per mostrarli sul grafico e nel riepilogo della notte; restano sul tuo telefono (sezione 2.2).",
+        "Aggiunto: la ricerca dei codici a barre può usare un secondo indirizzo di Open Food Facts, e il telefono ricorda i prodotti scansionati e i carboidrati che inserisci leggendoli da una confezione (sezione 2.8).",
+        "Aggiunto: cosa conserva il relay per limitare i mesi gratis degli inviti a 12 per persona in 365 giorni e per rifiutare gli autoinviti (sezione 2.5).",
       ],
       terms: [
         "La cronologia salvata include ora il tuo diario; condividendo, i follower vedono solo le voci condivise (sezioni 2 e 8.1).",

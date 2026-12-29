@@ -95,6 +95,9 @@ export function PrivacyFr() {
       <p>
         Dulce peut aussi lire tes séances de sport (type, heure de début et de fin) : sur iPhone si tu actives Séances de sport dans les réglages Apple Santé de Dulce, et sur Android si tu autorises l&apos;exercice dans Health Connect. Dulce ne fait que les lire (il n&apos;écrit jamais de séances) et les affiche sur ta courbe, dans ton journal et dans une note à la fin d&apos;une séance. Comme les autres données Santé, elles restent sur ton téléphone (les 90 derniers jours) et ne sont envoyées ni au relais de Dulce ni à nous ; la seule exception concerne les textes IA facultatifs, dont les éléments peuvent inclure le type et la durée d&apos;une séance (section 2.11).
       </p>
+      <p>
+        Sur iPhone, si tu actives Sommeil dans Réglages › Apple Santé (désactivé par défaut), Dulce lit tes heures de sommeil dans Apple Santé (début, fin, et si tu dormais ou étais au lit) pour les afficher sur ta courbe de glycémie et dans le bilan de nuit. Dulce ne fait que les lire et n&apos;écrit jamais de données de sommeil. Il les garde uniquement dans la mémoire vive du téléphone pendant que l&apos;app fonctionne et ne les enregistre pas. Elles restent sur ton téléphone : elles ne sont envoyées ni à nos serveurs, ni au fournisseur d&apos;IA, ni à des services d&apos;analyse.
+      </p>
 
       <h3>2.2.2 Mesure publicitaire</h3>
       <p>
@@ -247,7 +250,17 @@ export function PrivacyFr() {
         (API serveur de l&apos;App Store d&apos;Apple ; nous n&apos;envoyons à Apple que
         l&apos;identifiant de transaction de l&apos;abonnement et le nombre de jours). Tu peux
         recevoir une notification quand un mois gratuit arrive. « Supprimer le compte » dans
-        l&apos;app désactive ton code et supprime le lien entre le code et ton installation. Base
+        l&apos;app désactive ton code et supprime le lien entre le code et ton installation. Pour limiter les
+        mois gratuits à 12 par personne sur 365 jours, même avec un nouveau code ou un nouveau
+        téléphone, le relais conserve un enregistrement pour chaque mois gratuit : des hachages
+        courts (codes calculés à partir des originaux) de ton identifiant d&apos;installation et
+        de tes identifiants RevenueCat, avec le code d&apos;invitation et le numéro que le store
+        donne à l&apos;abonnement de ton ami. Ces enregistrements sont supprimés au plus tard
+        environ 400 jours après leur écriture ; « Supprimer le compte » ne les supprime pas plus
+        tôt. Pour que personne ne puisse s&apos;inviter soi-même, le relais compare les
+        identifiants RevenueCat de la personne qui a payé avec les tiens et conserve des hachages
+        courts des identifiants de cette personne avec l&apos;enregistrement de cette récompense,
+        qui n&apos;a pas de date de suppression automatique. Base
         juridique : exécution du service que tu as demandé (contrat).
       </p>
 
@@ -550,10 +563,15 @@ export function PrivacyFr() {
         La requête ne contient aucune donnée de glycémie, aucun identifiant de compte ou
         d&apos;appareil ni aucune photo, seulement le nom et la version de l&apos;app ; comme pour
         toute requête sur internet, Open Food Facts peut voir l&apos;adresse IP de ton téléphone, et
-        sa politique de confidentialité s&apos;applique à cette requête. Dulce ne garde rien du scan
+        sa politique de confidentialité s&apos;applique à cette requête. Si cette adresse ne répond
+        pas ou renvoie une erreur, ton téléphone interroge de la même façon une deuxième adresse
+        d&apos;Open Food Facts (search.openfoodfacts.org). Dulce ne garde rien du scan
         sur ses serveurs : le résultat (nom du produit et glucides pour la quantité que tu saisis)
         est enregistré uniquement dans le journal de ton téléphone, comme toute autre entrée du
-        journal (sections 2.2 et 2.6).
+        journal (sections 2.2 et 2.6). Ton téléphone se souvient aussi des produits scannés et
+        des glucides que tu saisis d&apos;après un emballage, pour le prochain scan ; cette liste
+        n&apos;est envoyée ni à nous ni à Open Food Facts, et « Supprimer le compte »
+        l&apos;efface.
       </p>
 
       <h3>2.9 Montres Garmin (facultatif)</h3>

@@ -112,6 +112,9 @@ export function PrivacyEn() {
       <p>
         Dulce can also read your workouts (type, start and end time): on iPhone if you turn on Workouts in Dulce&apos;s Apple Health settings, and on Android if you allow Exercise in Health Connect. Dulce only reads them (it never writes workouts) and shows them on your chart, in your logbook and in a note when a workout ends. Like the other Health data, they stay on your phone (the last 90 days) and are not sent to the Dulce relay or to us; the only exception is the optional AI texts, whose facts can include the type and length of a workout (section 2.11).
       </p>
+      <p>
+        On iPhone, if you turn on Sleep in Settings › Apple Health (off by default), Dulce reads your sleep times from Apple Health (start, end, and whether you were asleep or in bed) to show them on your glucose chart and in the night review. Dulce only reads them and never writes sleep. It keeps them only in the phone&apos;s memory while the app is running and does not save them. They stay on your phone: they are not sent to our servers, to the AI provider or to analytics.
+      </p>
 
       <h3>2.2.2 Ad measurement</h3>
       <p>
@@ -252,7 +255,15 @@ export function PrivacyEn() {
         (Apple&apos;s App Store Server API; we send Apple only the subscription&apos;s
         transaction identifier and the number of days). You may get a notification when a free
         month arrives. &quot;Delete account&quot; in the app switches your code off and removes
-        the link between the code and your installation. Legal basis: performing the service you
+        the link between the code and your installation. To limit free months to 12 per person
+        in any 365 days, also with a new code or phone, the relay keeps a record for each free
+        month: short hashes (codes calculated from the originals) of your installation identifier
+        and of your RevenueCat IDs, with the invite code and the store&apos;s number for your
+        friend&apos;s subscription. These records are deleted at most about 400 days after they are
+        written; “Delete account” does not delete them earlier. So that nobody can invite
+        themselves, the relay compares the RevenueCat IDs of the person who paid with yours and
+        keeps short hashes of the payer&apos;s IDs with the record of that reward, which has no
+        automatic deletion date. Legal basis: performing the service you
         asked for (contract).
       </p>
 
@@ -518,9 +529,12 @@ export function PrivacyEn() {
         nutrition values per 100 g. The request carries no glucose data, no account or device
         identifier and no photo, only the app&apos;s name and version; as with any internet
         request, Open Food Facts can see your phone&apos;s IP address, and its privacy policy
-        applies to that request. Dulce keeps nothing about the scan on its servers: the result
+        applies to that request. If that address does not answer or returns an error, your phone asks
+        a second Open Food Facts address (search.openfoodfacts.org) in the same way. Dulce keeps nothing about the scan on its servers: the result
         (product name and carbs for the amount you type) is saved only in the logbook on your
-        phone, like any other logbook entry (sections 2.2 and 2.6).
+        phone, like any other logbook entry (sections 2.2 and 2.6). Your phone also remembers the
+        products you scanned and the carbs you type in from a pack, for the next scan; this list is
+        not sent to us or to Open Food Facts, and “Delete account” removes it.
       </p>
 
       <h3>2.9 Garmin watches (optional)</h3>
